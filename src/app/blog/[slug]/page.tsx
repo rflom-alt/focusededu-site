@@ -50,9 +50,14 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 function KeyTakeaways({ items }: { items: string[] }) {
   return (
     <div className="mb-10 rounded-2xl border border-teal-500/20 bg-teal-500/[0.06] p-6 sm:p-7">
-      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-teal-700">
+      {/* A level-2 heading so the article's own headings (often h3) never skip a level.
+          The inline style keeps the small-label look the global h1-h4 rule would override. */}
+      <h2
+        className="text-xs font-semibold uppercase text-teal-700"
+        style={{ fontFamily: "var(--font-sans)", letterSpacing: "0.14em", lineHeight: "calc(1 / 0.75)", textWrap: "wrap" }}
+      >
         Key takeaways
-      </p>
+      </h2>
       <ul className="mt-4 space-y-2.5">
         {items.map((t, i) => (
           <li key={i} className="flex items-start gap-3 text-navy-900">
@@ -292,7 +297,7 @@ export default async function BlogPostPage({ params }: Params) {
           <SectionHeading eyebrow="Keep reading" title="Related articles." />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((p, i) => (
-              <Reveal key={p.href} delay={(i % 3) * 0.06}>
+              <Reveal key={p.title} delay={(i % 3) * 0.06}>
                 <BlogCard post={p} />
               </Reveal>
             ))}

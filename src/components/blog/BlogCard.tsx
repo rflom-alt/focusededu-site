@@ -18,12 +18,14 @@ export function BlogCard({ post }: { post: BlogCardData }) {
   const inner = (
     <>
       <div className="relative aspect-[16/9] overflow-hidden">
+        {/* A fixed width (not fill + vw sizes) keeps the srcset to two entries.
+            With 100 cards on /blog the full 16-width srcset alone weighed ~125 KB of HTML. */}
         <Image
           src={post.img}
           alt={post.title}
-          fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
+          width={480}
+          height={270}
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
       </div>
       <div className="flex flex-1 flex-col p-6">

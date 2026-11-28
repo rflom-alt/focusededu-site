@@ -43,7 +43,7 @@ export function BlogExplorer({
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((p, i) => (
-            <Reveal key={p.href} delay={(i % 3) * 0.05}>
+            <Reveal key={p.title} delay={(i % 3) * 0.05}>
               <BlogCard post={p} />
             </Reveal>
           ))}

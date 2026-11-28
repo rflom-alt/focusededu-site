@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/components/AppLink";
 import { ArrowRight } from "lucide-react";
 import { servicePages, type ServicePage } from "@/lib/service-pages";
+import { servicesIndexCards } from "@/lib/services-index-cards";
 import { edu } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
@@ -15,14 +16,17 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services" },
 };
 
-function Card({ p }: { p: ServicePage }) {
+function Card({ p, level = 3 }: { p: ServicePage; level?: 3 | 4 }) {
+  const Heading = level === 4 ? "h4" : "h3";
   return (
     <Link
       href={`/${p.slug}`}
       className="group flex h-full flex-col rounded-2xl border border-cloud bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-teal-500/40 hover:shadow-[0_30px_60px_-30px_rgba(6,10,31,0.18)]"
     >
-      <h3 className="text-lg font-semibold leading-snug text-navy-950">{p.h1}</h3>
-      <p className="mt-2.5 flex-1 text-sm leading-relaxed text-slate-ink">{p.hero}</p>
+      <Heading className="text-lg font-semibold leading-snug text-navy-950">{p.h1}</Heading>
+      <p className="mt-2.5 flex-1 text-sm leading-relaxed text-slate-ink">
+        {servicesIndexCards[p.slug] ?? p.hero}
+      </p>
       <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700">
         Learn more
         <ArrowRight
@@ -37,13 +41,33 @@ function Card({ p }: { p: ServicePage }) {
 export default function ServicesIndexPage() {
   const byLocation = servicePages.filter((p) => p.eyebrow.includes("·"));
   const byService = servicePages.filter((p) => !p.eyebrow.includes("·"));
+  const startsWith = (prefix: string) => byLocation.filter((p) => p.slug.startsWith(prefix));
+  const subs = startsWith("substitute-teacher-staffing-");
+  const sped = startsWith("special-education-staffing-");
+  const paras = startsWith("paraprofessional-staffing-");
+  const grouped = new Set([...subs, ...sped, ...paras]);
+  const locationGroups = [
+    {
+      title: "States and cities",
+      intro: "Pages for our home markets, plus Colorado and North Carolina.",
+      pages: byLocation.filter((p) => !grouped.has(p)),
+    },
+    {
+      title: "Substitute teachers by state",
+      intro:
+        "In every state below, we recruit, clear, and place day-to-day, long-term, and special ed subs, substitute paras, and related-service providers. Each card names who we serve there and the state rules we handle.",
+      pages: subs,
+    },
+    { title: "Special education by state", intro: "Special ed teams for our home markets.", pages: sped },
+    { title: "Paraprofessionals by state", intro: "Paras and aides for our home markets.", pages: paras },
+  ];
 
   return (
     <>
       <PageHero
         eyebrow="Staffing services"
         title="Education staffing, by role and region."
-        subtitle="Dedicated, compliance-minded staffing for the hard-to-fill K-12 roles that keep classrooms running — nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets and sourced state pages for districts across the country."
+        subtitle="Dedicated staffing, built around compliance, for the hard-to-fill K-12 roles that keep classes running. We work nationwide. Our home markets are Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York, and sourced state pages cover districts across the country."
       >
         <Button href={edu.cta.primary.href} variant="primary" size="lg">
           Book a discovery call
@@ -62,19 +86,25 @@ export default function ServicesIndexPage() {
           </div>
 
           <h2 className="mt-20 text-2xl font-semibold text-navy-950 sm:text-3xl">By location</h2>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {byLocation.map((p, i) => (
-              <Reveal key={p.slug} delay={(i % 3) * 0.05}>
-                <Card p={p} />
-              </Reveal>
-            ))}
-          </div>
+          {locationGroups.map((g) => (
+            <div key={g.title} className="mt-12">
+              <h3 className="text-xl font-semibold text-navy-950">{g.title}</h3>
+              <p className="mt-2 max-w-3xl text-slate-ink">{g.intro}</p>
+              <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {g.pages.map((p, i) => (
+                  <Reveal key={p.slug} delay={(i % 3) * 0.05}>
+                    <Card p={p} level={4} />
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
       <CtaBand
         title="Need staffing support for hard-to-fill roles?"
-        body="Contact Focused Staffing Group to discuss your current and upcoming needs."
+        body="Talk with Focused Staffing Group about the roles you need now and next."
         primary={edu.cta.primary}
         secondary={edu.cta.secondary}
         note="Free 30-minute call · No cost · No obligation"

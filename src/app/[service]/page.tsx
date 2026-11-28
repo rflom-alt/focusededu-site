@@ -232,8 +232,8 @@ export default async function ServicePageRoute({ params }: Params) {
                   Documentation we coordinate for an approved start
                 </h2>
                 <p className="mt-3 text-slate-ink">
-                  The applicable checklist depends on the role, state, and your
-                  organization’s requirements.
+                  The exact list depends on the role, the state, and your
+                  school’s own rules.
                 </p>
                 <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                   {page.verify.map((v) => (
@@ -330,7 +330,7 @@ export default async function ServicePageRoute({ params }: Params) {
 
       <CtaBand
         title="Need staffing support for hard-to-fill roles?"
-        body="Contact Focused Staffing Group to discuss your current and upcoming needs — or plan ahead and build a stronger candidate pipeline before openings become emergencies."
+        body="Talk with Focused Staffing Group about the roles you need now and next. Or plan ahead, and build a stronger pipeline before an opening turns into an emergency."
         primary={edu.cta.primary}
         secondary={{ label: "Send a staffing request", href: "/request-staff" }}
         note="Responsive · Compliance-minded · Focused on hard-to-fill roles"

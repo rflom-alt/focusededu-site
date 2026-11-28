@@ -6,7 +6,7 @@
       "updated": "2026-11-18",
       "card": {
         "title": "What an unfilled classroom costs",
-        "body": "Put a dollar figure on one open seat with your own numbers, and see what waiting for a direct hire puts at risk."
+        "body": "Put a dollar figure on one open seat with your own numbers. See what you put at risk while you wait for a direct hire."
       },
       "calculator": "unfilled-classroom"
     },
@@ -16,7 +16,7 @@
       "updated": "2026-11-18",
       "card": {
         "title": "K-12 Staffing Agency Case Studies: What 4 School Partners Measured",
-        "body": "Published results from 4 FocusedEDU school partners: 120+ placements, a 95% substitute fill rate, special education roles filled in 2 weeks, signed letters."
+        "body": "Published results from 4 FocusedEDU school partners: 120+ placements, a 95% sub fill rate, special education roles filled in 2 weeks, and signed letters."
       }
     },
     {
@@ -25,7 +25,7 @@
       "updated": "2026-11-18",
       "card": {
         "title": "The K-12 Hiring Timeline: When to Lock In Fall Special Education Staff",
-        "body": "A month-by-month K-12 hiring timeline, February to September: when to make offers, when resignations land and how to cover special education seats by day 1."
+        "body": "A month-by-month hiring plan, February to September. When to make offers, when people resign, and how to fill special education seats by day 1."
       },
       "download": {
         "title": "K-12 Hiring and Coverage Planning Calendar",
@@ -50,7 +50,7 @@
       "updated": "2026-11-18",
       "card": {
         "title": "Why Paraprofessionals Leave Mid-Year and How to Keep Classrooms Covered",
-        "body": "Why aides leave mid-year, sourced turnover figures, what an open IEP aide seat costs, and the onboarding and contracted aides that keep seats filled."
+        "body": "Why aides leave mid-year, with sourced turnover figures. What an open IEP aide seat costs, and the onboarding and contract aides that keep seats filled."
       },
       "download": {
         "title": "First 30 Days: Paraprofessional Onboarding Checklist",
@@ -75,7 +75,7 @@
       "updated": "2026-11-18",
       "card": {
         "title": "Emergency Credentials and Licensure Compacts: How Districts Hire Faster",
-        "body": "Emergency permits, provisional licenses, reciprocity and the interstate compacts for teachers, SLPs, OTs, PTs and school psychologists, cited to each board."
+        "body": "Emergency permits, provisional licenses, reciprocity and the compacts between states. For teachers, SLPs, OTs, PTs and school psychologists, cited to each board."
       },
       "download": {
         "title": "Licensure Compact Quick Reference and Out-of-State Hire Checklist",
@@ -100,7 +100,7 @@
       "updated": "2026-11-18",
       "card": {
         "title": "Funding Contract Staff with IDEA, Title I and Medicaid",
-        "body": "Which federal funds can pay for contracted special education, related services and support roles, with IDEA, Title I, Medicaid and procurement rules cited."
+        "body": "Which federal funds can pay for contract special education, related services and support roles. IDEA, Title I, Medicaid and buying rules are cited."
       },
       "download": {
         "title": "School Board Proposal Template for Contracted Staffing",
@@ -125,7 +125,7 @@
       "updated": "2026-11-18",
       "card": {
         "title": "K-12 Special Education and Related Services Pay Benchmarks",
-        "body": "BLS pay for special education teachers, school SLPs, OTs, PTs, school psychologists and paraprofessionals: national medians, ranges and pay by state."
+        "body": "BLS pay for special education teachers, school SLPs, OTs, PTs, school psychologists and paras. National medians, ranges and pay by state."
       },
       "download": {
         "title": "K-12 Special Education and Related Services Pay by State",
@@ -157,13 +157,13 @@
     "cost-of-an-unfilled-classroom",
     {
       "title": "Staying IDEA-compliant through a vacancy",
-      "body": "What the law requires when an open seat means missed IEP minutes, the first four steps, and a printable compliance checklist.",
+      "body": "What the law asks when an open seat means missed IEP minutes. The first four steps, and a compliance checklist to print.",
       "href": "/blog/managing-iep-backlogs-and-compensatory-services-guide"
     },
     "k12-staffing-results",
     {
       "title": "7 Questions That Reveal a Great K-12 Staffing Partner — in One Call",
-      "body": "The 7 questions to ask a K-12 staffing agency on one call, what a strong answer sounds like, the clearance rules behind them, and a scorecard to compare.",
+      "body": "The 7 questions to ask a K-12 staffing agency on one call. What a strong answer sounds like, the clearance rules behind them, and a scorecard to compare.",
       "href": "/blog/7-questions-that-reveal-a-great-k12-staffing-partner"
     },
     "k12-hiring-timeline",
@@ -171,7 +171,7 @@
     "emergency-credentials-and-licensure-compacts",
     {
       "title": "Teletherapy vs. Onsite K-12 Services: A Comparison Guide",
-      "body": "On-site, virtual or hybrid related services? A decision table, the IDEA rules on who decides, what virtual sessions need on site, and how to start a hybrid.",
+      "body": "Related services on site, online or both? A table to help you decide, the IDEA rules on who decides, what online sessions need on site, and how to start a mix.",
       "href": "/blog/teletherapy-vs-onsite-k-12-services-a-comparison-guide"
     },
     "funding-contract-staff-idea-title-i-medicaid",

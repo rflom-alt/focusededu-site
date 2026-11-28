@@ -25,17 +25,17 @@ export const metadata: Metadata = {
 const guides = [
   [
     "School staffing costs",
-    "Understand which details shape a staffing quote.",
+    "See which details shape a staffing quote.",
     "/education-staffing-agency-cost",
   ],
   [
     "Special education staffing",
-    "Plan around the role, setting, caseload, and required qualifications.",
+    "Plan around the role, the setting, the caseload and what the job requires.",
     "/special-education-staffing",
   ],
   [
     "Choosing a staffing vendor",
-    "Questions to consider when reviewing a school staffing partner.",
+    "Questions to ask when you look at a school staffing partner.",
     "/school-district-staffing-vendor",
   ],
   [
@@ -45,7 +45,7 @@ const guides = [
   ],
   [
     "School partnerships",
-    "Explore the published school partnership case studies.",
+    "Read the case studies from our school partners.",
     "/case-studies",
   ],
   [
@@ -60,7 +60,7 @@ export default function ResourcesPage() {
       <PageHero
         eyebrow="Staffing resources"
         title="Make your next staffing decision with better information."
-        subtitle="Explore the questions to ask, the details to prepare, and the staffing approaches available to your team."
+        subtitle="See the questions to ask, the details to have ready, and the ways you can staff your team."
       >
         <Button href="#leadership">Leadership guides</Button>
         <Button href="#hiring-teams" variant="ghost">
@@ -79,7 +79,7 @@ export default function ResourcesPage() {
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             {leadershipLinks.map((g) => (
               <Link
-                key={g.href}
+                key={g.title}
                 href={g.href}
                 className="rounded-2xl border border-cloud bg-mist p-7 transition hover:border-teal-600"
               >
@@ -101,7 +101,7 @@ export default function ResourcesPage() {
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {guides.map(([title, body, href]) => (
               <Link
-                key={href}
+                key={title}
                 href={href}
                 className="rounded-2xl border border-cloud bg-white p-7 hover:border-teal-600"
               >
@@ -121,15 +121,17 @@ export default function ResourcesPage() {
           </Link>
         </div>
       </section>
-      <LocationLinks />
+      {/* The location block is a directory of links, so it is marked up as navigation. */}
+      <nav aria-label="Staffing by location">
+        <LocationLinks />
+      </nav>
       <section id="professionals" className="bg-white py-16">
         <div className="container-x">
           <h2 className="text-3xl font-semibold text-navy-950">
             Your next role starts here.
           </h2>
           <p className="mt-4 max-w-2xl text-lg text-slate-ink">
-            Explore current openings, join our talent network, or learn how the
-            candidate process works.
+            See open jobs, join our talent network, or learn how to apply.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button href={edu.jobBoard}>View open roles</Button>

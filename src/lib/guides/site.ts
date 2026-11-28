@@ -15,7 +15,7 @@ export const guideSite = {
   orgLabel: "School or district",
   hubHeading: "Guides for superintendents, HR and special education leaders",
   hubSub:
-    "Long answers to the questions that land on your desk: what an open seat costs, what the law requires when services are missed, and how to keep a classroom covered.",
+    "Long answers to the questions that land on your desk. What an open seat costs, what the law asks when services are missed, and how to keep a class covered.",
   moreHeading: "More guides for district leaders.",
   cta: {
     title: "Have an open seat right now?",

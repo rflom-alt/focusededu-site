@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import Link from "@/components/AppLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { GraderTool } from "@/components/tools/GraderTool";
-import { Faq, NextStep, NoScriptNote, Section, Sources, ToolSchema, type Qa, type Source } from "@/components/tools/ToolPage";
+import { Crumbs, DirectAnswer, Faq, LastChecked, NextStep, NoScriptNote, Section, Siblings, Sources, ToolSchema, type Qa, type Source } from "@/components/tools/ToolPage";
 import { SOURCES as S } from "@/lib/tools/grader";
 
 const PATH = "/tools/substitute-coverage-grader";
 const NAME = "Substitute coverage grader";
 const DESCRIPTION =
-  "A free grader for schools and districts. Type one month of your substitute numbers and get a grade from A to F, what each number means against national figures, and the two changes that lift it most.";
+  "Is your substitute fill rate good? Type one month of your numbers and get a grade from A to F against national figures, and the two changes that lift it most.";
 
 export const metadata: Metadata = {
-  title: "Substitute Coverage Grader for Schools (Free Tool)",
+  title: "Substitute Fill Rate Grader for Schools: Grade Your Coverage",
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: NAME, description: DESCRIPTION, url: PATH, type: "website", images: ["/opengraph-image"] },
+  openGraph: { title: NAME, description: DESCRIPTION, url: PATH, type: "website" },
 };
 
 const FAQS: Qa[] = [
@@ -33,6 +33,14 @@ const FAQS: Qa[] = [
   {
     q: "Why do so many listed substitutes never work?",
     a: "Many sign up and then take few jobs or none. Frontline found that fewer than 30% of available subs fill even one absence in a given month now, down from about 40% before the pandemic.",
+  },
+  {
+    q: "We only have five or six absences a month. Is the grader still useful?",
+    a: "Yes, but read it with care. With so few absences, one unfilled day moves your fill rate a lot. Grade two or three months and look at the trend. Small schools often lean on the principal and office staff, so the list depth and late request letters usually matter most.",
+  },
+  {
+    q: "Our substitute provider is missing days. How do we show it?",
+    a: "Grade one month of your own numbers: absences that needed a sub, how many were filled, and how many requests went out late. A fill rate below 82%, the national average Frontline Education reported, earns a D or F here. That gives you a number to bring to your provider.",
   },
   {
     q: "Does the grader send my numbers anywhere?",
@@ -68,6 +76,10 @@ export default function CoverageGraderPage() {
         title="Substitute coverage grader"
         subtitle="Type one month of your own numbers. Get a grade from A to F, what each number means next to national figures, and the two changes that would lift your grade most."
       />
+      <Crumbs name={NAME} />
+      <DirectAnswer question="What is a good substitute fill rate?">
+        Frontline Education reported a national average fill rate of 82% in the 2017-18 school year, so this grader gives a C from 82%, a B from 90% and an A from 95%. Requests sent a day or less ahead fill at 74% or lower, so when you ask matters as much as how many subs are on your list.
+      </DirectAnswer>
       <section className="bg-mist py-12 lg:py-16">
         <div className="container-x">
           <NoScriptNote />
@@ -136,6 +148,7 @@ export default function CoverageGraderPage() {
 
       <Section id="src-h" title="Where every figure comes from">
         <Sources items={SOURCES} />
+        <LastChecked date="28 November 2026" />
       </Section>
 
       <Section id="faq-h" title="Questions about substitute coverage" tint>
@@ -146,7 +159,8 @@ export default function CoverageGraderPage() {
         </p>
       </Section>
 
-      <NextStep line="Short on subs this month? We fill day-to-day and long-term substitute roles." />
+      <Siblings current={PATH} />
+      <NextStep line="Short on subs this month? Tell us the roles and we send a plan to fill them, day-to-day or long-term." />
     </>
   );
 }

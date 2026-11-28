@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ToolLinksInline } from "@/components/tools/ToolLinks";
+import { isToolTopic } from "@/lib/tools/registry";
 import Image from "next/image";
 import Link from "@/components/AppLink";
 import { notFound } from "next/navigation";
@@ -278,6 +280,7 @@ export default async function BlogPostPage({ params }: Params) {
               dangerouslySetInnerHTML={{ __html: processedHtml }}
             />
             {post.comparison && <ComparisonTable data={post.comparison} />}
+            {isToolTopic(`${post.slug} ${post.title}`) && <ToolLinksInline />}
             <ShareButtons url={`${SITE}/blog/${post.slug}`} title={post.title} />
             <AuthorBio />
             <PostFooterLinks />

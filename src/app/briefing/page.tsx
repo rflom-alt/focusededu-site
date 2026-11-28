@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ToolLinks } from "@/components/tools/ToolLinks";
 import Link from "@/components/AppLink";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { BriefingSignup } from "@/components/briefing/BriefingSignup";
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   title: "The Tuesday Brief: Three Things for School HR Each Week",
   description: DESCRIPTION,
   alternates: { canonical: BRIEFING_PATH },
-  openGraph: { title: BRIEFING_NAME, description: DESCRIPTION, url: BRIEFING_PATH, type: "website", images: ["/opengraph-image"] },
+  openGraph: { title: BRIEFING_NAME, description: DESCRIPTION, url: BRIEFING_PATH, type: "website" },
 };
 
 const PARTS = [
@@ -38,7 +39,7 @@ export default function BriefingPage() {
           audience: { "@type": "Audience", audienceType: "School HR directors, principals and special education directors" },
           publisher: { "@id": BASE + "/#organization" },
           author: { "@type": "Person", name: "Robert Flom", url: BASE + "/about/robert-flom" },
-          hasPart: ISSUES.map((i) => ({ "@type": "Article", headline: i.title, url: `${BASE}${BRIEFING_PATH}/${i.slug}`, datePublished: i.slug })),
+          hasPart: ISSUES.map((i) => ({ "@type": "Article", headline: i.title, url: `${BASE}${BRIEFING_PATH}/${i.slug}`, datePublished: i.published })),
         }}
       />
       <JsonLd
@@ -47,7 +48,7 @@ export default function BriefingPage() {
           "@type": "BreadcrumbList",
           itemListElement: [
             { "@type": "ListItem", position: 1, name: "Home", item: BASE },
-            { "@type": "ListItem", position: 2, name: "Resources", item: BASE + "/resources" },
+            { "@type": "ListItem", position: 2, name: "Tools for school leaders", item: BASE + "/tools" },
             { "@type": "ListItem", position: 3, name: BRIEFING_NAME, item: BASE + BRIEFING_PATH },
           ],
         }}
@@ -150,6 +151,8 @@ export default function BriefingPage() {
           </div>
         </div>
       </section>
+
+      <ToolLinks heading="Tools that go with the brief" tone="white" />
 
       <section aria-labelledby="bottom-h" className="bg-navy-950 py-14 text-white lg:py-20">
         <div className="container-x">

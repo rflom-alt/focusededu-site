@@ -56,11 +56,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/about/robert-flom", updated: "2026-09-07" },
     { path: "/our-impact", updated: "2026-10-18" },
     { path: "/resources", updated: "2026-11-28" },
+    { path: "/tools", updated: "2026-11-28" },
     { path: "/tools/vacancy-cost-per-week", updated: "2026-11-28" },
     { path: "/tools/substitute-coverage-grader", updated: "2026-11-28" },
     // The Tuesday Brief (src/lib/briefing.ts): its page and every issue.
     { path: BRIEFING_PATH, updated: BRIEFING_UPDATED },
-    ...ISSUES.map((i) => ({ path: `${BRIEFING_PATH}/${i.slug}`, updated: BRIEFING_UPDATED })),
+    ...ISSUES.map((i) => ({ path: `${BRIEFING_PATH}/${i.slug}`, updated: i.published })),
     { path: "/case-studies", updated: "2026-07-21" },
     { path: "/references", updated: "2026-08-12" },
     { path: "/services", updated: "2026-11-28" },
@@ -69,9 +70,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/platform/verifai", updated: "2026-11-13" },
     { path: "/platform/fsg-go", updated: "2026-11-13" },
     { path: "/book-a-call", updated: "2026-10-18" },
-    { path: "/request-staff", updated: "2026-10-18" },
+    { path: "/request-staff", updated: "2026-11-28" },
     { path: "/jobs", updated: "2026-10-18" },
-    { path: "/blog", updated: "2026-10-18" },
+    { path: "/blog", updated: "2026-11-28" },
     { path: "/resources/2026-k12-staffing-report", updated: "2026-09-29" },
     { path: "/privacy", updated: "2026-10-13" },
     { path: "/terms", updated: "2026-10-15" },
@@ -105,9 +106,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
+  // 2026-11-28: every service and state page gained the "Work out your numbers" block (tools, state substitute
+  // limit), so none is older than that day.
+  const TOOL_LINKS_DAY = "2026-11-28";
   const services = servicePages.map((p) => ({
     url: `${BASE}/${p.slug}`,
-    lastModified: p.updated,
+    lastModified: p.updated > TOOL_LINKS_DAY ? p.updated : TOOL_LINKS_DAY,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));

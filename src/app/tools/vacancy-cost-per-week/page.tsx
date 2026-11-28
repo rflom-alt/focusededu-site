@@ -2,18 +2,18 @@ import type { Metadata } from "next";
 import Link from "@/components/AppLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { VacancyTool } from "@/components/tools/VacancyTool";
-import { Faq, NextStep, NoScriptNote, Section, Sources, ToolSchema, type Qa, type Source } from "@/components/tools/ToolPage";
+import { Crumbs, DirectAnswer, Faq, LastChecked, NextStep, NoScriptNote, Section, Siblings, Sources, ToolSchema, type Qa, type Source } from "@/components/tools/ToolPage";
 
 const PATH = "/tools/vacancy-cost-per-week";
 const NAME = "What a vacancy costs a school each week";
 const DESCRIPTION =
-  "A free tool for school leaders. Type the open role, the weeks it has been open and how it is covered. See the class periods, staff hours and IEP minutes it costs each week, with the rules and sources.";
+  "What does an open teaching or special education seat cost your school each week? Type the role and how you cover it. See class periods, staff hours and IEP minutes, with sources.";
 
 export const metadata: Metadata = {
-  title: "What a Vacancy Costs a School Each Week (Free Tool)",
+  title: "What a Teacher Vacancy Costs a School Each Week: Free Calculator",
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: NAME, description: DESCRIPTION, url: PATH, type: "website", images: ["/opengraph-image"] },
+  openGraph: { title: NAME, description: DESCRIPTION, url: PATH, type: "website" },
 };
 
 const FAQS: Qa[] = [
@@ -32,6 +32,14 @@ const FAQS: Qa[] = [
   {
     q: "Why does the tool leave most dollar fields empty?",
     a: "Pay differs from one contract to the next, so a made-up number would mislead you. The tool uses only figures you type, plus one published range for substitute pay: $98 to $148 a day across 124 large districts (NCTQ, 2019).",
+  },
+  {
+    q: "Our principal and office staff end up covering classes. What does that take from them?",
+    a: "Choose \"An administrator or office staff member covers\" and type the periods and their length. A teacher with five 45-minute periods a day leaves about 19 hours a week for someone else to cover. Add that person's hourly cost if you want it in dollars too.",
+  },
+  {
+    q: "We need cover for an 8 to 12 week leave. Is a day-to-day substitute enough?",
+    a: "Often not. Most states limit how long one day-to-day substitute can stay in one seat. In Pennsylvania it is 20 days on a day-to-day permit, so a 12-week leave needs a long-term substitute permit. In New Jersey it is 20 days in one classroom, or 40 with an extension.",
   },
   {
     q: "Does the tool send my numbers anywhere?",
@@ -91,6 +99,10 @@ export default function VacancyCostPage() {
         title="What a vacancy costs a school each week"
         subtitle="Type the open role, how long it has been open and how you cover it today. See the class periods, staff hours and IEP minutes it takes each week. Dollars come last, and only from numbers you type or a published source."
       />
+      <Crumbs name={NAME} />
+      <DirectAnswer question="What does an open teaching seat cost a school each week?">
+        First it costs time: a teacher with five periods a day leaves 25 class periods a week for someone else to cover, which is almost 19 hours if teachers give up 45-minute planning periods. A special education seat also puts each IEP&rsquo;s service minutes at risk, and most states cap how many days one substitute may stay in the seat.
+      </DirectAnswer>
       <section className="bg-mist py-12 lg:py-16">
         <div className="container-x">
           <NoScriptNote />
@@ -149,6 +161,7 @@ export default function VacancyCostPage() {
 
       <Section id="src-h" title="Where every figure comes from" tint>
         <Sources items={SOURCES} />
+        <LastChecked date="28 November 2026" />
       </Section>
 
       <Section id="faq-h" title="Questions school leaders ask">
@@ -159,7 +172,8 @@ export default function VacancyCostPage() {
         </p>
       </Section>
 
-      <NextStep line="Every week a seat stays open costs your staff time. We can help you fill it." />
+      <Siblings current={PATH} />
+      <NextStep line="Every week a seat stays open costs your staff time. Tell us the role and we send a plan to fill it." />
     </>
   );
 }

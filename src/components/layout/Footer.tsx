@@ -89,6 +89,26 @@ export function Footer({
               </li>
             ))}
             <li>
+              <Link href="/tools" className="transition-colors hover:text-white">
+                Tools for school leaders
+              </Link>
+            </li>
+            <li>
+              <Link href="/tools/vacancy-cost-per-week" className="transition-colors hover:text-white">
+                What a vacancy costs each week
+              </Link>
+            </li>
+            <li>
+              <Link href="/tools/substitute-coverage-grader" className="transition-colors hover:text-white">
+                Substitute coverage grader
+              </Link>
+            </li>
+            <li>
+              <Link href="/briefing" className="transition-colors hover:text-white">
+                The Tuesday Brief
+              </Link>
+            </li>
+            <li>
               <a
                 href={jobBoard}
                 target="_blank"

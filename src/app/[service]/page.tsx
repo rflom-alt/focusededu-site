@@ -11,6 +11,7 @@ import { FAQ } from "@/components/sections/FAQ";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { linkifyPaths } from "@/components/seo/LinkifyPaths";
+import { ToolLinks, stateOf } from "@/components/tools/ToolLinks";
 
 type Params = { params: Promise<{ service: string }> };
 
@@ -301,6 +302,8 @@ export default async function ServicePageRoute({ params }: Params) {
           </div>
         </section>
       )}
+
+      <ToolLinks state={stateOf(page.areaServed)} tone="white" />
 
       <FAQ eyebrow="FAQ" title="Common questions." items={page.faqs} />
 

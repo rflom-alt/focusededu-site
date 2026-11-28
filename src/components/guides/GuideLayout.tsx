@@ -1,4 +1,5 @@
 import Link from "@/components/AppLink";
+import { ToolLinksInline } from "@/components/tools/ToolLinks";
 import { ArrowLeft, Check } from "lucide-react";
 import { FAQ } from "@/components/sections/FAQ";
 import { CtaBand } from "@/components/sections/CtaBand";
@@ -174,6 +175,7 @@ export function GuideLayout({ guide, more }: { guide: Guide; more: HubLink[] }) 
               </nav>
             )}
             <div className="article-prose" dangerouslySetInnerHTML={{ __html: html }} />
+            <ToolLinksInline />
           </div>
         </div>
       </article>

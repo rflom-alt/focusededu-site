@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ToolLinks } from "@/components/tools/ToolLinks";
 import { notFound } from "next/navigation";
 import Link from "@/components/AppLink";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${BRIEFING_NAME}, issue ${issue.number}: ${issue.title}`,
     description: issue.summary,
     alternates: { canonical: path },
-    openGraph: { title: `${BRIEFING_NAME}: ${issue.title}`, description: issue.summary, url: path, type: "article", images: ["/opengraph-image"] },
+    openGraph: { title: `${BRIEFING_NAME}: ${issue.title}`, description: issue.summary, url: path, type: "article", publishedTime: issue.published, modifiedTime: BRIEFING_UPDATED },
   };
 }
 
@@ -43,8 +44,10 @@ export default async function IssuePage({ params }: Props) {
           headline: issue.title,
           description: issue.summary,
           url,
-          datePublished: issue.slug,
+          // The day the issue went on the site; the slug is the Tuesday it is dated for.
+          datePublished: issue.published,
           dateModified: BRIEFING_UPDATED,
+          image: `${url}/opengraph-image`,
           author: { "@type": "Person", name: "Robert Flom", url: BASE + "/about/robert-flom" },
           publisher: { "@id": BASE + "/#organization" },
           isPartOf: { "@id": BASE + BRIEFING_PATH + "#series" },
@@ -92,6 +95,8 @@ export default async function IssuePage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <ToolLinks heading="Put this week's items to work" tone="white" />
 
       <section aria-labelledby="sign-h" className="bg-navy-950 py-14 text-white lg:py-20">
         <div className="container-x">

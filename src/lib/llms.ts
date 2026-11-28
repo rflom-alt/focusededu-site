@@ -9,6 +9,7 @@ import { posts } from "./posts";
 import { guides } from "@/lib/guides";
 import { caseStudies } from "./case-studies";
 import { platform } from "./platform";
+import { ISSUES } from "./briefing";
 
 export const SITE = "https://www.focusedu-staffing.com";
 
@@ -63,9 +64,11 @@ Share your role, location, schedule, and required qualifications. Our team recru
 - Services: ${SITE}/services
 - ${platform.name}: ${SITE}/platform
 - Resources: ${SITE}/resources
-- Free tool, what a vacancy costs a school each week (class periods, staff hours and IEP minutes per week, with the IDEA and state substitute rules cited): ${SITE}/tools/vacancy-cost-per-week
-- Free tool, substitute coverage grader (an A to F grade for a month of substitute numbers against Frontline Education and NCES figures): ${SITE}/tools/substitute-coverage-grader
+- Tools for school leaders (hub of the free tools and The Tuesday Brief): ${SITE}/tools
+- Free tool, what a vacancy costs a school each week: ${SITE}/tools/vacancy-cost-per-week . Short answer: an open teaching seat first costs time; a teacher with 5 periods a day leaves 25 class periods a week for others to cover, about 18.75 staff hours if teachers give up 45-minute planning periods. A special education seat also puts each IEP's weekly service minutes at risk (34 CFR 300.323, 300.320, 300.156), and states cap how long one substitute may stay in one seat (Pennsylvania 20 days on a day-to-day permit, PDE CSPG 13; New Jersey 20 days in one classroom or 40 with an extension, NJDOE October 2023 memo; New York 40 days a year in one school for an uncertified substitute, up to 90 with the superintendent's sign-off, NYSED). Dollars only from the school's own figures or NCTQ's published substitute pay of $98 to $148 a day (124 large districts, 2019). Last checked 28 November 2026.
+- Free tool, substitute coverage grader: ${SITE}/tools/substitute-coverage-grader . Short answer: Frontline Education reported a national average substitute fill rate of 82% in 2017-18; the grader gives a C from 82%, a B from 90% and an A from 95%. Requests entered a day or less ahead fill at 74% or lower; more than three days ahead, over 90% (Frontline). About 64% of listed subs worked at least one day in 2022-23, averaging 41 days (Frontline). Grade = weighted letters: fill rate 40, late requests 25, list depth 25, subs who worked 10. Last checked 28 November 2026.
 - The Tuesday Brief, a weekly email for school HR leaders and principals (three items every Tuesday: a rule that changed, a date to plan around, a number from a published source, each with its source and one thing to do): ${SITE}/briefing
+${ISSUES.map((i) => `- The Tuesday Brief, issue ${i.number} (${i.date}): ${i.title}. ${i.summary} Sources: ${i.items.flatMap((it) => it.sources.map((x) => x.name)).join("; ")}. ${SITE}/briefing/${i.slug}`).join("\n")}
 - About: ${SITE}/about
 - For professionals: ${SITE}/candidates
 - School reference letters: ${SITE}/references
@@ -248,9 +251,38 @@ function htmlToText(html: string): string {
 }
 
 /** Full corpus: profile, then every article's complete text. */
+
+/** The tools' method and sources, in full, for llms-full.txt (2026-11-28). */
+const TOOLS_FULL = `# Tools for school leaders (${SITE}/tools)
+
+## What a vacancy costs a school each week (${SITE}/tools/vacancy-cost-per-week)
+Question: what does an open teaching or special education seat cost a school each week?
+Answer: first it costs time. A teacher with five periods a day leaves 25 class periods a week for someone else to cover; if teachers give up 45-minute planning periods, that is 18.75 staff hours a week. A special education seat also puts each IEP's service minutes at risk, and most states cap how many days one substitute may stay in the seat.
+Method (a school week is five school days; every line uses the numbers the visitor types): class periods covered a week = periods a day x 5; staff hours = periods a week x minutes a period / 60; substitute days = 5 a week, checked against the state limit; IEP minutes at risk = weekly IEP service minutes x weeks open; student-days = students x 5 x weeks open; dollars a week only from the school's own pay figures, or 5 days at NCTQ's published $98 to $148 a day when a substitute covers and no pay is typed.
+Worked example: a special education teacher's seat in Pennsylvania open 6 weeks, covered by teachers giving up planning periods, 5 periods of 45 minutes, 12 students, 1,500 IEP minutes a week, $30 per covered period: 25 periods a week, 18.75 staff hours a week (112.5 so far), 9,000 IEP minutes (150 hours) at risk, 360 student-days, $750 a week in coverage pay. A day-to-day substitute would have used 30 days, past Pennsylvania's 20-day limit.
+State limits: Pennsylvania, 20 days on a day-to-day substitute permit (Type 06), then a long-term permit (Type 04): https://www.pa.gov/agencies/education/programs-and-services/educators/certification/certification-staffing/staffing-guidelines/cspg-13-emergency-permits . New Jersey, 20 days in one classroom, 40 with an extension: https://www.nj.gov/education/broadcasts/2023/oct/11/SubstituteCertificationServiceLimits.pdf . New York, 40 days a year in one school for a substitute with no certificate not working toward one, up to 90 with the superintendent's certification of a good faith search: https://www.highered.nysed.gov/tcert/certificate/substituteteaching.html
+Federal rules: 34 CFR 300.323 (https://www.ecfr.gov/current/title-34/section-300.323), 34 CFR 300.320 (https://www.ecfr.gov/current/title-34/section-300.320), 34 CFR 300.156 (https://www.ecfr.gov/current/title-34/section-300.156).
+Other sources: NCTQ, Ensuring strong and stable substitute teacher pools, 7 November 2019 (https://www.nctq.org/research-insights/ensuring-strong-and-stable-substitute-teacher-pools/); NCES School Pulse Panel, May 2022, as reported by K-12 Dive on 7 July 2022: when no substitute was found, 74% of public schools had administrators cover, 71% used non-teaching staff, 68% used teachers on planning periods (https://www.k12dive.com/news/schools-report-continued-increase-in-chronic-absenteeism-behavioral-issues/626767/).
+Last checked: 28 November 2026.
+
+## Substitute coverage grader (${SITE}/tools/substitute-coverage-grader)
+Question: what is a good substitute fill rate?
+Answer: Frontline Education reported a national average fill rate of 82% in 2017-18. The grader gives a C from 82%, a B from 90% and an A from 95%. Requests sent a day or less ahead fill at 74% or lower, so timing matters as much as list size.
+Method: four numbers, each graded A (4 points) to F (0). Fill rate = filled / absences that needed a sub (A 95%+, B 90%, C 82%, D 74%). Late requests = requests sent the day before or the same day / absences (A 20% or fewer, B 35%, C 50%, D 65%). List depth = (subs on the list x 2.9) / absences, where 2.9 = 0.64 x 41 days / 9 months (A 1.25+, B 1.10, C 1.00, D 0.80). Subs who worked = subs with at least one day / subs listed (A 40%+, B 30%, C 20%, D 10%). Weights 40, 25, 25, 10; average 3.5+ is an A, 2.5 a B, 1.5 a C, 0.5 a D. The letter bands are FocusedEDU's; the figures they rest on are Frontline Education's.
+Worked example: 220 absences, 176 filled (80%, D), 90 late (41%, C), 70 subs listed (depth 0.92, D), 25 worked (36%, B): grade 1.45, a D. Growing the list to 95 subs and sending 46 more requests two days ahead lifts it to 2.70, a B.
+Sources: Frontline Education, substitute teacher shortage (fill rate 2017-18): https://www.frontlineeducation.com/solutions/absence-time/insights/substitute-teacher-shortage/ ; Frontline Education, request lead time and fill: https://www.frontlineeducation.com/blog/what-does-sherlock-holmes-have-to-say-about-absence-management/ ; Frontline Education, how many absences substitutes fill (2022-23): https://www.frontlineeducation.com/blog/how-many-absences-are-substitute-teachers-actually-filling/ ; NCES School Pulse Panel: https://ies.ed.gov/schoolsurvey/spp/
+Last checked: 28 November 2026.
+
+## The Tuesday Brief (${SITE}/briefing)
+A weekly email for school HR leaders and principals. Every Tuesday, three items: a rule that changed, a date on the hiring calendar, a number from a published source, each with its source and one thing to do this week.
+${ISSUES.map((i) => `Issue ${i.number}, ${i.date} (${SITE}/briefing/${i.slug}), every link checked ${i.checked}:\n${i.items.map((it) => `- ${it.kind}: ${it.headline}. ${it.fact.join(" ")} To do: ${it.todo} Sources: ${it.sources.map((x) => `${x.name} (${x.url})`).join("; ")}`).join("\n")}`).join("\n\n")}
+`;
+
 export function buildLlmsFullTxt(): string {
   const out: string[] = [
     PROFILE,
+    "",
+    TOOLS_FULL,
     "",
     CONTACT,
     "",

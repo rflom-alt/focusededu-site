@@ -53,6 +53,17 @@ export default function RequestStaffPage() {
             >
               {edu.contact.phone}
             </a>
+            <p className="mt-8 leading-relaxed text-slate-ink">
+              Want the numbers for the request?{" "}
+              <Link href="/tools/vacancy-cost-per-week" className="font-semibold text-teal-700 underline">
+                Work out what the open seat costs your school each week
+              </Link>
+              , or{" "}
+              <Link href="/tools/substitute-coverage-grader" className="font-semibold text-teal-700 underline">
+                grade last month&apos;s substitute coverage
+              </Link>
+              .
+            </p>
             <p className="mt-8 text-slate-ink">
               Applying for work?{" "}
               <Link

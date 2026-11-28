@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ToolLinks } from "@/components/tools/ToolLinks";
 import { edu } from "@/lib/content";
 import { Hero } from "@/components/sections/Hero";
 import { Community } from "@/components/sections/Community";
@@ -45,6 +46,7 @@ export default function Home() {
       <HiringProcess />
       <StaffingOptions />
       <RegionScarcity />
+      <ToolLinks heading="Work out your staffing numbers first" />
       <BuyerFaq />
       <Community
         community={edu.community}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ToolLinks } from "@/components/tools/ToolLinks";
 import Link from "@/components/AppLink";
 import { ArrowRight } from "lucide-react";
 import { servicePages, type ServicePage } from "@/lib/service-pages";
@@ -101,6 +102,8 @@ export default function ServicesIndexPage() {
           ))}
         </div>
       </section>
+
+      <ToolLinks tone="mist" />
 
       <CtaBand
         title="Need staffing support for hard-to-fill roles?"

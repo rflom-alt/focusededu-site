@@ -106,7 +106,7 @@ export default function ResourcesPage() {
       <section id="free-tools" className="scroll-mt-24 bg-mist py-16">
         <div className="container-x">
           <h2 className="text-3xl font-semibold text-navy-950">Free tools</h2>
-          <p className="mt-4 max-w-2xl text-lg text-slate-ink">Type your own numbers and get an answer on the page, with the arithmetic and the sources shown.</p>
+          <p className="mt-4 max-w-2xl text-lg text-slate-ink">Type your own numbers and get an answer on the page, with the arithmetic and the sources shown. All of them, with The Tuesday Brief, are on <Link href="/tools" className="font-semibold text-teal-700 underline underline-offset-2">tools for school leaders</Link>.</p>
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             {[
               ["What a vacancy costs a school each week", "Class periods, staff hours and IEP minutes an open seat takes each week, with the federal and state rules.", "/tools/vacancy-cost-per-week"],

@@ -55,6 +55,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/about/robert-flom", updated: "2026-09-07" },
     { path: "/our-impact", updated: "2026-10-18" },
     { path: "/resources", updated: "2026-11-28" },
+    { path: "/tools/vacancy-cost-per-week", updated: "2026-11-28" },
+    { path: "/tools/substitute-coverage-grader", updated: "2026-11-28" },
     { path: "/case-studies", updated: "2026-07-21" },
     { path: "/references", updated: "2026-08-12" },
     { path: "/services", updated: "2026-11-28" },

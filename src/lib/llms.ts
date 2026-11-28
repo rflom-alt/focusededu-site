@@ -63,6 +63,8 @@ Share your role, location, schedule, and required qualifications. Our team recru
 - Services: ${SITE}/services
 - ${platform.name}: ${SITE}/platform
 - Resources: ${SITE}/resources
+- Free tool, what a vacancy costs a school each week (class periods, staff hours and IEP minutes per week, with the IDEA and state substitute rules cited): ${SITE}/tools/vacancy-cost-per-week
+- Free tool, substitute coverage grader (an A to F grade for a month of substitute numbers against Frontline Education and NCES figures): ${SITE}/tools/substitute-coverage-grader
 - About: ${SITE}/about
 - For professionals: ${SITE}/candidates
 - School reference letters: ${SITE}/references

@@ -93,6 +93,24 @@ export default function ResourcesPage() {
           </div>
         </div>
       </section>
+      <section id="free-tools" className="scroll-mt-24 bg-mist py-16">
+        <div className="container-x">
+          <h2 className="text-3xl font-semibold text-navy-950">Free tools</h2>
+          <p className="mt-4 max-w-2xl text-lg text-slate-ink">Type your own numbers and get an answer on the page, with the arithmetic and the sources shown.</p>
+          <div className="mt-8 grid gap-5 sm:grid-cols-2">
+            {[
+              ["What a vacancy costs a school each week", "Class periods, staff hours and IEP minutes an open seat takes each week, with the federal and state rules.", "/tools/vacancy-cost-per-week"],
+              ["Substitute coverage grader", "A grade from A to F for one month of your substitute numbers, and the two changes that lift it most.", "/tools/substitute-coverage-grader"],
+            ].map(([title, body, href]) => (
+              <Link key={href} href={href} className="rounded-2xl border border-cloud bg-white p-7 transition hover:border-teal-600">
+                <h3 className="text-xl font-semibold text-navy-950">{title}</h3>
+                <p className="mt-3 text-slate-ink">{body}</p>
+                <span className="mt-5 block font-semibold text-teal-700">Use the tool →</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
       <section id="hiring-teams" className="bg-mist py-16">
         <div className="container-x">
           <h2 className="text-3xl font-semibold text-navy-950">

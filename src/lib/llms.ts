@@ -65,6 +65,7 @@ Share your role, location, schedule, and required qualifications. Our team recru
 - Resources: ${SITE}/resources
 - Free tool, what a vacancy costs a school each week (class periods, staff hours and IEP minutes per week, with the IDEA and state substitute rules cited): ${SITE}/tools/vacancy-cost-per-week
 - Free tool, substitute coverage grader (an A to F grade for a month of substitute numbers against Frontline Education and NCES figures): ${SITE}/tools/substitute-coverage-grader
+- The Tuesday Brief, a weekly email for school HR leaders and principals (three items every Tuesday: a rule that changed, a date to plan around, a number from a published source, each with its source and one thing to do): ${SITE}/briefing
 - About: ${SITE}/about
 - For professionals: ${SITE}/candidates
 - School reference letters: ${SITE}/references

@@ -93,6 +93,16 @@ export default function ResourcesPage() {
           </div>
         </div>
       </section>
+      <section id="tuesday-brief" className="scroll-mt-24 bg-white py-16">
+        <div className="container-x">
+          <Link href="/briefing" className="block rounded-2xl bg-navy-950 p-8 text-white transition hover:bg-navy-900 sm:p-10">
+            <span className="block text-sm font-bold uppercase tracking-[0.16em] text-teal-300">Every Tuesday</span>
+            <h2 className="mt-2 text-3xl font-semibold">The Tuesday Brief</h2>
+            <p className="mt-3 max-w-2xl text-lg text-white/85">Three things for school HR and principals each week: a rule that changed, a date to plan around and a number from a published source. Each with its source and one thing to do.</p>
+            <span className="mt-5 block font-semibold text-teal-300">Read this week&rsquo;s issue →</span>
+          </Link>
+        </div>
+      </section>
       <section id="free-tools" className="scroll-mt-24 bg-mist py-16">
         <div className="container-x">
           <h2 className="text-3xl font-semibold text-navy-950">Free tools</h2>

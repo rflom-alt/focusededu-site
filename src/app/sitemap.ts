@@ -3,6 +3,7 @@ import { posts } from "@/lib/posts";
 import { guides } from "@/lib/guides";
 import { caseStudies } from "@/lib/case-studies";
 import { servicePages } from "@/lib/service-pages";
+import { BRIEFING_PATH, BRIEFING_UPDATED, ISSUES } from "@/lib/briefing";
 import { getOpenSchoolJobsFresh } from "@/app/jobs/jobs-feed";
 import {
   CROSS_DOMAIN_CANONICAL_POSTS,
@@ -57,6 +58,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/resources", updated: "2026-11-28" },
     { path: "/tools/vacancy-cost-per-week", updated: "2026-11-28" },
     { path: "/tools/substitute-coverage-grader", updated: "2026-11-28" },
+    // The Tuesday Brief (src/lib/briefing.ts): its page and every issue.
+    { path: BRIEFING_PATH, updated: BRIEFING_UPDATED },
+    ...ISSUES.map((i) => ({ path: `${BRIEFING_PATH}/${i.slug}`, updated: BRIEFING_UPDATED })),
     { path: "/case-studies", updated: "2026-07-21" },
     { path: "/references", updated: "2026-08-12" },
     { path: "/services", updated: "2026-11-28" },

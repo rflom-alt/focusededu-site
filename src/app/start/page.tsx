@@ -72,11 +72,11 @@ export default function StartPage() {
       <section className="relative overflow-hidden bg-navy-950 pt-28 pb-14 lg:pt-36 lg:pb-20">
         <div
           aria-hidden
-          className="pointer-events-none absolute -top-48 -right-40 hidden size-[40rem] sm:block rounded-full border border-white/[0.06]"
+          className="pointer-events-none absolute top-24 -right-56 hidden size-[40rem] sm:block rounded-full border border-white/[0.06]"
         />
         <div
           aria-hidden
-          className="pointer-events-none absolute -top-32 -right-24 hidden size-[28rem] sm:block rounded-full border border-white/[0.08]"
+          className="pointer-events-none absolute top-40 -right-36 hidden size-[28rem] sm:block rounded-full border border-white/[0.08]"
         />
         <div className="container-x relative">
           <div className="max-w-4xl">

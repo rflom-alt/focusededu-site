@@ -143,9 +143,10 @@ export function BuyerFaq() {
     </>
   );
 }
+/** A directory of links, so it is marked up as navigation. */
 export function LocationLinks() {
   return (
-    <section className="bg-mist py-12">
+    <nav aria-label="Staffing by location" className="bg-mist py-12">
       <div className="container-x">
         <h2 className="text-xl font-semibold text-navy-950">
           Explore staffing in your area
@@ -206,7 +207,7 @@ export function LocationLinks() {
           ))}
         </ul>
       </div>
-    </section>
+    </nav>
   );
 }
 export function BuyerCta() {
@@ -217,11 +218,10 @@ export function BuyerCta() {
           Tell us which role is holding your team back.
         </h2>
         <p className="mt-5 max-w-2xl text-lg text-white/75">
-          Discuss your requirements, ask questions, and agree on a practical
-          next step.
+          Tell us the role. Ask your questions. Leave with a clear next step.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Button href="/book-a-call">Discuss your staffing needs</Button>
+          <Button href="/book-a-call">Book a staffing call</Button>
           <Button
             href="/request-staff"
             variant="ghost"

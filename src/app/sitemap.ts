@@ -48,7 +48,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
    * changed on every deploy. Bump the date whenever the page's content changes.
    */
   const STATIC_ROUTES: { path: string; updated: string }[] = [
-    { path: "", updated: "2026-11-23" },
+    { path: "", updated: "2026-11-28" },
     { path: "/for-schools", updated: "2026-11-23" },
     { path: "/candidates", updated: "2026-07-21" },
     { path: "/about", updated: "2026-10-29" },

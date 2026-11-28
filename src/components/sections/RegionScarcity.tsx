@@ -22,9 +22,9 @@ export function RegionScarcity() {
                 Your competitor can lock you out.
               </h2>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/75">
-                Once we&apos;re staffing your school, we won&apos;t take on a directly competing
-                school or district nearby — your pipeline stays exclusively yours. So if a rival
-                signs first, we may have to turn you away.
+                Once we staff a school, we will not take on a school or district nearby that
+                competes with it. Its staff stay its own. So if a school near you signs first, we
+                may have to turn you away.
               </p>
             </div>
             <div className="flex flex-col gap-3 lg:items-end">

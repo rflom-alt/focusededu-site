@@ -121,10 +121,7 @@ export default function ResourcesPage() {
           </Link>
         </div>
       </section>
-      {/* The location block is a directory of links, so it is marked up as navigation. */}
-      <nav aria-label="Staffing by location">
-        <LocationLinks />
-      </nav>
+      <LocationLinks />
       <section id="professionals" className="bg-white py-16">
         <div className="container-x">
           <h2 className="text-3xl font-semibold text-navy-950">

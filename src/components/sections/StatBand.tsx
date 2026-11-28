@@ -26,8 +26,8 @@ export function StatBand({ stats }: { stats: SiteContent["stats"] }) {
             </Reveal>
           ))}
         </dl>
-        <p className="mt-12 text-xs text-white/35">
-          Partner outcomes from FocusedEDU engagements; individual results vary.
+        <p className="mt-12 text-xs text-white/55">
+          Each figure comes from a FocusedEDU school partner. Vacancy rate is open roles out of all roles. Fill rate is sub requests filled out of all sub requests.
         </p>
       </div>
     </section>

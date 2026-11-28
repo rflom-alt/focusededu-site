@@ -9,32 +9,32 @@ export const buyerContent = {
   roles: [
     [
       "Special education staffing",
-      "Teachers matched to grade level, setting, and caseload.",
+      "Teachers matched to the grade, the setting and the caseload.",
       "/special-education-staffing",
     ],
     [
       "Paraprofessionals",
-      "Classroom and individual support for your students.",
+      "Support for a whole class or for one student.",
       "/paraprofessional-staffing",
     ],
     [
       "Related services",
-      "Speech-language, occupational, and physical therapy professionals.",
+      "Speech, occupational and physical therapists.",
       "/related-services-staffing",
     ],
     [
       "Substitute teachers",
-      "Daily coverage and longer assignments.",
+      "Day-to-day subs and long-term subs.",
       "/substitute-teacher-staffing",
     ],
     [
       "School-based behavioral support",
-      "Professionals for your student support team.",
+      "People for your student support team.",
       "/school-based-behavioral-health-staffing",
     ],
     [
       "K-12 staffing agency",
-      "Explore roles, engagement models, and services for schools nationwide.",
+      "All roles and ways to work with us, for schools across the US.",
       "/k12-education-staffing",
     ],
   ],
@@ -105,61 +105,61 @@ export const buyerContent = {
     {
       n: "01",
       title: "Tell us what is open",
-      body: "Share the role, school, schedule, caseload, and qualifications you need.",
+      body: "Tell us the role, the school, the hours, the caseload and the license you need.",
     },
     {
       n: "02",
       title: "Review the right fit",
-      body: "We recruit and screen for your requirements, coordinate interviews, and share candidates for your decision.",
+      body: "We find and screen people for it. We set up the interviews. You decide.",
     },
     {
       n: "03",
       title: "Coordinate an approved start",
-      body: "We track required documentation and coordinate onboarding with your team. You retain the hiring decision.",
+      body: "We track the paperwork and plan the first day with your team. The hiring choice stays yours.",
     },
   ],
   options: [
     {
       title: "Contract staffing",
-      body: "Bring in a professional for an assignment. The agreed bill rate applies to hours worked.",
+      body: "Bring in a person for an assignment. You pay the agreed rate for hours worked.",
     },
     {
       title: "Temp-to-perm, at no cost",
-      body: "Evaluate a professional on the job before you commit to a permanent hire — at no additional cost to your school.",
+      body: "Try a person on the job before you hire them for good. It costs your school nothing extra.",
     },
     {
       title: "Direct hire",
-      body: "Recruit for a permanent position with your organization. Placement fees and any guarantee are agreed before the search.",
+      body: "We search for a person to join your staff for good. The fee and any guarantee are agreed before we start.",
     },
   ],
   faqs: [
     {
       q: "What school roles can you help us fill?",
-      a: "FocusedEDU recruits special education teachers, paraprofessionals, substitutes, related-service providers, and school support professionals for K–12 schools and districts. Share the role, school location, and required qualifications to discuss your opening.",
+      a: "We fill special ed teacher, para, sub, therapist and student support roles for K-12 schools and districts. Tell us the role, where the school is and the license it needs.",
     },
     {
       q: "What happens after we contact you?",
-      a: "We clarify the opening, schedule, qualifications, and engagement model. After agreeing on requirements and terms, we recruit and screen candidates, coordinate interviews, and work with your team on onboarding.",
+      a: "We go over the role, the hours, the license and how you want to work with us. Once we agree on terms, we find and screen people. We set up interviews and help with the first day.",
     },
     {
       q: "How soon could someone start?",
-      a: "Because our candidates are pre-vetted and credentialing is automated, many roles are filled in a fraction of the typical time — automated credentialing cuts hiring time roughly in half. On a discovery call we'll give you a realistic timeline for your specific need.",
+      a: "Our people are checked before you meet them, and our checks run on their own. That cuts hiring time about in half, so many roles fill much faster than usual. On a call we will give you a real date for your role.",
     },
     {
       q: "What is checked before a start?",
-      a: "Automated credentialing, background checks, and documentation are handled before a candidate ever reaches you, so every professional we present is ready to work.",
+      a: "We check licenses, run background checks and collect the papers before you meet anyone. Each person we send is ready to work.",
     },
     {
       q: "How are staffing and conversion priced?",
-      a: "Engagements are billed simply — typically a markup on contract placements or a flat fee on direct hires, depending on the role. There are no surprises, and temp-to-perm conversions come at no additional cost.",
+      a: "Billing is simple. It is most often a markup on contract staff or a flat fee for a direct hire, based on the role. There are no surprises. Hiring a contract person for good costs nothing extra.",
     },
     {
       q: "Will you also staff our competitors?",
-      a: "No. Once we're staffing your school or district, we won't take on a directly competing school in your area — the talent pipeline we build is exclusively yours, never shared with a rival down the road. It's our strongest commitment to you.",
+      a: "No. Once we staff your school or district, we will not take on a school nearby that competes with you. The people we find for you stay yours. It is our strongest promise to you.",
     },
     {
       q: "What if our needs change or a placement is not a fit?",
-      a: "Our temp-to-perm model lets you evaluate a professional on the job before committing — at no cost to your school. If someone isn't right, we make it right.",
+      a: "With temp-to-perm, you try a person on the job before you commit. It costs your school nothing. If someone is not right, we make it right.",
     },
   ],
 };

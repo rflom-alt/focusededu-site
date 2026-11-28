@@ -51,6 +51,12 @@ export interface SiteContent {
     subtitle: string;
     photo: string;
     photoAlt: string;
+    /** One short line beside the main action. */
+    ctaNote: string;
+    /** "Start here": one link per kind of reader, chosen by the reader. */
+    paths: { id: string; who: string; label: string; href: string }[];
+    /** A named, signed letter, quoted word for word. */
+    proof: { quote: string; name: string; role: string; org: string; letter: string };
   };
   differentiators: Differentiator[];
   stats: Stat[];
@@ -100,47 +106,62 @@ export const edu: SiteContent = {
     { label: "Resources", href: "/resources" },
   ],
   cta: {
-    primary: { label: "Discuss your staffing needs", href: "/book-a-call" },
+    primary: { label: "Book a staffing call", href: "/book-a-call" },
     secondary: { label: "Send a staffing request", href: "/request-staff" },
   },
   hero: {
     eyebrow: "FocusedEDU Staffing Group · K-12 education staffing",
     // The H1 carries the words schools search ("K-12 staffing", "substitute
     // teachers"); the brand voice lives in the subtitle.
-    title: "K-12 staffing and substitute teachers for schools and districts.",
+    // Buyer's words from the call library: "the principal and office staff end up covering classrooms" (10-20).
+    title:
+      "K-12 staffing and substitute teachers, so your principal stops covering classes.",
     subtitle:
-      "The educators your students deserve — focused entirely on you. FocusedEDU gives every K-12 partner a dedicated, exclusive pipeline of vetted substitutes, special education teachers, paraprofessionals, and related-service providers. Built by a former teacher. Credentialed in half the time. Never shared with a competing school.",
+      "We find, screen and clear subs, special ed teachers, paras and therapists. You meet them and choose. Your people are never shared with a school that competes with yours. Built by a former teacher.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt:
       "A teacher leading an engaged lesson in a bright, modern classroom of diverse students",
+    ctaNote: "30 minutes. Bring your open roles.",
+    paths: [
+      { id: "leader-roles", who: "I lead a school", label: "Fill a role at my school", href: "/for-schools" },
+      { id: "educator", who: "I teach or support students", label: "Find school work near me", href: "/candidates" },
+      { id: "not-school", who: "I run a care program", label: "Staffing outside schools", href: "https://www.focused-staffing.com/for-organizations" },
+    ],
+    proof: {
+      quote: "I recommend Focused Staffing Group without reservation.",
+      name: "Lennita Porter-Linen",
+      role: "Director of HR Recruitment and Retention",
+      org: "Bridgeton Public Schools, NJ",
+      letter: "/letters/bridgeton-public-schools.pdf",
+    },
   },
   differentiators: [
     {
       icon: "ShieldCheck",
       title: "One partner per market",
-      body: "Your talent pipeline is yours alone. We won't take on a directly competing school or district in your area — so the educators we recruit and develop for you are never shared with a rival down the road.",
+      body: "The people we find for you stay yours. We will not staff a school or district that competes with you nearby. Your staff are never shared with the school down the road.",
     },
     {
       icon: "GraduationCap",
       title: "Built by a teacher",
-      body: "Founded by a former K-12 educator who has stood at the front of the classroom — not recruiters who fell into the space. We hire the way you would.",
+      body: "Our founder taught K-12. He has stood at the front of the room. So we hire the way you would.",
     },
     {
       icon: "BadgeCheck",
       title: "Credentialing, automated",
-      body: "Automated credentialing cuts hiring time in half while quietly weeding out unqualified candidates before they ever reach your desk.",
+      body: "Our checks run on their own. That cuts hiring time in half. People who do not qualify are out before they reach your desk.",
     },
     {
       icon: "Handshake",
       title: "Temp-to-perm, at no cost",
-      body: "Evaluate a professional on the job before you commit to a permanent hire — at no additional cost to your school.",
+      body: "Try a person on the job first. Then hire them for good. It costs your school nothing extra.",
     },
   ] as Differentiator[],
   stats: [
-    { value: "12 yrs", label: "Partnering with K-12 schools" },
-    { value: "0", label: "Of your direct competitors we'll staff" },
-    { value: "<10%", label: "Vacancy rate a partner reached — down from 35%" },
-    { value: "+25%", label: "Substitute fill-rate lift for a partner district" },
+    { value: "12 yrs", label: "Working with K-12 schools." },
+    { value: "0", label: "Schools we staff that compete with yours." },
+    { value: "<10%", label: "Vacancy rate at one partner, down from 35%." },
+    { value: "+25%", label: "Higher sub fill rate at a partner school." },
   ] as Stat[],
   steps: [
     {
@@ -232,18 +253,18 @@ export const edu: SiteContent = {
   community: {
     eyebrow: "Focused on Community",
     title: "Staffing is our work. Communities are our why.",
-    body: "Filling a role is only part of the story. Through our school-supply and backpack donation drives, FocusedEDU shows up for the students, classrooms, and neighborhoods our partner schools serve — making sure more kids start the year with the tools they need to succeed.",
+    body: "Filling a role is only part of the work. We run school-supply and backpack drives for the schools we serve. More kids start the year with what they need.",
     photo: "/photography/community-backpacks.jpg",
     photoAlt:
       "Diverse students wearing backpacks heading up the steps into school",
     points: [
-      "Backpack & school-supply drives for partner districts",
-      "Giving back where our educators teach and live",
-      "A mission our candidates are proud to join",
+      "Backpack and school-supply drives for partner districts.",
+      "Giving back where our educators teach and live.",
+      "Work our candidates are proud to join.",
     ],
   },
   finalCta: {
     title: "Let's build the team your students deserve.",
-    body: "Book a 30-minute discovery call and see how a dedicated, exclusive talent pipeline changes the way your school hires.",
+    body: "Book a 30-minute call. See how staff that are yours alone change the way your school hires.",
   },
 };

@@ -7,7 +7,6 @@ import { Differentiators } from "@/components/sections/Differentiators";
 import { RegionScarcity } from "@/components/sections/RegionScarcity";
 import { Testimonials } from "@/components/sections/Testimonials";
 import {
-  BuyerProof,
   RoleRoutes,
   HiringProcess,
   StaffingOptions,
@@ -37,15 +36,15 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
+      {/* Proof sits in the first screen (a named signed letter) and straight after it (the numbers). */}
       <Hero hero={edu.hero} cta={edu.cta} />
-      <BuyerProof />
       <StatBand stats={edu.stats} />
       <RoleRoutes />
+      <Testimonials testimonials={edu.testimonials} />
       <Differentiators items={edu.differentiators} />
       <HiringProcess />
       <StaffingOptions />
       <RegionScarcity />
-      <Testimonials testimonials={edu.testimonials} />
       <BuyerFaq />
       <Community
         community={edu.community}

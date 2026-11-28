@@ -11,6 +11,8 @@ import { rememberFirstVisit } from "@/lib/leadSource";
  * - meeting_booked      — a call actually booked in the embedded CRM booking
  *   page; fired by CrmBooking (its iframe posts `booked`), not from here, so
  *   it is counted once.
+ * - reader_path_click   — which "Start here" path a home-page reader chose
+ *   (data-reader-path on the link), so paths are measured by clicks, not guessed.
  * Mark these as Key Events in GA4 Admin to count them as conversions.
  */
 export function AnalyticsEvents() {
@@ -20,6 +22,13 @@ export function AnalyticsEvents() {
     const onClick = (e: MouseEvent) => {
       const a = (e.target as HTMLElement | null)?.closest("a");
       const href = a?.href ?? "";
+      const path = a?.getAttribute("data-reader-path");
+      if (path) {
+        gtag("event", "reader_path_click", {
+          reader_path: path,
+          page_path: window.location.pathname,
+        });
+      }
       if (a) {
         const url = new URL(href, window.location.origin);
         if (

@@ -16,8 +16,8 @@ export function Differentiators({
       <div className="container-x">
         <SectionHeading
           eyebrow="Why FocusedEDU"
-          title="A staffing partner built differently — on purpose."
-          intro="We are not a generalist agency casting a wide net. Every part of how we work is designed to put the right educator in front of your students, faster, with less risk to you."
+          title="Built a different way, on purpose."
+          intro="We do not cast a wide net. Each part of how we work puts the right person in front of your students. Faster, and with less risk to you."
         />
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-2">

@@ -34,22 +34,22 @@ export function ClipReveal({
     return () => clearTimeout(t);
   }, [inView]);
 
-  const reveal = inView || timedOut;
-
-  if (reduce) return <div className={className}>{children}</div>;
+  // Reduced motion shows the child at once. The same element renders on the server and the client
+  // either way; returning a plain <div> here made React throw a hydration error (#418) for those readers.
+  const reveal = inView || timedOut || !!reduce;
 
   return (
     <motion.div
       ref={ref}
       className={className}
-      initial={{ clipPath: "inset(0 100% 0 0)" }}
+      initial={reduce ? false : { clipPath: "inset(0 100% 0 0)" }}
       animate={{ clipPath: reveal ? "inset(0 0% 0 0)" : "inset(0 100% 0 0)" }}
-      transition={{ duration: 1.05, delay, ease: [0.22, 1, 0.36, 1] }}
+      transition={reduce ? { duration: 0 } : { duration: 1.05, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       <motion.div
-        initial={{ scale: 1.08 }}
+        initial={reduce ? false : { scale: 1.08 }}
         animate={{ scale: reveal ? 1 : 1.08 }}
-        transition={{ duration: 1.2, delay, ease: [0.22, 1, 0.36, 1] }}
+        transition={reduce ? { duration: 0 } : { duration: 1.2, delay, ease: [0.22, 1, 0.36, 1] }}
         className="h-full w-full"
       >
         {children}

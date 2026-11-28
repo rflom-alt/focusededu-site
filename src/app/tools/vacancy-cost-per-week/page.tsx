@@ -7,7 +7,7 @@ import { Crumbs, DirectAnswer, Faq, LastChecked, NextStep, NoScriptNote, Section
 const PATH = "/tools/vacancy-cost-per-week";
 const NAME = "What a vacancy costs a school each week";
 const DESCRIPTION =
-  "What does an open teaching or special education seat cost your school each week? Type the role and how you cover it. See class periods, staff hours and IEP minutes, with sources.";
+  "What does an open teaching or special education seat cost your school each week? See the class periods, staff hours and IEP minutes, with sources.";
 
 export const metadata: Metadata = {
   title: "What a Teacher Vacancy Costs a School Each Week: Free Calculator",

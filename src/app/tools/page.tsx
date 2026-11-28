@@ -9,7 +9,7 @@ import { TOOLS, TOOLS_HUB } from "@/lib/tools/registry";
 
 const BASE = "https://www.focusedu-staffing.com";
 const DESCRIPTION =
-  "Free tools for school leaders and district HR: what an open seat costs each week, a substitute fill rate grade, and The Tuesday Brief. Your own numbers, with every source shown.";
+  "Free tools for school leaders: what an open seat costs each week, a substitute fill rate grade, and The Tuesday Brief, with every source shown.";
 
 export const metadata: Metadata = {
   title: "Free Staffing Tools for School Leaders and District HR",

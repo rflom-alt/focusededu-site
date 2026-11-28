@@ -8,7 +8,7 @@ import { BRIEFING_NAME, BRIEFING_PATH, ISSUES, latestIssue } from "@/lib/briefin
 
 const BASE = "https://www.focusedu-staffing.com";
 const DESCRIPTION =
-  "A short weekly email for school HR leaders and principals. Every Tuesday: three items, each a fact with its source and one thing to do this week. A rule that changed, a date to plan around, and a number from a published source.";
+  "A short weekly email for school HR and principals. Every Tuesday: a rule that changed, a date to plan around and a number, each with its source.";
 
 export const metadata: Metadata = {
   title: "The Tuesday Brief: Three Things for School HR Each Week",

@@ -49,7 +49,7 @@ export const substituteStatePagesNationalH: ServicePage[] = [
     h1: "Substitute Teacher Staffing in North Dakota",
     metaTitle: "Substitute Teacher Staffing in North Dakota",
     metaDescription:
-      "North Dakota subs need an educator license or an interim sub license (48 college hours) and FBI prints. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "North Dakota subs need an educator license or an interim sub license (48 college hours) and FBI fingerprints. FocusedEDU staffs North Dakota school districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for North Dakota school districts. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding an Education Standards and Practices Board license or interim substitute license backed by a BCI and FBI fingerprint check, with every interim sub's classroom days tracked against the 30-day line.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher leading a lesson in a North Dakota classroom",
@@ -123,7 +123,7 @@ ${cta("North Dakota")}`,
     h1: "Substitute Teacher Staffing in South Dakota",
     metaTitle: "Substitute Teacher Staffing in South Dakota",
     metaDescription:
-      "South Dakota subs need a DCI and FBI fingerprint check; a certificate is needed past 45 days in a vacancy. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "South Dakota subs need a DCI and FBI fingerprint check; a certificate is needed past 45 days in a vacancy. FocusedEDU staffs South Dakota school districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for South Dakota school districts and accredited schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each fingerprinted for the DCI and FBI check South Dakota requires of school hires, with every vacancy assignment tracked against the 45-cumulative-day long-term substitute limit.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in a South Dakota classroom",
@@ -165,7 +165,7 @@ ${whereWeStaff(
   "That includes the Sioux Falls School District, Harrisburg, and Brandon Valley in the Sioux Falls metro; Rapid City Area Schools and Douglas in the Black Hills; and the Aberdeen, Brookings, Watertown, and Mitchell school districts. Because we work with one client per region, the first district to sign in an area gets the substitute pool we build there.",
 )}
 ${odysseyProof("The number that separates substitute partners is coverage. Ours is measured at an existing client, Odyssey Public Charter School in Wilmington, Delaware: since 2021, our weekly-pay, app-based substitute model has held day-to-day coverage at a 95% fill rate, a 40%+ improvement over the school's previous provider.")}
-${forSubs("South Dakota", "Every substitute hired by a South Dakota accredited school is fingerprinted for a DCI and FBI background check, which we arrange, and you may start on a temporary basis while results are pending. If you hold a valid or inactive teaching certificate, you can also cover long leaves past 45 days.")}
+${forSubs("South Dakota", "You can substitute in South Dakota without a teaching certificate for up to 45 cumulative school days in a vacant position. Every substitute hired by an accredited school is fingerprinted for a DCI and FBI background check, which we arrange, and you may start on a temporary basis while results are pending. If you hold a valid or inactive teaching certificate, you can also cover long leaves past 45 days.")}
 ${cta("South Dakota")}`,
     faqs: [
       {
@@ -197,7 +197,7 @@ ${cta("South Dakota")}`,
     h1: "Substitute Teacher Staffing in New Hampshire",
     metaTitle: "Substitute Teacher Staffing in New Hampshire",
     metaDescription:
-      "New Hampshire subs can work 20 days with no credential; all need a state police and FBI fingerprint check. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "New Hampshire subs can work 20 days with no credential; all need a state police and FBI fingerprint check. FocusedEDU staffs New Hampshire SAUs and districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for New Hampshire school administrative units, school districts, and chartered public schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each cleared through the state police and FBI fingerprint check RSA 189:13-a requires of contractors' employees, with every assignment tracked against the 20-consecutive-day line.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher leading a lesson in a New Hampshire classroom",
@@ -271,7 +271,7 @@ ${cta("New Hampshire")}`,
     h1: "Substitute Teacher Staffing in Vermont",
     metaTitle: "Substitute Teacher Staffing in Vermont",
     metaDescription:
-      "Vermont subs need a high school diploma and can serve 30 days unlicensed, plus a fingerprint check. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Vermont subs need a high school diploma and can serve 30 days unlicensed, plus a fingerprint check. FocusedEDU staffs Vermont supervisory unions.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Vermont supervisory unions, school districts, and approved independent schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each cleared through the fingerprint-based criminal record and registry checks Vermont requires of contractors' employees, with every unlicensed sub's days tracked against the 30-student-day line.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher working with students in a Vermont school",
@@ -345,7 +345,7 @@ ${cta("Vermont")}`,
     h1: "Substitute Teacher Staffing in Maine",
     metaTitle: "Substitute Teacher Staffing in Maine",
     metaDescription:
-      "Maine subs need a high school diploma for under six weeks and a DOE fingerprint clearance. FocusedEDU staffs substitute, SPED and K-12 roles for schools.",
+      "Maine subs need a high school diploma for under six weeks and a DOE fingerprint clearance. FocusedEDU staffs substitutes for Maine school units.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Maine school administrative units and approved private schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding the Department of Education clearance Maine requires of substitutes and contracted service providers, with every long assignment tracked against the six-consecutive-week line.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A substitute teacher leading a lesson in a Maine classroom",

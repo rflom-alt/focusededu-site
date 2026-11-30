@@ -27,7 +27,7 @@ import {
   RELATED_HUB,
 } from "./substitute-state-pages-national-d";
 
-export const NATIONAL_WAVE3_UPDATED = "2026-11-23";
+export const NATIONAL_WAVE3_UPDATED = "2026-11-30";
 
 /** Shared FAQ answer for the one-client-per-region question. */
 export const regionFaq = {
@@ -68,7 +68,7 @@ export const substituteStatePagesNationalG: ServicePage[] = [
     h1: "Substitute Teacher Staffing in Nebraska",
     metaTitle: "Substitute Teacher Staffing in Nebraska",
     metaDescription:
-      "Nebraska subs need a Local Substitute Permit (48 college credit hours) or a teaching certificate. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Nebraska subs need a Local Substitute Permit (48 college credit hours) or a teaching certificate. FocusedEDU staffs substitutes for Nebraska school systems.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Nebraska school districts and approved private schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding a Nebraska teaching certificate or a Department of Education substitute permit, with every Local Substitute Permit holder's days counted against the 90-day limit in your school system.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher leading a lesson in a Nebraska classroom",
@@ -143,7 +143,7 @@ ${cta("Nebraska")}`,
     h1: "Substitute Teacher Staffing in New Mexico",
     metaTitle: "Substitute Teacher Staffing in New Mexico",
     metaDescription:
-      "New Mexico subs need a PED substitute certificate, a high school diploma and a fingerprint check. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "New Mexico subs need a PED substitute certificate, a high school diploma and a fingerprint check. FocusedEDU staffs substitutes for New Mexico districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for New Mexico school districts and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding a Public Education Department substitute teacher certificate or New Mexico teaching license and cleared through the fingerprint-based criminal history check state law requires of contractors' employees.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher working with students in a New Mexico school",
@@ -220,7 +220,7 @@ ${cta("New Mexico")}`,
     h1: "Substitute Teacher Staffing in Idaho",
     metaTitle: "Substitute Teacher Staffing in Idaho",
     metaDescription:
-      "Idaho subs must be fingerprinted within five days of starting; the check carries statewide for five years. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Idaho subs must be fingerprinted within five days of starting; the check carries statewide for five years. FocusedEDU staffs substitutes for Idaho districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Idaho school districts and public charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each fingerprinted for the state, FBI, and sex offender registry check Idaho requires of substitute staff and contractors with unsupervised student contact.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher leading a lesson in an Idaho classroom",
@@ -265,7 +265,7 @@ ${whereWeStaff(
   "That includes the West Ada, Boise, and Kuna school districts around Boise and Meridian; the Nampa, Caldwell, and Vallivue school districts in Canyon County; Idaho Falls School District 91 and Bonneville Joint School District 93; Pocatello/Chubbuck School District 25; and the Coeur d'Alene and Twin Falls school districts. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
 )}
 ${odysseyProof("Ask a substitute partner what share of absences it fills, and where it measured that. Our answer comes from an existing client, Odyssey Public Charter School in Wilmington, Delaware: since 2021, our weekly-pay, app-based substitute model has held day-to-day coverage at a 95% fill rate, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Idaho", "Every Idaho substitute completes a fingerprint-based criminal history check, which we arrange before your first assignment. Once you are on the statewide substitute list, your check carries to other Idaho districts for five years.")}
+${forSubs("Idaho", "Idaho's statewide requirement for a substitute is a fingerprint-based criminal history check, due no later than five days after you start; we arrange it before your first assignment. Once you are on the statewide substitute list, your check carries to other Idaho districts for five years.")}
 ${cta("Idaho")}`,
     faqs: [
       {
@@ -297,7 +297,7 @@ ${cta("Idaho")}`,
     h1: "Substitute Teacher Staffing in Montana",
     metaTitle: "Substitute Teacher Staffing in Montana",
     metaDescription:
-      "Montana subs need no license: a diploma or GED, three hours of training and a fingerprint check. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Montana subs need no license: a diploma or GED, three hours of training and a fingerprint check. FocusedEDU staffs substitutes for Montana school districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Montana school districts. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each fingerprinted for the national background check Montana requires before anyone has unsupervised contact with students, with every long assignment tracked against the 35-consecutive-day line.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in a Montana classroom",
@@ -372,7 +372,7 @@ ${cta("Montana")}`,
     h1: "Substitute Teacher Staffing in Wyoming",
     metaTitle: "Substitute Teacher Staffing in Wyoming",
     metaDescription:
-      "Wyoming subs need a PTSB permit: a diploma plus 60 college hours or in-service training, and fingerprints. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Wyoming subs need a PTSB permit: a diploma plus 60 college hours or in-service training, and fingerprints. FocusedEDU staffs Wyoming school districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Wyoming school districts. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding a Professional Teaching Standards Board Substitute Teacher Permit backed by the fingerprint background check the board requires before it issues one.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A substitute teacher leading a lesson in a Wyoming classroom",

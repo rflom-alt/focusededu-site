@@ -59,7 +59,7 @@ export const substituteStatePagesNationalI: ServicePage[] = [
     h1: "Substitute Teacher Staffing in Rhode Island",
     metaTitle: "Substitute Teacher Staffing in Rhode Island",
     metaDescription:
-      "Rhode Island day-to-day subs need a bachelor's, associate's or two years of college, plus fingerprints. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Rhode Island day-to-day subs need a bachelor's, associate's or two years of college, plus fingerprints. FocusedEDU staffs Rhode Island districts and charters.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Rhode Island school districts, charter schools, and private schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each meeting RIDE's day-to-day substitute standard and cleared through the national and state fingerprint check Rhode Island requires of staff hired by a school's contractors.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher leading a lesson in a Rhode Island classroom",
@@ -134,7 +134,7 @@ ${cta("Rhode Island")}`,
     h1: "Substitute Teacher Staffing in West Virginia",
     metaTitle: "Substitute Teacher Staffing in West Virginia",
     metaDescription:
-      "West Virginia subs need a WVDE permit (a bachelor's and 2.0 GPA for short-term) and State Police prints. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "West Virginia subs need a WVDE permit (bachelor's and 2.0 GPA for short-term) and State Police fingerprints. FocusedEDU staffs West Virginia county schools.",
     hero: "FocusedEDU is a substitute teacher staffing agency for West Virginia county school systems and public charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding the WVDE substitute permit that matches the assignment, with every classroom's consecutive days tracked against that permit's limit.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher leading a lesson in a West Virginia classroom",
@@ -210,7 +210,7 @@ ${cta("West Virginia")}`,
     h1: "Substitute Teacher Staffing in Mississippi",
     metaTitle: "Substitute Teacher Staffing in Mississippi",
     metaDescription:
-      "Mississippi districts may hire unlicensed subs; every new hire gets a state fingerprint check. FocusedEDU staffs substitute, SPED and K-12 roles for schools.",
+      "Mississippi districts may hire unlicensed subs; every new hire gets a state fingerprint check. FocusedEDU staffs substitutes for Mississippi school districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Mississippi public school districts and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each fingerprinted for the state and FBI criminal history check and the child abuse registry check Mississippi law requires of private firms that provide substitute teachers to districts.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in a Mississippi classroom",
@@ -284,7 +284,7 @@ ${cta("Mississippi")}`,
     h1: "Substitute Teacher Staffing in Hawaii",
     metaTitle: "Substitute Teacher Staffing in Hawaii",
     metaDescription:
-      "Hawaii subs need a substitute teacher certification, fingerprinting and a TB clearance. FocusedEDU staffs substitute, special ed and K-12 roles for schools.",
+      "Hawaii subs need a substitute teacher certification, fingerprinting and a TB clearance. FocusedEDU staffs substitutes for Hawaii public and charter schools.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Hawaii public charter schools and Department of Education schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, with substitute certification, fingerprint and criminal history clearance, and a current TB clearance verified before a first assignment.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher working with students in a Hawaii school",
@@ -358,7 +358,7 @@ ${cta("Hawaii")}`,
     h1: "Substitute Teacher Staffing in Alaska",
     metaTitle: "Substitute Teacher Staffing in Alaska",
     metaDescription:
-      "Alaska subs covering more than 20 days need a teacher certificate and a national background check. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Alaska subs covering more than 20 days need a teacher certificate and a national background check. FocusedEDU staffs substitutes for Alaska school districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Alaska school districts. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, with Alaska teacher certificates verified for any absence known to run past 20 in-session days and every long assignment matched to a certified or retired-certificate substitute.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A substitute teacher leading a lesson in an Alaska classroom",
@@ -400,7 +400,7 @@ ${whereWeStaff(
   "That includes the Anchorage School District, the Fairbanks North Star Borough School District, the Matanuska-Susitna Borough School District, the Juneau School District, the Kenai Peninsula Borough School District, the Ketchikan Gateway Borough and Kodiak Island Borough school districts, and the Lower Kuskokwim School District in Bethel. Because we work with one client per region, the first district to sign in an area gets the substitute pool we build there.",
 )}
 ${odysseyProof("In a state where distance shrinks every substitute pool, fill rate is the number to ask for. Ours is measured at an existing client, Odyssey Public Charter School in Wilmington, Delaware, where since 2021 our weekly-pay, app-based substitute model has held day-to-day coverage at a 95% fill rate, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Alaska", "Absences known to run past 20 in-session days need a valid Alaska teacher certificate, and certification requires fingerprints and a national criminal history check. Retired Alaska teachers can hold a retired teacher certificate for long-term substitute work of up to 165 consecutive days.")}
+${forSubs("Alaska", "Alaska's state rule turns on the length of the absence: to cover one the district knows will run past 20 in-session days you need a valid Alaska teacher certificate, which requires fingerprints and a national criminal history check. For shorter absences a district may hire a substitute who does not hold one. Retired Alaska teachers can hold a retired teacher certificate for long-term substitute work of up to 165 consecutive days.")}
 ${cta("Alaska")}`,
     faqs: [
       {

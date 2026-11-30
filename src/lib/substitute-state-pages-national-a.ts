@@ -19,7 +19,7 @@
 import type { ServicePage } from "./service-pages";
 import { HUB, SUB_STEPS, ODYSSEY_STATS, cite, odysseyProof, forSubs, cta } from "./substitute-state-pages";
 
-export const NATIONAL_UPDATED = "2026-11-23";
+export const NATIONAL_UPDATED = "2026-11-30";
 
 export const NATIONAL_ROLES = [
   "Day-to-day substitute teachers",
@@ -53,7 +53,7 @@ export const substituteStatePagesNationalA: ServicePage[] = [
     h1: "Substitute Teacher Staffing in California",
     metaTitle: "Substitute Teacher Staffing in California",
     metaDescription:
-      "California subs need a CTC 30-Day permit (bachelor's degree), DOJ/FBI clearance and a TB check. FocusedEDU staffs substitute, SPED and K-12 roles for schools.",
+      "California subs need a CTC 30-Day permit (bachelor's degree), DOJ/FBI clearance and a TB check. FocusedEDU staffs California districts, COEs and charters.",
     hero: "FocusedEDU is a substitute teacher staffing agency for California school districts, county offices of education, and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, with CTC emergency substitute permits, DOJ and FBI criminal records summaries, and tuberculosis risk assessments verified before a first assignment.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher leading a lesson in a California classroom",
@@ -149,7 +149,7 @@ ${cta("California")}`,
     h1: "Substitute Teacher Staffing in Texas",
     metaTitle: "Substitute Teacher Staffing in Texas",
     metaDescription:
-      "Texas has no state substitute certificate; every sub must pass a DPS/FBI fingerprint check. FocusedEDU staffs substitute, SPED and K-12 roles for schools.",
+      "Texas has no state substitute certificate; every sub must pass a DPS/FBI fingerprint check. FocusedEDU staffs substitutes for Texas ISDs and charters.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Texas independent school districts and open-enrollment charter schools. We recruit, fingerprint, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, with TEA fingerprint clearance and Do Not Hire Registry checks completed before a first assignment and every long assignment tracked against the 30-instructional-day emergency permit line.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher working with students in a Texas classroom",
@@ -198,7 +198,7 @@ ${whereWeStaff(
   "That includes Greater Houston, home to Houston ISD, Cypress-Fairbanks, Aldine, Fort Bend, and Conroe; Dallas-Fort Worth, including Dallas ISD, Fort Worth ISD, Frisco, Arlington, and Garland; Austin; San Antonio; and El Paso. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
 )}
 ${odysseyProof("The measure that matters in a substitute program is day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has sustained a 95% day-to-day fill rate since 2021, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Texas", "Texas substitutes are fingerprinted through TEA and checked against the Do Not Hire Registry, and each district sets its own degree and training requirements, so we match you to the districts where you already qualify. If you hold a bachelor's degree, you can also cover long assignments on a district-requested emergency permit.")}
+${forSubs("Texas", "Texas has no state substitute certificate: each district sets its own degree and training requirements, and every substitute passes a DPS and FBI fingerprint check and a Do Not Hire Registry check. We match you to the districts where you already qualify. If you hold a bachelor's degree, you can also cover long assignments on a district-requested emergency permit.")}
 ${cta("Texas")}`,
     faqs: [
       {
@@ -244,7 +244,7 @@ ${cta("Texas")}`,
     h1: "Substitute Teacher Staffing in Florida",
     metaTitle: "Substitute Teacher Staffing in Florida",
     metaDescription:
-      "Florida subs need a high school diploma, district orientation and Level 2 fingerprint screening. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Florida subs need a high school diploma, district orientation and Level 2 fingerprint screening. FocusedEDU staffs substitutes for Florida districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Florida's district school boards and charter schools. We recruit, screen, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each one Level 2 background-screened through FDLE and the FBI and verified against the hiring district's own substitute rules before a first assignment.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in a Florida classroom",
@@ -339,7 +339,7 @@ ${cta("Florida")}`,
     h1: "Substitute Teacher Staffing in Illinois",
     metaTitle: "Substitute Teacher Staffing in Illinois",
     metaDescription:
-      "Illinois subs need an ISBE Substitute License (bachelor's) or Short-Term License, plus ISP/FBI prints. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Illinois subs need an ISBE Substitute License (bachelor's) or Short-Term License, plus ISP/FBI fingerprints. FocusedEDU staffs Illinois districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Illinois school districts, charter schools, and regional offices of education. We recruit, license-verify, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, with ISBE Substitute or Short-Term Substitute Teaching Licenses confirmed, fingerprint-based ISP and FBI checks completed, and the 90-day and 5-day assignment limits tracked for every sub.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A substitute teacher leading a lesson in an Illinois classroom",
@@ -434,7 +434,7 @@ ${cta("Illinois")}`,
     h1: "Substitute Teacher Staffing in Ohio",
     metaTitle: "Substitute Teacher Staffing in Ohio",
     metaDescription:
-      "Ohio subs need a district-requested substitute license (bachelor's for the standard one) and a BCI check. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Ohio subs need a district-requested substitute license (bachelor's for the standard one) and a BCI check. FocusedEDU staffs Ohio districts and ESCs.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Ohio school districts, educational service centers, and community schools. We recruit, screen, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, and we deliver the employer-requested substitute license file — transcripts, BCI and FBI checks, superintendent's recommendation — ready for your office to approve.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher working with students in an Ohio school",

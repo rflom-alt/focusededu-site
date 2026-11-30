@@ -75,8 +75,8 @@ const SOURCES: Source[] = [
   },
   {
     name: "New York State Education Department, Substitute Teaching",
-    url: "https://www.highered.nysed.gov/tcert/certificate/substituteteaching.html",
-    what: "The 40-day and 90-day limits for substitutes with no certificate. Read 28 November 2026.",
+    url: "https://www.nysed.gov/teaching-initiatives/substitute-teaching",
+    what: "The 40-day and 90-day limits for substitutes with no certificate. Read 30 November 2026.",
   },
   {
     name: "NCTQ, Ensuring strong and stable substitute teacher pools (7 November 2019)",

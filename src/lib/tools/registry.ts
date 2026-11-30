@@ -55,7 +55,7 @@ export const STATE_SUB_LIMIT: Record<string, { short: string; source: string; ur
   "New York": {
     short: "In New York, a substitute with no teaching certificate who is not working toward one may work 40 days a year in one school, or up to 90 with the superintendent's sign-off.",
     source: "New York State Education Department, Substitute Teaching",
-    url: "https://www.highered.nysed.gov/tcert/certificate/substituteteaching.html",
+    url: "https://www.nysed.gov/teaching-initiatives/substitute-teaching",
   },
 };
 

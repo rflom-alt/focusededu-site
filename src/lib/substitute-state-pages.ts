@@ -15,7 +15,7 @@
  */
 import type { ServicePage } from "./service-pages";
 
-const UPDATED = "2026-11-23";
+const UPDATED = "2026-11-30";
 export const HUB = { label: "Substitute Teacher Staffing", slug: "substitute-teacher-staffing" };
 
 const SUB_ROLES = [
@@ -87,7 +87,7 @@ export const substituteStatePages: ServicePage[] = [
     h1: "Substitute Teacher Staffing in Pennsylvania",
     metaTitle: "Substitute Teacher Staffing Agency in Pennsylvania",
     metaDescription:
-      "Pennsylvania substitutes need a PA certificate or Type 06/04 permit and Act 34, 151, 114 clearances. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Pennsylvania subs need a PA certificate or Type 06/04 permit, plus Act 34, 151 and 114 clearances. FocusedEDU of Wayne, PA works with one client per region.",
     hero: "FocusedEDU is a Pennsylvania substitute teacher staffing agency headquartered in Wayne, PA. We recruit, clear, and place day-to-day, long-term, and special education substitutes and substitute paraprofessionals for districts, charters, and Intermediate Units, with Act 34, 151, and 114 clearances tracked before any sub sees your shifts.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher leading a lesson in a Pennsylvania classroom",
@@ -181,7 +181,7 @@ ${cta("Pennsylvania")}`,
     h1: "Substitute Teacher Staffing in Philadelphia",
     metaTitle: "Substitute Teacher Staffing in Philadelphia",
     metaDescription:
-      "Philadelphia subs need a PA certificate or emergency permit plus Act 34, 151 and 114 clearances. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Philadelphia subs need a PA certificate or emergency permit plus Act 34, 151 and 114 clearances. FocusedEDU staffs city schools from its Main Line HQ.",
     hero: "FocusedEDU staffs substitute teachers for Philadelphia schools from our headquarters in Wayne, on the Main Line. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals for charter networks, district schools, and approved private schools, each one carrying current Act 34, 151, and 114 clearances before a first assignment.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "Students working with a substitute teacher in a Philadelphia classroom",
@@ -277,7 +277,7 @@ ${cta("Philadelphia")}`,
     h1: "Substitute Teacher Staffing in New Jersey",
     metaTitle: "Substitute Teacher Staffing Agency in New Jersey",
     metaDescription:
-      "New Jersey subs need a substitute credential (30 college credits, not 60) and a criminal history check. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "New Jersey subs need a substitute credential (30 college credits, not 60) and a criminal history check. FocusedEDU works with one client per region.",
     hero: "FocusedEDU is a substitute teacher staffing agency for New Jersey districts and charter schools. We recruit and place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, and we walk every candidate through the county substitute credential and the criminal history record check before a first assignment.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher working with students in a New Jersey classroom",
@@ -370,7 +370,7 @@ ${cta("New Jersey")}`,
     h1: "Substitute Teacher Staffing in Delaware and Wilmington",
     metaTitle: "Substitute Teacher Staffing in Delaware & Wilmington",
     metaDescription:
-      "Delaware has no state sub license; subs need SBI/FBI fingerprints and a Child Protection Registry check. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Delaware has no state sub license; subs need SBI/FBI fingerprints and a Child Protection Registry check. FocusedEDU: 95% daily fill rate at Odyssey Charter.",
     hero: "FocusedEDU staffs substitute teachers for Delaware districts and charter schools, and Wilmington is where our record is strongest: at Odyssey Public Charter School our substitutes hold a 95% day-to-day fill rate, 40% better than the previous provider. We place daily, long-term, and special education subs and substitute paraprofessionals, fully SBI, FBI, and registry cleared.",
     photo: "/photography/educator-portrait.jpg",
     photoAlt: "An educator ready to substitute in a Wilmington, Delaware school",
@@ -471,7 +471,7 @@ ${cta("Delaware")}`,
     h1: "Substitute Teacher Staffing in Washington, DC",
     metaTitle: "Substitute Teacher Staffing in Washington, DC",
     metaDescription:
-      "DC stopped licensing subs in 2016; DCPS requires a bachelor's degree and a background check. FocusedEDU staffs substitute, SPED and K-12 roles for schools.",
+      "DC stopped licensing subs in 2016; DCPS asks for a bachelor's degree or 60 credits plus classroom experience. FocusedEDU staffs IDEA PCS and Cesar Chavez PCS.",
     hero: "FocusedEDU provides substitute teachers to Washington, DC public charter schools and DCPS campuses. We place day-to-day substitutes, subject-certified long-term substitutes, special education subs, and one-on-one aides, and we have partnered with IDEA Public Charter School and Cesar Chavez Public Charter School since 2022, presenting an average of four qualified candidates per opening.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher with middle school students in Washington, DC",
@@ -496,7 +496,7 @@ ${cta("Delaware")}`,
     verify: [
       "Criminal background check completed before providing services to any DCPS student, school, or office",
       "Clearance renewal tracked against the two-year expiration on DCPS clearance letters",
-      "Bachelor's degree from an accredited institution for DCPS substitute roles",
+      "Bachelor's degree, or 60 college credit hours plus classroom experience, for DCPS substitute roles",
       "Official transcripts on file (foreign transcripts evaluated by an accredited agency)",
       "Charter LEA-specific substitute requirements verified per campus",
       "Subject certification verified for long-term substitute assignments",
@@ -514,21 +514,21 @@ ${cta("Delaware")}`,
       },
     ],
     richHtml: `<h2 id="dc-substitute-requirements">DC substitute teacher requirements</h2>
-<p class="answer-lead">DC no longer issues substitute teacher licenses — OSSE stopped in March 2016 — so requirements are set by the employing school system. DCPS requires a bachelor's degree from an accredited institution, and every adult who serves DCPS students must complete a criminal background check, renewed every two years.</p>
-<h3>No state substitute license; a bachelor's degree for DCPS</h3>
-<p>DCPS states that "As of March 2016, the Office of the State Superintendent of Education (OSSE) will no longer issue substitute teacher licenses." For DCPS roles, "candidates must hold a valid bachelor's degree from an accredited institution," must submit official transcripts if selected, and foreign transcripts must be evaluated by an accredited credential evaluation agency ${cite("DCPS, Do I need a license to be a substitute teacher?", "https://joindcps.dc.gov/faq/do-i-need-license-be-substitute-teacher")}. Public charter LEAs set their own substitute qualifications, so we verify each substitute against the specific requirements of the campus they will serve.</p>
+<p class="answer-lead">DC no longer issues substitute teacher licenses — OSSE stopped in March 2016 — so requirements are set by the employing school system. DCPS asks for a bachelor's degree, or 60 or more college credit hours plus one to two years of classroom experience, and every adult who serves DCPS students must complete a criminal background check, renewed every two years.</p>
+<h3>No state substitute license; DCPS sets its own bar</h3>
+<p>DCPS states that "As of March 2016, the Office of the State Superintendent of Education (OSSE) will no longer issue substitute teacher licenses." For DCPS roles, "candidates must hold a valid bachelor's degree from an accredited institution," must submit official transcripts if selected, and foreign transcripts must be evaluated by an accredited credential evaluation agency ${cite("DCPS, Do I need a license to be a substitute teacher?", "https://joindcps.dc.gov/faq/do-i-need-license-be-substitute-teacher")}. DCPS's substitute hiring page adds a second route: "applicants must have completed 60 college credit hours or more in lieu of a conferred degree AND have 1-2 years of experience working with students in a classroom setting" ${cite("DCPS, Substitute Teachers", "https://dcps.dc.gov/page/dcps-substitute-teachers")}. Public charter LEAs set their own substitute qualifications, so we verify each substitute against the specific requirements of the campus they will serve.</p>
 <h3>Background checks and the two-year clearance cycle</h3>
 <p>DCPS requires that all current and prospective DCPS employees, program partners, contractors, student teachers, interns, and volunteers complete a criminal background check before providing services to any DCPS student, school, or office, and it notes that "Your clearance expires two years from the date listed on your letter" ${cite("DCPS, Fingerprinting, Background Check, and ID Badge Requirements", "https://dcps.dc.gov/page/dcps-fingerprinting-background-check-and-id-badge-processes-and-requirements")}. A two-year expiration is easy to miss on a substitute who works intermittently. Our credentialing system flags every FocusedEDU substitute's renewal date well in advance, so a returning sub is never turned away at the front desk.</p>
 <h2 id="proof-dc">Proof: IDEA Public Charter School and Cesar Chavez Public Charter School</h2>
 <p class="answer-lead">Two DC public charter schools have partnered with FocusedEDU since 2022. At IDEA Public Charter School we filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention. At Cesar Chavez Public Charter School we present an average of four qualified candidates per opening, including subject-certified long-term substitutes.</p>
 <p>IDEA PCS came to us short on special education teachers, substitute teachers, and one-on-one aides, and fighting an uphill reputation in the local talent market. We built a recruiting plan around the real, positive experiences of the contractors we placed there; the perception of IDEA as a place to work shifted, and every certified special education role was filled. Read the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a>.</p>
 <p>Cesar Chavez PCS runs a rigorous college-prep program for 414 students in grades 6-12. A thin local pool left it short on dedicated aides, special education teachers, and subject-certified long-term subs; we built a dedicated pipeline and sourced deep, so the final call was always the school's. Read the <a href="/case-studies/cesar-chavez-public-charter-school">Cesar Chavez Public Charter School case study</a>. For the daily-coverage model at scale, see <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School</a>, where our substitutes hold a 95% day-to-day fill rate.</p>
-${forSubs("Washington, DC", "DCPS substitute roles require a bachelor's degree from an accredited institution and a cleared criminal background check; charter schools set their own requirements, and we match you to the campuses where you qualify.")}
+${forSubs("Washington, DC", "DC does not issue a substitute license, so you qualify with the school system that hires you. DCPS asks for a bachelor's degree from an accredited institution, or 60 or more college credit hours plus one to two years of classroom experience, and a cleared criminal background check; charter schools set their own requirements, and we match you to the campuses where you qualify.")}
 ${cta("Washington, DC")}`,
     faqs: [
       {
         q: "Does DC require a substitute teaching license?",
-        a: "No. DCPS states that OSSE stopped issuing substitute teacher licenses in March 2016. DCPS requires a bachelor's degree from an accredited institution for substitute candidates; public charter LEAs set their own requirements.",
+        a: "No. DCPS states that OSSE stopped issuing substitute teacher licenses in March 2016. DCPS asks substitute candidates for a bachelor's degree from an accredited institution, or 60 or more college credit hours plus one to two years of classroom experience; public charter LEAs set their own requirements.",
       },
       {
         q: "How long is a DCPS background clearance valid?",
@@ -570,7 +570,7 @@ ${cta("Washington, DC")}`,
     h1: "Substitute Teacher Staffing in Maryland",
     metaTitle: "Substitute Teacher Staffing Agency in Maryland",
     metaDescription:
-      "Maryland subs need no state certificate; each county sets its rules and checks MSDE's disqualified list. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Maryland subs need no state certificate; each county sets its rules and checks MSDE's disqualified list. FocusedEDU works with one client per region.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Maryland's local school systems and charter schools. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, screened against Maryland's statewide disqualified-substitute database and run through the employment-history review state law requires for anyone working with minors.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in a Maryland classroom",
@@ -615,7 +615,7 @@ ${cta("Washington, DC")}`,
 <p>Maryland Education Article §6-113.2 requires an applicant for a position involving direct contact with minors to list all former employers where the applicant held such a position within the previous 10 years, sign a consent authorizing those employers to release records relating to child sexual abuse or sexual misconduct, and state in writing whether they have been the subject of such an investigation or disciplined for it. The statute applies to contracting agencies as well: "A contracting agency shall conduct an employment history review of an applicant" ${cite("Md. Code, Education §6-113.2", "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=6-113.2")}. We complete that review for every FocusedEDU substitute before the candidate is presented, not after an offer.</p>
 ${odysseyProof("Fill rate is the number that shows whether a substitute program works. At Odyssey Public Charter School, a 1,000+ student school just up I-95 in Wilmington, Delaware, our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate — a 40%+ improvement over the school's previous provider.")}
 <p>For special education coverage specifically, <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School</a> in Washington, DC shows the same pipeline at work: 100% of open certified special education teacher roles filled within two weeks, with 100% retention.</p>
-${forSubs("Maryland", "Maryland substitute requirements are set by each county school system, so we match you to the systems where you already qualify and complete the state's employment-history review with you up front.")}
+${forSubs("Maryland", "Maryland has no state substitute certificate: you apply to a county school system and meet its own substitute qualifications. Every system checks new substitutes against the state's database of disqualified substitutes, and state law requires an employment-history review for anyone who will work with minors. We match you to the systems where you already qualify and complete that review with you up front.")}
 ${cta("Maryland")}`,
     faqs: [
       {
@@ -661,7 +661,7 @@ ${cta("Maryland")}`,
     h1: "Substitute Teacher Staffing in New York",
     metaTitle: "Substitute Teacher Staffing Agency in New York",
     metaDescription:
-      "New York subs need SAVE fingerprint clearance; uncertified subs not seeking certification cap at 40 days. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "New York subs need SAVE fingerprint clearance; uncertified subs not seeking certification cap at 40 days. FocusedEDU tracks the 40- and 90-day limits.",
     hero: "FocusedEDU is a substitute teacher staffing agency for New York school districts, BOCES, and charter networks. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, with SAVE Law fingerprint clearance completed and New York's 40-day and 90-day substitute limits tracked for every uncertified sub.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher leading a lesson in a New York classroom",
@@ -699,8 +699,8 @@ ${cta("Maryland")}`,
     richHtml: `<h2 id="ny-substitute-requirements">New York substitute teacher requirements</h2>
 <p class="answer-lead">In New York, certified teachers can substitute for any number of days, and so can uncertified subs taking at least six semester hours a year toward certification. Uncertified substitutes not working toward certification are limited to 40 days per school or BOCES per year, or up to 90 with a superintendent's good-faith-search certification. Every school employee needs SAVE Law fingerprint clearance.</p>
 <h3>The 40-day and 90-day rules</h3>
-<p>NYSED's Office of Teaching Initiatives describes three categories. "Substitute teachers with a valid teaching certificate can work in any capacity, for any number of days." Substitutes working toward certification — taking college coursework at a rate of not less than six semester hours per year — can likewise work in any capacity for any number of days. Substitutes "who do not hold a valid teaching certificate and are not working towards certification" can work "for no more than 40 days in a school or BOCES in a school year" ${cite("NYSED, Substitute Teaching", "https://www.highered.nysed.gov/tcert/certificate/substituteteaching.html")}.</p>
-<p>NYSED allows two extensions. Service can run "Up to 90 days in a school year, if the district superintendent or the superintendent certifies that the employer has conducted a good faith recruitment search for an appropriately certified candidate" and found none available. Service beyond 90 days requires a further certification that no certified teacher is available and that "a particular substitute teacher is needed to work with a specific class or group of students." For certified substitutes and those working toward certification, NYSED notes that after more than 40 days with a district or BOCES they must be employed in an area for which they are certified.</p>
+<p>NYSED's Office of Teaching Initiatives describes three categories. "Substitute teachers with a valid teaching certificate can work in any capacity, for any number of days." Substitutes working toward certification — taking college coursework at a rate of not less than six semester hours per year — can likewise work in any capacity for any number of days. Substitutes "who do not hold a valid teaching certificate and are not working towards certification" can work "for no more than 40 days in a school or BOCES in a school year" ${cite("NYSED, Substitute Teaching", "https://www.nysed.gov/teaching-initiatives/substitute-teaching")}.</p>
+<p>NYSED allows two extensions. Service can run "Up to 90 days in a school year, if the district superintendent or the superintendent ... certifies that the employer has conducted a good faith recruitment search for an appropriately certified candidate" and found none available. Service beyond 90 days requires a further certification that no certified teacher is available and that "a particular substitute teacher is needed to work with a specific class or group of students." For certified substitutes and those working toward certification, NYSED notes that after more than 40 days with a district or BOCES they must be employed in an area for which they are certified.</p>
 <p>We record each FocusedEDU substitute's category at onboarding and count days served per school and BOCES, so long assignments go to subs who can legally finish them, and the superintendent certification is prepared before day 41, not discovered after it.</p>
 <h3>SAVE Law fingerprint clearance</h3>
 <p>NYSED's Office of School Personnel Review and Accountability explains that "Pursuant to the SAVE Law (Chapter 180 of the Laws of 2000), all individuals seeking employment in a school setting and all applicants for certification must undergo a fingerprint-supported criminal history background check" ${cite("NYSED, About OSPRA", "https://www.nysed.gov/educator-integrity/about-ospra")}. New York City schools follow the NYC Department of Education's own fingerprinting process, which feeds the same state clearance system ${cite("NYSED, New York City Fingerprinting for School Employment", "https://www.nysed.gov/educator-integrity/new-york-city-fingerprinting-school-employment")}. FocusedEDU completes clearance before a substitute is presented.</p>

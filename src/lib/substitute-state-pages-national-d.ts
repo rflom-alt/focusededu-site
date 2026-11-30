@@ -18,7 +18,7 @@ import type { ServicePage } from "./service-pages";
 import { HUB, SUB_STEPS, ODYSSEY_STATS, cite, odysseyProof, forSubs, cta } from "./substitute-state-pages";
 import { NATIONAL_ROLES, whereWeStaff } from "./substitute-state-pages-national-a";
 
-export const NATIONAL_WAVE2_UPDATED = "2026-11-23";
+export const NATIONAL_WAVE2_UPDATED = "2026-11-30";
 
 /** Approved testimonials already live on the site, reused verbatim with their attributions. */
 export const TESTIMONIALS = {
@@ -88,7 +88,7 @@ export const substituteStatePagesNationalD: ServicePage[] = [
     h1: "Substitute Teacher Staffing in Tennessee",
     metaTitle: "Substitute Teacher Staffing in Tennessee",
     metaDescription:
-      "Tennessee needs no license for subs up to 30 days; TBI/FBI fingerprints come first. FocusedEDU staffs substitute, special ed and K-12 roles for schools.",
+      "Tennessee needs no license for subs up to 30 days; TBI/FBI fingerprints come first. FocusedEDU staffs substitutes for Tennessee districts and charters.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Tennessee school districts and public charter schools. We recruit, fingerprint, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, with the TBI and FBI criminal history check Tennessee requires of school contractors completed before a substitute sets foot on campus, and every leave tracked against the 30-day line for unlicensed subs.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A substitute teacher leading a lesson in a Tennessee classroom",
@@ -167,7 +167,7 @@ ${cta("Tennessee")}`,
     h1: "Substitute Teacher Staffing in Indiana",
     metaTitle: "Substitute Teacher Staffing in Indiana",
     metaDescription:
-      "Indiana subs need an IDOE Substitute Permit: high school diploma, age 18, and background checks. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Indiana subs need an IDOE Substitute Permit: high school diploma, age 18, and background checks. FocusedEDU staffs Indiana school corporations and charters.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Indiana school corporations, charter schools, and nonpublic schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding the Indiana Department of Education Substitute Permit and cleared through an expanded criminal history check and the Indiana child protection index.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in an Indiana classroom",
@@ -212,7 +212,7 @@ ${whereWeStaff(
   "That includes Indianapolis Public Schools and the township corporations around it, including MSD of Wayne Township and Perry Township; the Hamilton County suburbs, including Hamilton Southeastern and Carmel Clay; Fort Wayne Community Schools; the Evansville Vanderburgh School Corporation; South Bend; and Northwest Indiana, including Gary and Hammond. Because we work with one client per region, the first corporation or charter network to sign in a metro gets the substitute pool we build there.",
 )}
 ${odysseyProof("The number to compare substitute partners on is day-to-day fill rate. Ours comes from an existing client, Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has run a 95% day-to-day fill rate since 2021, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Indiana", "You will need an IDOE Substitute Permit (a high school diploma or equivalency and age 18 are the state minimum), and we hire you first so you can apply in LVIS, as IDOE requires. We also complete the expanded criminal history and child protection index checks with you before your first assignment.")}
+${forSubs("Indiana", "You will need an IDOE Substitute Permit (a high school diploma or equivalency and age 18 are the state minimum). IDOE takes the application in LVIS only after a school or substitute agency has taken you on, so we do that first. We also complete the expanded criminal history and child protection index checks with you before your first assignment.")}
 ${cta("Indiana")}`,
     faqs: [
       {
@@ -247,7 +247,7 @@ ${cta("Indiana")}`,
     h1: "Substitute Teacher Staffing in Missouri",
     metaTitle: "Substitute Teacher Staffing in Missouri",
     metaDescription:
-      "Missouri subs need 36 college hours, or a diploma plus 20-hour training, and fingerprint clearance. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Missouri subs need 36 college hours, or a diploma plus 20-hour training, and fingerprint clearance. FocusedEDU staffs substitutes for Missouri districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Missouri school districts and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding a Missouri substitute certificate or teaching certificate and cleared through the Highway Patrol and FBI fingerprint check before a first assignment.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher at the front of a Missouri classroom",
@@ -292,7 +292,7 @@ ${whereWeStaff(
   "That includes Kansas City Public Schools, North Kansas City, Lee's Summit R-7, and Independence; St. Louis Public Schools, Rockwood, Hazelwood, and Parkway; Fort Zumwalt and Francis Howell in St. Charles County; Springfield Public Schools; and Columbia Public Schools. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
 )}
 ${odysseyProof("Day-to-day fill rate is the measure that decides whether a substitute program works. Our reference point is an existing client, Odyssey Public Charter School in Wilmington, Delaware: since FocusedEDU took on its substitute coverage in 2021, day-to-day fill has run at 95%, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Missouri", "You will need a Missouri substitute certificate — 36 college hours, or a high school diploma plus the state's 20-hour substitute training — or a Missouri teaching certificate, and a fingerprint clearance through the Highway Patrol and FBI. Retired teachers drawing a Missouri retirement allowance can substitute through us as a third-party employer.")}
+${forSubs("Missouri", "You will need a Missouri substitute certificate — 36 college hours, or a high school diploma plus the state's 20-hour substitute training — or a Missouri teaching certificate, and a fingerprint clearance through the Highway Patrol and FBI. Retired teachers drawing a Missouri retirement allowance can substitute through us: the statute allows it for retirees who work through a third party or as independent contractors.")}
 ${cta("Missouri")}`,
     faqs: [
       {
@@ -327,7 +327,7 @@ ${cta("Missouri")}`,
     h1: "Substitute Teacher Staffing in Minnesota",
     metaTitle: "Substitute Teacher Staffing in Minnesota",
     metaDescription:
-      "Minnesota subs need a short-call substitute license (bachelor's degree) and a fingerprint background study. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "Minnesota subs need a short-call substitute license (bachelor's degree) and a fingerprint background study. FocusedEDU staffs Minnesota districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Minnesota school districts and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding a PELSB short-call substitute license or teaching license and fingerprinted for the state and national background study, with every assignment tracked against the 20-consecutive-day short-call limit.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher working with students in a Minnesota classroom",
@@ -409,7 +409,7 @@ ${cta("Minnesota")}`,
     h1: "Substitute Teacher Staffing in South Carolina",
     metaTitle: "Substitute Teacher Staffing in South Carolina",
     metaDescription:
-      "South Carolina subs clear a SLED record search and sex offender registry check; districts set the rest. FocusedEDU staffs substitute, SPED and K-12 roles.",
+      "South Carolina subs clear a SLED record search and sex offender registry check; districts set the rest. FocusedEDU staffs South Carolina districts.",
     hero: "FocusedEDU is a substitute teacher staffing agency for South Carolina school districts and charter schools. We recruit, screen, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each cleared through a SLED criminal record search and a National Sex Offender Registry check and verified against the hiring district's own substitute requirements before a first assignment.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher supporting students in a South Carolina school",

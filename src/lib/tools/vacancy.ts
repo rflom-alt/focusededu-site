@@ -58,7 +58,7 @@ export const SUB_LIMITS: Record<Exclude<StateKey, "other">, { days: number; rule
     days: 40,
     rule: "A substitute with no teaching certificate who is not working toward one may work 40 days in a school year in one school. Up to 90 days needs the superintendent to certify a good faith search.",
     source: "New York State Education Department, Substitute Teaching",
-    url: "https://www.highered.nysed.gov/tcert/certificate/substituteteaching.html",
+    url: "https://www.nysed.gov/teaching-initiatives/substitute-teaching",
   },
 };
 

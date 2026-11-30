@@ -72,7 +72,7 @@ const corePages: ServicePage[] = [
     metaDescription: "Certified special education teachers, paraprofessionals, and related service providers, vetted by a former K-12 teacher. SPED teachers placed in two weeks.",
     hero: "Certified special education teachers, paraprofessionals, and related service providers — sourced, credentialed, and reference-checked by a firm founded by a former K-12 teacher. In past engagements we have placed certified special education teachers within two weeks.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-11-23",
+    updated: "2026-11-30",
     roles: [
       "Special education teachers",
       "Paraprofessionals",
@@ -142,6 +142,10 @@ const corePages: ServicePage[] = [
     },
     sections: [
       {
+        heading: "Which K-12 staffing agencies handle long-term special education placements?",
+        body: "K-12 staffing agencies that handle long-term special education placements present certified special education teachers who can write IEPs, run meetings and direct paraprofessionals for a full leave or vacancy, not a rotation of substitutes. FocusedEDU does this work: at IDEA Public Charter School and First Philadelphia Public Charter School it filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention.\n\nLong-term placements are also the natural route to a permanent hire. Every placement is temp-to-perm at no cost, so a teacher who carries a caseload well through spring can join your faculty in the fall with no conversion fee. Where a leave is covered by substitutes rather than a certified teacher, track your state's day limits; see [long-term substitute teacher placement](/blog/mastering-long-term-substitute-teacher-placement-a-strategic-guide-for-k-12-districts).",
+      },
+      {
         heading: "What special education staff actually do in a building",
         body: "A special education teacher's day is organized around the IEP — the legal document that defines what each student is owed. That means delivering specially designed instruction, adapting general-education curriculum, writing and revising IEPs, collecting progress-monitoring data, sitting in IEP meetings with parents and administrators, and directing the paraprofessionals assigned to their students. The teaching is the visible part; the caseload management behind it is what the job actually turns on.\n\nSchools deploy special education staff across very different settings. Self-contained classrooms serve students who need a specialized setting for most or all of the day, with low ratios and multiple adults. Resource rooms serve students pulled from general education for part of the day for targeted instruction. Co-taught inclusion classrooms pair a special education teacher with a general educator in the same room. Around the teachers sit paraprofessionals on 1:1 and classroom assignments, and related service providers — SLPs, OTs, PTs, school psychologists — carrying therapy and evaluation caseloads across buildings.\n\nThe difference between a strong special educator and a body in the seat is not subtle. The strong one produces IEPs on time that would survive a due-process hearing, collects data consistently instead of reconstructing it before meetings, implements behavior plans as written, and keeps paras and parents pulling in the same direction. The weak one is compliant on paper and absent everywhere it counts.",
       },
@@ -188,6 +192,10 @@ const corePages: ServicePage[] = [
       ],
     },
     faqs: [
+      {
+        q: "Which K-12 staffing agencies handle long-term special education placements?",
+        a: "K-12 staffing agencies that handle long-term special education placements present certified special education teachers who can write IEPs, run meetings and direct paraprofessionals for a full leave or vacancy, not a rotation of substitutes. FocusedEDU does this work: at IDEA Public Charter School and First Philadelphia Public Charter School it filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention.",
+      },
       {
         q: "How fast can FSG fill a special education teacher opening?",
         a: "It depends on the role and region, so we will not promise a specific number of days. What we can say from the record: our automated credentialing cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks of the request.",
@@ -420,7 +428,7 @@ const corePages: ServicePage[] = [
     metaDescription: "The education staffing vendor schools call when the incumbent can't fill: 120+ roles filled at one school, 13+ role types, one client per region.",
     hero: "When Odyssey Public Charter School's contracted agencies couldn't fill their openings, FSG stepped in and filled 120+ roles across 13+ role types. That is the standard we are hired against.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-11-23",
+    updated: "2026-11-30",
     stats: [
       {
         value: "120+",
@@ -477,6 +485,10 @@ const corePages: ServicePage[] = [
     },
     sections: [
       {
+        heading: "How should a district evaluate and consolidate special education staffing vendors?",
+        body: "To evaluate and consolidate special education staffing vendors, list each vendor by role and fill rate, then score each on four checks: named results in hard-to-fill roles, how licenses and clearances are verified, retention of placed staff, and the written fee to hire permanently. Consolidate to the fewest vendors that cover every role. FocusedEDU staffs special education teachers, paraprofessionals and related-services clinicians, so one partner can cover the whole team.\n\nBefore you consolidate, read each contract's conversion fee, notice period and replacement terms, so a switch does not strand a placed teacher mid-year. Then hold the remaining vendor to named results. FocusedEDU's record: 100% of open certified special education teacher roles filled at IDEA Public Charter School and First Philadelphia Public Charter School, each within two weeks, with 100% retention, from a pipeline reserved for one client per region. See [special education staffing for school districts](/special-education-staffing) and [related services staffing](/related-services-staffing).",
+      },
+      {
         heading: "What districts actually evaluate in a staffing vendor",
         body: "Strip away the pitch decks and vendor evaluation comes down to a short list of checkable things. Insurance: current certificates for workers' compensation, general liability, and professional liability, naming the district. Clearance documentation: not whether the vendor says candidates are cleared, but who runs the checks, where the records live, and how the district audits them mid-contract. References: named schools of comparable size that will take a call, not anonymized logos. Fill-rate accountability: how the vendor defines a fill, how often it reports, and what happens when the number slips. And a single point of contact — one person who owns the account, versus a ticket queue that reshuffles every quarter.\n\nThe second-order questions matter just as much. Who is the employer of record, and who carries payroll, taxes, and workers' comp for placed staff? What are the replacement terms when a placement fails in week three? What does converting a temp to a district employee cost? A vendor with good answers volunteers them; a vendor with bad answers sells harder. This page exists so you can score us against exactly that list.",
       },
@@ -498,6 +510,10 @@ const corePages: ServicePage[] = [
       },
     ],
     faqs: [
+      {
+        q: "How should a district evaluate and consolidate special education staffing vendors?",
+        a: "To evaluate and consolidate special education staffing vendors, list each vendor by role and fill rate, then score each on four checks: named results in hard-to-fill roles, how licenses and clearances are verified, retention of placed staff, and the written fee to hire permanently. Consolidate to the fewest vendors that cover every role. FocusedEDU staffs special education teachers, paraprofessionals and related-services clinicians, so one partner can cover the whole team.",
+      },
       {
         q: "What makes FSG different from a general staffing agency?",
         a: "Three things you can check: we work with one client per region so we never staff your competitor; our founder is a former K-12 teacher, which shapes how candidates are vetted; and our track record is specific — 120+ roles filled at Odyssey Public Charter School across 13+ role types after the incumbent agencies could not deliver.",
@@ -793,7 +809,7 @@ const corePages: ServicePage[] = [
     metaDescription: "SLPs, OTs, PTs, school psychologists, and BCBAs for schools — license-verified, clearance-complete, and never shared with a competing district.",
     hero: "SLPs, OTs, PTs, school psychologists, and BCBAs. Each one is license-checked and fully cleared before you meet them, and recruited into a pipeline we build for one client per region.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-11-28",
+    updated: "2026-11-30",
     roles: [
       "SLPs",
       "OTs",
@@ -829,6 +845,10 @@ const corePages: ServicePage[] = [
       role: "Hiring & Support Manager, Hope Community Charter School (Camden, NJ)",
     },
     sections: [
+      {
+        heading: "What are the best ways to recruit school therapists?",
+        body: "The best ways to recruit school therapists are to post early, recruit outside your county, sell the school calendar and caseload honestly, verify the license for the exact discipline before interviews, and use contract placements to cover the gap with a path to hire. FocusedEDU recruits SLPs, OTs, PTs and school psychologists for one client per region, and converting a placement to your permanent hire costs nothing.\n\nMost therapist searches fail on the license, not the interest. An SLP, OT or PT needs the state license and school certificate for the exact role, and IDEA bars related-services staff whose licensure was waived on an emergency, temporary or provisional basis ([34 CFR 300.156](https://www.ecfr.gov/current/title-34/part-300/section-300.156)). A contract clinician can carry the caseload while you recruit, and the one who fits can stay as your permanent hire. For SLP hiring, see [reliable school-based SLP staffing](/blog/reliable-school-based-slp-staffing-solutions-for-k-12); for OTs, [the school OT staffing shortage](/blog/solving-the-school-occupational-therapist-staffing-shortage); for PTs, [hiring contract physical therapists](/blog/hiring-contract-physical-therapists-for-school-districts).",
+      },
       {
         heading: "What related-services providers cover in a district",
         body: `"Related services" is the IDEA term for the extra support a student needs to benefit from special ed. Each field covers its own ground. SLPs treat speech sounds, language, stuttering, and communication. That includes AAC for students who do not speak. They also run the speech and language tests that feed eligibility decisions. OTs work on fine motor skills, sensory needs, handwriting, and the self-care skills a student needs in class. PTs handle large motor growth, mobility, positioning, and equipment. School psychologists carry the testing load: first evaluations, three-year reevaluations, and eligibility calls. They also cover counseling minutes and crisis response.
@@ -882,6 +902,10 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
 <p>We staff SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. We also staff special ed teachers, paras, and school nurses. We serve districts, charter networks, special ed schools, therapeutic and private special ed schools, and IUs and ESAs. Charter networks are our top partner group. Our core markets are Pennsylvania, New Jersey, Delaware, Maryland, DC, and New York. We have a second footprint in North Carolina, Texas, and California. We work as a long-term staffing partner, not a vendor for a single placement.</p>
 `,
     faqs: [
+      {
+        q: "What are the best ways to recruit school therapists?",
+        a: "The best ways to recruit school therapists are to post early, recruit outside your county, sell the school calendar and caseload honestly, verify the license for the exact discipline before interviews, and use contract placements to cover the gap with a path to hire. FocusedEDU recruits SLPs, OTs, PTs and school psychologists for one client per region, and converting a placement to your permanent hire costs nothing.",
+      },
       {
         q: "Is a district legally required to fill a related-services vacancy, or can it wait until next semester?",
         a: "If a related service is written into a student's IEP, it is part of that student's Free Appropriate Public Education under IDEA. The law requires it. An open job against that IEP is a documented compliance gap, not a schedule backlog (source: 34 CFR 300.34).",
@@ -2577,7 +2601,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     metaDescription: "How education staffing pricing works — what a bill rate covers, where fees hide, and what FSG attests: $0 temp-to-perm conversion, free discovery call.",
     hero: "An honest answer instead of a rate card: how education staffing pricing actually works, which contract terms quietly move the total, and the parts of our own model we can state flatly — $0 to convert a temp to your permanent hire, and candidates are never charged.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-11-23",
+    updated: "2026-11-30",
     stats: [
       {
         value: "$0",
@@ -2634,6 +2658,10 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     },
     sections: [
       {
+        heading: "What do teacher recruitment agencies charge?",
+        body: "Teacher recruitment agencies charge in one of three ways: an hourly bill rate for temporary and long-term placements, which is the educator's pay rate plus the agency's markup; a one-time placement fee for direct hires, often a flat fee or a share of first-year salary; or a conversion fee when a school hires a temp permanently. FocusedEDU charges no conversion fee: every placement is temp-to-perm at no cost.\n\nThe markup is the gap between what the school pays per hour and what the educator receives. It covers recruiting, screening, clearances, certification checks, insurance and the agency's margin, and it rises with scarcity: a certified special education teacher or a licensed SLP costs more than a day-to-day substitute. Before you compare quotes, ask each agency for four things in writing: the bill rate per role, what the markup covers, any minimum hours or assignment length, and the fee to hire the person permanently. Real rates depend on role, region and assignment length, so we quote yours on a free 30-minute discovery call rather than publish a rate card.",
+      },
+      {
         heading: "How education staffing pricing actually works",
         body: "Most education staffing runs on an hourly bill rate: the school pays the agency an hourly figure for each hour a placed educator works. That rate is not the educator's wage — it is the wage plus everything it costs to employ them legally and well. Inside a typical bill rate sit the educator's pay; employer payroll taxes; workers' compensation and liability insurance, since the agency is usually the employer of record; the cost of screening, clearances, and credentialing; and the agency's operating margin. When a school compares a bill rate to a teacher's hourly salary and concludes the agency is expensive, it is usually comparing the full cost of employment to a number that excludes most of it.\n\nLong-term and permanent-track placements are sometimes priced differently — a flat placement fee, or a rate structured against the role's salary rather than hours worked — and direct-hire searches in education typically work that way. Both models are legitimate; what matters is that the structure is stated plainly, in writing, before the engagement starts.\n\nWe are not going to publish a rate card on this page, and you should be suspicious of any agency that does: real rates depend on the role, the certification it requires, the region's market, and the length of the assignment. What we will do is quote your actual roles, at real numbers, on a free 30-minute discovery call.",
       },
@@ -2655,6 +2683,10 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
     ],
     faqs: [
+      {
+        q: "What do teacher recruitment agencies charge?",
+        a: "Teacher recruitment agencies charge in one of three ways: an hourly bill rate for temporary and long-term placements, which is the educator's pay rate plus the agency's markup; a one-time placement fee for direct hires, often a flat fee or a share of first-year salary; or a conversion fee when a school hires a temp permanently. FocusedEDU charges no conversion fee: every placement is temp-to-perm at no cost.",
+      },
       {
         q: "What does temp-to-perm conversion cost with FSG?",
         a: "Zero dollars. Every FSG placement is temp-to-perm at no cost: evaluate the educator in your building, and if you hire them permanently there is no conversion fee and no buyout. This is the single largest pricing difference between us and agencies that charge thousands per conversion.",

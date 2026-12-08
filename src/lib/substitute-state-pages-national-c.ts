@@ -37,7 +37,7 @@ export const substituteStatePagesNationalC: ServicePage[] = [
     verify: [
       "CDE substitute authorization — 1-year, 3-year, or 5-year — verified in CDE's licensing system and tracked to expiration",
       "Fingerprint-based CBI and FBI criminal history check on file with CDE, as every authorization requires",
-      "Bachelor's degree on official transcript for 3-year authorizations; current or expired Colorado teacher license for 5-year authorizations",
+      "Bachelor's degree on official transcript for 3-year authorizations; current or past full teacher license, from Colorado or another state, for 5-year authorizations",
       "District-level fingerprint check through CBI completed where the hiring district requires its own (C.R.S. 22-32-109.8)",
       "District-requested emergency authorization file prepared where a non-licensed teacher will fill a vacancy",
       "Authorization renewal tracked in our credentialing system",
@@ -60,7 +60,7 @@ export const substituteStatePagesNationalC: ServicePage[] = [
       },
     ],
     richHtml: `<h2 id="co-substitute-requirements">Colorado substitute teacher requirements and clearances</h2>
-<p class="answer-lead">Colorado substitutes hold a CDE substitute authorization: a 1-year authorization requires a high school diploma and experience working with children, a 3-year authorization requires a bachelor's degree, and a 5-year authorization requires a current or expired Colorado teacher license. Every authorization requires a fingerprint-based criminal history check on file with CDE, is valid statewide, and may be renewed indefinitely.</p>
+<p class="answer-lead">Colorado substitutes hold a CDE substitute authorization: a 1-year authorization requires a high school diploma and experience working with children, a 3-year authorization requires a bachelor's degree, and a 5-year authorization requires a full teacher license, current or past, from Colorado or another state. Every authorization requires a fingerprint-based criminal history check on file with CDE, is valid statewide, and may be renewed indefinitely.</p>
 <h3>The 1-year, 3-year, and 5-year substitute authorizations</h3>
 <p>CDE explains that "Colorado issues three types of substitute authorizations -- 1-year, 3-year and 5-year -- based on your educational background and experience, which allow you to work as a substitute teacher in a Colorado public school district, BOCES, charter school or CDE-approved facility school." For the 3-year authorization, "you must hold an earned bachelor's or higher degree in any content area from a regionally accredited college or university and have a current fingerprint-based criminal history report/background check on file with CDE." For the 1-year authorization, "you must hold high school diploma or its equivalent, have a current fingerprint-based criminal history report/background check on file with CDE and attest to having successful experience working with children" ${cite("CDE, Become a Substitute / Guest Teacher", "https://www.cde.state.co.us/node/2416")}. CDE's checklist lists the fees at $60 for a 1-year authorization and $90 for 3- and 5-year authorizations ${cite("CDE, Substitute Teacher Authorizations checklist", "https://ed.cde.state.co.us/cdeprof/checklist-substituteauths")}.</p>
 <p>The State Board's licensing rules add that a substitute authorization "may be renewed indefinitely upon application" ${cite("1 CCR 301-37, Rules for the Administration of the Educator Licensing Act, §3.18", "https://www.cde.state.co.us/educatortalent/1CCR301_37Clean_Aug2024")}, and the statute defines the document: "A substitute authorization authorizes a school district to employ a person to teach on a substitute basis. A substitute authorization shall be valid for such periods of time as specified in, and may be renewed as authorized in, rules adopted by the state board of education" ${cite("C.R.S. 22-60.5-111", "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-22.pdf")}. Neither the statute nor the rule caps the number of days a substitute may serve in one assignment.</p>
@@ -75,13 +75,13 @@ ${whereWeStaff(
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 <p>In Colorado itself, Lotus School for Excellence in Aurora has partnered with FocusedEDU and recommended us in writing; read the letter on our <a href="/references">references page</a>.</p>
-${forSubs("Colorado", "Colorado substitutes need a CDE substitute authorization — a high school diploma and experience with children qualifies you for the 1-year authorization, a bachelor's degree for the 3-year, and a Colorado teacher license for the 5-year — with a fingerprint-based CBI and FBI check on file with CDE. We tell you which authorization to apply for and in what order to complete the steps.")}
+${forSubs("Colorado", "Colorado substitutes need a CDE substitute authorization — a high school diploma and experience with children qualifies you for the 1-year authorization, a bachelor's degree for the 3-year, and a teacher license from Colorado or another state for the 5-year — with a fingerprint-based CBI and FBI check on file with CDE. We tell you which authorization to apply for and in what order to complete the steps.")}
 ${openings("Colorado", "Aurora and the Brighton–Henderson area")}
 ${cta("Colorado")}`,
     faqs: [
       {
         q: "What do you need to substitute teach in Colorado?",
-        a: "A CDE substitute authorization. The 1-year authorization requires a high school diploma or equivalent and successful experience working with children; the 3-year requires a bachelor's degree; the 5-year requires a current or expired Colorado teacher license. All three require a fingerprint-based criminal history check on file with CDE and are valid in any Colorado district, BOCES, charter school, or facility school.",
+        a: "A CDE substitute authorization. The 1-year authorization requires a high school diploma or equivalent and successful experience working with children; the 3-year requires a bachelor's degree; the 5-year requires a full teacher license, current or past, from Colorado or another state. All three require a fingerprint-based criminal history check on file with CDE and are valid in any Colorado district, BOCES, charter school, or facility school.",
       },
       {
         q: "Is there a limit on how long a Colorado substitute can stay in one classroom?",
@@ -460,7 +460,6 @@ ${whereWeStaff(
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("North Carolina", "North Carolina has no state license requirement for substitutes; each LEA sets its own, and every substitute is checked under the local board's criminal history policy and the sex offender registry rule for contractual personnel. Licensed teachers earn the higher substitute rate, and we match every candidate to the districts where they already qualify.")}
-${openings("North Carolina", "Charlotte")}
 ${cta("North Carolina")}`,
     faqs: [
       {

@@ -15,7 +15,8 @@
  *   Client names appear only where a live page already names them. No new numbers, names or rates.
  * - People we place are contractors. Never write that they are on our payroll or work "for" us as staff.
  * - Every state rule and every school or student count comes from a page opened on 2026-12-07 and is
- *   linked inline. School counts are NCES's (2025-26 directory); student counts are NCES's (2024-25).
+ *   linked inline. A second reader opened every source again the same day and rewrote the state rules
+ *   so each metro states them in its own words (see RULES): no two pages share a rule paragraph. School counts are NCES's (2025-26 directory); student counts are NCES's (2024-25).
  *   SOURCES-1207.md at the repo root (untracked) lists each claim with the sentence relied on.
  * - Washington, DC has no page here: /washington-dc-education-staffing already is the DC city page.
  * - This is the buyer's path. One short block points job seekers to /candidates; nothing more.
@@ -38,6 +39,7 @@ const SRC = {
   paCspg13:
     "https://www.pa.gov/agencies/education/programs-and-services/educators/certification/certification-staffing/staffing-guidelines/cspg-13-emergency-permits",
   paChecks: "https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/background-checks",
+  paSchools: "https://www.pa.gov/agencies/education/programs-and-services/schools",
   paCh14: "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter14/s14.105.html",
   njSubs: "https://www.nj.gov/education/certification/substitutes/",
   njLimits: "https://www.nj.gov/education/broadcasts/2023/oct/11/SubstituteCertificationServiceLimits.pdf",
@@ -107,10 +109,6 @@ const METRO_STEPS = [
   },
 ];
 
-/** The federal Title I and IDEA standards, used where no state rule was opened or the state adds none. */
-const federalPara = (state: string) =>
-  `${state} paraprofessionals who give instructional support in Title I programs must meet the federal standard. That is a high school diploma or its equivalent, plus one of three things: two years of study at a college, an associate's or higher degree, or a formal state or local academic assessment in reading, writing and mathematics. The rule does not cover people whose duties are only non-instructional, such as "providing personal care services" ${src("34 CFR 200.58", SRC.cfrPara)}. For special education, federal rules allow "paraprofessionals and assistants who are appropriately trained and supervised" to assist in providing special education and related services ${src("34 CFR 300.156", SRC.cfrPersonnel)}. Your Title I or HR office confirms which assessment it accepts, and we screen to it.`;
-
 type StateKey = "NY" | "NJ" | "PA" | "MD" | "DE" | "NC" | "CO";
 
 type StateBlock = {
@@ -118,13 +116,8 @@ type StateBlock = {
   /** The state's own pages, shown in the related cards and named in the last section. */
   pages: ServiceLink[];
   subHeading: string;
-  sub: string;
-  subShort: string;
   paraHeading: string;
-  para: string;
-  paraShort: string;
   clearHeading: string;
-  clear: string;
   verify: string[];
   stats: { value: string; label: string }[];
   quote: { text: string; name: string; role: string };
@@ -140,15 +133,8 @@ const STATES: Record<StateKey, StateBlock> = {
       { label: "Pennsylvania Substitute, Special Ed & K-12 Staffing", slug: "pennsylvania-education-staffing" },
     ],
     subHeading: "What Pennsylvania requires of a substitute",
-    sub: `A Pennsylvania substitute needs a Pennsylvania teaching certificate or an emergency permit that the school asks the Pennsylvania Department of Education (PDE) to issue. A Type 06 permit covers day-to-day work. If one substitute covers the same teacher for more than 20 days, PDE requires a Type 04 long-term substitute permit. PDE adds that "the 20-day limitation is not cumulative." Most emergency permits need a transcript showing at least a bachelor's degree. The school requests the permit, not the agency, and that includes substitutes an agency supplies ${src("PDE, CSPG 13, Emergency Permits", SRC.paCspg13)}. We prepare each candidate's permit file, so your certification office submits a complete request.`,
-    subShort:
-      "A Pennsylvania teaching certificate, or an emergency permit the school requests from PDE: a Type 06 for day-to-day work, or a Type 04 once one substitute covers the same teacher for more than 20 days. Most emergency permits need a bachelor's degree transcript. Every substitute also needs current Act 34, Act 151 and Act 114 clearances.",
     paraHeading: "What Pennsylvania requires of a paraprofessional",
-    para: `Pennsylvania sets the standard for instructional paraprofessionals who work with students with disabilities in 22 Pa. Code § 14.105. Each one must have completed at least two years of postsecondary study, hold an associate degree or higher, or meet a rigorous standard of quality shown on a state or local assessment. Each must also complete 20 hours of staff development every school year. A personal care assistant gives one-to-one support and may support more than one student, "but not at the same time" ${src("22 Pa. Code § 14.105", SRC.paCh14)}. Paraprofessionals in Title I programs must also meet the federal standard in [34 CFR 200.58](${SRC.cfrPara}). Tell us what the IEP calls for and we recruit to it.`,
-    paraShort:
-      "Under 22 Pa. Code § 14.105, an instructional paraprofessional who works with students with disabilities needs at least two years of postsecondary study, an associate degree or higher, or a passing state or local assessment, plus 20 hours of staff development every school year. Act 34, Act 151 and Act 114 clearances apply as well.",
     clearHeading: "Clearance checks before day one in Pennsylvania",
-    clear: `Pennsylvania requires three background reports for people who work in schools: the Act 34 Pennsylvania State Police criminal history report, the Act 151 child abuse history clearance and the Act 114 FBI fingerprint report. PDE says each report "cannot be more than five (5) years old at the time of hire," and the rule reaches contractors as well as school staff ${src("PDE, Background Checks", SRC.paChecks)}. Our credentialing system tracks all three for every person we place and flags each one before it ages out. The file is complete before anyone reaches your interview or sees your shifts.`,
     verify: [
       "Act 34 Pennsylvania State Police criminal history report",
       "Act 151 Pennsylvania child abuse history clearance",
@@ -175,15 +161,8 @@ const STATES: Record<StateKey, StateBlock> = {
       { label: "New Jersey Substitute, Special Ed & K-12 Staffing", slug: "new-jersey-education-staffing" },
     ],
     subHeading: "What New Jersey requires of a substitute",
-    sub: `A New Jersey substitute needs a substitute credential or a New Jersey teaching certificate. The credential requires "Completion of 30 semester-hour credits at an accredited college or university," a sponsoring district or organization, and an approved criminal history record check ${src("NJDOE, Substitute Credential", SRC.njSubs)}. The state cut the credit rule from 60 to 30 in 2023. A credential holder may serve 20 days in one classroom. The district may ask for 20 more, so the limit is 40 days in one classroom ${src("NJDOE memo, Substitute Certification Service Limits, October 11, 2023", SRC.njLimits)}. We count days served per classroom for every substitute and flag the assignment before the limit.`,
-    subShort:
-      "A substitute credential or a New Jersey teaching certificate. The credential takes 30 semester-hour credits at an accredited college, a sponsoring district and an approved criminal history record check. A credential holder may serve 20 days in one classroom, or 40 with an extension the district requests.",
     paraHeading: "What New Jersey requires for paraprofessionals",
-    para: `New Jersey asks districts, charter schools and renaissance schools to keep a list of their paraprofessional staff, to send each special education classroom aide job description to the County Office of Education for approval, and to file a Statement of Assurance by September 30 and January 31 each school year ${src("NJDOE, Biannual Reporting of Paraprofessional Staff, September 17, 2025", SRC.njParaMemo)}. Paraprofessionals who give instructional support in Title I programs must meet the federal standard: a high school diploma or its equivalent, plus two years of study at a college, an associate's or higher degree, or a formal state or local academic assessment ${src("34 CFR 200.58", SRC.cfrPara)}. We keep each aide's file ready for your HR office and your county filing.`,
-    paraShort:
-      "Schools keep a list of their paraprofessional staff, have each special education classroom aide job description approved by the County Office of Education, and file a Statement of Assurance by September 30 and January 31. Title I instructional paraprofessionals must meet the federal standard in 34 CFR 200.58. Every aide clears the state's criminal history review.",
     clearHeading: "Clearance checks before day one in New Jersey",
-    clear: `New Jersey's Office of Student Protection runs criminal background checks, through the New Jersey State Police and the FBI, on applicants for public schools, private schools for students with disabilities, charter schools and nonpublic schools, and on authorized vendors ${src("NJDOE, Office of Student Protection", SRC.njCrim)}. Every person we place clears that review before a first day. Our credentialing system keeps the approval on file with the credential and flags anything close to expiring.`,
     verify: [
       "New Jersey substitute credential (30 semester-hour credits) or a NJ certificate",
       "Criminal history record check approval from the Office of Student Protection",
@@ -210,15 +189,8 @@ const STATES: Record<StateKey, StateBlock> = {
       { label: "New York Substitute, Special Ed & K-12 Staffing", slug: "new-york-education-staffing" },
     ],
     subHeading: "What New York requires of a substitute",
-    sub: `New York sorts substitutes into three groups. A substitute with a valid teaching certificate can work "in any capacity, for any number of days." So can a substitute who is working toward certification at a rate of at least six semester hours a year. A substitute with no certificate who is not working toward one can work for "no more than 40 days in a school or BOCES in a school year." That can reach 90 days if the superintendent certifies that a good faith recruitment search found no certified candidate ${src("NYSED, Substitute Teaching", SRC.nySub)}. We record each substitute's group and count days per school, so a long leave goes to someone who can finish it.`,
-    subShort:
-      "It depends on the substitute. A certified teacher, or a substitute taking at least six semester hours a year toward certification, can work any number of days. A substitute with no certificate who is not working toward one is limited to 40 days in a school in a school year, or 90 with the superintendent's certification. Everyone needs fingerprint clearance.",
     paraHeading: "What New York requires of a teaching assistant",
-    para: `In New York a teaching assistant holds a state certificate. The certificates changed on October 1, 2025. The older TA Level I, II and III titles are being phased out, and new applicants apply for the Initial TA, TA Pre-Professional or TA Professional certificate ${src("NYSED, Teaching Assistant Certificates", SRC.nyTa)}. We match the certificate to the duties your program expects.`,
-    paraShort:
-      "A teaching assistant holds a New York State certificate. Since October 1, 2025, new applicants apply for the Initial TA, TA Pre-Professional or TA Professional certificate, which replace the older Level I, II and III titles. Fingerprint clearance is required.",
     clearHeading: "Clearance checks before day one in New York",
-    clear: `New York's SAVE Law requires a fingerprint-supported criminal history background check for people who work in schools and for every applicant for certification ${src("NYSED, Office of School Personnel Review and Accountability", SRC.nyOspra)}. NYSED's chart applies the same rule to the people a contract service provider places within a school ${src("NYSED, Who Must Be Fingerprinted", SRC.nyPrints)}. We complete clearance before we present anyone, and our credentialing system tracks it for the life of the placement.`,
     verify: [
       "SAVE Law fingerprint-supported criminal history clearance",
       "Certification status recorded: certified, working toward certification, or uncertified",
@@ -244,18 +216,11 @@ const STATES: Record<StateKey, StateBlock> = {
       { label: "Maryland Substitute, Special Ed & K-12 Staffing", slug: "maryland-special-education-staffing" },
     ],
     subHeading: "What Maryland requires of a substitute",
-    sub: `Maryland has no state certificate for substitutes. "Qualifications for substitute teachers are established by local boards of education," so each school system sets its own ${src("Maryland Department of Legislative Services, Fiscal and Policy Note, HB 760 (2010)", SRC.mdSubNote)}. Two rules apply statewide. The Maryland State Department of Education keeps an electronic database of substitute teachers who have been disqualified, and a school system checks it before it takes on a substitute ${src("COMAR 13A.07.12.01", SRC.mdComar)}. State law also requires an employment history review, reaching back 10 years, for anyone who will have direct contact with minors. It says "A contracting agency shall conduct an employment history review of an applicant" ${src("Md. Code, Education § 6-113.2", SRC.mdHistory)}. We complete that review before we present anyone.`,
-    subShort:
-      "No state certificate. Each local board of education sets its own substitute qualifications. Statewide, a school system checks every substitute against the state's database of disqualified substitutes, and state law requires a 10-year employment history review for anyone who will have direct contact with minors.",
     paraHeading: "What Maryland requires of a paraprofessional",
-    para: federalPara("Maryland"),
-    paraShort:
-      "Instructional paraprofessionals in Title I programs must meet the federal standard in 34 CFR 200.58: a high school diploma or its equivalent, plus two years of college, an associate's or higher degree, or a formal academic assessment. Maryland's employment history review applies to aides as well.",
     clearHeading: "Clearance checks before day one in Maryland",
-    clear: `Before a first day in a Maryland school, we check each person against the state's database of disqualified substitutes, complete the 10-year employment history review that state law puts on contracting agencies, collect the signed records release and written statement the law asks for, and complete the criminal background check to the hiring school system's standard. Our credentialing system keeps the file audit-ready for your HR office.`,
     verify: [
       "Checked against MSDE's database of disqualified substitute teachers (COMAR 13A.07.12.01)",
-      "Employment history review of former school employers, prior 10 years (Education § 6-113.2)",
+      "Employment history review: current employer, every former school employer, and child-contact employers of the prior 10 years (Education § 6-113.2)",
       "Signed records-release consent and written statement",
       "The local school system's own substitute qualifications verified",
       "Criminal background check to the hiring school system's standard",
@@ -278,15 +243,8 @@ const STATES: Record<StateKey, StateBlock> = {
       { label: "Delaware Substitute, Special Ed & K-12 Staffing", slug: "delaware-education-staffing" },
     ],
     subHeading: "What Delaware requires of a substitute",
-    sub: `Delaware does not license substitute teachers under its educator licensure law. The statute says "the term 'educator' does not include substitute teachers" ${src("14 Del. C. § 1202", SRC.de1202)}. In practice that leaves substitute qualifications to each district and charter school. We verify each substitute against the rules of the school they will serve, not a generic checklist.`,
-    subShort:
-      "Delaware's educator licensure law does not cover substitute teachers, so each district and charter school sets its own substitute qualifications. Every substitute must clear a fingerprinted state and national background check and a Child Protection Registry check.",
     paraHeading: "What Delaware requires of a paraeducator",
-    para: `Delaware requires a Paraeducator Permit under 14 DE Admin. Code 1517. A person qualifies for an instructional permit with a high school diploma and a score of 459 or higher on the ParaPro Assessment, with 60 semester hours of college, with an associate's degree or higher, or with a Registered Behavior Technician or Applied Behavior Analysis Technician certificate. A service permit takes a high school diploma. Renewal takes 15 clock hours of professional development ${src("14 DE Admin. Code 1517", SRC.de1517)}. We document the permit route for every paraeducator before you meet them.`,
-    paraShort:
-      "A Paraeducator Permit under 14 DE Admin. Code 1517. An instructional permit takes a high school diploma and a ParaPro score of 459 or higher, or 60 semester hours of college, or an associate's degree or higher, or an RBT or ABAT certificate. A service permit takes a high school diploma.",
     clearHeading: "Clearance checks before day one in Delaware",
-    clear: `Delaware requires "a fingerprinted Delaware and national background check completed by the SBI and the FBI" and a Child Protection Registry check completed by the Department of Services for Children, Youth and Their Families for people who work in its public schools ${src("14 DE Admin. Code 745", SRC.de745)}. Our credentialing system completes and tracks all three checks for every person we place, so the file is ready before a first assignment.`,
     verify: [
       "Fingerprinted Delaware criminal background check through the State Bureau of Identification",
       "National FBI criminal background check",
@@ -316,15 +274,8 @@ const STATES: Record<StateKey, StateBlock> = {
       { label: "North Carolina Substitute, Special Ed & K-12 Staffing", slug: "north-carolina-education-staffing" },
     ],
     subHeading: "What North Carolina requires of a substitute",
-    sub: `North Carolina requires no state license to substitute. The Department of Public Instruction says: "A state professional educator's license is not required to substitute teach. Contact each LEA in which you would like to teach to learn about the requirements for substitutes" ${src("NC DPI, Licensure Forms and FAQs", SRC.ncFaq)}. So each district and charter school sets its own substitute requirements. We verify every substitute against the rules of the school system they will serve.`,
-    subShort:
-      "No state license. The Department of Public Instruction says a state professional educator's license is not required to substitute teach, and each LEA sets its own requirements. Substitutes are covered by the local board's criminal history check policy.",
     paraHeading: "What North Carolina requires of a paraprofessional",
-    para: federalPara("North Carolina"),
-    paraShort:
-      "Instructional paraprofessionals in Title I programs must meet the federal standard in 34 CFR 200.58: a high school diploma or its equivalent, plus two years of college, an associate's or higher degree, or a formal academic assessment. Your school system's HR office confirms anything it adds.",
     clearHeading: "Clearance checks before day one in North Carolina",
-    clear: `State law makes each local board adopt a criminal history check policy for school personnel. The law's definition includes substitute teachers and the people a contractor sends to do school personnel work with "significant access to students" ${src("N.C. Gen. Stat. § 115C-332", SRC.nc332)}. A second law covers contract personnel whose work "involves direct interaction with students": they are checked against sex offender registries each year ${src("N.C. Gen. Stat. § 115C-332.1", SRC.nc3321)}. We complete both before we present anyone.`,
     verify: [
       "The hiring LEA's own substitute qualifications verified",
       "Criminal history check completed under the local board's G.S. 115C-332 policy",
@@ -349,15 +300,8 @@ const STATES: Record<StateKey, StateBlock> = {
       { label: "Colorado Substitute, Special Ed & K-12 Staffing", slug: "colorado-education-staffing" },
     ],
     subHeading: "What Colorado requires of a substitute",
-    sub: `Colorado substitutes hold a substitute authorization from the Colorado Department of Education (CDE). CDE issues three: 1-year, 3-year and 5-year. The 1-year authorization takes a high school diploma or its equivalent and successful experience working with children. The 3-year takes a bachelor's or higher degree. The 5-year takes a current or past teacher license from Colorado or another state. Each one needs a fingerprint-based criminal history check on file with CDE, and each lets the holder substitute in "a Colorado public school district, BOCES, charter school or CDE-approved facility school" ${src("CDE, Become a Substitute / Guest Teacher", SRC.coSub)}. We tell each candidate which authorization fits, and we track its end date.`,
-    subShort:
-      "A substitute authorization from the Colorado Department of Education. The 1-year authorization takes a high school diploma and experience working with children, the 3-year takes a bachelor's degree, and the 5-year takes a current or past teacher license. Each needs a fingerprint-based criminal history check on file with CDE.",
     paraHeading: "What Colorado requires of a paraprofessional",
-    para: federalPara("Colorado"),
-    paraShort:
-      "Instructional paraprofessionals in Title I programs must meet the federal standard in 34 CFR 200.58: a high school diploma or its equivalent, plus two years of college, an associate's or higher degree, or a formal academic assessment. Your district or charter HR office confirms anything it adds.",
     clearHeading: "Clearance checks before day one in Colorado",
-    clear: `Every Colorado substitute authorization requires "a current fingerprint-based criminal history report/background check on file with CDE" ${src("CDE, Become a Substitute / Guest Teacher", SRC.coSub)}. We confirm the authorization and the check for every substitute and track the end date. For paraprofessionals and aides, we complete the background check your district or charter school requires before a first day.`,
     verify: [
       "CDE substitute authorization (1-year, 3-year or 5-year) verified and tracked to its end date",
       "Fingerprint-based criminal history check on file with CDE",
@@ -395,9 +339,6 @@ type Metro = {
   local: string;
   /** Approved FocusedEDU facts for this market, as the live state page words them. */
   record: string;
-  /** Extra local rule placed after the state paraprofessional rule (New York City only). */
-  paraLocal?: string;
-  paraLocalShort?: string;
   /** Other metro pages nearby. `slug` is a full slug, so existing city pages can be named. */
   siblings: ServiceLink[];
   jobCities: string[];
@@ -413,8 +354,203 @@ const NJ_RECORD =
   "New Jersey schools are part of our track record. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield, and Hope Community Charter School in Camden have each put their recommendation in writing (see /references).";
 const PA_RECORD =
   "We are a Pennsylvania firm, headquartered at 175 Strafford Avenue in Wayne. Our PA clients include Chester Community Charter, Chambersburg Area SD, and First PA.";
-const PA_CHARTER =
-  "Charter schools in Pennsylvania are their own local education agencies; NCES lists each one as a separate district.";
+const PA_CHARTER = `Charter schools sit beside the districts, and NCES lists them as districts of their own. The Pennsylvania Department of Education counts 174 charter schools statewide ${src("PDE, Schools", SRC.paSchools)}.`;
+
+// ─────────────────────── state rules, told once per metro ───────────────────────
+//
+// Each metro page states its state's rule briefly, in its own words, tied to that metro, and links to
+// the state page for the full rule. No two pages share one of these paragraphs. The facts are the same
+// on every page of a state; every source was opened again on 2026-12-07 by a second reader.
+
+type Rules = {
+  /** Section body: what the state requires of a substitute. */
+  sub: string;
+  /** Section body: what the state requires of a paraprofessional. */
+  para: string;
+  /** Section body: clearance checks before day one. */
+  clear: string;
+  /** FAQ answers. Plain sentences, no links. */
+  subShort: string;
+  paraShort: string;
+};
+
+const S = {
+  njSubs: src("NJDOE, Substitute Credential", SRC.njSubs),
+  njLimits: src("NJDOE memo, Substitute Certification Service Limits, October 11, 2023", SRC.njLimits),
+  njPara: src("NJDOE, Biannual Reporting of Paraprofessional Staff, September 17, 2025", SRC.njParaMemo),
+  njCrim: src("NJDOE, Office of Student Protection", SRC.njCrim),
+  paPermit: src("PDE, CSPG 13, Emergency Permits", SRC.paCspg13),
+  paPara: src("22 Pa. Code § 14.105", SRC.paCh14),
+  paChecks: src("PDE, Background Checks", SRC.paChecks),
+  nySub: src("NYSED, Substitute Teaching", SRC.nySub),
+  nyTa: src("NYSED, Teaching Assistant Certificates", SRC.nyTa),
+  nyOspra: src("NYSED, Office of School Personnel Review and Accountability", SRC.nyOspra),
+  nyPrints: src("NYSED, Who Must Be Fingerprinted", SRC.nyPrints),
+  ncFaq: src("NC DPI, Licensure Forms and FAQs", SRC.ncFaq),
+  nc332: src("N.C. Gen. Stat. § 115C-332", SRC.nc332),
+  nc3321: src("N.C. Gen. Stat. § 115C-332.1", SRC.nc3321),
+  titleI: src("34 CFR 200.58", SRC.cfrPara),
+  idea: src("34 CFR 300.156", SRC.cfrPersonnel),
+};
+
+const FULL = {
+  njSub: "[New Jersey substitute teacher staffing](/substitute-teacher-staffing-new-jersey)",
+  njPara: "[New Jersey paraprofessional staffing](/paraprofessional-staffing-new-jersey)",
+  paSub: "[Pennsylvania substitute teacher staffing](/substitute-teacher-staffing-pennsylvania)",
+  paPara: "[Pennsylvania paraprofessional staffing](/paraprofessional-staffing-pennsylvania)",
+  nySub: "[New York substitute teacher staffing](/substitute-teacher-staffing-new-york)",
+  nyPara: "[New York paraprofessional staffing](/paraprofessional-staffing-new-york)",
+  ncSub: "[North Carolina substitute teacher staffing](/substitute-teacher-staffing-north-carolina)",
+  nc: "[North Carolina K-12 staffing](/north-carolina-education-staffing)",
+  mdSub: "[Maryland substitute teacher staffing](/substitute-teacher-staffing-maryland)",
+  mdPara: "[Maryland paraprofessional staffing](/paraprofessional-staffing-maryland)",
+  deSub: "[Delaware substitute teacher staffing](/substitute-teacher-staffing-delaware)",
+  dePara: "[Delaware paraprofessional staffing](/paraprofessional-staffing-delaware)",
+  coSub: "[Colorado substitute teacher staffing](/substitute-teacher-staffing-colorado)",
+  co: "[Colorado K-12 staffing](/colorado-education-staffing)",
+};
+
+const RULES: Record<string, Rules> = {
+  // ───────────── New York ─────────────
+  "new-york-city": {
+    sub: `New York State issues no substitute teaching certificate. It sorts substitutes into three groups, and the group decides how long a person can stay in your classroom. A certified teacher, or a substitute taking at least six semester hours a year toward certification, can work "in any capacity, for any number of days." Past 40 days with one district or BOCES in a school year, that work has to be in the area the person is certified in or studying for. A substitute with no certificate who is not working toward one can work "no more than 40 days in a school or BOCES in a school year." A superintendent who certifies that a good faith recruitment search found no certified teacher can lift the limit to 90 days. One rule is the city's alone: to substitute in the New York City Department of Education's own schools, a person must hold its substitute teacher license ${S.nySub}. We record each substitute's group and count the days. The full rule is on ${FULL.nySub}.`,
+    subShort:
+      "It depends on the substitute's certification. New York lets a certified teacher, or someone taking at least six semester hours a year toward certification, substitute for any number of days. A substitute with no certificate who is not working toward one is limited to 40 days in a school or BOCES in a school year, or 90 with the superintendent's certification. The New York City Department of Education also requires its own substitute teacher license in its schools. Everyone needs fingerprint clearance.",
+    para: `A teaching assistant in New York holds a state certificate, and the certificates changed on October 1, 2025. The older Level I, II and III titles are being phased out, and new applicants apply for the Initial TA, TA Pre-Professional or TA Professional certificate ${S.nyTa}.\n\nNew York City adds its own steps for its district schools. A substitute paraprofessional needs a high school diploma or GED and a principal's nomination, then completes the city's English assessment, required workshops and fingerprinting. To become a full-time paraprofessional, a person "must first become a substitute paraprofessional, and serve at least 25 days in that role," and must hold the New York State Teaching Assistant certificate ${src("NYC Public Schools, Paraprofessionals and Substitute Paraprofessionals", SRC.nycPara)}. Charter schools and private special education schools come to us for the same seats: classroom paraprofessionals, 1:1 aides and substitute paraprofessionals. The state rules are on ${FULL.nyPara}.`,
+    paraShort:
+      "A teaching assistant holds a New York State certificate. Since October 1, 2025, new applicants apply for the Initial TA, TA Pre-Professional or TA Professional certificate. In New York City's district schools, a substitute paraprofessional needs a high school diploma or GED and a principal's nomination, and a full-time paraprofessional must first serve at least 25 days as a substitute paraprofessional and hold the state Teaching Assistant certificate. Fingerprint clearance is required.",
+    clear: `Under New York's SAVE Law (Chapter 180 of the Laws of 2000), everyone who seeks work in a school, and every applicant for certification, must pass a fingerprint-supported criminal history background check ${S.nyOspra}. NYSED's chart applies the same rule to the people a contract service provider places within a school ${S.nyPrints}. We complete clearance before we present anyone to a New York City school, and our credentialing system tracks it for the life of the placement.`,
+  },
+  buffalo: {
+    sub: `A Buffalo principal covering a long leave should ask one thing first: is this substitute certified, working toward certification, or neither? New York lets the first two groups work "in any capacity, for any number of days" (past 40 days with one district or BOCES, in their own certificate area). Working toward certification means college coursework at a rate of at least six semester hours a year. The third group is held to "no more than 40 days in a school or BOCES in a school year." The superintendent can certify a good faith recruitment search to reach 90 days, and can certify again to keep one substitute with a class to the end of the year. School districts may add local requirements of their own ${S.nySub}. We sort every substitute into a group before the first assignment. See ${FULL.nySub} for the full rule.`,
+    subShort:
+      "New York issues no substitute certificate, so the answer turns on the person. A Buffalo substitute who holds a teaching certificate, or who is earning at least six semester hours a year toward one, has no day limit. Anyone else may work no more than 40 days in a school or BOCES in a school year, unless the superintendent certifies the need for up to 90. All of them need fingerprint clearance.",
+    para: `Buffalo schools take on teaching assistants who hold a New York State certificate. The state's new titles have been in effect since October 1, 2025: a new applicant applies for the Initial TA, TA Pre-Professional or TA Professional certificate, while the Level I, II and III titles are phased out on NYSED's published timeline ${S.nyTa}. We check the certificate each candidate holds against the duties your program expects. ${FULL.nyPara} has the detail.`,
+    paraShort:
+      "A teaching assistant in a Buffalo school needs a New York State teaching assistant certificate and fingerprint clearance. New applicants now apply for the Initial TA, TA Pre-Professional or TA Professional certificate. The state began phasing out the Level I, II and III titles on October 1, 2025.",
+    clear: `New York's SAVE Law requires a fingerprint-supported criminal history background check before a person works in a school, and NYSED's Office of School Personnel Review and Accountability manages the process ${S.nyOspra}. The requirement reaches the people a contract service provider places within a school ${S.nyPrints}. Every person we present to a Buffalo school already holds that clearance, and our credentialing system keeps tracking it for as long as the placement lasts.`,
+  },
+
+  // ───────────── New Jersey ─────────────
+  "newark-north-jersey": {
+    sub: `To substitute in Newark, Paterson or Elizabeth, a person needs New Jersey's substitute credential or a New Jersey teaching certificate. NJDOE lists the credential's requirements as "Completion of 30 semester-hour credits at an accredited college or university," a sponsoring district or organization, and a criminal history record check approved within five months of the application ${S.njSubs}. NJDOE's October 2023 memo records the cut from 60 credits to 30 and states the service limit: 20 days in one classroom, or 40 when the school requests an extension ${S.njLimits}. With three large districts drawing on one pool, we count each substitute's days per classroom and flag an assignment before it reaches the limit. The full rule is on ${FULL.njSub}.`,
+    subShort:
+      "New Jersey's substitute credential or a New Jersey teaching certificate, the same in Newark, Paterson and Elizabeth. The credential takes 30 semester-hour credits at an accredited college or university, a sponsoring district or organization and an approved criminal history record check. A credential holder may serve 20 days in one classroom, or 40 if the school gets an extension.",
+    para: `New Jersey's rules for aides are mostly filings your office makes. Under N.J.A.C. 6A:32-4, a district, charter school or renaissance school project keeps a list of its paraprofessional staff, sends each special education classroom aide job description to the County Office of Education for the Executive County Superintendent's approval, and files a Statement of Assurance twice each school year. NJDOE's September 2025 memo set those deadlines at September 30 and January 31 ${S.njPara}. Newark is in Essex County, Paterson in Passaic County and Elizabeth in Union County. Aides who give instructional support in Title I programs must also meet the federal standard in [34 CFR 200.58](${SRC.cfrPara}). We keep each aide's file ready for your HR office. The full rule is on ${FULL.njPara}.`,
+    paraShort:
+      "A Newark, Paterson or Elizabeth school keeps a list of its paraprofessional staff, has each special education classroom aide job description approved through the County Office of Education, and files a Statement of Assurance twice each school year. Aides who give instructional support in Title I programs must meet the federal standard in 34 CFR 200.58. Every aide clears the state's criminal history review.",
+    clear: `New Jersey's Office of Student Protection runs the criminal background check for anyone applying to work in a Newark, Paterson or Elizabeth school. It works through the New Jersey State Police and the FBI, and it covers public schools, charter schools, private schools for students with disabilities and nonpublic schools, as well as authorized vendors ${S.njCrim}. Every person we place clears that review before a first day. Our credentialing system keeps the approval on file with the credential and flags anything close to expiring.`,
+  },
+  "jersey-city": {
+    sub: `Jersey City follows New Jersey's statewide rule, so a substitute who has been working across the river in New York City still needs New Jersey's substitute credential, or a New Jersey teaching certificate, before a first day here. The credential takes 30 semester-hour credits at an accredited college or university, a sponsoring district or organization, and an approved criminal history record check ${S.njSubs}. A credential holder may stay 20 instructional days in one classroom. The school may request 20 more, which makes 40 the maximum ${S.njLimits}. We track those days per classroom for every substitute. ${FULL.njSub} covers the rule in full.`,
+    subShort:
+      "A New Jersey substitute credential or a New Jersey teaching certificate, even for someone who has been substituting in New York. The credential requires 30 semester-hour credits, a sponsor and an approved criminal history record check. In Jersey City, as statewide, a credential holder may serve 20 days in one classroom, and 40 if the school requests an extension.",
+    para: `New Jersey defines paraprofessional staff as "a school or classroom aide who assists appropriately certified personnel with the supervision of student activities." A Jersey City school keeps its own list of those aides. It gets the job description of every special education classroom aide approved by the Executive County Superintendent through the County Office of Education, and it files a Statement of Assurance twice a school year ${S.njPara}. Where Title I pays for instructional support, the aide also needs a high school diploma or its equivalent plus two years of college study, an associate's or higher degree, or a formal academic assessment ${S.titleI}. See ${FULL.njPara} for the rest.`,
+    paraShort:
+      "New Jersey treats a paraprofessional as a school or classroom aide who assists certified staff. A Jersey City school lists its aides, gets county approval of each special education classroom aide job description, and files a Statement of Assurance twice a school year. An aide giving instructional support in a Title I program must also meet 34 CFR 200.58, and all aides pass the state criminal history review.",
+    clear: `Before a first day in a Jersey City school, a person passes New Jersey's criminal history review. The Office of Student Protection conducts it "by working through the New Jersey State Police (NJSP) and the Federal Bureau of Investigation (FBI)," for school applicants and for authorized vendors alike ${S.njCrim}. Every person we place has that approval before a first day, and our credentialing system keeps it on file and flags anything close to expiring.`,
+  },
+  "trenton-central-jersey": {
+    sub: `A long leave in a Trenton school meets New Jersey's day limit quickly. A substitute credential holder may serve 20 instructional days in one classroom, and the school may request an extension of 20 more, so 40 days is the maximum. A substitute who holds a certificate of eligibility (CE or CEAS) in the subject of the classroom may serve 60 days ${S.njLimits}. The credential itself requires 30 semester-hour credits at an accredited college or university, a sponsoring district or organization, and an approved criminal history record check; a New Jersey teaching certificate qualifies as well ${S.njSubs}. We count days in each classroom from the first morning. The whole rule is on ${FULL.njSub}.`,
+    subShort:
+      "In Trenton, as across New Jersey, a substitute needs the state substitute credential (30 semester-hour credits, a sponsor and an approved criminal history record check) or a New Jersey teaching certificate. A credential holder may serve 20 days in one classroom, or 40 with an extension. A substitute holding a CE or CEAS in the classroom's subject may serve 60 days.",
+    para: `For a Trenton school, New Jersey's paraprofessional rule comes to three tasks. Keep a list of every paraprofessional and title at the school. Send the job description of each special education classroom aide to the County Office of Education for approval, and send it again whenever it changes. File the Statement of Assurance twice each school year; NJDOE's September 2025 memo gave September 30 and January 31 as the dates ${S.njPara}. Trenton is in Mercer County. The federal Title I standard in [34 CFR 200.58](${SRC.cfrPara}) applies to aides who give instructional support in Title I programs. We keep each aide's file ready for your HR office, and ${FULL.njPara} has the full rule.`,
+    paraShort:
+      "Three things fall to a Trenton school under New Jersey's rule: keep a list of its paraprofessional staff, send each special education classroom aide job description to the County Office of Education for approval, and file a Statement of Assurance twice each school year. Title I instructional aides must meet 34 CFR 200.58, and every aide clears the state's criminal history review.",
+    clear: `Trenton schools rely on the same state check as every New Jersey school. The Office of Student Protection conducts criminal background checks of applicants for positions in public schools, private schools for students with disabilities, charter schools and nonpublic schools, and of authorized vendors, through the New Jersey State Police and the FBI ${S.njCrim}. We complete that review for every person we place before a first day, and our credentialing system flags anything close to expiring.`,
+  },
+  "camden-south-jersey": {
+    sub: `Camden schools use New Jersey's statewide substitute rule. A substitute holds either a New Jersey teaching certificate or the substitute credential, and the credential takes 30 semester-hour credits at an accredited college or university, a sponsoring district or organization, and a criminal history record check approved within five months of the application ${S.njSubs}. NJDOE set the limit for a credential holder at 20 days in one classroom, with one extension of 20 more days at the school's request ${S.njLimits}. A candidate who has been substituting in Philadelphia needs the New Jersey credential before working here, so we check it first. ${FULL.njSub} explains the rule in full.`,
+    subShort:
+      "A New Jersey teaching certificate or the state substitute credential. The credential needs 30 semester-hour credits, a sponsoring district or organization and an approved criminal history record check. A Camden school may keep a credential holder 20 days in one classroom, and 40 with an extension, so a substitute coming over from Philadelphia needs the New Jersey credential first.",
+    para: `New Jersey's paraprofessional rule names four kinds of school: districts, charter schools, renaissance school projects and approved private schools for students with disabilities. What a Camden-area school files depends on which it is. Districts, charter schools and renaissance school projects keep their list of paraprofessional staff at the school and send only special education classroom aide job descriptions to the County Office of Education. Approved private schools for students with disabilities submit the list and the job descriptions for all of their paraprofessionals. Every one of them files a Statement of Assurance twice each school year ${S.njPara}. In Title I programs, aides who give instructional support must also meet [34 CFR 200.58](${SRC.cfrPara}). We keep each aide's file ready for whichever filing your school makes. More on ${FULL.njPara}.`,
+    paraShort:
+      "It depends on the kind of school. A Camden district school, charter school or renaissance school project keeps its own list of paraprofessional staff and sends special education classroom aide job descriptions to the County Office of Education. An approved private school for students with disabilities submits the list and every paraprofessional job description. All of them file a Statement of Assurance twice each school year, and every aide clears the state's criminal history review.",
+    clear: `Whether a person is headed to a Camden district school, a charter school or a private school for students with disabilities, the check is the same. New Jersey's Office of Student Protection runs it through the New Jersey State Police and the FBI, and its work covers authorized vendors as well as school applicants ${S.njCrim}. Every person we place clears that review before a first day, and our credentialing system keeps the approval on file and flags anything close to expiring.`,
+  },
+
+  // ───────────── Pennsylvania ─────────────
+  pittsburgh: {
+    sub: `A substitute in a Pittsburgh school works on a Pennsylvania certificate or on an emergency permit that the school, not the agency, requests from the Pennsylvania Department of Education (PDE). PDE's Type 06 permit covers day-to-day substituting. Once service for one teacher passes 20 days, "a long-term substitute permit (Type 04) is required." PDE holds the school responsible for requesting permits for substitutes that a private agency supplies ${S.paPermit}. So we prepare each candidate's permit file, and your certification office submits a complete request. Details are on ${FULL.paSub}.`,
+    subShort:
+      "A Pennsylvania teaching certificate, or an emergency permit from PDE that the Pittsburgh school requests. A Type 06 permit covers day-to-day work. Covering the same teacher for more than 20 days takes a Type 04 long-term substitute permit. Every substitute also needs current Act 34, Act 151 and Act 114 clearances.",
+    para: `Pennsylvania's special education regulations set the standard for an instructional paraprofessional, the person who works under a certificated staff member with students with disabilities. That person must have completed at least two years of postsecondary study, hold an associate degree or higher, or "meet a rigorous standard of quality as demonstrated through a State or local assessment," and must show 20 hours of staff development each school year ${S.paPara}. Title I programs add the federal standard in [34 CFR 200.58](${SRC.cfrPara}). Tell us what the IEP in your Pittsburgh classroom calls for and we recruit to it. ${FULL.paPara} has the full rule.`,
+    paraShort:
+      "Under 22 Pa. Code § 14.105, an instructional paraprofessional who works with students with disabilities in a Pittsburgh school needs at least two years of postsecondary study, an associate degree or higher, or a passing state or local assessment, plus 20 hours of staff development every school year. Act 34, Act 151 and Act 114 clearances apply as well.",
+    clear: `Three reports come before a first day in a Pittsburgh school: the Pennsylvania State Police criminal history report (Act 34), the child abuse history clearance (Act 151) and the FBI fingerprint-based criminal history report (Act 114). PDE says each one "cannot be more than five (5) years old at the time of hire," and the rule reaches contractors as well as school staff ${S.paChecks}. Our credentialing system tracks all three for every person we place and flags each one before it ages out.`,
+  },
+  "harrisburg-central-pennsylvania": {
+    sub: `Pennsylvania ties a substitute to a permit, and the permit to the school that asks for it. A Central Pennsylvania school asks PDE for a Type 06 emergency permit for a day-to-day substitute who holds no Pennsylvania certificate, and most first-time permit requests need a transcript showing at least a bachelor's degree. The Type 06 limit is 20 days for any one teacher. PDE notes that "the 20-day limitation is not cumulative," so the same substitute may cover other teachers during the year. A longer absence needs a Type 04 long-term substitute permit ${S.paPermit}. In districts where the next substitute may be a long drive away, we have the permit file ready before the first call-out. See ${FULL.paSub}.`,
+    subShort:
+      "A Pennsylvania certificate, or an emergency permit the school requests from PDE; most first-time permit requests need a bachelor's degree transcript. In a Harrisburg-area school a Type 06 permit covers day-to-day substituting, up to 20 days for any one teacher, and a longer absence needs a Type 04 permit. The three state clearances, Act 34, Act 151 and Act 114, must be current.",
+    para: `Two kinds of aide come up most in Central Pennsylvania special education programs. An instructional paraprofessional qualifies by one of three routes in 22 Pa. Code § 14.105: at least two years of postsecondary study, an associate degree or higher, or a state or local assessment. A personal care assistant gives one-to-one support and may support more than one student, "but not at the same time." Both must show 20 hours of staff development each school year ${S.paPara}. Paraprofessionals in Title I programs must also meet [34 CFR 200.58](${SRC.cfrPara}). We verify the route for each aide before you meet them, and ${FULL.paPara} goes further.`,
+    paraShort:
+      "It depends on the role. In a Harrisburg-area special education program, an instructional paraprofessional needs two years of postsecondary study, an associate degree or higher, or a passing state or local assessment under 22 Pa. Code § 14.105. A personal care assistant gives one-to-one support. Both need 20 hours of staff development each school year and current Act 34, Act 151 and Act 114 clearances.",
+    clear: `Pennsylvania schools review three background reports for anyone who will have direct contact with children: Act 34 (Pennsylvania State Police criminal history), Act 151 (child abuse history clearance) and Act 114 (FBI fingerprint-based report). A report more than five years old at the time of hire does not meet PDE's rule, and people who come through a contractor are covered. PDE has the school, not the staffing agency, review the official FBI report online, using the person's enrollment ID ${S.paChecks}. So the file we send a Harrisburg-area school includes that ID with all three reports, tracked in our credentialing system.`,
+  },
+  "allentown-lehigh-valley": {
+    sub: `In the Lehigh Valley the permit request comes from the school. PDE holds each local education agency "responsible for requesting emergency permits for substitute teachers provided to their LEA by private agencies or contractors." A Type 06 permit qualifies a person as a day-to-day substitute. When one substitute serves more than 20 days for the same teacher, the school needs a Type 04 long-term substitute permit instead ${S.paPermit}. Allentown, Bethlehem and Easton call on many of the same people, so we keep each candidate's permit file complete for whichever school asks first. The full rule is on ${FULL.paSub}.`,
+    subShort:
+      "Either a Pennsylvania teaching certificate or a PDE emergency permit, and the Allentown, Bethlehem or Easton school is the one that requests the permit. Type 06 is the day-to-day permit. If one substitute covers the same teacher for more than 20 days, the school needs a Type 04 long-term substitute permit. Act 34, Act 151 and Act 114 clearances are required too.",
+    para: `Before an aide starts in an Allentown, Bethlehem or Easton special education classroom, check the route they qualified by. 22 Pa. Code § 14.105 accepts three for an instructional paraprofessional: at least two years of postsecondary study, an associate degree or higher, or a rigorous state or local assessment. It also asks for evidence of 20 hours of staff development related to the assignment every school year ${S.paPara}. Aides in Title I programs must meet the federal standard in [34 CFR 200.58](${SRC.cfrPara}) as well. We document the route for every aide. ${FULL.paPara} covers the rest.`,
+    paraShort:
+      "For a Lehigh Valley special education classroom, 22 Pa. Code § 14.105 gives an instructional paraprofessional three ways to qualify: two years of postsecondary study, an associate degree or higher, or a passing state or local assessment. Each one also needs 20 hours of staff development a school year, and current Act 34, Act 151 and Act 114 clearances.",
+    clear: `Act 34, Act 151 and Act 114 are the three clearances for anyone who will have direct contact with children in a Lehigh Valley school: a Pennsylvania State Police criminal history report, a child abuse history clearance and an FBI fingerprint-based report. PDE requires that none be "more than five (5) years old at the time of hire," whether the person is school staff or comes through a contractor ${S.paChecks}. Our credentialing system holds all three for each person we place and flags one before it ages out.`,
+  },
+
+  // ───────────── Maryland ─────────────
+  baltimore: {
+    sub: `Maryland has no state certificate for substitutes. "Qualifications for substitute teachers are established by local boards of education," so each school system sets its own ${src("Maryland Department of Legislative Services, Fiscal and Policy Note, HB 760 (2010)", SRC.mdSubNote)}. Two rules apply statewide. The Maryland State Department of Education keeps an electronic database of substitute teachers whom a local school system has disqualified, and a school system must check it before it employs someone as a teacher ${src("COMAR 13A.07.12.01", SRC.mdComar)}. State law also requires an employment history review of every applicant for a position with direct contact with minors. The review covers the current employer, every former school employer, and other employers of the past 10 years where the job involved direct contact with minors. The law puts that duty on a "contracting agency" as well as on county boards and nonpublic schools ${src("Md. Code, Education § 6-113.2", SRC.mdHistory)}. We complete that review before we present anyone to a Baltimore school. More on ${FULL.mdSub}.`,
+    subShort:
+      "No state certificate. Each local board of education sets its own substitute qualifications. Statewide, the state keeps a database of disqualified substitutes for school systems to check, and state law requires an employment history review, covering former school employers and 10 years of other work with minors, for anyone who will have direct contact with minors.",
+    para: `Maryland paraprofessionals who give instructional support in Title I programs must meet the federal standard. That is a high school diploma or its equivalent, plus one of three things: two years of study at a college, an associate's or higher degree, or a formal state or local academic assessment in reading, writing and mathematics. The rule does not cover people whose duties are only non-instructional, such as "providing personal care services" ${S.titleI}. For special education, federal rules allow "paraprofessionals and assistants who are appropriately trained and supervised" to assist in providing special education and related services ${S.idea}. Your Title I or HR office confirms which assessment it accepts, and we screen to it. See ${FULL.mdPara}.`,
+    paraShort:
+      "Instructional paraprofessionals in Title I programs must meet the federal standard in 34 CFR 200.58: a high school diploma or its equivalent, plus two years of college, an associate's or higher degree, or a formal academic assessment. Maryland's employment history review applies to aides as well.",
+    clear: `Before a first day in a Baltimore school, we check each person against the state's database of disqualified substitutes, complete the employment history review that state law puts on contracting agencies, collect the signed records release and written statement the law asks for, and complete the criminal background check to the hiring school system's standard. Our credentialing system keeps the file audit-ready for your HR office.`,
+  },
+
+  // ───────────── Delaware ─────────────
+  "wilmington-delaware": {
+    sub: `Delaware does not license substitute teachers under its educator licensure law. The statute says "the term 'educator' does not include substitute teachers" ${src("14 Del. C. § 1202", SRC.de1202)}. In practice that leaves substitute qualifications to each district and charter school, so the answer in Christina can differ from the answer in Red Clay. We verify each substitute against the rules of the school they will serve, not a generic checklist. ${FULL.deSub} has more.`,
+    subShort:
+      "Delaware's educator licensure law does not cover substitute teachers, so each district and charter school sets its own substitute qualifications. Every substitute must clear a fingerprinted state and national background check and a Child Protection Registry check.",
+    para: `Delaware requires a Paraeducator Permit under 14 DE Admin. Code 1517. A person qualifies for an instructional permit with a high school diploma and a score of 459 or higher on the ParaPro Assessment, with two years of college study (at least 60 semester hours), with an associate's degree or higher, or with a Registered Behavior Technician or Applied Behavior Analysis Technician certificate. A service permit takes a high school diploma. The permit runs five years, and renewal takes 15 clock hours of professional development ${src("14 DE Admin. Code 1517", SRC.de1517)}. We document the permit route for every paraeducator before you meet them. See ${FULL.dePara}.`,
+    paraShort:
+      "A Paraeducator Permit under 14 DE Admin. Code 1517. An instructional permit takes a high school diploma and a ParaPro score of 459 or higher, or two years of college study (at least 60 semester hours), or an associate's degree or higher, or an RBT or ABAT certificate. A service permit takes a high school diploma.",
+    clear: `Delaware requires "a fingerprinted Delaware and national background check completed by the SBI and the FBI" and a Child Protection Registry check completed by the Department of Services for Children, Youth and Their Families. The rule names contractors as well as school staff ${src("14 DE Admin. Code 745", SRC.de745)}. Our credentialing system completes and tracks all three checks for every person we place, so the file is ready before a first assignment in a Wilmington-area school.`,
+  },
+
+  // ───────────── North Carolina ─────────────
+  charlotte: {
+    sub: `North Carolina does not require a state license to substitute, so the rule a Charlotte school follows is its own. The Department of Public Instruction's answer is direct: "A state professional educator's license is not required to substitute teach. Contact each LEA in which you would like to teach to learn about the requirements for substitutes" ${S.ncFaq}. Charlotte-Mecklenburg Schools sets its requirements, and each charter school sets its own. We verify every substitute against the rules of the school system they will serve. More on ${FULL.ncSub}.`,
+    subShort:
+      "No state license. The Department of Public Instruction says a state professional educator's license is not required to substitute teach, and each LEA sets its own requirements, so a Charlotte school applies its own. Substitutes are covered by the local board's criminal history check policy.",
+    para: `For a paraprofessional who gives instructional support in a Title I program, a Charlotte school applies the federal standard: a secondary school diploma or its equivalent, plus two years of study at an institution of higher education, an associate's or higher degree, or a formal state or local academic assessment in reading, writing and mathematics. The standard leaves out staff with only non-instructional duties, such as "providing personal care services" ${S.titleI}. In special education, federal rules let "paraprofessionals and assistants who are appropriately trained and supervised" assist with special education and related services ${S.idea}. Your HR office confirms which assessment it accepts, and we screen to it. See ${FULL.nc} for our other North Carolina roles.`,
+    paraShort:
+      "A Charlotte school applies the federal Title I standard in 34 CFR 200.58 to paraprofessionals who give instructional support in Title I programs: a high school diploma or its equivalent, plus two years of college, an associate's or higher degree, or a formal academic assessment. Your school system's HR office confirms anything it adds.",
+    clear: `North Carolina law has each local board of education adopt a policy on criminal history checks for school personnel. It defines school personnel to include substitute teachers, and a contractor's people who carry out school personnel duties with "significant access to students" ${S.nc332}. A second law covers other contract personnel whose job "involves direct interaction with students": they are checked each year against the state and national sex offender registries ${S.nc3321}. We meet the board's policy and run the registry check before we present anyone to a Charlotte school.`,
+  },
+  "raleigh-durham": {
+    sub: `Wake County and Durham can ask different things of a substitute, because North Carolina leaves the requirements to each school system. The Department of Public Instruction tells would-be substitutes that a state professional educator's license "is not required to substitute teach" and to "Contact each LEA in which you would like to teach to learn about the requirements for substitutes" ${S.ncFaq}. So a file that satisfies one Triangle school system has to be checked again for the next, and we do that checking. ${FULL.ncSub} explains more.`,
+    subShort:
+      "North Carolina sets no state license for substitutes. Wake County, Durham and each charter school set their own requirements, which is why the Department of Public Instruction tells substitutes to contact each LEA. The local board's criminal history check policy covers substitutes.",
+    para: `Two federal rules shape most aide seats in Wake County and Durham. Under Title I, an instructional paraprofessional needs a high school diploma or its equivalent and one of three further qualifications: at least two years of college study, an associate's degree or higher, or a formal state or local academic assessment ${S.titleI}. Under IDEA, paraprofessionals and assistants may help provide special education and related services when they are "appropriately trained and supervised, in accordance with State law, regulation, or written policy" ${S.idea}. Each school system's HR office confirms what it adds, and we screen to that. Our other North Carolina roles are on ${FULL.nc}.`,
+    paraShort:
+      "In Wake County and Durham, the federal standard applies to instructional paraprofessionals in Title I programs: a high school diploma or its equivalent and either two years of college study, an associate's degree or higher, or a formal academic assessment (34 CFR 200.58). Under IDEA, aides who assist in special education must be appropriately trained and supervised.",
+    clear: `In the Triangle, the criminal history check follows each local board's policy. G.S. 115C-332 requires every board to adopt one for school personnel, a term that takes in substitute teachers and contractor staff who do school personnel work and have "significant access to students" ${S.nc332}. Contract personnel outside that definition who interact directly with students get an annual check on the state's two registries and the National Sex Offender Registry ${S.nc3321}. Wake County and Durham each set their own policy, so we complete the check each one asks for before we present anyone.`,
+  },
+
+  // ───────────── Colorado ─────────────
+  denver: {
+    sub: `Colorado substitutes hold a substitute authorization from the Colorado Department of Education (CDE). CDE issues three: 1-year, 3-year and 5-year. The 1-year authorization takes a high school diploma or its equivalent and successful experience working with children. The 3-year takes a bachelor's or higher degree. The 5-year takes a full teacher license, current or past, from Colorado or another state. Each one needs a fingerprint-based criminal history check on file with CDE, and together they let a person substitute in "a Colorado public school district, BOCES, charter school or CDE-approved facility school" ${src("CDE, Become a Substitute / Guest Teacher", SRC.coSub)}. We tell each Denver-area candidate which authorization fits, and we track its end date. See ${FULL.coSub}.`,
+    subShort:
+      "A substitute authorization from the Colorado Department of Education. The 1-year authorization takes a high school diploma and experience working with children, the 3-year takes a bachelor's degree, and the 5-year takes a current or past teacher license from Colorado or another state. Each needs a fingerprint-based criminal history check on file with CDE.",
+    para: `Colorado paraprofessionals who give instructional support in Title I programs must meet the federal standard: a high school diploma or its equivalent, and then two years of study at a college, an associate's or higher degree, or a formal state or local academic assessment in reading, writing and mathematics. People whose duties are only non-instructional, such as "providing personal care services," fall outside it ${S.titleI}. Federal special education rules allow "paraprofessionals and assistants who are appropriately trained and supervised" to assist in providing special education and related services ${S.idea}. Your district or charter HR office confirms which assessment it accepts, and we screen to it. Our other Colorado roles are on ${FULL.co}.`,
+    paraShort:
+      "Instructional paraprofessionals in Title I programs must meet the federal standard in 34 CFR 200.58: a high school diploma or its equivalent, plus two years of college, an associate's or higher degree, or a formal academic assessment. Your district or charter HR office confirms anything it adds.",
+    clear: `Every Colorado substitute authorization requires "a current fingerprint-based criminal history report/background check on file with CDE" ${src("CDE, Become a Substitute / Guest Teacher", SRC.coSub)}. We confirm the authorization and the check for every substitute and track the end date. For paraprofessionals and aides, we complete the background check your Denver-area district or charter school requires before a first day.`,
+  },
+};
 
 const METROS: Metro[] = [
   {
@@ -428,9 +564,6 @@ const METROS: Metro[] = [
     local: `New York City Public Schools calls itself the largest school district in the United States. In 2025-26 it counted 884,644 students in the city's school system, 1,599 schools within the district and 285 charter schools, with 150,854 students enrolled in charters ${src("NYC Public Schools, DOE Data at a Glance", SRC.nycGlance)}.\n\nThat scale is the staffing problem. Every school in the city draws on the same pool of certified teachers, teaching assistants and aides, and the person you interview on Tuesday has other offers by Friday. A principal or HR director here needs cover that is confirmed before first bell, and aides who stay in the seat an IEP assigns.`,
     record:
       "We staff New York school districts, BOCES, and charter networks. Charter networks are our top partner group, and our credentialing platform is built to clear New York candidates through TEACH fast, across every campus a network runs.",
-    paraLocal: `New York City adds its own steps for its district schools. A substitute paraprofessional needs a high school diploma or GED and must be nominated by a school principal. To become a full-time paraprofessional, a person "must first become a substitute paraprofessional, and serve at least 25 days in that role," and must hold the New York State Teaching Assistant certificate ${src("NYC Public Schools, Paraprofessionals and Substitute Paraprofessionals", SRC.nycPara)}. Charter schools and private special education schools come to us for the same seats: classroom paraprofessionals, 1:1 aides and substitute paraprofessionals.`,
-    paraLocalShort:
-      " In New York City's district schools, a substitute paraprofessional needs a high school diploma or GED and a principal's nomination, and a full-time paraprofessional must first serve at least 25 days as a substitute paraprofessional and hold the state Teaching Assistant certificate.",
     siblings: [sib("Buffalo", "buffalo"), sib("Newark and North Jersey", "newark-north-jersey"), sib("Jersey City", "jersey-city")],
     jobCities: ["New York", "Brooklyn", "Bronx", "Queens", "Staten Island"],
   },
@@ -481,7 +614,7 @@ const METROS: Metro[] = [
     city: "Camden",
     cities: ["Camden, NJ"],
     photo: "/photography/classroom-lesson.jpg",
-    local: `Camden City School District has 16 schools and 7,074 students ${ncesSrc("Camden City School District", "3402640")}. NCES also lists charter school operators in Camden as their own districts, and New Jersey's paraprofessional reporting rules name districts, charter schools and renaissance schools alike.\n\n${NJ_CHARTER} South Jersey schools share one more pressure: Philadelphia is across the bridge, and its schools recruit the same certified teachers, substitutes and aides.`,
+    local: `Camden City School District has 16 schools and 7,074 students ${ncesSrc("Camden City School District", "3402640")}. NCES also lists charter school operators in Camden as their own districts, and New Jersey's paraprofessional reporting rules name districts, charter schools and renaissance school projects alike.\n\n${NJ_CHARTER} South Jersey schools share one more pressure: Philadelphia is across the bridge, and its schools recruit the same certified teachers, substitutes and aides.`,
     record:
       "South Jersey schools are part of our track record. Hope Community Charter School in Camden and Bridgeton Public Schools have each put their recommendation in writing, alongside The Barack Obama Green Charter Schools in Plainfield (see /references). We serve the area from just across the river in Wayne, Pennsylvania.",
     siblings: [PHILADELPHIA, sib("Trenton and Central Jersey", "trenton-central-jersey"), sib("Wilmington, Delaware", "wilmington-delaware"), sib("Newark and North Jersey", "newark-north-jersey")],
@@ -548,7 +681,7 @@ const METROS: Metro[] = [
     city: "Wilmington",
     cities: ["Wilmington, DE"],
     photo: "/photography/educator-portrait.jpg",
-    local: `Wilmington sits in New Castle County, and four of the county's school districts are these. Christina School District has 29 schools and 12,954 students ${ncesSrc("Christina School District", "1000200")}. Red Clay Consolidated has 27 schools and 14,444 students ${ncesSrc("Red Clay Consolidated School District", "1001300")}. Brandywine has 16 schools and 10,349 students ${ncesSrc("Brandywine School District", "1001240")}. Colonial has 15 schools and 8,575 students ${ncesSrc("Colonial School District", "1000230")}.\n\nDelaware also has 23 charter schools, each its own local education agency ${src("Delaware Office of the State Auditor, September 16, 2025", SRC.deAuditor)}. State law calls a charter school "a public school" that "operates independently of any school board" ${src("14 Del. C. § 503", SRC.deCharterLaw)}. All of them call the same substitutes on the same mornings.`,
+    local: `Wilmington sits in New Castle County, and four of the county's school districts are these. Christina School District has 29 schools and 12,954 students ${ncesSrc("Christina School District", "1000200")}. Red Clay Consolidated has 27 schools and 14,444 students ${ncesSrc("Red Clay Consolidated School District", "1001300")}. Brandywine has 16 schools and 10,349 students ${ncesSrc("Brandywine School District", "1001240")}. Colonial has 15 schools and 8,575 students ${ncesSrc("Colonial School District", "1000230")}.\n\nDelaware also has charter schools, each its own local education agency. The State Auditor's September 2025 report counts 23 ${src("Delaware Office of the State Auditor, September 16, 2025", SRC.deAuditor)}. State law calls a charter school "a public school" that "operates independently of any school board" ${src("14 Del. C. § 503", SRC.deCharterLaw)}. All of them call the same substitutes on the same mornings.`,
     record:
       "Wilmington is where our record is strongest. We have staffed Odyssey Public Charter School in Wilmington since 2021: 120+ placements across 13+ role types. Christina School District, Brandywine School District, and Odyssey Charter School are on our client list, and Serviam Girls Academy in New Castle has recommended us in writing (see /references).",
     siblings: [PHILADELPHIA, sib("Camden and South Jersey", "camden-south-jersey"), sib("Baltimore", "baltimore")],
@@ -588,7 +721,7 @@ const METROS: Metro[] = [
     city: "Denver",
     cities: ["Denver, CO"],
     photo: "/photography/about-classroom.jpg",
-    local: `Denver's public school district, listed by NCES as School District No. 1 in the County of Denver, has 191 schools and 90,471 students ${ncesSrc("School District No. 1 in the County of Denver", "0803360")}.\n\nColorado makes substitute licensing simple and statewide: one authorization works in any district, BOCES or charter school. That moves the whole problem to supply. Along the Front Range, every district and charter school calls the same authorized substitutes on the same morning, and a reliable substitute commits to whoever confirmed first and pays on time.`,
+    local: `Denver's public school district, listed by NCES as School District No. 1 in the County of Denver, has 191 schools and 90,471 students ${ncesSrc("School District No. 1 in the County of Denver", "0803360")}.\n\nColorado makes substitute licensing statewide: a CDE authorization is recognized by school districts, BOCES and charter schools across the state (a 1-year authorization wherever a school accepts it). That moves the whole problem to supply. Along the Front Range, every district and charter school calls the same authorized substitutes on the same morning, and a reliable substitute commits to whoever confirmed first and pays on time.`,
     record:
       "We already staff in Colorado. Lotus School for Excellence in Aurora is a client, and its HR director, Kelly Hamm, has recommended us in writing (see /references).",
     siblings: [],
@@ -602,7 +735,7 @@ const METROS: Metro[] = [
     city: "Buffalo",
     cities: ["Buffalo, NY"],
     photo: "/photography/classroom-lesson.jpg",
-    local: `Buffalo City School District has 62 schools and 30,077 students in Erie County ${ncesSrc("Buffalo City School District", "3605850")}. Buffalo also has charter schools; NCES lists each one as its own district.\n\nNew York's substitute rules put a clock on every uncertified substitute, counted per school or BOCES. For a Buffalo principal covering a long leave, that clock is the difference between a calm semester and a scramble in November. Someone has to know who is certified, who is working toward it, and how many days each person has left.`,
+    local: `Buffalo City School District has 62 schools and 30,077 students in Erie County ${ncesSrc("Buffalo City School District", "3605850")}. Buffalo also has charter schools, and NCES lists them as districts of their own.\n\nNew York's substitute rules put a clock on every uncertified substitute, counted per school or BOCES. For a Buffalo principal covering a long leave, that clock is the difference between a calm semester and a scramble in November. Someone has to know who is certified, who is working toward it, and how many days each person has left.`,
     record: "We staff New York school districts, BOCES, and charter networks, and we track substitute days per school and per BOCES because the 40-day limit is counted that way.",
     siblings: [sib("New York City", "new-york-city"), sib("Pittsburgh", "pittsburgh")],
     jobCities: ["Buffalo", "Cheektowaga", "Niagara Falls"],
@@ -617,9 +750,21 @@ const linkList = (links: ServiceLink[]) => {
   return `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
 };
 
+/**
+ * Search title, about 60 characters or fewer. The full phrase is kept where it fits (New York City, as
+ * "NYC"); every other metro uses the short form. The H1 and the description carry the full role list.
+ */
+const TITLE_MAX = 62;
+function metroTitle(name: string): string {
+  const full = `${name} Substitute & Paraprofessional Staffing Agency | FocusedEDU`;
+  return full.length <= TITLE_MAX ? full : `${name} School Staffing Agency | FocusedEDU`;
+}
+
 function buildMetro(m: Metro): ServicePage {
   const st = STATES[m.state];
   const slug = slugOf(m.key);
+  const rules = RULES[m.key];
+  if (!rules) throw new Error(`metro-pages: no state-rule text for ${m.key}`);
   const nearby = m.siblings.length
     ? ` Nearby markets we staff: ${linkList(m.siblings.map((s) => ({ ...s, label: `${s.label} school staffing` })))}.`
     : "";
@@ -628,12 +773,12 @@ function buildMetro(m: Metro): ServicePage {
     slug,
     eyebrow: `K-12 staffing agency · ${m.place}`,
     h1: `${m.place} Staffing Agency for Substitutes, Paraprofessionals and Special Education`,
-    metaTitle: `${m.title} Substitute & Paraprofessional Staffing Agency | FocusedEDU`,
+    metaTitle: metroTitle(m.title),
     titleAbsolute: true,
     metaDescription: `Substitutes, paraprofessionals and special education staff for ${m.place} schools. One client per region. Temp-to-perm at no cost.`,
     hero: `FocusedEDU is a K-12 staffing agency that supplies substitute teachers, paraprofessionals and special education staff to district, charter and private special education schools in ${m.place}, with one client per region and temp-to-perm at no cost. To start, book a free 30-minute discovery call or send a staffing request, and our team responds within 48 hours.`,
     photo: m.photo,
-    photoAlt: `An educator working with students in a ${m.city} classroom`,
+    photoAlt: "An educator working with students in a classroom",
     updated: METROS_UPDATED,
     areaServed: m.cities.map((name) => ({ type: "City" as const, name })),
     parent: K12_HUB,
@@ -647,15 +792,15 @@ function buildMetro(m: Metro): ServicePage {
       { heading: `Schools in ${m.place}`, body: m.local },
       {
         heading: `Roles and settings we staff in ${m.city}`,
-        body: `We staff three kinds of school in ${m.place}. School districts ask us for daily absence cover, long-term substitutes for leaves, and aides for the seats an IEP assigns. Charter schools ask for the same, with a smaller HR office behind them. Private special education schools ask for special education teachers, 1:1 aides and related-services staff such as SLPs, OTs, PTs and school psychologists.\n\nEach role has its own page: [substitute teacher staffing](/substitute-teacher-staffing), [paraprofessional staffing](/paraprofessional-staffing), [special education staffing for school districts](/special-education-staffing) and [related services staffing](/related-services-staffing). ${m.record}`,
+        body: `We staff three kinds of school in ${m.place}. School districts ask us for daily absence cover, long-term substitutes for leaves, and aides for the seats an IEP assigns. Charter schools ask for the same, with a smaller HR office behind them. Private special education schools ask for special education teachers, 1:1 aides and related-services staff such as SLPs, OTs, PTs and school psychologists.\n\nFor ${m.place} schools, each role has its own page: [substitute teacher staffing](/substitute-teacher-staffing), [paraprofessional staffing](/paraprofessional-staffing), [special education staffing for school districts](/special-education-staffing) and [related services staffing](/related-services-staffing). ${m.record}`,
       },
       {
         heading: `How supply works for ${m.city} schools`,
         body: `Our substitutes and paraprofessionals are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app. So your absence reaches the whole vetted pool the moment it posts. At Odyssey Public Charter School in Wilmington, Delaware, that model holds a 95% day-to-day substitute fill rate, a 40%+ improvement over the school's previous provider.\n\nThree commitments come with it. One client per region: the pool we recruit for your schools is not presented to the school down the road. Credentialing in half the time: our automated credentialing tracks every clearance and credential, and cuts typical time-to-hire roughly in half. Temp-to-perm at no cost: a substitute or paraprofessional who proves out in your building converts to your payroll with no conversion fee and no buyout. In past engagements we have placed certified special education teachers within two weeks. FocusedEDU has staffed K-12 schools for 12 years, under a screening standard built by our founder, Robert Flom, a former K-12 teacher.`,
       },
-      { heading: st.subHeading, body: st.sub },
-      { heading: st.paraHeading, body: m.paraLocal ? `${st.para}\n\n${m.paraLocal}` : st.para },
-      { heading: st.clearHeading, body: st.clear },
+      { heading: st.subHeading, body: rules.sub },
+      { heading: st.paraHeading, body: rules.para },
+      { heading: st.clearHeading, body: rules.clear },
       {
         heading: `Looking for work in ${m.city}?`,
         body: `This page is for schools. If you are a substitute or paraprofessional looking for work in ${m.place}, see open roles and apply on our [candidates page](/candidates).`,
@@ -674,10 +819,10 @@ function buildMetro(m: Metro): ServicePage {
         q: `How fast can we get a long-term substitute in ${m.city}?`,
         a: `Timing depends on how many of a candidate's clearances are already current. Our automated credentialing cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks. Send the leave dates and the subject through /request-staff and our team responds within 48 hours.`,
       },
-      { q: `What does ${st.name} require of a substitute teacher in ${m.city}?`, a: st.subShort },
+      { q: `What does ${st.name} require of a substitute teacher in ${m.city}?`, a: rules.subShort },
       {
         q: `What does ${st.name} require of a paraprofessional in ${m.city}?`,
-        a: `${st.paraShort}${m.paraLocalShort ?? ""}`,
+        a: rules.paraShort,
       },
       {
         q: `Can a ${m.city} school hire one of your substitutes or paraprofessionals permanently?`,
@@ -737,7 +882,12 @@ const STATE_PAGE_SLUGS: Record<StateKey, string[]> = {
   CO: ["substitute-teacher-staffing-colorado", "colorado-education-staffing"],
 };
 
-const HUB_SLUGS = ["substitute-teacher-staffing", "paraprofessional-staffing", "k12-education-staffing"];
+const HUB_SLUGS = [
+  "substitute-teacher-staffing",
+  "paraprofessional-staffing",
+  "special-education-staffing",
+  "k12-education-staffing",
+];
 
 /** The metro link block for an existing page, or undefined when the page gets none. */
 export function metroLinksFor(slug: string): ServicePage["metroLinks"] {

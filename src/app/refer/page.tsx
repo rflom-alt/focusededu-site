@@ -3,8 +3,9 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { ReferForm } from "@/components/sections/ReferForm";
 import { edu } from "@/lib/content";
 
-// /refer?r=<code> -- the personal link each person FocusedEDU has placed gets,
-// mostly opened from a text message. Not for search: noindex, not in the
+// /refer?r=<code> -- the personal link each person FocusedEDU has placed gets
+// and forwards to friends, mostly opened from a text message. The friend's form
+// ("I was referred") comes first; "Refer a friend" is the second tab. Not for search: noindex, not in the
 // sitemap. The form (components/sections/ReferForm.tsx) posts to the CRM's
 // referral door (lib/referral.ts).
 export const metadata: Metadata = {
@@ -24,14 +25,16 @@ export default function ReferPage() {
           style={{ background: "radial-gradient(circle, var(--color-teal-600), transparent 62%)" }}
         />
         <div className="container-x relative z-10 max-w-3xl">
-          <Eyebrow tone="light">For people working with FocusedEDU</Eyebrow>
+          <Eyebrow tone="light">FocusedEDU referrals</Eyebrow>
           <h1 className="mt-5 text-balance text-3xl font-semibold leading-[1.1] text-white sm:text-5xl">
-            Know someone who&apos;d be great in a school? Send them our way.
+            Someone thinks you&apos;d be great in a school.
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/75 sm:text-lg">
-            You know what this work takes. Add a friend below and a recruiter
-            will reach out to them. If someone you refer is placed with us and
-            works their first weeks, we&apos;ll thank you.
+            If a friend sent you this link, tell us a little about yourself and
+            a recruiter will reach out about school roles near you. Already
+            working with us? Choose Refer a friend to add someone&apos;s
+            details. If they&apos;re placed and work their first weeks,
+            we&apos;ll thank you.
           </p>
         </div>
       </section>

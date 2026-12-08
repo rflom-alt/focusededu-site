@@ -67,7 +67,9 @@ export function ReferForm() {
     () => null,
   );
   const link = useMemo(() => (search === null ? null : codeFrom(search)), [search]);
-  const [chosen, setMode] = useState<ReferralMode>("friend");
+  // The link is sent to the friend (the recruiter's message says "send them your link"), so the friend applying is the
+  // first form; the person who owns the link can switch to "Refer a friend" (Nicole, Dec 8).
+  const [chosen, setMode] = useState<ReferralMode>("self");
   const [friend, setFriend] = useState<Fields>(EMPTY);
   const [self, setSelf] = useState<Fields>(EMPTY);
   const [referrer, setReferrer] = useState("");
@@ -225,8 +227,8 @@ export function ReferForm() {
         </p>
       ) : (
         <div role="tablist" aria-label="Who is filling this in?" className="flex gap-1 rounded-full bg-mist p-1">
-          {tab("friend", "Refer a friend", UserPlus)}
           {tab("self", "I was referred", UserRound)}
+          {tab("friend", "Refer a friend", UserPlus)}
         </div>
       )}
 

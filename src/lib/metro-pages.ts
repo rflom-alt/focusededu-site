@@ -757,7 +757,9 @@ const linkList = (links: ServiceLink[]) => {
 const TITLE_MAX = 62;
 function metroTitle(name: string): string {
   const full = `${name} Substitute & Paraprofessional Staffing Agency | FocusedEDU`;
-  return full.length <= TITLE_MAX ? full : `${name} School Staffing Agency | FocusedEDU`;
+  if (full.length <= TITLE_MAX) return full;
+  const mid = `${name} Substitute & Paraprofessional Staffing | FocusedEDU`;
+  return mid.length <= 66 ? mid : `${name} School Staffing Agency | FocusedEDU`;
 }
 
 function buildMetro(m: Metro): ServicePage {

@@ -10,6 +10,7 @@ import { guides } from "@/lib/guides";
 import { caseStudies } from "./case-studies";
 import { platform } from "./platform";
 import { ISSUES } from "./briefing";
+import { metroIndex, metroPages } from "./metro-pages";
 
 export const SITE = "https://www.focusedu-staffing.com";
 
@@ -85,6 +86,10 @@ FocusedEDU staffs K-12 schools nationwide. Home markets, named first: Pennsylvan
 - [New York](${SITE}/new-york-education-staffing)
 - [North Carolina](${SITE}/north-carolina-education-staffing)
 - [Colorado](${SITE}/colorado-education-staffing)
+
+## School staffing by metro area
+Each metro page names the local districts and charter sector (NCES counts), the state's substitute and paraprofessional rules with their sources, the clearance checks done before day one, and how to request staff.
+${metroIndex.map((m) => `- [${m.place} (${m.state})](${SITE}/${m.slug})`).join("\n")}
 
 ## Substitute teacher staffing by state
 - [Pennsylvania](${SITE}/substitute-teacher-staffing-pennsylvania)
@@ -288,8 +293,19 @@ export function buildLlmsFullTxt(): string {
     "",
     "---",
     "",
-    `# Case studies (${caseStudies.length})`,
+    `# Metro pages (${metroPages.length})`,
   ];
+
+  // Metro pages (src/lib/metro-pages.ts): the two-sentence answer, the local sections and the questions.
+  const plainLinks = (s: string) => s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => (href.startsWith("/") ? label : `${label} <${href}>`));
+  for (const m of metroPages) {
+    out.push("", `## ${m.h1}`, `URL: ${SITE}/${m.slug}`, `Updated: ${m.updated}`, "", m.hero);
+    for (const s of m.sections) out.push("", `### ${s.heading}`, plainLinks(s.body));
+    out.push("", "### Questions");
+    for (const f of m.faqs) out.push("", `Q: ${f.q}`, `A: ${f.a}`);
+  }
+
+  out.push("", "---", "", `# Case studies (${caseStudies.length})`);
 
   for (const c of caseStudies) {
     out.push(

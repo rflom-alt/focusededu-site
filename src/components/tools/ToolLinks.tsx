@@ -5,14 +5,25 @@ import { latestIssue } from "@/lib/briefing";
 // Links to the school leader's tools, in plain words, for the body of service pages, state pages, blog posts and
 // guides (2026-11-28). On a state page it names the state's substitute limit when the vacancy tool knows it.
 
+const CITY_STATE: Record<string, string> = {
+  PA: "Pennsylvania",
+  NJ: "New Jersey",
+  NY: "New York",
+  DE: "Delaware",
+  MD: "Maryland",
+  NC: "North Carolina",
+  CO: "Colorado",
+};
+
 /** The state a page is about, from its areaServed ("Philadelphia, PA" counts as Pennsylvania). */
 export function stateOf(area?: { type: string; name: string }[]): string | null {
   const s = area?.find((a) => a.type === "State")?.name;
   if (s) return s;
   const city = area?.find((a) => a.type === "City")?.name || "";
-  if (/,\s*PA$/.test(city)) return "Pennsylvania";
   if (/Washington, DC/.test(city)) return "Washington, DC";
-  return null;
+  // Metro pages name a city ("Newark, NJ"); the state's substitute limit still applies there.
+  const code = city.match(/,\s*([A-Z]{2})$/)?.[1];
+  return (code && CITY_STATE[code]) || null;
 }
 
 export function ToolLinks({ state, tone = "mist", heading }: { state?: string | null; tone?: "mist" | "white"; heading?: string }) {

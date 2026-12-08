@@ -12,6 +12,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { linkifyPaths } from "@/components/seo/LinkifyPaths";
 import { ToolLinks, stateOf } from "@/components/tools/ToolLinks";
+import { getOpenSchoolJobs } from "@/app/jobs/jobs-feed";
 
 type Params = { params: Promise<{ service: string }> };
 
@@ -26,7 +27,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const page = getServicePage(service);
   if (!page) return { title: "Staffing Services" };
   return {
-    title: page.metaTitle,
+    // Metro pages carry the brand in the title themselves ("… | FocusedEDU"); the layout template would add it twice.
+    title: page.titleAbsolute ? { absolute: page.metaTitle } : page.metaTitle,
     description: page.metaDescription,
     alternates: { canonical: `/${page.slug}` },
     openGraph: {
@@ -42,6 +44,15 @@ export default async function ServicePageRoute({ params }: Params) {
   const { service } = await params;
   const page = getServicePage(service);
   if (!page) notFound();
+
+  // Metro pages show the board's live postings for their area. The feed is cached for six hours, so only
+  // these pages are re-rendered on that clock; every other service page stays static.
+  const places = page.jobPlaces?.places ?? [];
+  const localJobs = places.length
+    ? (await getOpenSchoolJobs()).filter((j) =>
+        places.some((pl) => pl.region === j.region && pl.city.toLowerCase() === j.city.toLowerCase()),
+      )
+    : [];
 
   // Answers may carry [label](url) links for the rendered page; structured data
   // gets the plain sentence.
@@ -212,6 +223,72 @@ export default async function ServicePageRoute({ params }: Params) {
                     </li>
                   ))}
                 </ul>
+              </div>
+            </Reveal>
+          )}
+
+          {page.metroLinks && (
+            <Reveal>
+              <div className="mt-14 rounded-2xl border border-cloud bg-mist p-7 lg:p-8">
+                <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">
+                  {page.metroLinks.heading}
+                </h2>
+                <p className="mt-3 text-lg leading-relaxed text-slate-ink">
+                  {page.metroLinks.intro}
+                </p>
+                <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                  {page.metroLinks.links.map((l, i) => (
+                    // Index keys on purpose: keys are written into the page's inline data, and a key that
+                    // looks like a path gets crawled as one.
+                    <li key={`metro${i}`}>
+                      <Link
+                        href={`/${l.slug}`}
+                        className="group flex items-center justify-between gap-3 rounded-xl border border-cloud bg-white px-5 py-4 font-medium text-navy-950 transition hover:border-teal-500/40"
+                      >
+                        <span>{`${page.metroLinks?.linkPrefix ?? "School staffing in"} ${l.label}`}</span>
+                        <ArrowRight
+                          className="size-4 shrink-0 text-teal-600 transition-transform group-hover:translate-x-0.5"
+                          aria-hidden
+                        />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
+          )}
+
+          {page.jobPlaces && localJobs.length > 0 && (
+            <Reveal>
+              <div className="mt-14 rounded-2xl border border-cloud bg-mist p-7 lg:p-8">
+                <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">
+                  {`Current openings in ${page.jobPlaces.label}`}
+                </h2>
+                <p className="mt-3 text-lg leading-relaxed text-slate-ink">
+                  These school roles are open on our job board now. A role leaves this list when it is filled.
+                </p>
+                <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                  {localJobs.map((j, i) => (
+                    <li key={`opening${i}`}>
+                      <Link
+                        href={`/jobs/${j.slug}`}
+                        className="group flex items-center justify-between gap-3 rounded-xl border border-cloud bg-white px-5 py-4 font-medium text-navy-950 transition hover:border-teal-500/40"
+                      >
+                        <span>{`${j.title}, ${j.city}, ${j.region}`}</span>
+                        <ArrowRight
+                          className="size-4 shrink-0 text-teal-600 transition-transform group-hover:translate-x-0.5"
+                          aria-hidden
+                        />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-5 text-slate-ink">
+                  <Link href="/jobs" className="font-medium text-teal-700 underline underline-offset-2">
+                    See every current opening
+                  </Link>
+                  .
+                </p>
               </div>
             </Reveal>
           )}

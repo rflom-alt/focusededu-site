@@ -305,7 +305,7 @@ const fsgGo: PlatformProduct = {
   stage: "Work",
   covers: "Automated scheduling, time, and invoicing",
   question: "How do schools approve agency timesheets and check the invoice?",
-  metaTitle: "FSG Go: School Timesheets, Sub Requests and Invoices",
+  metaTitle: "FSG Go: School Timesheets, Subs and Invoices",
   metaDescription:
     "FSG Go is FocusedEDU's proprietary platform for substitute requests, timesheet approval, and invoicing. Approvers confirm hours from one emailed link and every invoice carries its approval record.",
   tagline: "Know what you are paying for.",
@@ -513,7 +513,7 @@ const fsgGo: PlatformProduct = {
     },
     {
       q: "Can we cancel a substitute request?",
-      a: "Yes, from your own calendar, usually because the teacher came in after all. If a substitute was already sent, they are told by text, email and in the app.",
+      a: "Yes, from your own calendar, usually because the teacher came in after all. If a substitute was already sent, they are told in the app and by email, and by text where texts are switched on.",
     },
     {
       q: "Can invoices match our district's format?",
@@ -546,7 +546,7 @@ const fsgGo: PlatformProduct = {
       },
       {
         q: "How do I request a substitute from a staffing agency?",
-        a: "In FSG Go, your office files the request itself: building, position, full or half day, room, and the teacher being covered. File one day, a run of school days, or paste the list you already send. Your calendar shows who is coming each day, what is still open, and your no-school days.",
+        a: "In FSG Go, your office files the request itself: building, position, full or half day, room, and the teacher being covered. You can file one day, a run of school days, or paste in the list you already send. Your calendar shows who is coming each day, what is still open, and your no-school days.",
         link: { label: "Substitute teacher staffing", href: "/substitute-teacher-staffing" },
       },
       {
@@ -556,7 +556,7 @@ const fsgGo: PlatformProduct = {
       },
       {
         q: "Can a school see who approved each day billed?",
-        a: "Yes. Every FocusedEDU invoice goes out with a timesheet and approval record: each day, its hours, who approved it, how and when. A day nobody at the school approved is marked NOT APPROVED in capitals, and a day changed after approval shows both the approved and the billed hours.",
+        a: "Yes. Every FocusedEDU invoice goes out with a timesheet and approval record: each day, its hours, who approved it, how and when. A day nobody at the school approved is marked NOT APPROVED in capitals, and a day changed after approval is flagged and says what changed.",
         link: { label: "Request a demo of the record", href: "/book-a-call" },
       },
     ],

@@ -305,7 +305,7 @@ const fsgGo: PlatformProduct = {
   stage: "Work",
   covers: "Automated scheduling, time, and invoicing",
   question: "How do schools approve agency timesheets and check the invoice?",
-  metaTitle: "FSG Go: Timesheets, Sub Requests, Invoices",
+  metaTitle: "FSG Go: School Timesheets, Sub Requests and Invoices",
   metaDescription:
     "FSG Go is FocusedEDU's proprietary platform for substitute requests, timesheet approval, and invoicing. Approvers confirm hours from one emailed link and every invoice carries its approval record.",
   tagline: "Know what you are paying for.",
@@ -339,7 +339,7 @@ const fsgGo: PlatformProduct = {
     instruction:
       "Open them with the button, tick the ones that are right and approve; send any that are wrong back with a note and we'll fix them.",
     button: "Review timesheets",
-    note: "This link works until Thu, Nov 19, 1:00 PM EST; you can open it as many times as you need.",
+    note: "This link works until Mon, Nov 23, 1:00 PM EST; you can open it as many times as you need.",
     caption: "The Monday email each approver receives. The school and name are demo data.",
   },
   screen: {
@@ -358,7 +358,7 @@ const fsgGo: PlatformProduct = {
   highlights: [
     "One email on Monday, one link, no password",
     "A name and a time on every approved day",
-    "Substitute requests by building, filled and confirmed",
+    "Substitute requests by building, on a calendar of who is coming",
   ],
   inside: {
     title: "Inside FSG Go.",
@@ -377,7 +377,7 @@ const fsgGo: PlatformProduct = {
       {
         icon: "Zap",
         title: "Scheduled approvals",
-        body: "Sends the approval email Monday at 1 PM and a reminder Wednesday. Nobody at your school has to remember to ask.",
+        body: "Sends the approval email Monday at 1 PM and, if nobody has decided two days later, a reminder with a fresh link. Nobody at your school has to remember to ask.",
       },
       {
         icon: "BadgeCheck",
@@ -398,11 +398,11 @@ const fsgGo: PlatformProduct = {
       {
         n: "02",
         title: "Monday: one email to your approver",
-        body: "At 1 PM each approver receives one email with their own link. There is no password, and it works on a phone.",
+        body: "At 1 PM each approver receives one email with their own link. There is no password, it works on a phone, and it stays open for seven days.",
       },
       {
         n: "03",
-        title: "By Thursday: tick and approve",
+        title: "That week: tick and approve",
         body: "They tick the days that are right and approve with their name. Anything wrong goes back with a note and we fix it.",
       },
       {
@@ -419,12 +419,12 @@ const fsgGo: PlatformProduct = {
       {
         icon: "CalendarCheck",
         title: "Substitute requests",
-        body: "Takes requests by building, position, full or half day, room, and who is being covered: single, repeating, or pasted as a batch. Fills are emailed and texted to your school contacts.",
+        body: "Takes requests by building, position, full or half day, room, and who is being covered: one day, a run of school days, or your usual list pasted in. A calendar shows who is coming each day and what is still open.",
       },
       {
         icon: "Mail",
         title: "One link",
-        body: "Delivers timesheets Monday at 1 PM with a reminder Wednesday. The link works until Thursday at 1 PM and opens as many times as needed.",
+        body: "Delivers timesheets Monday at 1 PM, with a reminder two days later if nobody has decided. The link works for seven days and opens as many times as needed.",
       },
       {
         icon: "BadgeCheck",
@@ -434,12 +434,12 @@ const fsgGo: PlatformProduct = {
       {
         icon: "FileText",
         title: "Approval record",
-        body: "Attaches a Timesheet approvals PDF to each invoice, listing every day, who approved it, and when.",
+        body: "Sends a timesheet and approval record with each invoice, listing every day, who approved it, and when. The invoice does not go out without it.",
       },
       {
         icon: "DollarSign",
         title: "Postable invoices",
-        body: "Itemizes each invoice with sections and subtotals. Where your district needs it: vendor number, fund and account codes, a row per person or per day, and a timesheet backup page.",
+        body: "Itemizes each invoice with sections and subtotals and your purchase order number. Where your district needs it: vendor number, fund and account codes, building and role columns, a row per person or per day, and a timesheet backup page.",
       },
       {
         icon: "Users",
@@ -496,26 +496,96 @@ const fsgGo: PlatformProduct = {
   },
   faqs: [
     {
-      q: "How do schools approve agency timesheets and check the invoice?",
-      a: "With FocusedEDU, each approver gets one email on Monday with their own link. They tick the days that are right and approve with their name. The invoice then arrives with a Timesheet approvals PDF showing every day, who approved it, and when.",
-    },
-    {
       q: "Do our approvers need an account or a password?",
       a: "No. Each approver gets an email with their own link. It opens on a phone or a computer with no password.",
+    },
+    {
+      q: "How long does the approval link work?",
+      a: "Seven days, and it opens as many times as needed in that time. If nobody at the school has decided two days after the email, each approver gets a reminder with a fresh link, and our team is told.",
     },
     {
       q: "What if a timesheet is wrong?",
       a: "Choose Needs adjustment or Reject and add a note. It comes back to our team, we correct it, and it returns for approval.",
     },
     {
-      q: "How do we request a substitute?",
-      a: "Online, by building, position, full or half day, room, and who is being covered. Requests can repeat or be pasted in as a batch. You see who is coming, and fills are emailed and texted to your school contacts.",
+      q: "Can more than one person at a school approve time?",
+      a: "Yes. Each approver gets their own email and their own link, and the record shows which of them approved each day.",
+    },
+    {
+      q: "Can we cancel a substitute request?",
+      a: "Yes, from your own calendar, usually because the teacher came in after all. If a substitute was already sent, they are told by text, email and in the app.",
     },
     {
       q: "Can invoices match our district's format?",
-      a: "Yes. Invoice layouts are set per district: vendor number, fund and account codes, a row per person or per day, and a timesheet backup page.",
+      a: "Yes. Invoice layouts are set per district: vendor number, purchase order, fund and account codes, building and role columns, a row per person or per day, and a timesheet backup page.",
+    },
+    {
+      q: "Does our school need to buy or install anything?",
+      a: "No. FSG Go comes with every FocusedEDU engagement. Approvers work from an emailed link, and the people who request substitutes sign in from a browser. There is nothing to install and no training course.",
     },
   ],
+  answer: {
+    title: "One link to approve the week. A record with every invoice.",
+    body: "FSG Go comes with every FocusedEDU engagement, so there is no new software for your school to buy or learn. Each approver gets one email a week with their own link to approve the hours. Your office requests substitutes by building and sees who is coming. Every invoice arrives with the record of who approved each day it bills.",
+    points: [
+      "One emailed link approves a week of hours: no password, works on a phone",
+      "Substitute requests by building, on a calendar that shows who is coming",
+      "Every invoice carries its approval record: a name and a time beside each day",
+      "Nothing to buy, install or learn: it comes with every FocusedEDU engagement",
+    ],
+  },
+  buyerQuestions: {
+    eyebrow: "Questions schools ask",
+    title: "What schools ask about time, subs and invoices.",
+    intro: "The questions business offices and principals ask before they sign with a staffing agency, answered the way FocusedEDU does the work.",
+    items: [
+      {
+        q: "How do schools approve a staffing agency's timesheets?",
+        a: "The person in the building who saw the work approves it, day by day, within the week. With FocusedEDU that person gets one email on Monday with their own link, ticks the days that are right, and approves with their typed name. A day that is wrong goes back to us with a note.",
+        link: { label: "How schools should approve agency timesheets", href: "/resources/approving-staffing-agency-timesheets" },
+      },
+      {
+        q: "How do I request a substitute from a staffing agency?",
+        a: "In FSG Go, your office files the request itself: building, position, full or half day, room, and the teacher being covered. File one day, a run of school days, or paste the list you already send. Your calendar shows who is coming each day, what is still open, and your no-school days.",
+        link: { label: "Substitute teacher staffing", href: "/substitute-teacher-staffing" },
+      },
+      {
+        q: "What should a staffing agency invoice show a school?",
+        a: "Enough to match every billed hour to a person, a building, a date and an approval without a phone call: the period, your purchase order, one line per person or per day with role and building, subtotals by fund or account code where you split costs, and the record of who approved each day.",
+        link: { label: "What an agency invoice to a school should show", href: "/resources/what-a-staffing-agency-invoice-should-show" },
+      },
+      {
+        q: "Can a school see who approved each day billed?",
+        a: "Yes. Every FocusedEDU invoice goes out with a timesheet and approval record: each day, its hours, who approved it, how and when. A day nobody at the school approved is marked NOT APPROVED in capitals, and a day changed after approval shows both the approved and the billed hours.",
+        link: { label: "Request a demo of the record", href: "/book-a-call" },
+      },
+    ],
+  },
+  reading: {
+    eyebrow: "FSG Go guides",
+    title: "Approving hours and checking the invoice.",
+    intro: "Two sourced guides for business offices and principals, written whichever agency you use, with the federal grant rules cited where they apply.",
+    guides: [
+      {
+        title: "How schools should approve a staffing agency's timesheets",
+        body: "Who should approve, what to check on each day, how fast, and what 2 CFR 200 expects when the hours are paid from a federal grant.",
+        href: "/resources/approving-staffing-agency-timesheets",
+      },
+      {
+        title: "What a staffing agency invoice to a school should show",
+        body: "The fields that let a business office match every billed hour to a person, a building, a date and an approval, and the warning signs to send back.",
+        href: "/resources/what-a-staffing-agency-invoice-should-show",
+      },
+    ],
+    rolesTitle: "The staff FSG Go keeps time and requests for",
+    roles: [
+      { label: "Substitute teachers", href: "/substitute-teacher-staffing" },
+      { label: "Paraprofessionals", href: "/paraprofessional-staffing" },
+      { label: "Special education staff", href: "/special-education-staffing" },
+      { label: "Related services", href: "/related-services-staffing" },
+      { label: "School-based behavioral health", href: "/school-based-behavioral-health-staffing" },
+    ],
+  },
 };
 
 export const platform: PlatformSuite = {

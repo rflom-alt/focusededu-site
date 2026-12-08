@@ -459,3 +459,124 @@ export function PlatformTeaser({ suite }: { suite: PlatformSuite }) {
     </section>
   );
 }
+
+/**
+ * The answer under a product hero: what the client gets, said plainly enough to be quoted
+ * on its own, with the two ways to act on it.
+ */
+export function AnswerFirst({
+  answer,
+  cta,
+}: {
+  answer: NonNullable<PlatformProduct["answer"]>;
+  cta: { label: string; href: string };
+}) {
+  return (
+    <section className="bg-mist py-20 lg:py-24">
+      <div className="container-x grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-16">
+        <Reveal>
+          <Eyebrow>The short answer</Eyebrow>
+          <h2 className={H2}>{answer.title}</h2>
+          <p className="mt-6 text-lg leading-relaxed text-slate-ink">{answer.body}</p>
+          <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <Button href="/request-staff">Request staff</Button>
+            <TextLink href={cta.href}>{cta.label}</TextLink>
+          </div>
+        </Reveal>
+        <Reveal delay={0.1}>
+          <ul className="space-y-4 rounded-2xl border border-cloud bg-white p-7 lg:p-8">
+            {answer.points.map((point) => (
+              <li key={point} className="flex items-start gap-3 text-navy-950">
+                <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-teal-500/15">
+                  <Check className="size-3.5 text-teal-700" strokeWidth={2.5} aria-hidden />
+                </span>
+                <span className="leading-relaxed">{point}</span>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
+/** The questions buyers type or ask an assistant, each answered where they can read it. */
+export function BuyerQuestions({
+  questions,
+}: {
+  questions: NonNullable<PlatformProduct["buyerQuestions"]>;
+}) {
+  return (
+    <section className="bg-white py-24 lg:py-32">
+      <div className="container-x">
+        <SectionHeading eyebrow={questions.eyebrow} title={questions.title} intro={questions.intro} />
+        <div className="mt-12 grid gap-5 lg:grid-cols-2">
+          {questions.items.map((item, i) => (
+            <Reveal key={item.q} delay={(i % 2) * 0.08}>
+              <div className="flex h-full flex-col rounded-2xl border border-cloud bg-white p-7 lg:p-8">
+                <h3 className="font-display text-xl font-semibold text-navy-950">{item.q}</h3>
+                <p className="mt-3 leading-relaxed text-slate-ink">{item.a}</p>
+                {item.link && (
+                  <div className="mt-auto pt-6">
+                    <TextLink href={item.link.href}>{item.link.label}</TextLink>
+                  </div>
+                )}
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** The sourced guides behind a product, and the staff it covers. */
+export function ReadingSection({
+  reading,
+  cta,
+}: {
+  reading: NonNullable<PlatformProduct["reading"]>;
+  cta: { label: string; href: string };
+}) {
+  return (
+    <section className="bg-white py-24 lg:py-32">
+      <div className="container-x">
+        <SectionHeading eyebrow={reading.eyebrow} title={reading.title} intro={reading.intro} />
+        <div className="mt-12 grid gap-5 lg:grid-cols-2">
+          {reading.guides.map((g) => (
+            <Link
+              key={g.href}
+              href={g.href}
+              className="group flex h-full flex-col rounded-2xl border border-cloud bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-teal-500/40 hover:shadow-[0_30px_60px_-30px_rgba(6,10,31,0.18)] lg:p-8"
+            >
+              <p className="text-sm font-semibold text-teal-700">Guide</p>
+              <h3 className="mt-3 font-display text-2xl font-semibold text-navy-950">{g.title}</h3>
+              <p className="mt-3 leading-relaxed text-slate-ink">{g.body}</p>
+              <span className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-semibold text-teal-700">
+                Read the guide
+                <ArrowRight
+                  className="size-4 transition-transform duration-300 group-hover:translate-x-0.5"
+                  aria-hidden
+                />
+              </span>
+            </Link>
+          ))}
+        </div>
+        <div className="mt-12 border-t border-cloud pt-10">
+          <p className="font-display text-lg font-semibold text-navy-950">{reading.rolesTitle}</p>
+          <ul className="mt-5 flex flex-wrap gap-x-7 gap-y-3">
+            {reading.roles.map((r) => (
+              <li key={r.href}>
+                <TextLink href={r.href}>{r.label}</TextLink>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <Button href="/request-staff">Request staff</Button>
+            <TextLink href={cta.href}>{cta.label}</TextLink>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

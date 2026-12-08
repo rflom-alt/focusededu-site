@@ -110,6 +110,27 @@ export type PlatformProduct = {
     visual?: PlatformVisual;
   };
   faqs: QA[];
+  /**
+   * The answer printed straight under the hero: what the client gets, in the words a buyer
+   * types or asks an assistant. The passage answer engines quote, so it stands on its own.
+   */
+  answer?: { title: string; body: string; points: string[] };
+  /** The questions buyers ask about this part of the work, each answered in a few sentences. */
+  buyerQuestions?: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    items: { q: string; a: string; link?: { label: string; href: string } }[];
+  };
+  /** Where this page sends a buyer next: the sourced guides, and the staff the product covers. */
+  reading?: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    guides: { title: string; body: string; href: string }[];
+    rolesTitle: string;
+    roles: { label: string; href: string }[];
+  };
 };
 
 /** One client result: a figure or a quotation, always with its source. */

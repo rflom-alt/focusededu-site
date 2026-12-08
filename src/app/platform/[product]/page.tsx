@@ -8,10 +8,13 @@ import { FAQ } from "@/components/sections/FAQ";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
+  AnswerFirst,
+  BuyerQuestions,
   PlatformHero,
   PlatformLinks,
   ProblemSplit,
   ProofBand,
+  ReadingSection,
   ScreenSection,
 } from "@/components/platform/Sections";
 import { breadcrumbSchema, faqSchema, softwareSchema } from "@/components/platform/schema";
@@ -68,7 +71,11 @@ export default async function PlatformProductPage({ params }: Params) {
         </Button>
       </PlatformHero>
 
+      {product.answer && <AnswerFirst answer={product.answer} cta={cta} />}
+
       <ProblemSplit product={product} cta={cta} />
+
+      {product.buyerQuestions && <BuyerQuestions questions={product.buyerQuestions} />}
 
       <FeatureGrid
         eyebrow="Capabilities"
@@ -106,6 +113,8 @@ export default async function PlatformProductPage({ params }: Params) {
       />
 
       <ProofBand product={product} cta={cta} />
+
+      {product.reading && <ReadingSection reading={product.reading} cta={cta} />}
 
       <FAQ title={`Questions about ${product.name}.`} items={product.faqs} />
       <PlatformLinks suite={platform} current={product.slug} />

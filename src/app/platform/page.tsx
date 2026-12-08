@@ -7,6 +7,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
   PlatformHero,
+  ReadingSection,
   ResultsBand,
   StageIndex,
   StageRow,
@@ -69,6 +70,10 @@ export default function PlatformPage() {
       />
 
       <ResultsBand results={platform.results} cta={platform.cta} />
+
+      {platform.products.map((p) =>
+        p.reading ? <ReadingSection key={p.slug} reading={p.reading} cta={platform.cta} /> : null,
+      )}
 
       <FAQ title="Questions about the platform." items={platform.faqs} />
       <CtaBand

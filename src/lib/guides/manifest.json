@@ -151,6 +151,24 @@
           "https://www.bls.gov/oes/tables.htm"
         ]
       }
+    },
+    {
+      "slug": "approving-staffing-agency-timesheets",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "card": {
+        "title": "How Schools Should Approve a Staffing Agency's Timesheets",
+        "body": "Who at a school should confirm an agency's hours, what to check on each day, how fast, and what 2 CFR 200 expects when federal funds pay."
+      }
+    },
+    {
+      "slug": "what-a-staffing-agency-invoice-should-show",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "card": {
+        "title": "What a Staffing Agency Invoice to a School Should Show",
+        "body": "The fields that let a business office match every billed hour to a person, a building, a date, a fund and an approval, and the problems to send back."
+      }
     }
   ],
   "hub": [
@@ -175,6 +193,8 @@
       "href": "/blog/teletherapy-vs-onsite-k-12-services-a-comparison-guide"
     },
     "funding-contract-staff-idea-title-i-medicaid",
-    "k12-special-education-pay-benchmarks"
+    "k12-special-education-pay-benchmarks",
+    "approving-staffing-agency-timesheets",
+    "what-a-staffing-agency-invoice-should-show"
   ]
 }

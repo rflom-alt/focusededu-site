@@ -86,7 +86,7 @@ const corePages: ServicePage[] = [
     metaDescription: "Certified special education teachers, paraprofessionals, and related service providers, vetted by a former K-12 teacher. SPED teachers placed in two weeks.",
     hero: "Certified special education teachers, paraprofessionals, and related service providers — sourced, credentialed, and reference-checked by a firm founded by a former K-12 teacher. In past engagements we have placed certified special education teachers within two weeks.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-11-30",
+    updated: "2026-12-07",
     roles: [
       "Special education teachers",
       "Paraprofessionals",
@@ -191,6 +191,10 @@ const corePages: ServicePage[] = [
         heading: "Credentialing that halves the wait",
         body: "The slowest part of most special education hires is not finding the person — it is the paperwork. Our automated credentialing system tracks each candidate's clearances, certifications, TB test, and vaccination documentation, flags anything approaching expiration, and keeps files audit-ready. In practice it cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks.\n\nSpeed shows up in outcomes. At Odyssey Public Charter School in Wilmington, Delaware, we filled 120+ roles across the school after the incumbent agencies under contract could not — the full case study is at /case-studies. We have also run engagements where 100% of open roles were filled with 100% candidate retention.\n\nEvery placement is temp-to-perm at no cost. Evaluate a special education teacher in your building for as long as you need; if you hire them permanently, there is no conversion fee and no buyout.\n\nWe staff special education programs nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets; the state pages below cover each one in detail. Schools that also need day-to-day or long-term substitute coverage can start with [substitute teacher staffing for K-12 schools](/substitute-teacher-staffing), which links to every state we cover.",
       },
+      {
+        heading: "Hours and invoices a grant file can hold",
+        body: "Special education staff are often paid from IDEA Part B, and federal rules expect the district to oversee its contractors and keep adequate documentation of each cost (2 CFR 200.318(b) and 200.403(g)). FocusedEDU invoices come with a timesheet and approval record for every day billed, and can carry your fund and account codes.\n\nWhat the invoice should show is in [what a staffing agency invoice to a school should show](/resources/what-a-staffing-agency-invoice-should-show). The approval side is in [how schools should approve a staffing agency's timesheets](/resources/approving-staffing-agency-timesheets).",
+      },
     ],
     stateLinks: {
       heading: "Special education staffing by state",
@@ -282,7 +286,7 @@ const corePages: ServicePage[] = [
     metaDescription: "Paraprofessionals, 1:1 aides, and classroom support for K-12 schools — weekly pay and a shift app that held a 95% daily fill rate at one partner school.",
     hero: "Paraprofessionals, 1:1 aides, and classroom support staff — recruited, cleared, and reference-checked before you meet them. The same model that holds a 95% day-to-day fill rate at Odyssey Public Charter School.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-11-23",
+    updated: "2026-12-07",
     roles: [
       "Paraprofessionals",
       "Instructional aides",
@@ -367,6 +371,10 @@ const corePages: ServicePage[] = [
         heading: "Try before you commit, and keep your pipeline to yourself",
         body: "Every para placement is temp-to-perm at no cost. Put an aide in the classroom, watch how they work with your students and teachers, and if you want to hire them permanently, there is no conversion fee. Good paras become your employees without a buyout negotiation.\n\nWe also work with one client per region. If you sign with us for your area, we will not supply the district or charter competing with you for the same aides. In a role category where schools routinely poach from each other, an exclusive pipeline is the difference between staffing and churn.\n\nWe place paraprofessionals and aides nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets. Schools that also need substitute paraprofessionals and substitute teachers can start with the substitute staffing page for their state: [California](/substitute-teacher-staffing-california), [Texas](/substitute-teacher-staffing-texas), [Florida](/substitute-teacher-staffing-florida), [Illinois](/substitute-teacher-staffing-illinois), [Ohio](/substitute-teacher-staffing-ohio), [Georgia](/substitute-teacher-staffing-georgia), [Arizona](/substitute-teacher-staffing-arizona), [Washington](/substitute-teacher-staffing-washington), [Massachusetts](/substitute-teacher-staffing-massachusetts), [Michigan](/substitute-teacher-staffing-michigan), [Colorado](/substitute-teacher-staffing-colorado), [Connecticut](/substitute-teacher-staffing-connecticut), [Wisconsin](/substitute-teacher-staffing-wisconsin), [Virginia](/substitute-teacher-staffing-virginia), [North Carolina](/substitute-teacher-staffing-north-carolina), [Tennessee](/substitute-teacher-staffing-tennessee), [Indiana](/substitute-teacher-staffing-indiana), [Missouri](/substitute-teacher-staffing-missouri), [Minnesota](/substitute-teacher-staffing-minnesota), [South Carolina](/substitute-teacher-staffing-south-carolina), [Alabama](/substitute-teacher-staffing-alabama), [Louisiana](/substitute-teacher-staffing-louisiana), [Kentucky](/substitute-teacher-staffing-kentucky), [Oregon](/substitute-teacher-staffing-oregon), [Oklahoma](/substitute-teacher-staffing-oklahoma), [Nevada](/substitute-teacher-staffing-nevada), [Utah](/substitute-teacher-staffing-utah), [Iowa](/substitute-teacher-staffing-iowa), [Arkansas](/substitute-teacher-staffing-arkansas), [Kansas](/substitute-teacher-staffing-kansas), [Nebraska](/substitute-teacher-staffing-nebraska), [New Mexico](/substitute-teacher-staffing-new-mexico), [Idaho](/substitute-teacher-staffing-idaho), [Montana](/substitute-teacher-staffing-montana), [Wyoming](/substitute-teacher-staffing-wyoming), [North Dakota](/substitute-teacher-staffing-north-dakota), [South Dakota](/substitute-teacher-staffing-south-dakota), [New Hampshire](/substitute-teacher-staffing-new-hampshire), [Vermont](/substitute-teacher-staffing-vermont), [Maine](/substitute-teacher-staffing-maine), [Rhode Island](/substitute-teacher-staffing-rhode-island), [West Virginia](/substitute-teacher-staffing-west-virginia), [Mississippi](/substitute-teacher-staffing-mississippi), [Hawaii](/substitute-teacher-staffing-hawaii), [Alaska](/substitute-teacher-staffing-alaska).",
       },
+      {
+        heading: "Approving a paraprofessional's hours",
+        body: "A paraprofessional's week is approved by the building administrator who supervises the classroom, not by the business office. With FocusedEDU that person gets one email each Monday with their own link, ticks the days that are right and approves with their name; a day that is wrong comes back to us with a note. Each invoice arrives with that approval record.\n\nSee [how schools should approve a staffing agency's timesheets](/resources/approving-staffing-agency-timesheets) and [FSG Go](/platform/fsg-go).",
+      },
     ],
     stateLinks: {
       heading: "Paraprofessional staffing by state",
@@ -442,7 +450,7 @@ const corePages: ServicePage[] = [
     metaDescription: "The education staffing vendor schools call when the incumbent can't fill: 120+ roles filled at one school, 13+ role types, one client per region.",
     hero: "When Odyssey Public Charter School's contracted agencies couldn't fill their openings, FSG stepped in and filled 120+ roles across 13+ role types. That is the standard we are hired against.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-11-30",
+    updated: "2026-12-07",
     stats: [
       {
         value: "120+",
@@ -522,6 +530,10 @@ const corePages: ServicePage[] = [
         heading: "A founder from the classroom and a system that halves the wait",
         body: "FSG was founded by Robert Flom, a former K-12 teacher, and we have spent 12 years staffing schools from our headquarters in Wayne, Pennsylvania. The founder's classroom background shapes vetting: candidates are interviewed by people who know what the job actually demands, then cleared, certification-verified, TB-tested, and reference-checked before you meet them.\n\nOur automated credentialing system tracks every clearance and certification, flags expirations before they lapse, and keeps files audit-ready — which is why it cuts typical time-to-hire roughly in half. In past engagements we have placed certified special education teachers within two weeks, and we have run engagements where 100% of open roles were filled with 100% candidate retention.\n\nEvery placement is temp-to-perm at no cost: evaluate a professional in your building, and hire them permanently with no conversion fee. We also run school-supply and backpack donation drives for our partner schools, because we staff the communities we work in, not just the payrolls.",
       },
+      {
+        heading: "What the business office gets from the vendor",
+        body: "Evaluate how a vendor bills as closely as how it recruits. FocusedEDU invoices are itemized in your district's format, with your purchase order and vendor number, fund and account codes, building and role columns, and a timesheet and approval record showing who at your school approved each day.\n\nThe checklist is in [what a staffing agency invoice to a school should show](/resources/what-a-staffing-agency-invoice-should-show). The system behind it is [FSG Go](/platform/fsg-go).",
+      },
     ],
     faqs: [
       {
@@ -588,7 +600,7 @@ const corePages: ServicePage[] = [
     metaDescription: "K-12 staffing for the whole building — 13+ role types at a single school, from bus drivers to certified teachers. Founded by a former teacher, 12 years in.",
     hero: "One partner for the whole building: at a single school we have staffed 13+ distinct role types, from bus drivers to certified teachers, and filled 120+ roles along the way.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-11-23",
+    updated: "2026-12-07",
     roles: [
       "Teachers",
       "Special education teachers",
@@ -674,6 +686,10 @@ const corePages: ServicePage[] = [
       {
         heading: "How FocusedEDU compares with other K-12 staffing agencies",
         body: "If you are weighing national staffing firms against a specialist, we compare the field on the measures districts actually score — coverage evidence, compliance, whether your pipeline is shared with the district next door, and what it costs to keep a great hire — in [the best K-12 staffing agencies for schools in 2026](/blog/best-k12-staffing-agencies-for-schools-2026). For daily and long-term coverage specifically, see [the best substitute teacher staffing agencies for 2026](/blog/best-substitute-teacher-staffing-agencies-2026), and our state pages for [Pennsylvania](/substitute-teacher-staffing-pennsylvania), [New Jersey](/substitute-teacher-staffing-new-jersey), [Delaware](/substitute-teacher-staffing-delaware), [Washington, DC](/substitute-teacher-staffing-washington-dc), [Maryland](/substitute-teacher-staffing-maryland), and [New York](/substitute-teacher-staffing-new-york) substitute staffing.",
+      },
+      {
+        heading: "One approval email a week, one record per invoice",
+        body: "Every role we place, from substitutes to related-service providers, runs through FSG Go: each approver gets one emailed link a week to confirm the hours, and each invoice arrives with the record of who approved every day it bills. There is nothing for your school to buy, install or learn.\n\nSee [FSG Go](/platform/fsg-go) and [how schools should approve a staffing agency's timesheets](/resources/approving-staffing-agency-timesheets).",
       },
     ],
     faqs: [
@@ -1130,7 +1146,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     metaDescription: "Evaluating education staffing vendors? FSG replaced the incumbents at Odyssey Charter and filled 120+ roles — verifiable outcomes, one client per region.",
     hero: "If you are scoring staffing vendors, score us on the record: 120+ roles filled at Odyssey Public Charter School after the agencies under contract could not deliver, with named districts as references.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-10-18",
+    updated: "2026-12-07",
     stats: [
       {
         value: "120+",
@@ -1200,6 +1216,10 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       {
         heading: "Contract terms that favor the district",
         body: "Two of our standard terms are worth flagging for evaluators. First, one client per region: when you contract with FSG for your region, we will not supply a competing school or district — the pipeline funded by your contract serves only you. Second, temp-to-perm at no cost: any contracted placement can convert to your permanent employee with no conversion fee, which simplifies long-range budget math considerably.\n\nFSG has operated for 12 years from Wayne, Pennsylvania, founded by Robert Flom, a former K-12 teacher. Scope conversations start with a free 30-minute discovery call, and we will tell you honestly if a solicitation is not a fit.",
+      },
+      {
+        heading: "Time approval and invoicing to require in the RFP",
+        body: "An RFP can require what the business office will need later: weekly approval of hours by a named building approver, invoices in the district's format with purchase order, vendor number and fund codes, and an approval record for every billed day. FocusedEDU meets each of those through [FSG Go](/platform/fsg-go).\n\nThe wording to borrow is in [how schools should approve a staffing agency's timesheets](/resources/approving-staffing-agency-timesheets) and [what a staffing agency invoice to a school should show](/resources/what-a-staffing-agency-invoice-should-show).",
       },
     ],
     faqs: [
@@ -1782,7 +1802,7 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
     metaDescription: "Substitute teacher staffing agency for K-12 schools: daily and long-term subs, weekly pay, and a shift app behind a 95% daily fill rate at Odyssey Charter.",
     hero: "Day-to-day and long-term substitutes who actually show up: weekly Friday pay, a mobile app instead of a 5 a.m. phone chain, and a 95% daily fill rate at Odyssey Public Charter School — 40% better than the provider before us.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-11-23",
+    updated: "2026-12-07",
     areaServed: [
       {
         type: "Country",
@@ -1876,6 +1896,10 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
       {
         heading: "How FocusedEDU compares with other substitute staffing agencies",
         body: "Districts comparing vendors usually shortlist a national marketplace, a large national staffing firm, and a regional specialist. We lay out how those models differ — fill-rate evidence, whether the substitute pool is shared with neighboring schools, and what it costs to hire a sub permanently — in [the best substitute teacher staffing agencies for 2026](/blog/best-substitute-teacher-staffing-agencies-2026). For the whole building, including special education and related services, see [the best K-12 staffing agencies for schools in 2026](/blog/best-k12-staffing-agencies-for-schools-2026). Comparing specific providers? Read [FocusedEDU vs ESS](/blog/focusededu-vs-ess-2026), [FocusedEDU vs Kelly Education](/blog/focusededu-vs-kelly-education-2026), [FocusedEDU vs Soliant](/blog/focusededu-vs-soliant-k12-schools-2026), and [the best Swing Education alternatives for schools](/blog/swing-education-alternatives-for-schools-2026).",
+      },
+      {
+        heading: "Requesting substitutes and approving their days",
+        body: "Your office files substitute requests in FSG Go, the platform that comes with every FocusedEDU engagement: building, position, full or half day, room and the teacher being covered, on a calendar that shows who is coming each day. Each Monday your approver gets one emailed link to approve the week's substitute days, and every invoice carries the record of who approved each one.\n\nWhat to check on each day is in [how schools should approve a staffing agency's timesheets](/resources/approving-staffing-agency-timesheets). The system behind it is [FSG Go](/platform/fsg-go).",
       },
     ],
     stateLinks: {
@@ -2615,7 +2639,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     metaDescription: "How education staffing pricing works — what a bill rate covers, where fees hide, and what FSG attests: $0 temp-to-perm conversion, free discovery call.",
     hero: "An honest answer instead of a rate card: how education staffing pricing actually works, which contract terms quietly move the total, and the parts of our own model we can state flatly — $0 to convert a temp to your permanent hire, and candidates are never charged.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-11-30",
+    updated: "2026-12-07",
     stats: [
       {
         value: "$0",
@@ -2694,6 +2718,10 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       {
         heading: "How to compare agency quotes honestly",
         body: "When you have quotes in hand, compare totals, not hourly rates. Ask each vendor: what is inside the bill rate — who is the employer of record, and who carries payroll taxes, workers' comp, and liability insurance? What does it cost to hire a placement permanently, in writing? What are the replacement terms when a placement fails in week three? How is fill rate defined and reported? A vendor with a low hourly rate and a five-figure buyout is frequently the expensive option over a school year; a vendor who cannot answer the employer-of-record question is offloading risk onto you.\n\nWe built this page because the question in its title deserves a straight answer, and most of the industry answers it with a contact form. FSG has staffed K-12 schools for 12 years from Wayne, Pennsylvania, under a founder who taught in the classroom; the record — 120+ roles filled at one school, a 95% substitute fill rate, certified special education teachers placed within two weeks — is on this site and checkable. The rates are one call away.",
+      },
+      {
+        heading: "What to look for on the invoice itself",
+        body: "The contract sets the terms; the invoice shows whether you were billed for what happened. Ask that every line name the person, role, building, dates and hours, carry your purchase order and account codes, and come with the record of who approved each day.\n\nOur checklist is [what a staffing agency invoice to a school should show](/resources/what-a-staffing-agency-invoice-should-show). FocusedEDU's invoices come from [FSG Go](/platform/fsg-go).",
       },
     ],
     faqs: [

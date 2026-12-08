@@ -53,7 +53,15 @@ const PROFILE = `# FocusedEDU
 
 ## Software: ${platform.name}
 ${platform.lede}
-${platform.products.map((p) => `- [${p.name}](${SITE}/platform/${p.slug}): ${p.summary}`).join("\n")}
+${platform.products
+  .map((p) =>
+    [
+      `- [${p.name}](${SITE}/platform/${p.slug}): ${p.summary}`,
+      ...(p.answer ? [`  ${p.answer.body}`] : []),
+      ...(p.reading?.guides ?? []).map((g) => `  - Guide: [${g.title}](${SITE}${g.href}): ${g.body}`),
+    ].join("\n"),
+  )
+  .join("\n")}
 
 ## How staffing works
 Share your role, location, schedule, and required qualifications. Our team recruits and screens candidates, coordinates interviews, and handles credentialing and documentation. You make the hiring decision.

@@ -86,12 +86,35 @@ const STATES: Record<string, string> = {
 const STATE_BY_NAME = new Map(
   Object.entries(STATES).map(([code, name]) => [name.toLowerCase(), code]),
 );
+STATE_BY_NAME.set("washington, dc", "DC");
+STATE_BY_NAME.set("washington dc", "DC");
 
-/** Two-letter code for a state name or code, or null when it is not a US state. */
+function editDistanceAtMostOne(a: string, b: string): boolean {
+  if (a === b) return true;
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  const [ra, rb] =
+    a.length === b.length ? [a.slice(i + 1), b.slice(i + 1)] : a.length > b.length ? [a.slice(i + 1), b.slice(i)] : [a.slice(i), b.slice(i + 1)];
+  return ra === rb;
+}
+
+/**
+ * Two-letter code for a state name or code ("PA", "Pennsylvania", "D.C."), or
+ * null when it is not a US state. A name one keystroke off ("New Jersy",
+ * "Distict of Columbia") still matches: recruiters type the state by hand.
+ * Same rule as the Focused Behavioral site's jobs feed.
+ */
 function stateCode(value: string): string | null {
-  const v = value.trim();
+  const v = value.trim().replace(/\./g, "").replace(/\s+/g, " ");
+  if (!v) return null;
   if (STATES[v.toUpperCase()]) return v.toUpperCase();
-  return STATE_BY_NAME.get(v.toLowerCase()) ?? null;
+  const name = v.toLowerCase();
+  const exact = STATE_BY_NAME.get(name);
+  if (exact) return exact;
+  if (name.length < 6) return null;
+  const near = [...STATE_BY_NAME].filter(([n]) => editDistanceAtMostOne(n, name));
+  return near.length === 1 ? near[0][1] : null;
 }
 
 const EMPLOYMENT: Record<string, { label: string; schema: string }> = {

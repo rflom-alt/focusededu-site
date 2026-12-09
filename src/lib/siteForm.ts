@@ -1,4 +1,4 @@
-import { sourceLines } from "@/lib/leadSource";
+import { leadPage, leadUtm, sourceLines } from "@/lib/leadSource";
 
 // The site's forms post straight to the CRM (crm.focused-staffing.com, endpoint
 // fsg_site_form_POST.ts in rflom-alt/fsg-crm): it checks Turnstile and the spam
@@ -42,18 +42,6 @@ export const newSubmissionId = () =>
 
 const NOT_REACHED = "We could not reach our system just now.";
 
-function utm(): Record<string, string> {
-  const out: Record<string, string> = {};
-  try {
-    new URLSearchParams(window.location.search).forEach((v, k) => {
-      if (k.startsWith("utm_")) out[k] = v.slice(0, 200);
-    });
-  } catch {
-    /* no query */
-  }
-  return out;
-}
-
 /**
  * `heard` is the "How did you hear about us?" answer, on the forms that ask it.
  * Every form's message ends with where the lead came from (lib/leadSource.ts):
@@ -77,7 +65,7 @@ export async function submitSiteForm(
     res = await fetch(FORM_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id, ...p, message, page: window.location.pathname, utm: utm() }),
+      body: JSON.stringify({ id, ...p, message, page: leadPage(), utm: leadUtm() }),
       signal: ctl.signal,
     });
   } catch {

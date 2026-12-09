@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { gtag } from "@/lib/gtag";
+import { withBookingParams } from "@/lib/leadSource";
 
 const INITIAL_HEIGHT = 900;
 const MIN_HEIGHT = 480;
@@ -79,11 +80,14 @@ export function CrmBooking({
     return <div className={className} style={{ height: INITIAL_HEIGHT }} aria-hidden="true" />;
   }
 
-  const src =
+  // The visit's first touch rides along (lib/leadSource.ts bookingParams()), so the CRM records
+  // where a booked call came from. Browser only, like `parent`.
+  const src = withBookingParams(
     url +
-    (url.includes("?") ? "&" : "?") +
-    "embed=1&parent=" +
-    encodeURIComponent(parent);
+      (url.includes("?") ? "&" : "?") +
+      "embed=1&parent=" +
+      encodeURIComponent(parent)
+  );
 
   return (
     <iframe

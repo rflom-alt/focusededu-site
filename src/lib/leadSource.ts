@@ -129,6 +129,30 @@ export function leadUtm(): Record<string, string> {
   return firstVisit().utm;
 }
 
+/**
+ * The visit's first touch for a CRM booking page (2026-12-09; fsg-crm keeps it as the booking's
+ * source): first=<first page>, fref=<its referrer or direct>, and the first page's utm_* tags.
+ * Browser only: call it after mount.
+ */
+export function bookingParams(): Record<string, string> {
+  const v = firstVisit();
+  const out: Record<string, string> = { first: v.page.slice(0, 300), fref: v.referrer || "direct" };
+  for (const [k, val] of Object.entries(v.utm)) if (/^utm_[a-z_]+$/.test(k) && val) out[k] = String(val).slice(0, 200);
+  return out;
+}
+
+/** A booking page address with bookingParams() added; its own params (embed, name, email…) stay. */
+export function withBookingParams(url: string): string {
+  try {
+    const u = new URL(url);
+    if (u.searchParams.has("first")) return url;
+    for (const [k, v] of Object.entries(bookingParams())) u.searchParams.set(k, v);
+    return u.toString();
+  } catch {
+    return url;
+  }
+}
+
 /** The listed option chosen, or "" — the value GA4 gets (never the free text). */
 export function heardFromChoice(f: FormData): string {
   const v = String(f.get("heard_from") ?? "");

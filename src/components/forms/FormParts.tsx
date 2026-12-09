@@ -6,6 +6,7 @@ import { CalendarCheck } from "lucide-react";
 import { edu } from "@/lib/content";
 import { TURNSTILE_SITE_KEY } from "@/lib/siteForm";
 import { CrmBooking } from "@/components/sections/CrmBooking";
+import { BookingLink } from "@/components/sections/BookingTargets";
 
 type TurnstileApi = {
   render: (el: HTMLElement, opts: Record<string, unknown>) => string;
@@ -173,14 +174,14 @@ export function BookAfterSubmit({
       </div>
       <p className="mt-4 text-sm text-slate-ink">
         Calendar not loading?{" "}
-        <a
+        <BookingLink
           href={schedulerUrl(name, email)}
           target="_blank"
           rel="noopener noreferrer"
           className="font-semibold text-teal-700 underline"
         >
           Open the scheduler directly
-        </a>{" "}
+        </BookingLink>{" "}
         or call{" "}
         <a href={edu.contact.phoneHref} className="font-semibold text-teal-700 underline">
           {edu.contact.phone}

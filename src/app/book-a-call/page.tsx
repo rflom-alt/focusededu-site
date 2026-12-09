@@ -3,6 +3,7 @@ import { edu } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
 import { CrmBooking } from "@/components/sections/CrmBooking";
+import { BookingLink } from "@/components/sections/BookingTargets";
 export const metadata: Metadata = {
   title: "Book a School Staffing Call",
   description:
@@ -64,14 +65,14 @@ export default function BookACallPage() {
             <CrmBooking url={edu.contact.scheduler} />
             <p className="mt-5 text-sm leading-relaxed text-slate-ink">
               Calendar not loading?{" "}
-              <a
+              <BookingLink
                 href={edu.contact.scheduler}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-teal-700 underline"
               >
                 Open the scheduler directly
-              </a>{" "}
+              </BookingLink>{" "}
               or call{" "}
               <a
                 href={edu.contact.phoneHref}

@@ -10,6 +10,7 @@ import { edu } from "@/lib/content";
 import {
   article,
   formatDate,
+  OFFERS_HEADING,
   getOpenSchoolJob,
   getOpenSchoolJobs,
   jobPostingSchema,
@@ -75,7 +76,7 @@ export default async function JobPage({ params }: Params) {
     },
     {
       q: "How do I apply?",
-      a: "Select Apply to open this listing on Focused Staffing Group's job board at apply.focused-staffing.com. A FocusedEDU recruiter will talk with you about your experience, your professional goals, and where you see yourself in your next role.",
+      a: "Select Apply to open the application for this role on Focused Staffing Group's job board at apply.focused-staffing.com. A FocusedEDU recruiter will talk with you about your experience, your professional goals, and where you see yourself in your next role.",
     },
     {
       q: "How often are FocusedEDU educators paid?",
@@ -104,7 +105,7 @@ export default async function JobPage({ params }: Params) {
 
   const facts: { label: string; value: string }[] = [
     { label: "Location", value: `${job.city}, ${job.regionName}` },
-    { label: "Employment", value: `${job.employmentLabel} · ${job.locationLabel}` },
+    { label: "Role type", value: `${job.employmentLabel} · ${job.locationLabel}` },
     ...(job.pay ? [{ label: "Pay", value: job.pay.label }] : []),
     ...(job.schedule ? [{ label: "Schedule", value: job.schedule }] : []),
     ...(job.shift ? [{ label: "Shift", value: job.shift }] : []),
@@ -168,7 +169,7 @@ export default async function JobPage({ params }: Params) {
 
             {job.benefitsHtml && (
               <>
-                <h2 className="mt-12 font-display text-2xl font-semibold text-navy-950">Benefits</h2>
+                <h2 className="mt-12 font-display text-2xl font-semibold text-navy-950">{OFFERS_HEADING}</h2>
                 <div
                   className="article-prose mt-4"
                   dangerouslySetInnerHTML={{ __html: job.benefitsHtml }}

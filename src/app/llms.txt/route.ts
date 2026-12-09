@@ -1,9 +1,13 @@
 import { buildLlmsTxt } from "@/lib/llms";
 
-export const dynamic = "force-static";
+/**
+ * Built per request, like the sitemap: it lists the open jobs read from the job board, and a cached copy of a
+ * route like this stayed frozen on Vercel for days (src/app/sitemap.ts).
+ */
+export const dynamic = "force-dynamic";
 
-export function GET() {
-  return new Response(buildLlmsTxt(), {
+export async function GET() {
+  return new Response(await buildLlmsTxt(), {
     headers: {
       "Content-Type": "text/plain; charset=utf-8",
       "Cache-Control": "public, max-age=0, must-revalidate",

@@ -6,6 +6,7 @@
  * post updates them with no extra step.
  */
 import { posts } from "./posts";
+import { getOpenSchoolJobsFresh, type Job } from "@/app/jobs/jobs-feed";
 import { guides } from "@/lib/guides";
 import { caseStudies } from "./case-studies";
 import { platform } from "./platform";
@@ -194,8 +195,22 @@ function statLine(stats: { value: string; label: string }[]): string {
     .join("; ");
 }
 
-/** Short index: profile + pillars + case studies + every article, one line each. */
-export function buildLlmsTxt(): string {
+/**
+ * Every open school job, read from the job board on each request (never written by hand). Each line is the job's
+ * own page here, its one canonical page. If the board does not answer, the section says where the list is.
+ */
+export function openJobsSection(jobs: Job[] | null): string[] {
+  const head = `## Open school jobs${jobs ? ` (${jobs.length})` : ""}`;
+  const intro = `Current K-12 openings from our job board, updated as roles open and close. All jobs: ${SITE}/jobs. People we place work as independent contractors.`;
+  if (!jobs) return [head, intro, ""];
+  const line = (j: Job) =>
+    `- [${j.title}](${SITE}/jobs/${j.slug}): ${[[j.city, j.region].filter(Boolean).join(", ") || "location in posting", j.employmentLabel, j.pay ? `pays ${j.pay.label}` : ""].filter(Boolean).join("; ")}`;
+  return [head, intro, ...[...jobs].sort((a, b) => b.datePosted.localeCompare(a.datePosted)).map(line), ""];
+}
+
+/** Short index: profile + open jobs + pillars + case studies + every article, one line each. */
+export async function buildLlmsTxt(): Promise<string> {
+  const jobs = await getOpenSchoolJobsFresh().catch(() => null);
   const pillars = PILLAR_SLUGS.map((s) =>
     posts.find((p) => p.slug === s),
   ).filter((p): p is NonNullable<typeof p> => Boolean(p));
@@ -207,6 +222,7 @@ export function buildLlmsTxt(): string {
   return [
     PROFILE,
     "",
+    ...openJobsSection(jobs),
     "## Pillar guides (start here)",
     ...pillars.map(
       (p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.excerpt}`,

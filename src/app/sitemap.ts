@@ -79,13 +79,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/cookies", updated: "2026-07-21" },
   ];
 
+  // If the board is down, publish the sitemap without job URLs rather than failing it.
+  const openJobs = await getOpenSchoolJobsFresh().catch(() => []);
+  const newestPosting = openJobs.map((j) => j.datePosted.slice(0, 10)).sort().at(-1) ?? "";
+
   const staticRoutes = STATIC_ROUTES
     // A sitemap must only advertise canonical URLs. Routes that canonicalise
     // to the parent domain are deliberately withheld (Decision 8).
     .filter((r) => !(r.path in CROSS_DOMAIN_CANONICAL_ROUTES))
     .map((r) => ({
       url: `${BASE}${r.path}`,
-      lastModified: r.updated,
+      // /jobs changes whenever a role is posted: its date is the newest posting's when that is later.
+      lastModified: r.path === "/jobs" ? [r.updated, newestPosting].sort().at(-1)! : r.updated,
       changeFrequency: "weekly" as const,
       priority: r.path === "" ? 1 : 0.7,
     }));
@@ -118,8 +123,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // A detail page is never older than the day /jobs launched, and a role
   // posted after that carries its own posting date.
-  // If the board is down, publish the sitemap without job URLs rather than failing it.
-  const jobs = (await getOpenSchoolJobsFresh().catch(() => [])).map((j) => {
+  const jobs = openJobs.map((j) => {
     const posted = j.datePosted.slice(0, 10);
     return {
       url: `${BASE}/jobs/${j.slug}`,

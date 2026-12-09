@@ -6,9 +6,15 @@
  * posting's full detail (by slug). Nothing here is written by hand: if the board
  * has no open school roles, /jobs says so rather than inventing any.
  *
- * Expiry follows the board's own rule. Its job pages emit JobPosting JSON-LD
- * with `validThrough = publishedAt + 90 days`; a posting past that date is
- * already expired to Google on the board itself, so it is dropped here too.
+ * Open and closed follow the board (12-09): it publishes only live postings and
+ * keeps one open until a recruiter closes it, so there is no age cut-off here
+ * (the 90-day one dropped live roles), and validThrough is 60 days from each
+ * read, as on Focused Behavioral. This page is the job's one canonical page:
+ * the board's copy points its canonical here and carries no JobPosting.
+ *
+ * People placed through Focused Staffing Group are contractors: the markup says
+ * CONTRACTOR, and the board's "benefits" field is headed OFFERS_HEADING, never
+ * "Benefits".
  *
  * Pages that use this revalidate every 6 hours (ISR), so a role that is filled,
  * removed, or ages out disappears without a deploy, and a new one appears.
@@ -17,7 +23,8 @@ import { PHASE_PRODUCTION_BUILD } from "next/constants";
 
 const BOARD = "https://apply.focused-staffing.com";
 export const JOB_BOARD_URL = `${BOARD}/jobs`;
-const VALIDITY_MS = 90 * 24 * 60 * 60 * 1000;
+const VALID_FOR_MS = 60 * 24 * 60 * 60 * 1000;
+export const OFFERS_HEADING = "What this role offers";
 const REVALIDATE_SECONDS = 21600;
 
 type RawPosting = {
@@ -235,8 +242,6 @@ function toJob(p: RawPosting, now: number): Job | null {
   if (!p.publishedAt || !p.slug || !p.title) return null;
   const posted = Date.parse(p.publishedAt);
   if (Number.isNaN(posted)) return null;
-  const expires = posted + VALIDITY_MS;
-  if (expires <= now) return null;
 
   // The board occasionally has city and state swapped ("Connecticut", "Middletown").
   let city = (p.city ?? "").trim();
@@ -274,11 +279,12 @@ function toJob(p: RawPosting, now: number): Job | null {
     schemaEmploymentType: employment.schema,
     pay,
     datePosted: new Date(posted).toISOString(),
-    validThrough: new Date(expires).toISOString(),
+    validThrough: new Date(now + VALID_FOR_MS).toISOString(),
     descriptionHtml: boardTextToHtml(p.description),
     requirementsHtml: boardTextToHtml(p.requirements) || null,
     benefitsHtml: boardTextToHtml(p.benefits) || null,
-    applyUrl: `${BOARD}/jobs/${encodeURIComponent(p.slug)}`,
+    // Straight to the application form.
+    applyUrl: `${BOARD}/apply/${encodeURIComponent(p.slug)}`,
   };
 }
 
@@ -352,9 +358,25 @@ export async function getOpenSchoolJobsFresh(): Promise<Job[]> {
     .filter((j): j is Job => j !== null);
 }
 
+/**
+ * One open school job by slug, or null when it is closed or was never posted.
+ * The cached list can be up to 6 hours behind the board while the sitemap (and
+ * the board's canonical link to this page) are not, so a slug the list does
+ * not know is asked of the board itself, which answers only for live postings.
+ */
 export async function getOpenSchoolJob(slug: string): Promise<Job | null> {
   const jobs = await getOpenSchoolJobs();
-  return jobs.find((j) => j.slug === slug) ?? null;
+  const listed = jobs.find((j) => j.slug === slug);
+  if (listed || !/^[A-Za-z0-9][A-Za-z0-9._~-]*$/.test(slug)) return listed ?? null;
+  try {
+    const { jobPosting } = await fetchBoard<{ jobPosting: RawPosting }>(
+      `/_api/public/job-posting?slug=${encodeURIComponent(slug)}`,
+    );
+    if (!jobPosting || jobPosting.slug !== slug || !isK12School(jobPosting)) return null;
+    return toJob(jobPosting, Date.now());
+  } catch {
+    return null;
+  }
 }
 
 export function formatDate(iso: string): string {
@@ -376,7 +398,7 @@ export function jobPostingSchema(job: Job, pageUrl: string) {
   const description = [
     job.descriptionHtml,
     job.requirementsHtml ? `<h3>Requirements</h3>\n${job.requirementsHtml}` : "",
-    job.benefitsHtml ? `<h3>Benefits</h3>\n${job.benefitsHtml}` : "",
+    job.benefitsHtml ? `<p>${OFFERS_HEADING}</p>\n${job.benefitsHtml}` : "",
   ]
     .filter(Boolean)
     .join("\n");
@@ -387,7 +409,10 @@ export function jobPostingSchema(job: Job, pageUrl: string) {
     description,
     datePosted: job.datePosted,
     validThrough: job.validThrough,
-    employmentType: job.schemaEmploymentType,
+    // CONTRACTOR always; the board's hours beside it when it names them.
+    employmentType: ["FULL_TIME", "PART_TIME", "PER_DIEM"].includes(job.schemaEmploymentType)
+      ? ["CONTRACTOR", job.schemaEmploymentType]
+      : "CONTRACTOR",
     identifier: {
       "@type": "PropertyValue",
       name: "FocusedEDU Staffing Group",
@@ -404,9 +429,10 @@ export function jobPostingSchema(job: Job, pageUrl: string) {
       "@type": "Place",
       address: {
         "@type": "PostalAddress",
-        addressLocality: job.city,
-        addressRegion: job.region,
-        ...(job.country ? { addressCountry: job.country } : {}),
+        ...(job.city ? { addressLocality: job.city } : {}),
+        ...(job.region ? { addressRegion: job.region } : {}),
+        // Every role on the board is in the United States.
+        addressCountry: "US",
       },
     },
     ...(job.remote ? { jobLocationType: "TELECOMMUTE" } : {}),
@@ -425,6 +451,8 @@ export function jobPostingSchema(job: Job, pageUrl: string) {
           },
         }
       : {}),
+    // Apply opens the application form itself, one click, no account.
+    directApply: true,
     url: pageUrl,
   };
 }

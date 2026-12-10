@@ -177,7 +177,8 @@ ${metroIndex.map((m) => `- [${m.place} (${m.state})](${SITE}/${m.slug})`).join("
 - [Delaware](${SITE}/paraprofessional-staffing-delaware)
 - [Maryland](${SITE}/paraprofessional-staffing-maryland)
 - [Washington, DC](${SITE}/paraprofessional-staffing-washington-dc)
-- [New York](${SITE}/paraprofessional-staffing-new-york)`;
+- [New York](${SITE}/paraprofessional-staffing-new-york)
+- [New York City](${SITE}/paraprofessional-staffing-new-york-city): NYC Public Schools' nomination route vs charter schools, NYSED teaching assistant titles since October 1, 2025, fingerprint clearance and 12:1:1, 8:1:1 and 6:1:1 special classes`;
 
 const CONTACT = `## Contact
 - Email: hello@focused-staffing.com

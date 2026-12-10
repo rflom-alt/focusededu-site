@@ -169,6 +169,24 @@
         "title": "What a Staffing Agency Invoice to a School Should Show",
         "body": "The fields that let a business office match every billed hour to a person, a building, a date, a fund and an approval, and the problems to send back."
       }
+    },
+    {
+      "slug": "how-new-jersey-districts-hire-substitute-teachers-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How New Jersey Districts Hire Substitute Teachers Through an Agency",
+        "body": "The 30-credit credential, a vendor sponsor, the criminal history check and the 20 and 40-day classroom limits, each from NJDOE, and who files what."
+      }
+    },
+    {
+      "slug": "how-indiana-districts-hire-substitute-teachers-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Indiana Districts Hire Substitute Teachers Through an Agency",
+        "body": "The IDOE Substitute Permit when an agency hires first: who approves it in LVIS, where it is valid, and the background checks your policy must cover."
+      }
     }
   ],
   "hub": [
@@ -195,6 +213,8 @@
     "funding-contract-staff-idea-title-i-medicaid",
     "k12-special-education-pay-benchmarks",
     "approving-staffing-agency-timesheets",
-    "what-a-staffing-agency-invoice-should-show"
+    "what-a-staffing-agency-invoice-should-show",
+    "how-new-jersey-districts-hire-substitute-teachers-through-an-agency",
+    "how-indiana-districts-hire-substitute-teachers-through-an-agency"
   ]
 }

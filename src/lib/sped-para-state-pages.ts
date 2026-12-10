@@ -60,6 +60,12 @@ const SRC = {
   nyTa: "https://www.nysed.gov/teaching-initiatives/teaching-assistant",
   nyTaScope: "https://www.nysed.gov/teaching-initiatives/teaching-assistant",
   nyPrints: "https://www.nysed.gov/educator-integrity/who-must-be-fingerprinted-charts",
+  // NYC page, fetched and checked 2026-12-10.
+  nyInitialTa: "https://www.nysed.gov/teaching-initiatives/initial-ta-certificate",
+  nycPrints: "https://www.nysed.gov/educator-integrity/new-york-city-fingerprinting-school-employment",
+  nycPara:
+    "https://www.schools.nyc.gov/careers/other-jobs-in-schools/paraprofessionals-and-substitute-paraprofessionals",
+  nycGlance: "https://www.schools.nyc.gov/about-us/reports/doe-data-at-a-glance",
   dePermit: "https://archive.regulations.delaware.gov/AdminCode/title14/1500/1517.shtml",
   deChecks: "https://archive.regulations.delaware.gov/AdminCode/title14/700/745.pdf",
   mdChecks: "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=6-113",
@@ -1163,7 +1169,7 @@ ${cta(
     hero: "FocusedEDU places certified teaching assistants, teacher aides, 1:1 aides, and special class paraprofessionals in New York districts, BOCES, and charter schools. Every candidate is matched to the right NYSED role, fingerprint-cleared through NYSED, paid weekly, and available temp-to-perm with no conversion fee — so your 12:1+1 and 8:1+1 rooms stay staffed.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A teaching assistant working with a small group in a New York special class",
-    updated: UPDATED,
+    updated: "2026-12-10",
     areaServed: [{ type: "State", name: "New York" }],
     parent: PARA_HUB,
     roles: [
@@ -1197,7 +1203,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs New York paraprofessionals",
-        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. We work with one client per region, so the teaching assistants and aides we recruit for your district or network are never offered to a competing school. Our automated credentialing tracks every certificate, fingerprint clearance, and expiration and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm at no cost.\n\nFor the special education teachers those paraprofessionals work beside, see [special education staffing in New York](/special-education-staffing-new-york); for substitutes, see [substitute teacher staffing in New York](/substitute-teacher-staffing-new-york); for every other role, see [New York K-12 staffing](/new-york-education-staffing).`,
+        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. We work with one client per region, so the teaching assistants and aides we recruit for your district or network are never offered to a competing school. Our automated credentialing tracks every certificate, fingerprint clearance, and expiration and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm at no cost.\n\nFor the special education teachers those paraprofessionals work beside, see [special education staffing in New York](/special-education-staffing-new-york); for substitutes, see [substitute teacher staffing in New York](/substitute-teacher-staffing-new-york); for every other role, see [New York K-12 staffing](/new-york-education-staffing). Staffing a school in the five boroughs? [Paraprofessional staffing in New York City](/paraprofessional-staffing-new-york-city) covers what the city adds: NYC Public Schools' nomination route, the charter school difference and fingerprint transfers.`,
       },
     ],
     richHtml: `<h2 id="ny-ta-and-aides">Teaching assistant or teacher aide: New York's two paraprofessional roles</h2>
@@ -1251,11 +1257,141 @@ ${cta(
     ],
     related: [
       PARA_HUB,
+      { label: "Paraprofessional Staffing in New York City", slug: "paraprofessional-staffing-new-york-city" },
       { label: "Special Education Staffing in New York", slug: "special-education-staffing-new-york" },
       { label: "New York Substitute, Special Ed & K-12 Staffing", slug: "new-york-education-staffing" },
       { label: "Substitute Teacher Staffing in New York", slug: "substitute-teacher-staffing-new-york" },
       { label: "Paraprofessional Staffing in New Jersey", slug: "paraprofessional-staffing-new-jersey" },
       { label: "Paraprofessional Staffing in Pennsylvania", slug: "paraprofessional-staffing-pennsylvania" },
+    ],
+  },
+
+  // ─────────────────────── Paraprofessional · New York City ───────────────────────
+  // 2026-12-10: the city page AI answers looked for ("best paraprofessional staffing agencies in NYC").
+  // Statewide rules stay on /paraprofessional-staffing-new-york; this page carries what differs in the city.
+  {
+    slug: "paraprofessional-staffing-new-york-city",
+    eyebrow: "Paraprofessional staffing · New York City",
+    h1: "Paraprofessional Staffing in New York City",
+    metaTitle: "NYC Paraprofessional Staffing Agency for Schools",
+    metaDescription:
+      "Teaching assistants and 1:1 aides for NYC charter and private special education schools: TA certificates, NYSED fingerprinting, 12:1:1, 8:1:1 and 6:1:1 rooms.",
+    hero: "FocusedEDU is a paraprofessional staffing agency for New York City schools. We place teaching assistants, 1:1 aides, special class paraprofessionals and substitute paraprofessionals with charter schools and private special education schools in the city. Each one is matched to the NYSED certificate the seat requires and cleared before day one: through NYSED at a charter school, and as its own policy requires at a private school.",
+    photo: "/photography/classroom-lesson.jpg",
+    photoAlt: "A teaching assistant working with a small group in a New York City classroom",
+    updated: "2026-12-10",
+    areaServed: [{ type: "City", name: "New York, NY" }],
+    parent: PARA_HUB,
+    roles: [
+      "Teaching assistants",
+      "1:1 aides",
+      "Special class paraprofessionals (12:1:1, 8:1:1, 6:1:1)",
+      "Behavior support aides",
+      "Substitute paraprofessionals",
+      "Teacher aides",
+    ],
+    stats: ODYSSEY_PARA_STATS,
+    steps: PARA_STEPS,
+    verify: [
+      "High school diploma or GED as official transcripts (NYSED does not accept online or home school diplomas for TA certification)",
+      "For a diploma earned abroad, an evaluation from a NYSED-approved evaluation agency, not a translation",
+      "The NYSED teaching assistant certificate the seat requires (Initial TA, TA Pre-Professional or TA Professional, or a Level I renewal, II or III still in its window), checked in TEACH",
+      "A passing score on the Foundations of Classroom Support and Instruction test or the ATAS exam for a TA certificate",
+      "NYSED-approved workshops: Child Abuse Identification, School Violence Prevention and the Dignity for All Students Act, plus the Autism workshop NYC Public Schools asks of its own paraprofessionals",
+      "Fingerprint-supported criminal history clearance through NYSED for a charter school that requests it in TEACH, or the clearance a private school's own policy requires",
+      "Authorization to work in the United States, I-9 verified",
+      "TB test and vaccination documentation",
+      "Reference checks with prior schools, including attendance history",
+    ],
+    quote: {
+      text: "Each one of these professionals is a pleasure to work with. They are always professional, friendly, and have our students' best interests at the forefront of their work.",
+      name: "Tracy H. Foedisch",
+      role: "Hiring & Support Manager, Hope Community Charter School (Camden, NJ)",
+    },
+    sections: [
+      {
+        heading: "What New York City schools need from a paraprofessional partner",
+        body: "In New York City the paraprofessional is often the second adult a special class is built around. A 12:1:1, 8:1:1 or 6:1:1 room is out of ratio the morning its paraprofessional is out, and the person who fills the seat has to hold the right New York State certificate and be cleared before they meet a student.\n\nThe city also runs two hiring systems side by side. NYC Public Schools hires paraprofessionals for its own schools through a principal's nomination. Charter schools and private special education schools recruit for themselves, and that is where an agency fits: a partner that knows which certificate a seat requires, recruits to it, and delivers people who are cleared and ready on day one.",
+      },
+      {
+        heading: "How FocusedEDU staffs New York City paraprofessionals",
+        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. We work with one client per region, so the teaching assistants and aides we recruit for your school or network are never offered to a competing school. Our automated credentialing tracks every certificate, fingerprint clearance and expiration, and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm at no cost.\n\nThe statewide rules are on [paraprofessional staffing in New York](/paraprofessional-staffing-new-york). For substitutes and special education teachers in the city, see [New York City school staffing](/new-york-city-education-staffing).`,
+      },
+    ],
+    richHtml: `<h2 id="nyc-district-vs-charter">NYC Public Schools or a charter school: who hires the paraprofessional</h2>
+<p class="answer-lead">NYC Public Schools hires paraprofessionals for its own schools: a principal nominates a candidate, who becomes a substitute paraprofessional first and must serve at least 25 days in that role and hold the New York State Teaching Assistant certificate before a full-time post. Charter schools recruit their own staff, and NYSED's fingerprint rule covers their applicants the same way.</p>
+<p>The city is large on both sides. In 2025-26 NYC Public Schools counted 1,599 schools within the district and 285 charter schools, with 150,854 students enrolled in charters ${cite("NYC Public Schools, NYCPS Data at a Glance", SRC.nycGlance)}.</p>
+<p>For its own schools, NYC Public Schools says applications "are only made available to people who have been nominated by a school principal." A nominee needs work authorization and a high school diploma or GED, then shows oral and written English proficiency, completes the city's employment forms, is fingerprinted and photographed, completes NYSED-approved workshops on Child Abuse Identification, School Violence Prevention, the Dignity for All Students Act and Autism, passes or registers for the New York State Foundations of Classroom Support and Instruction test, completes the city's online paraprofessional training and creates a profile with NYSED's Office of Teaching Initiatives. Service starts after "background clearance from the NYCPS Office of Personnel Investigations," and substitute status "must be renewed yearly." To become full-time, a paraprofessional "must first become a substitute paraprofessional, and serve at least 25 days in that role" and must hold the New York State Teaching Assistant certificate ${cite("NYC Public Schools, Paraprofessionals and Substitute Paraprofessionals", SRC.nycPara)}.</p>
+<div class="table-scroll"><table><thead><tr><th></th><th>NYC Public Schools district school</th><th>Charter school or private special education school</th></tr></thead><tbody>
+<tr><td><strong>Who recruits</strong></td><td>The school nominates; the city runs the application</td><td>The school itself, or an agency it contracts with</td></tr>
+<tr><td><strong>First step for a new paraprofessional</strong></td><td>Substitute paraprofessional, renewed yearly; 25 days before a full-time post</td><td>Set by the school</td></tr>
+<tr><td><strong>Fingerprint clearance</strong></td><td>NYC Public Schools fingerprints and clears through its Office of Personnel Investigations</td><td>Charter school: NYSED clears its applicants and contract staff placed in the school. Private school: NYSED's chart applies only if the school elects to fingerprint new employees</td></tr>
+<tr><td><strong>Teaching assistant certificate</strong></td><td>Required for a full-time paraprofessional</td><td>Matched to the duties the school and each IEP require</td></tr>
+</tbody></table></div>
+<p>FocusedEDU places paraprofessionals with charter schools and private special education schools in the city. A district school's own paraprofessional titles are filled through the nomination process above.</p>
+<h2 id="nyc-ta-certificates">Teaching assistant certificate titles since October 1, 2025</h2>
+<p class="answer-lead">A new teaching assistant in New York now applies for the Initial TA certificate. NYSED states that the "TA I, II, III, TA I Renewal, and the TA Pre-Professional certificates will be phased out and replaced with the Initial TA, TA Pre-Professional, and TA Professional level certificates," with all new titles operational October 1, 2025.</p>
+<p>NYC Public Schools gives its own applicants the same instruction: from October 1, 2025, NYSED "will no longer offer the 'Teaching Assistant Level I Certificate'," and new full-time paraprofessional applicants should apply for the Initial Teaching Assistant Certificate ${cite("NYC Public Schools, Paraprofessionals and Substitute Paraprofessionals", SRC.nycPara)}. NYSED's published timeline for the older titles ${cite("NYSED, Teaching Assistant", SRC.nyTa)}:</p>
+<div class="table-scroll"><table><thead><tr><th>Certificate</th><th>Status on NYSED's timeline</th></tr></thead><tbody>
+<tr><td>Initial TA, TA Pre-Professional, TA Professional</td><td>The current titles, operational since October 1, 2025</td></tr>
+<tr><td>TA Level I</td><td>Applications active until September 30, 2025</td></tr>
+<tr><td>TA Level I Renewal</td><td>Applications active until February 1, 2029</td></tr>
+<tr><td>TA Level II</td><td>Applications active until August 31, 2028</td></tr>
+<tr><td>TA Level III</td><td>Applications active until August 31, 2031</td></tr>
+</tbody></table></div>
+<p>The Initial TA requires a high school diploma or GED, shown by official transcripts ("Online and home school diplomas are not acceptable"), a passing score on the Foundations of Classroom Support and Instruction or the ATAS exam, the workshops required for certification, and fingerprinting through IdentoGO. A holder who stays at the Initial level completes 100 hours of CTLE over the five years the certificate is valid ${cite("NYSED, Initial TA Certificate", SRC.nyInitialTa)}. NYSED also warns that a teaching assistant "must stay in the same certificate progression pathway": a Level I holder who takes the Initial TA cannot later obtain Level II or III ${cite("NYSED, Teaching Assistant", SRC.nyTa)}. We check which pathway each candidate is on before we present them.</p>
+<h2 id="nyc-fingerprinting">Fingerprint clearance for NYC paraprofessionals</h2>
+<p class="answer-lead">NYSED requires fingerprinting when the term of employment is greater than five days, the work involves direct contact with students under 21, and the person is not otherwise exempt. Its chart lists applicants to public schools, charter schools and BOCES, substitute teachers, and "Employees of contract service providers who are placed within the school."</p>
+<p>Those rules come from NYSED's Who Must Be Fingerprinted chart ${cite("NYSED, Who Must Be Fingerprinted", SRC.nyPrints)}. New York City has one shortcut of its own. Someone fingerprinted by the city's Board of Education after July 1, 1990 can file an OSPRA 104 form to have those results forwarded to NYSED instead of being fingerprinted again; NYSED then issues a clearance to the new employer, "provided that a covered school has submitted a request for employment clearance in TEACH" ${cite("NYSED, New York City Fingerprinting for School Employment", SRC.nycPrints)}. NYSED fingerprints taken for a TA certificate are done through IdentoGO "only for certification, not 'employment'" ${cite("NYSED, Initial TA Certificate", SRC.nyInitialTa)}, so we confirm the employment clearance for your school separately.</p>
+<h2 id="nyc-special-classes">12:1:1, 8:1:1 and 6:1:1: the special classes built on a paraprofessional</h2>
+<p class="answer-lead">Under 8 NYCRR 200.6(h)(4), a special class for students whose management needs require another adult is capped at 12 students, an intensive-needs class at 8 and a highly intensive-needs class at 6, each "with one or more supplementary school personnel assigned to each class during periods of instruction." That is what 12:1:1, 8:1:1 and 6:1:1 mean: students, one teacher, and at least one paraprofessional.</p>
+<p>Paragraph (6) of the same subdivision allows limited variances from these sizes, including for New York City's middle and secondary classes.</p>
+<p>The regulation's base cap for a special class is 15 students. Classes for students with severe multiple disabilities are capped at 12 with "one staff person to three students" in addition to the teacher, and that additional staff "may be teachers, supplementary school personnel and/or related service providers" ${cite("8 NYCRR 200.6", SRC.ny2006)}. Supplementary school personnel means "a teacher aide or a teaching assistant" ${cite("8 NYCRR 200.1", SRC.ny2001)}. When we staff a special class, we ask for the program the IEP names, so the paraprofessional we send matches the room.</p>
+${odysseyParaProof(
+  "At Odyssey Public Charter School, a FocusedEDU partner since 2021, the weekly-pay, shift-app model our paraprofessionals work under sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider, in a partnership that includes one-on-one aides and paraprofessionals.",
+  "<a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has relied on the same pipeline since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
+)}
+<h2 id="for-candidates">For teaching assistants and aides looking for work in New York City</h2>
+<p class="answer-lead">Paraprofessionals who work with FocusedEDU are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. A school can hire you permanently with no conversion fee.</p>
+<p>If you are new to the work, the Initial TA certificate is the entry point, and you will need fingerprint clearance either way. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
+${cta(
+  "Need teaching assistants or aides in New York City?",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your special classes, 1:1 assignments and the certificate each seat requires, then build a paraprofessional pipeline for your school alone: one client per region, temp-to-perm at no cost.",
+  "Comparing agencies first? See <a href=\"/compare\">how FocusedEDU compares with ESS, Kelly Education, Edustaff and Swing Education</a>. The statewide rules are on <a href=\"/paraprofessional-staffing-new-york\">paraprofessional staffing in New York</a>.",
+)}`,
+    faqs: [
+      {
+        q: "Which staffing agencies supply paraprofessionals to schools in New York City?",
+        a: "FocusedEDU supplies teaching assistants, 1:1 aides, special class paraprofessionals and substitute paraprofessionals to charter schools and private special education schools in New York City. We work with one client per region, so the aides we recruit near your school are presented only to you, and every placement is temp-to-perm at no cost.",
+      },
+      {
+        q: "How does someone become a paraprofessional in NYC Public Schools?",
+        a: "Through a principal's nomination. The nominee becomes a substitute paraprofessional after English proficiency checks, fingerprinting, NYSED-approved workshops and passing or registering for the Foundations of Classroom Support and Instruction test, and renews that status yearly. A full-time post requires at least 25 days as a substitute paraprofessional and the New York State Teaching Assistant certificate.",
+      },
+      {
+        q: "Which teaching assistant certificate does a new NYC paraprofessional apply for?",
+        a: "The Initial TA certificate. NYSED replaced the Level I, II and III titles with the Initial TA, TA Pre-Professional and TA Professional certificates, operational October 1, 2025. Level I applications closed September 30, 2025; Level II applications stay active until August 31, 2028 and Level III until August 31, 2031.",
+      },
+      {
+        q: "Do agency paraprofessionals in NYC need fingerprint clearance?",
+        a: "At a charter school, yes. NYSED's chart lists employees of contract service providers placed within a school, and applicants to public and charter schools, when the work lasts more than five days and involves direct contact with students under 21. Someone fingerprinted by the city's Board of Education after July 1, 1990 may have those results forwarded to NYSED with an OSPRA 104 form. A private school is covered by the chart only if it elects to fingerprint new employees.",
+      },
+      {
+        q: "What do 12:1:1, 8:1:1 and 6:1:1 mean?",
+        a: "They are New York special classes under 8 NYCRR 200.6(h)(4): capped at 12, 8 or 6 students before any variance under 200.6(h)(6), one special education teacher, and one or more supplementary school personnel (a teaching assistant or teacher aide) assigned during periods of instruction.",
+      },
+      {
+        q: "Can our school hire a FocusedEDU paraprofessional permanently?",
+        a: "Yes, at no cost. Every placement is temp-to-perm with no conversion fee and no buyout.",
+      },
+    ],
+    related: [
+      PARA_HUB,
+      { label: "Paraprofessional Staffing in New York", slug: "paraprofessional-staffing-new-york" },
+      { label: "New York City School Staffing", slug: "new-york-city-education-staffing" },
+      { label: "Special Education Staffing in New York", slug: "special-education-staffing-new-york" },
+      { label: "Substitute Teacher Staffing in New York", slug: "substitute-teacher-staffing-new-york" },
+      { label: "Compare K-12 Staffing Agencies", slug: "compare", href: "/compare" },
     ],
   },
 ];

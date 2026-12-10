@@ -11,6 +11,8 @@ import g_funding_contract_staff_idea_title_i_medicaid from "./funding-contract-s
 import g_k12_special_education_pay_benchmarks from "./k12-special-education-pay-benchmarks.json";
 import g_approving_staffing_agency_timesheets from "./approving-staffing-agency-timesheets.json";
 import g_what_a_staffing_agency_invoice_should_show from "./what-a-staffing-agency-invoice-should-show.json";
+import g_how_new_jersey_districts_hire_substitute_teachers_through_an_agency from "./how-new-jersey-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_indiana_districts_hire_substitute_teachers_through_an_agency from "./how-indiana-districts-hire-substitute-teachers-through-an-agency.json";
 
 const data: Record<string, GuideData> = {
   "cost-of-an-unfilled-classroom": g_cost_of_an_unfilled_classroom as GuideData,
@@ -22,6 +24,8 @@ const data: Record<string, GuideData> = {
   "k12-special-education-pay-benchmarks": g_k12_special_education_pay_benchmarks as GuideData,
   "approving-staffing-agency-timesheets": g_approving_staffing_agency_timesheets as GuideData,
   "what-a-staffing-agency-invoice-should-show": g_what_a_staffing_agency_invoice_should_show as GuideData,
+  "how-new-jersey-districts-hire-substitute-teachers-through-an-agency": g_how_new_jersey_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-indiana-districts-hire-substitute-teachers-through-an-agency": g_how_indiana_districts_hire_substitute_teachers_through_an_agency as GuideData,
 };
 
 // The leadership guides on this site. The page, the hub, the sitemap and the llms files all read this list.

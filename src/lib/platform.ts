@@ -631,7 +631,7 @@ export const platform: PlatformSuite = {
       {
         icon: "Award",
         title: "Proprietary",
-        body: "Designed and built by Focused Staffing Group. No other agency runs on it, and we own the roadmap.",
+        body: "Designed and built by Focused Staffing Group for its own placements and run by its own team. We own the roadmap. VerifAI and FSG Go are also offered to other staffing agencies.",
       },
       {
         icon: "Sparkles",

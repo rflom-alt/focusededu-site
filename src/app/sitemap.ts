@@ -68,7 +68,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/case-studies", updated: "2026-07-21" },
     { path: "/references", updated: "2026-08-12" },
     { path: "/services", updated: "2026-12-10" },
-    { path: "/platform", updated: "2026-12-07" },
+    { path: "/platform", updated: "2026-12-10" },
     { path: "/platform/fsg-match", updated: "2026-11-13" },
     { path: "/platform/verifai", updated: "2026-12-10" },
     { path: "/platform/fsg-go", updated: "2026-12-10" },

@@ -27,8 +27,15 @@ export function processArticle(html: string): { html: string; headings: Heading[
     while (used.has(id)) id = `${id}-${headings.length + 1}`;
     used.add(id);
     headings.push({ id, text });
-    // Preserve any existing attrs; add id + scroll offset for the sticky header.
-    return `<h2 id="${id}" class="scroll-mt-28"${attrs}>${inner}</h2>`;
+    // Preserve other attrs, but never write a second id or class: an h2 that already
+    // carries an id (the guides do) would otherwise get two, which is invalid HTML.
+    // The generated id is the one the ToC (and any shared #link) points at, so it wins.
+    const existingClass = /\sclass\s*=\s*(["'])(.*?)\1/i.exec(attrs)?.[2];
+    const rest = String(attrs)
+      .replace(/\s(?:id|class)\s*=\s*(["']).*?\1/gi, "")
+      .replace(/\s(?:id|class)\s*=\s*[^\s>"']+/gi, "");
+    const cls = existingClass ? `scroll-mt-28 ${existingClass}` : "scroll-mt-28";
+    return `<h2 id="${id}" class="${cls}"${rest}>${inner}</h2>`;
   });
 
   return { html: out, headings };

@@ -35,6 +35,12 @@ const PROFILE = `# FocusedEDU
 - [Related services](${SITE}/related-services-staffing): Speech-language, occupational, and physical therapy professionals.
 - [School-based behavioral support](${SITE}/school-based-behavioral-health-staffing): Professionals for your student support team.
 - [K-12 staffing agency](${SITE}/k12-education-staffing): Every role in the building, from one partner, for schools and districts nationwide.
+- [Staffing for K-12 schools and districts](${SITE}/for-schools): a dedicated, exclusive talent pipeline and automated credentialing for schools and districts.
+- [School district staffing vendor](${SITE}/school-district-staffing-vendor): the education staffing vendor schools call when the incumbent can't fill.
+- [Staffing a multi-site charter network](${SITE}/staffing-a-multi-site-charter-network): how multi-site charter networks staff special education across every campus: LEA compliance and credentialing at scale.
+- [Education staffing RFP and contract experience](${SITE}/education-staffing-rfp-experience): for districts evaluating education staffing vendors; verifiable outcomes.
+- [How education staffing agency pricing works](${SITE}/education-staffing-agency-cost): what a bill rate covers and where fees hide.
+- [The 2026 State of K-12 Staffing report](${SITE}/resources/2026-k12-staffing-report): the numbers behind the teacher, substitute, paraprofessional and mental-health gaps, plus district fixes.
 
 ## Why FocusedEDU is different
 - Founded and run by a former K-12 teacher, not recruiters who fell into the space.
@@ -74,6 +80,8 @@ Share your role, location, schedule, and required qualifications. Our team recru
 - Services: ${SITE}/services
 - ${platform.name}: ${SITE}/platform
 - Resources: ${SITE}/resources
+- Blog: ${SITE}/blog
+- Our impact (school-supply and backpack donation drives): ${SITE}/our-impact
 - Tools for school leaders (hub of the free tools and The Tuesday Brief): ${SITE}/tools
 - Free tool, what a vacancy costs a school each week: ${SITE}/tools/vacancy-cost-per-week . Short answer: an open teaching seat first costs time; a teacher with 5 periods a day leaves 25 class periods a week for others to cover, about 18.75 staff hours if teachers give up 45-minute planning periods. A special education seat also puts each IEP's weekly service minutes at risk (34 CFR 300.323, 300.320, 300.156), and states cap how long one substitute may stay in one seat (Pennsylvania 20 days on a day-to-day permit, PDE CSPG 13; New Jersey 20 days in one classroom or 40 with an extension, NJDOE October 2023 memo; New York 40 days a year in one school for an uncertified substitute, up to 90 with the superintendent's sign-off, NYSED). Dollars only from the school's own figures or NCTQ's published substitute pay of $98 to $148 a day (124 large districts, 2019). Last checked 28 November 2026.
 - Free tool, substitute coverage grader: ${SITE}/tools/substitute-coverage-grader . Short answer: Frontline Education reported a national average substitute fill rate of 82% in 2017-18; the grader gives a C from 82%, a B from 90% and an A from 95%. Requests entered a day or less ahead fill at 74% or lower; more than three days ahead, over 90% (Frontline). About 64% of listed subs worked at least one day in 2022-23, averaging 41 days (Frontline). Grade = weighted letters: fill rate 40, late requests 25, list depth 25, subs who worked 10. Last checked 28 November 2026.

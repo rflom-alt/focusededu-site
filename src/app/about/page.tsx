@@ -10,6 +10,7 @@ import { StatBand } from "@/components/sections/StatBand";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CtaBand } from "@/components/sections/CtaBand";
 
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   alternates: { canonical: "/about" },
   title: { absolute: "About FocusedEDU — K-12 Staffing Built by Educators" },
@@ -76,6 +77,7 @@ const whatWeDo: Feature[] = [
 export default function AboutPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["About", "/about"]]} />
       <PageHero
         eyebrow="About FocusedEDU"
         title="K-12 education experts."

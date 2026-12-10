@@ -6,6 +6,7 @@ import { LocationLinks, BuyerCta } from "@/components/sections/BuyerJourney";
 import { edu } from "@/lib/content";
 import { leadershipLinks } from "@/lib/guides";
 import { guideSite } from "@/lib/guides/site";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "School Staffing Guides & Resources",
   description:
@@ -57,6 +58,7 @@ const guides = [
 export default function ResourcesPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["Resources", "/resources"]]} />
       <PageHero
         eyebrow="Staffing resources"
         title="Make your next staffing decision with better information."

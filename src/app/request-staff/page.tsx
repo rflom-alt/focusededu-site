@@ -4,6 +4,7 @@ import { edu } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
 import { StaffingRequest } from "@/components/sections/StaffingRequest";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "Request School Staff",
   description:
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
 export default function RequestStaffPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["Send a staffing request", "/request-staff"]]} />
       <PageHero
         eyebrow="For hiring teams"
         title="Tell us where you need support."

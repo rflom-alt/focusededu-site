@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/motion/Reveal";
 import { CtaBand } from "@/components/sections/CtaBand";
 
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   alternates: { canonical: "/case-studies" },
   title: "K-12 Staffing Case Studies & Results",
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
 export default function CaseStudiesPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["District case studies", "/case-studies"]]} />
       <PageHero
         eyebrow="Case studies"
         title="Real schools. Real results."

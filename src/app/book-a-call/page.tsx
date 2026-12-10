@@ -4,6 +4,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
 import { CrmBooking } from "@/components/sections/CrmBooking";
 import { BookingLink } from "@/components/sections/BookingTargets";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "Book a School Staffing Call",
   description:
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
 export default function BookACallPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["Book a staffing call", "/book-a-call"]]} />
       <PageHero
         eyebrow="FocusedEDU · Staffing call"
         title="Bring your open roles. Leave with a next step."

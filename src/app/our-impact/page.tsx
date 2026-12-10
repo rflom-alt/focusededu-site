@@ -8,6 +8,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { ScrubParallax } from "@/components/motion/ScrubParallax";
 import { ContactSection } from "@/components/sections/ContactSection";
 
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   alternates: { canonical: "/our-impact" },
   title: "Our Impact — Community & Outcomes",
@@ -24,6 +25,7 @@ const points = [
 export default function OurImpactPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["Our Impact", "/our-impact"]]} />
       <PageHero
         eyebrow="Focused on Community"
         eyebrowTone="gold"

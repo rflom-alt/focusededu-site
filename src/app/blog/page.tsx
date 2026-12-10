@@ -6,6 +6,7 @@ import { BlogExplorer } from "@/components/blog/BlogExplorer";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { CompareLinks } from "@/components/compare/CompareLinks";
 
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   alternates: { canonical: "/blog" },
   title: "K-12 Staffing Insights & Resources",
@@ -29,6 +30,7 @@ const categories = CATEGORY_ORDER.filter((c) => cards.some((p) => p.category ===
 export default function BlogIndexPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["Blog", "/blog"]]} />
       <PageHero
         eyebrow="Blog"
         title="Insight for schools & educators."

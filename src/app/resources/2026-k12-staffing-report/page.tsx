@@ -7,6 +7,7 @@ import { ReportSignup } from "@/components/sections/ReportSignup";
 import { CopyChip } from "@/components/sections/CiteReport";
 import { JsonLd } from "@/components/seo/JsonLd";
 
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   alternates: { canonical: "/resources/2026-k12-staffing-report" },
   title: "The 2026 State of K-12 Staffing — Report",
@@ -79,6 +80,7 @@ const sources = ["NCES / IES", "Learning Policy Institute", "CBPP", "ASCA", "NAS
 export default function K12ReportPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["Resources", "/resources"], ["The 2026 State of K-12 Staffing report", "/resources/2026-k12-staffing-report"]]} />
       <JsonLd data={REPORT_SCHEMA} />
       {/* Hero */}
       <section className="relative overflow-hidden bg-navy-950 pt-36 pb-20 lg:pt-44 lg:pb-28">

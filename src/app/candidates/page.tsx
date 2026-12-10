@@ -10,6 +10,7 @@ import { VideoTestimonials } from "@/components/sections/VideoTestimonials";
 import { CtaBand } from "@/components/sections/CtaBand";
 import type { Step } from "@/lib/content";
 
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   alternates: { canonical: "/candidates" },
   title: "K-12 Education Jobs for Job Seekers",
@@ -80,6 +81,7 @@ const faqs: QA[] = [
 export default function CandidatesPage() {
   return (
     <>
+      <BreadcrumbJsonLd trail={[["For Job Seekers", "/candidates"]]} />
       <PageHero
         eyebrow="For Educators & Job Seekers"
         title="Join your dream team."

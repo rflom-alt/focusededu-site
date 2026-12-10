@@ -11,6 +11,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { CompareLinks } from "@/components/compare/CompareLinks";
 
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "Education Staffing Services",
   description:
@@ -66,6 +67,7 @@ export default function ServicesIndexPage() {
 
   return (
     <>
+      <BreadcrumbJsonLd trail={[["Services", "/services"]]} />
       <PageHero
         eyebrow="Staffing services"
         title="Education staffing, by role and region."

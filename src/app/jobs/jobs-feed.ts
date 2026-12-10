@@ -49,6 +49,8 @@ type RawPosting = {
   description?: string | null;
   requirements?: string | null;
   benefits?: string | null;
+  /** Only a zip the posting's own text publishes for its city (the board sets it; never guessed). */
+  postalCode?: string | null;
 };
 
 export type Job = {
@@ -59,6 +61,8 @@ export type Job = {
   region: string; // two-letter code when the state is recognised
   regionName: string;
   country: string | null;
+  /** The board's postalCode: a zip the posting itself publishes, else null. */
+  postalCode: string | null;
   setting: string | null;
   shift: string | null;
   schedule: string | null;
@@ -270,6 +274,7 @@ function toJob(p: RawPosting, now: number): Job | null {
     region: code ?? state,
     regionName: code ? STATES[code] : state,
     country: code ? "US" : null,
+    postalCode: /^\d{5}$/.test(p.postalCode ?? "") ? p.postalCode! : null,
     setting: p.setting?.trim() || null,
     shift: p.shift?.trim() || null,
     schedule: p.schedule?.trim() || null,
@@ -431,11 +436,19 @@ export function jobPostingSchema(job: Job, pageUrl: string) {
         "@type": "PostalAddress",
         ...(job.city ? { addressLocality: job.city } : {}),
         ...(job.region ? { addressRegion: job.region } : {}),
+        ...(job.postalCode ? { postalCode: job.postalCode } : {}),
         // Every role on the board is in the United States.
         addressCountry: "US",
       },
     },
-    ...(job.remote ? { jobLocationType: "TELECOMMUTE" } : {}),
+    ...(job.remote
+      ? {
+          jobLocationType: "TELECOMMUTE",
+          applicantLocationRequirements: { "@type": "Country", name: "USA" },
+        }
+      : {}),
+    // FocusedEDU lists K-12 school roles only.
+    industry: "Education",
     ...(job.pay
       ? {
           baseSalary: {

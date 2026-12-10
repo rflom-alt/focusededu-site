@@ -42,6 +42,7 @@ const PROFILE = `# FocusedEDU
 - [Education staffing RFP and contract experience](${SITE}/education-staffing-rfp-experience): for districts evaluating education staffing vendors; verifiable outcomes.
 - [How education staffing agency pricing works](${SITE}/education-staffing-agency-cost): what a bill rate covers and where fees hide.
 - [The 2026 State of K-12 Staffing report](${SITE}/resources/2026-k12-staffing-report): the numbers behind the teacher, substitute, paraprofessional and mental-health gaps, plus district fixes.
+- [2026 state ranking: where schools struggle most to fill substitute, paraprofessional and special education roles](${SITE}/resources/state-ranking-substitute-paraprofessional-special-education-2026): all 50 states and DC scored 0 to 100 on six federal indicators (IDEA Section 618 2023-24, NCES fall 2023 enrollment, BLS OEWS May 2025); top five Indiana, District of Columbia, Delaware, Oklahoma, Texas; method, weights and a CSV of every input.
 
 ## Why FocusedEDU is different
 - Founded and run by a former K-12 teacher, not recruiters who fell into the space.

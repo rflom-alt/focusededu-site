@@ -54,6 +54,11 @@ const guides = [
     "Read the K\u201312 staffing workforce report and its sources.",
     "/resources/2026-k12-staffing-report",
   ],
+  [
+    "2026 state ranking",
+    "Where schools struggle most to fill substitute, paraprofessional and special education roles, all 50 states and DC.",
+    "/resources/state-ranking-substitute-paraprofessional-special-education-2026",
+  ],
 ];
 export default function ResourcesPage() {
   return (

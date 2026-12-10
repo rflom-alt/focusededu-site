@@ -15,6 +15,7 @@ import { ToolLinks, stateOf } from "@/components/tools/ToolLinks";
 import { getOpenSchoolJobs } from "@/app/jobs/jobs-feed";
 import { CompareLinks } from "@/components/compare/CompareLinks";
 import { COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
+import { RANKING, RANKING_PATH, rankingRowFor } from "@/lib/support-staff-ranking";
 
 type Params = { params: Promise<{ service: string }> };
 
@@ -401,6 +402,37 @@ export default async function ServicePageRoute({ params }: Params) {
                     : undefined
                 }
               />
+            </div>
+          </section>
+        );
+      })()}
+
+      {(() => {
+        // 2026 state ranking (src/lib/support-staff-ranking.ts): on substitute, paraprofessional and special education
+        // pages in the ten states under the most pressure.
+        if (!/^(substitute-teacher-staffing|paraprofessional-staffing|special-education-staffing)-/.test(page.slug)) return null;
+        const r = rankingRowFor(stateOf(page.areaServed));
+        if (!r || r.rank > 10) return null;
+        const place = r.state === "District of Columbia" ? "Washington, DC" : r.state;
+        return (
+          <section className="bg-white pb-6">
+            <div className="container-x mx-auto max-w-3xl">
+              <Link
+                href={RANKING_PATH}
+                className="group block rounded-2xl border border-teal-500/30 bg-teal-500/[0.05] p-7 transition hover:border-teal-500/60"
+              >
+                <span className="text-xs font-semibold uppercase tracking-wide text-teal-700">2026 state ranking</span>
+                <span className="mt-2 block text-xl font-semibold text-navy-950 sm:text-2xl">
+                  {`${place} ranks No. ${r.rank} of ${RANKING.length} for pressure to fill substitute, paraprofessional and special education roles`}
+                </span>
+                <span className="mt-2 block leading-relaxed text-slate-ink">
+                  Our ranking of all 50 states and DC from federal special education and pay data, with the method and every input.
+                </span>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700">
+                  See the ranking
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                </span>
+              </Link>
             </div>
           </section>
         );

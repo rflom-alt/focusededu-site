@@ -154,6 +154,14 @@ export default function CompareHubPage() {
             </p>
           </div>
 
+          <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-cloud bg-mist p-6 text-lg leading-relaxed text-slate-ink">
+            <p>
+              {linkifyPaths(
+                "Where is it hardest to find subs, paras and special education staff? Our [2026 state ranking](/resources/state-ranking-substitute-paraprofessional-special-education-2026) scores all 50 states and DC on six federal measures, with the method and a CSV of every input.",
+              )}
+            </p>
+          </div>
+
           <h2 className="mx-auto mt-16 max-w-3xl text-2xl font-semibold text-navy-950 sm:text-3xl">The head-to-heads</h2>
           <div className="mx-auto mt-6 grid max-w-3xl gap-4 sm:grid-cols-2">
             {comparePages.map((p) => (

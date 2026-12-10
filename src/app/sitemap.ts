@@ -5,6 +5,7 @@ import { caseStudies } from "@/lib/case-studies";
 import { servicePages } from "@/lib/service-pages";
 import { comparePages, COMPARE_BASE, COMPARE_UPDATED, COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
 import { stateOf } from "@/components/tools/ToolLinks";
+import { RANKING_PATH, RANKING_PUBLISHED } from "@/lib/support-staff-ranking";
 import { BRIEFING_PATH, BRIEFING_UPDATED, ISSUES } from "@/lib/briefing";
 import { getOpenSchoolJobsFresh } from "@/app/jobs/jobs-feed";
 import {
@@ -76,6 +77,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/jobs", updated: "2026-10-18" },
     { path: "/blog", updated: "2026-12-10" },
     { path: "/resources/2026-k12-staffing-report", updated: "2026-09-29" },
+    { path: RANKING_PATH, updated: RANKING_PUBLISHED },
     // FocusedEDU vs ESS / Kelly Education / Edustaff / Swing Education, and the alternatives hub (src/lib/compare-pages.ts).
     { path: COMPARE_BASE, updated: COMPARE_UPDATED },
     ...comparePages.map((p) => ({ path: `${COMPARE_BASE}/${p.slug}`, updated: COMPARE_UPDATED })),

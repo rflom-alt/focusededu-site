@@ -47,6 +47,7 @@ export function softwareSchema(suite: PlatformSuite, product: PlatformProduct) {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
     provider: { "@id": suite.providerId },
+    ...(product.ownSite ? { sameAs: [product.ownSite.href] } : {}),
     audience: { "@type": "Audience", audienceType: suite.audience },
     offers: {
       "@type": "Offer",

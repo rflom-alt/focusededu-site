@@ -90,6 +90,11 @@ export type PlatformProduct = {
   /** Three figures under the hero: from the product itself or this site's published results. */
   stats: Stat[];
   problem: { title: string; body: string[] };
+  /**
+   * The product's own website, where it is sold on its own. Printed under the overview and set as the
+   * product's sameAs in structured data, so search engines and assistants tie this page to that site.
+   */
+  ownSite?: { before: string; label: string; href: string; after: string };
   visual: PlatformVisual;
   /** A real screen, shown at full width where one exists on this site's own demo data. */
   screen?: { eyebrow: string; title: string; body: string; visual: PlatformVisual };

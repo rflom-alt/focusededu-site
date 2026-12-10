@@ -181,6 +181,12 @@ const verifai: PlatformProduct = {
       "VerifAI moves that check to the front. Each professional uploads documents in one place. AI reads every one on arrival, our credentialing team approves it, and the platform tracks every expiration date from then on.",
     ],
   },
+  ownSite: {
+    before: "Schools and staffing agencies that run their own hiring can use VerifAI too. It is sold on its own as ",
+    label: "credential and clearance tracking software for staffing agencies and schools",
+    href: "https://verif-ai.co/",
+    after: ".",
+  },
   visual: {
     kind: "presentation",
     subject: "Candidate Presentation: Jordan Ellis",

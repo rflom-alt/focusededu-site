@@ -213,6 +213,18 @@ export function ProblemSplit({
               {p}
             </p>
           ))}
+          {product.ownSite && (
+            <p className="mt-4 text-lg leading-relaxed text-slate-ink">
+              {product.ownSite.before}
+              <a
+                href={product.ownSite.href}
+                className="font-semibold text-teal-700 underline decoration-teal-700/30 underline-offset-4 transition-colors hover:text-teal-800"
+              >
+                {product.ownSite.label}
+              </a>
+              {product.ownSite.after}
+            </p>
+          )}
           <div className="mt-9">
             <Button href={cta.href}>{cta.label}</Button>
           </div>

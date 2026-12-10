@@ -56,7 +56,7 @@ export const substituteStatePagesNationalC: ServicePage[] = [
       },
       {
         heading: "How FocusedEDU staffs Colorado substitute programs",
-        body: "We already staff in Colorado. Lotus School for Excellence in Aurora is a client, and its HR director, Kelly Hamm, put the reason in writing: she could move a contract employee to permanent status without a buyout fee. That is our temp-to-perm model, and it applies to every substitute we place — a long-term sub who proves out can become your teacher with no conversion fee.\n\nEvery Colorado substitute arrives with a CDE substitute authorization and the CBI and FBI fingerprint check behind it, and our credentialing system tracks the authorization's expiration and any district-level check your HR office requires. Automated credentialing cuts typical time-to-hire roughly in half. Our substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. For special education, paraprofessional, and related-services staffing in the state, see our [Colorado substitute, special education, and K-12 staffing](/colorado-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We already staff in Colorado. Lotus School for Excellence in Aurora is a client, and its HR director, Kelly Hamm, has written us a letter of recommendation. Our temp-to-perm term applies to every substitute we place: a long-term sub who proves out can become your teacher, and converting a worker to your own staff is free after 800 hours worked.\n\nEvery Colorado substitute arrives with a CDE substitute authorization and the CBI and FBI fingerprint check behind it, and our credentialing system tracks the authorization's expiration and any district-level check your HR office requires. Automated credentialing cuts typical time-to-hire roughly in half. Our substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. For special education, paraprofessional, and related-services staffing in the state, see our [Colorado substitute, special education, and K-12 staffing](/colorado-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="co-substitute-requirements">Colorado substitute teacher requirements and clearances</h2>
@@ -71,7 +71,7 @@ export const substituteStatePagesNationalC: ServicePage[] = [
 ${whereWeStaff(
   "Colorado",
   "We staff substitute programs for districts, BOCES, and charter schools across Colorado, with Aurora already on our client list and recruiting built around the Front Range.",
-  "That includes Denver; Aurora, home to Aurora Public Schools and Cherry Creek; the west and south metro — Jefferson County and Douglas County; the north metro — Adams 12, Brighton and District 27J, and Thornton; Boulder and Longmont, served by Boulder Valley and St. Vrain Valley; Fort Collins and Poudre; Colorado Springs, including Academy 20 and District 49; and Greeley. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes Denver; Aurora, home to Aurora Public Schools and Cherry Creek; the west and south metro — Jefferson County and Douglas County; the north metro — Adams 12, Brighton and District 27J, and Thornton; Boulder and Longmont, served by Boulder Valley and St. Vrain Valley; Fort Collins and Poudre; Colorado Springs, including Academy 20 and District 49; and Greeley. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 <p>In Colorado itself, Lotus School for Excellence in Aurora has partnered with FocusedEDU and recommended us in writing; read the letter on our <a href="/references">references page</a>.</p>
@@ -93,15 +93,15 @@ ${cta("Colorado")}`,
       },
       {
         q: "Do you already work with Colorado schools?",
-        a: "Yes. Lotus School for Excellence in Aurora is a client, and its HR director, Kelly Hamm, has written a letter of recommendation citing the ability to move a contract employee to permanent status without a buyout fee. The letter is on our references page.",
+        a: "Yes. Lotus School for Excellence in Aurora is a client, and its HR director, Kelly Hamm, has written a letter of recommendation. The letter is on our references page.",
       },
       {
         q: "What fill rate can a Colorado district expect?",
         a: "Fill rates depend on your absence volume and region, so we report yours on a regular cadence rather than quoting one number. Our reference point is an existing client: at Odyssey Public Charter School in Wilmington, Delaware, our model sustains a 95% day-to-day substitute fill rate, a 40%+ improvement over the previous provider.",
       },
       {
-        q: "Will you also staff the district next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we build for your schools serves only your buildings. Every placement is temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -154,7 +154,7 @@ ${cta("Colorado")}`,
       },
       {
         heading: "How FocusedEDU staffs Connecticut substitute programs",
-        body: "We verify the bachelor's degree, complete the DCF registry check and the state and national criminal history checks, and record each check's date, because Connecticut lets a check within the prior year satisfy a new employer and requires continuously employed substitutes to be rechecked at least every five years. Our credentialing system counts school days per assignment and flags day 60 in advance, with the ED 175 file ready for your district to submit. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
+        body: "We verify the bachelor's degree, complete the DCF registry check and the state and national criminal history checks, and record each check's date, because Connecticut lets a check within the prior year satisfy a new employer and requires continuously employed substitutes to be rechecked at least every five years. Our credentialing system counts school days per assignment and flags day 60 in advance, with the ED 175 file ready for your district to submit. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
       },
     ],
     richHtml: `<h2 id="ct-substitute-requirements">Connecticut substitute teacher requirements and clearances</h2>
@@ -168,7 +168,7 @@ ${cta("Colorado")}`,
 ${whereWeStaff(
   "Connecticut",
   "We staff substitute programs for districts, regional districts, and charter schools across Connecticut, with recruiting built around the state's largest cities and their suburbs.",
-  "That includes Bridgeport, Stamford, Norwalk, and Danbury in Fairfield County; New Haven and Meriden; Hartford, West Hartford, and New Britain; and Waterbury. Because we work with one client per region, the first district or charter to sign in an area gets the substitute pool we build there.",
+  "That includes Bridgeport, Stamford, Norwalk, and Danbury in Fairfield County; New Haven and Meriden; Hartford, West Hartford, and New Britain; and Waterbury. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The measure that matters in a substitute program is day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has sustained a 95% day-to-day fill rate since 2021, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Connecticut", "Connecticut substitutes need a bachelor's degree (a partner district can request a Commissioner's waiver if you do not have one), a DCF registry check, and state and national criminal history checks. If you hold 12 credits in a subject, you can also cover long-term assignments on a district-requested authorization; we tell you which steps to take first.")}
@@ -197,7 +197,7 @@ ${cta("Connecticut")}`,
       },
       {
         q: "What does it cost to hire a long-term sub permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost, with no conversion fee and no buyout. We also work with one client per region, so the pool we build for you serves only your schools.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement can be temp-to-perm, so a long-term sub who earns a permanent contract in your building can join your own staff.",
       },
     ],
     related: [
@@ -250,7 +250,7 @@ ${cta("Connecticut")}`,
       },
       {
         heading: "How FocusedEDU staffs Wisconsin substitute programs",
-        body: "We record each Wisconsin substitute's DPI document — short-term permit, long-term license, or full license — at onboarding and count consecutive days per assignment, so a permit holder is never scheduled past day 45 and a long leave goes to a sub licensed for the subject from the start. Every candidate completes DPI's background investigation before being presented. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We record each Wisconsin substitute's DPI document — short-term permit, long-term license, or full license — at onboarding and count consecutive days per assignment, so a permit holder is never scheduled past day 45 and a long leave goes to a sub licensed for the subject from the start. Every candidate completes DPI's background investigation before being presented. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="wi-substitute-requirements">Wisconsin substitute teacher requirements and clearances</h2>
@@ -264,7 +264,7 @@ ${cta("Connecticut")}`,
 ${whereWeStaff(
   "Wisconsin",
   "We staff substitute programs for districts, independent charter schools, and CESAs across Wisconsin, with recruiting built around the state's largest cities.",
-  "That includes Milwaukee and its suburbs, including West Allis-West Milwaukee and Waukesha; Madison; Kenosha and Racine; Green Bay and the Fox Valley, including Appleton and Oshkosh; Eau Claire; Sheboygan; and Janesville. Because we work with one client per region, the first district or charter to sign in a metro gets the substitute pool we build there.",
+  "That includes Milwaukee and its suburbs, including West Allis-West Milwaukee and Waukesha; Madison; Kenosha and Racine; Green Bay and the Fox Valley, including Appleton and Oshkosh; Eau Claire; Sheboygan; and Janesville. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Wisconsin", "Wisconsin substitutes need a DPI Three-Year Short-Term Substitute Permit — an associate degree or higher plus an approved substitute training program, or junior standing in an approved educator preparation program — or a Five-Year Long-Term Substitute License if you have completed a preparation program. DPI runs the background investigation as part of the application, and we walk you through ELO.")}
@@ -292,8 +292,8 @@ ${cta("Wisconsin")}`,
         a: "Fill rates depend on your absence volume and region, so we report yours on a regular cadence rather than quoting one number. Our reference point is an existing client: at Odyssey Public Charter School in Wilmington, Delaware, our model sustains a 95% day-to-day substitute fill rate, a 40%+ improvement over the previous provider.",
       },
       {
-        q: "Will you also staff the district next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we build for your schools serves only your buildings. Every placement is temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -346,7 +346,7 @@ ${cta("Wisconsin")}`,
       },
       {
         heading: "How FocusedEDU staffs Virginia substitute programs",
-        body: "We verify every Virginia substitute against the hiring division's posted qualifications, complete fingerprinting through the Central Criminal Records Exchange and the FBI, and deliver the contractor certification the division is required to obtain from us. Our credentialing system counts teaching days per vacancy, flags day 90 and the 180-day cap in advance, and prepares the superintendent's extension request when a division needs one. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your division are not presented to the division next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
+        body: "We verify every Virginia substitute against the hiring division's posted qualifications, complete fingerprinting through the Central Criminal Records Exchange and the FBI, and deliver the contractor certification the division is required to obtain from us. Our credentialing system counts teaching days per vacancy, flags day 90 and the 180-day cap in advance, and prepares the superintendent's extension request when a division needs one. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
       },
     ],
     richHtml: `<h2 id="va-substitute-requirements">Virginia substitute teacher requirements and clearances</h2>
@@ -360,7 +360,7 @@ ${cta("Wisconsin")}`,
 ${whereWeStaff(
   "Virginia",
   "We staff substitute programs for school divisions and public charter schools across Virginia, with recruiting built around Northern Virginia, Hampton Roads, and the Richmond metro.",
-  "That includes Fairfax, Prince William, Loudoun, Arlington, and Stafford counties and the cities of Manassas and Alexandria in Northern Virginia; Virginia Beach, Chesapeake, Norfolk, and Newport News in Hampton Roads; and Richmond, Chesterfield County, and Henrico County. Because we work with one client per region, the first division or charter to sign in a metro gets the substitute pool we build there.",
+  "That includes Fairfax, Prince William, Loudoun, Arlington, and Stafford counties and the cities of Manassas and Alexandria in Northern Virginia; Virginia Beach, Chesapeake, Norfolk, and Newport News in Hampton Roads; and Richmond, Chesterfield County, and Henrico County. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The measure that matters in a substitute program is day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has sustained a 95% day-to-day fill rate since 2021, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Virginia", "Virginia substitutes must be at least 18 with a high school diploma or approved equivalency, meet the hiring division's own qualifications, and complete fingerprinting through the Central Criminal Records Exchange and the FBI. A bachelor's degree opens long-term vacancy assignments beyond 90 teaching days; we match you to the divisions where you already qualify.")}
@@ -388,8 +388,8 @@ ${cta("Virginia")}`,
         a: "Fill rates depend on your absence volume and region, so we report yours on a regular cadence rather than quoting one number. Our reference point is an existing client: at Odyssey Public Charter School in Wilmington, Delaware, our model sustains a 95% day-to-day substitute fill rate, a 40%+ improvement over the previous provider.",
       },
       {
-        q: "Will you also staff the division next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we build for your schools serves only your buildings. Every placement is temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -442,7 +442,7 @@ ${cta("Virginia")}`,
       },
       {
         heading: "How FocusedEDU staffs North Carolina substitute programs",
-        body: "We already staff in North Carolina: Charlotte-Mecklenburg Schools, one of the largest districts in the state, is a client. We verify every substitute against the hiring LEA's own qualifications, complete the criminal history check the board's policy requires, and run the annual sex offender registry check the state requires of contractual personnel. Our credentialing system records license status, so your payroll office knows which rate applies, and flags assignments that are vacancies rather than leaves. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district are not presented to the county next door. Every placement is temp-to-perm at no cost. For special education, paraprofessional, and related-services staffing in the state, see our [North Carolina substitute, special education, and K-12 staffing](/north-carolina-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We already staff in North Carolina: Charlotte-Mecklenburg Schools, one of the largest districts in the state, is a client. We verify every substitute against the hiring LEA's own qualifications, complete the criminal history check the board's policy requires, and run the annual sex offender registry check the state requires of contractual personnel. Our credentialing system records license status, so your payroll office knows which rate applies, and flags assignments that are vacancies rather than leaves. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For special education, paraprofessional, and related-services staffing in the state, see our [North Carolina substitute, special education, and K-12 staffing](/north-carolina-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="nc-substitute-requirements">North Carolina substitute teacher requirements and clearances</h2>
@@ -456,7 +456,7 @@ ${cta("Virginia")}`,
 ${whereWeStaff(
   "North Carolina",
   "We staff substitute programs for districts and charter schools across North Carolina, with Charlotte-Mecklenburg Schools already a client and recruiting built around the state's largest metros.",
-  "That includes Charlotte and the surrounding Union, Cabarrus, and Gaston counties; Raleigh and Wake County, with Durham and Johnston County; the Triad — Greensboro and Guilford County, and Winston-Salem/Forsyth County; Fayetteville and Cumberland County; Asheville and Buncombe County; and Wilmington and New Hanover County. Because we work with one client per region, the first district or charter to sign in a metro gets the substitute pool we build there.",
+  "That includes Charlotte and the surrounding Union, Cabarrus, and Gaston counties; Raleigh and Wake County, with Durham and Johnston County; the Triad — Greensboro and Guilford County, and Winston-Salem/Forsyth County; Fayetteville and Cumberland County; Asheville and Buncombe County; and Wilmington and New Hanover County. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("North Carolina", "North Carolina has no state license requirement for substitutes; each LEA sets its own, and every substitute is checked under the local board's criminal history policy and the sex offender registry rule for contractual personnel. Licensed teachers earn the higher substitute rate, and we match every candidate to the districts where they already qualify.")}
@@ -483,8 +483,8 @@ ${cta("North Carolina")}`,
         a: "Fill rates depend on your absence volume and region, so we report yours on a regular cadence rather than quoting one number. Our reference point is an existing client: at Odyssey Public Charter School in Wilmington, Delaware, our model sustains a 95% day-to-day substitute fill rate, a 40%+ improvement over the previous provider.",
       },
       {
-        q: "Will you also staff the county next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we build for your schools serves only your buildings. Every placement is temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [

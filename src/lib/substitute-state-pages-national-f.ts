@@ -80,7 +80,7 @@ export const substituteStatePagesNationalF: ServicePage[] = [
       },
       {
         heading: "How FocusedEDU staffs Nevada substitute programs",
-        body: "Every Nevada substitute we place holds an NDE substitute license or a teaching license, with the fingerprint checks and registry authorization that licensure requires. Our credentialing system records whether each assignment covers a contracted teacher or a vacancy, counts vacancy days against the 60-day limit, and keeps the employment-history disclosure record Nevada requires of independent contractors ready for your district. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your schools are not presented to the district or charter next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "Every Nevada substitute we place holds an NDE substitute license or a teaching license, with the fingerprint checks and registry authorization that licensure requires. Our credentialing system records whether each assignment covers a contracted teacher or a vacancy, counts vacancy days against the 60-day limit, and keeps the employment-history disclosure record Nevada requires of independent contractors ready for your district. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="nv-substitute-requirements">Nevada substitute teacher requirements and clearances</h2>
@@ -96,7 +96,7 @@ export const substituteStatePagesNationalF: ServicePage[] = [
 ${whereWeStaff(
   "Nevada",
   "We staff substitute programs for school districts and charter schools across Nevada, with recruiting built around the Las Vegas valley and Reno-Sparks.",
-  "That includes the Clark County School District across Las Vegas, Henderson, and North Las Vegas; the Washoe County School District in Reno and Sparks; the Carson City School District; Elko County; and Nye County around Pahrump. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes the Clark County School District across Las Vegas, Henderson, and North Las Vegas; the Washoe County School District in Reno and Sparks; the Carson City School District; Elko County; and Nye County around Pahrump. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The figure that separates substitute partners is day-to-day fill rate. Ours is measured at Odyssey Public Charter School in Wilmington, Delaware, an existing client since 2021, where our weekly-pay, app-based substitute model holds day-to-day coverage at 95%, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Nevada", "You will need an NDE special license with a substitute endorsement — 60 college semester hours or an associate's degree qualifies you — applied for through OPAL, with fingerprints for state and FBI checks. We tell you exactly what to upload and track your renewal for you.")}
@@ -157,7 +157,7 @@ ${cta("Nevada")}`,
       },
       {
         heading: "How FocusedEDU staffs Utah substitute programs",
-        body: "We complete the FBI and BCI fingerprint check on every Utah substitute before a first assignment, flag which of our subs hold a Utah educator license so your district can put licensed educators first, and verify license status for anyone who has held one. Utah law bars districts from charging contract employees the background-check fee, and FocusedEDU never passes that cost to a substitute. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
+        body: "We complete the FBI and BCI fingerprint check on every Utah substitute before a first assignment, flag which of our subs hold a Utah educator license so your district can put licensed educators first, and verify license status for anyone who has held one. Utah law bars districts from charging contract employees the background-check fee, and FocusedEDU never passes that cost to a substitute. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
       },
     ],
     richHtml: `<h2 id="ut-substitute-requirements">Utah substitute teacher requirements and clearances</h2>
@@ -169,7 +169,7 @@ ${cta("Nevada")}`,
 ${whereWeStaff(
   "Utah",
   "We staff substitute programs for school districts and charter schools across Utah, with recruiting built along the Wasatch Front and in Southern Utah.",
-  "That includes the Salt Lake City School District, Granite, Canyons, and Jordan in Salt Lake County; Davis, Weber, and Ogden City to the north; Alpine, Provo City, and Nebo in Utah County; and the Washington County School District around St. George. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes the Salt Lake City School District, Granite, Canyons, and Jordan in Salt Lake County; Davis, Weber, and Ogden City to the north; Alpine, Provo City, and Nebo in Utah County; and the Washington County School District around St. George. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("Compare substitute partners on the share of absences they actually fill. Our reference point is an existing client, Odyssey Public Charter School in Wilmington, Delaware, where since 2021 our weekly-pay, app-based substitute model has filled 95% of day-to-day absences, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Utah", "Utah allows licensed and non-licensed substitutes, and since May 6, 2026 long-term assignments no longer require a teaching license. Every substitute clears a fingerprint-based FBI and Utah BCI check before starting, which we arrange, and Utah law bars districts from charging contract employees that fee.")}
@@ -193,8 +193,8 @@ ${cta("Utah")}`,
       },
       fillRateFaq("Utah"),
       {
-        q: "Will you also staff the district next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we recruit in your area serves only your schools. Every placement is also temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [HUB, sibling("Nevada"), sibling("Arizona"), sibling("Colorado"), SPED_HUB, PARA_HUB, K12_HUB],
@@ -235,7 +235,7 @@ ${cta("Utah")}`,
       },
       {
         heading: "How FocusedEDU staffs Iowa substitute programs",
-        body: "We record each Iowa substitute's credential and match it to the assignment: authorization holders to short absences, substitute license holders to leaves and vacancies. Our credentialing system counts days per assignment, flags an authorization holder at day 8 so your administrator can file a board extension if the need is documented, and keeps the registry and court-record reviews Iowa requires for substitute and contract employees. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We record each Iowa substitute's credential and match it to the assignment: authorization holders to short absences, substitute license holders to leaves and vacancies. Our credentialing system counts days per assignment, flags an authorization holder at day 8 so your administrator can file a board extension if the need is documented, and keeps the registry and court-record reviews Iowa requires for substitute and contract employees. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="ia-substitute-requirements">Iowa substitute teacher requirements and clearances</h2>
@@ -249,7 +249,7 @@ ${cta("Utah")}`,
 ${whereWeStaff(
   "Iowa",
   "We staff substitute programs for school districts and accredited nonpublic schools across Iowa, with recruiting built around Des Moines and the state's other large metros.",
-  "That includes Des Moines Public Schools, Ankeny, and West Des Moines; the Cedar Rapids Community School District; Davenport in the Quad Cities; the Iowa City Community School District; Sioux City; Waterloo; and Council Bluffs. Because we work with one client per region, the first district to sign in a metro gets the substitute pool we build there.",
+  "That includes Des Moines Public Schools, Ankeny, and West Des Moines; the Cedar Rapids Community School District; Davenport in the Quad Cities; the Iowa City Community School District; Sioux City; Waterloo; and Council Bluffs. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The honest way to compare substitute partners is day-to-day fill rate. Our reference point is Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school and FocusedEDU client since 2021: our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate there, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Iowa", "With an associate degree or 60 college semester hours plus the 15-hour workshop you qualify for the BoEE substitute authorization; if you are eligible for an Iowa teaching license, the substitute license opens assignments of up to 90 days. We walk you through the fingerprinting and registry checks the Board requires.")}
@@ -270,7 +270,7 @@ ${cta("Iowa")}`,
       fillRateFaq("Iowa"),
       {
         q: "What does it cost to hire one of your long-term subs permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost: if a long-term sub earns a permanent contract in your building, there is no conversion fee and no buyout.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement can be temp-to-perm, so a long-term sub who earns a permanent contract in your building can join your own staff.",
       },
     ],
     related: [HUB, sibling("Minnesota"), sibling("Missouri"), sibling("Wisconsin"), SPED_HUB, PARA_HUB, RELATED_HUB],
@@ -311,7 +311,7 @@ ${cta("Iowa")}`,
       },
       {
         heading: "How FocusedEDU staffs Arkansas substitute programs",
-        body: "Every Arkansas substitute we place clears state and FBI fingerprint checks and the Child Maltreatment Central Registry before a first assignment, under the same rules DESE applies to districts. Our credentialing system counts consecutive instructional days per class, routes degree-holding or licensed subs to assignments likely to run past 60 days, and prepares the long-term substitute waiver documentation your office files each semester. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
+        body: "Every Arkansas substitute we place clears state and FBI fingerprint checks and the Child Maltreatment Central Registry before a first assignment, under the same rules DESE applies to districts. Our credentialing system counts consecutive instructional days per class, routes degree-holding or licensed subs to assignments likely to run past 60 days, and prepares the long-term substitute waiver documentation your office files each semester. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
       },
     ],
     richHtml: `<h2 id="ar-substitute-requirements">Arkansas substitute teacher requirements and clearances</h2>
@@ -323,7 +323,7 @@ ${cta("Iowa")}`,
 ${whereWeStaff(
   "Arkansas",
   "We staff substitute programs for school districts, open-enrollment charter schools, and education service cooperatives across Arkansas, with recruiting built around central Arkansas and Northwest Arkansas.",
-  "That includes the Little Rock School District, Pulaski County Special School District, and North Little Rock School District; Springdale, Rogers, Bentonville, and Fayetteville in Northwest Arkansas; Fort Smith Public Schools; Conway Public Schools; and Jonesboro Public Schools. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes the Little Rock School District, Pulaski County Special School District, and North Little Rock School District; Springdale, Rogers, Bentonville, and Fayetteville in Northwest Arkansas; Fort Smith Public Schools; Conway Public Schools; and Jonesboro Public Schools. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("Day-to-day fill rate is what a district should hold a substitute partner to. Our reference point is an existing client, Odyssey Public Charter School in Wilmington, Delaware: since 2021 our weekly-pay, app-based substitute model has kept day-to-day coverage at a 95% fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Arkansas", "A high school diploma or equivalency qualifies you for day-to-day substitute work in Arkansas; with a bachelor's degree or an Arkansas teaching license you can also take long-term assignments past 60 days. You will need state and FBI fingerprint checks and a Child Maltreatment Central Registry check, which we arrange.")}
@@ -348,8 +348,8 @@ ${cta("Arkansas")}`,
       },
       fillRateFaq("Arkansas"),
       {
-        q: "Will you also staff the district next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we recruit in your area serves only your schools. Every placement is also temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [HUB, sibling("Louisiana"), sibling("Oklahoma"), sibling("Missouri"), SPED_HUB, PARA_HUB, K12_HUB],
@@ -390,7 +390,7 @@ ${cta("Arkansas")}`,
       },
       {
         heading: "How FocusedEDU staffs Kansas substitute programs",
-        body: "We record each Kansas substitute's license type and degree status, route standard-license holders to long assignments, and count days per assignment and per semester so no one crosses a limit unnoticed. Every substitute is fingerprinted for the KBI and FBI check KSDE requires before licensure, and our credentialing system tracks each license's expiration. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your USD are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We record each Kansas substitute's license type and degree status, route standard-license holders to long assignments, and count days per assignment and per semester so no one crosses a limit unnoticed. Every substitute is fingerprinted for the KBI and FBI check KSDE requires before licensure, and our credentialing system tracks each license's expiration. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="ks-substitute-requirements">Kansas substitute teacher requirements and clearances</h2>
@@ -404,7 +404,7 @@ ${cta("Arkansas")}`,
 ${whereWeStaff(
   "Kansas",
   "We staff substitute programs for unified school districts and charter schools across Kansas, with recruiting built around Wichita and the Kansas side of the Kansas City metro.",
-  "That includes Wichita Public Schools (USD 259); Olathe, Blue Valley, and Shawnee Mission in Johnson County; Kansas City Kansas Public Schools; Topeka Public Schools; Lawrence; Manhattan-Ogden; and Salina. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes Wichita Public Schools (USD 259); Olathe, Blue Valley, and Shawnee Mission in Johnson County; Kansas City Kansas Public Schools; Topeka Public Schools; Lawrence; Manhattan-Ogden; and Salina. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("Fill rate is the first number to ask any substitute partner for. Ours comes from an existing client, Odyssey Public Charter School in Wilmington, Delaware, where since 2021 our weekly-pay, app-based substitute model has run a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Kansas", "With 60 college semester hours you qualify for KSDE's emergency substitute license; without them, a high school diploma plus the Greenbush training modules and a district's verification of hire can qualify you. A bachelor's degree and an approved teacher education program qualify you for the standard substitute license and assignments of up to 90 days. Fingerprints for the KBI and FBI check come first, and we arrange them.")}

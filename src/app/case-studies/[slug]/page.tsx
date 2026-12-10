@@ -259,7 +259,7 @@ export default async function CaseStudyPage({ params }: Params) {
 
       <CtaBand
         title="Could your school be the next story?"
-        body="See how a dedicated, exclusive talent pipeline changes the way your school hires."
+        body="See how a K-12 pipeline you choose from changes the way your school hires."
         primary={edu.cta.primary}
         secondary={{ label: "Browse all case studies", href: "/case-studies" }}
         note="Free 30-minute call · No cost · No obligation"

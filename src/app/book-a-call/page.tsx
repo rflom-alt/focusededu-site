@@ -8,12 +8,12 @@ import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "Book a School Staffing Call",
   description:
-    "Book a free 30-minute discovery call with FocusedEDU. Share your staffing challenge and see how a dedicated, exclusive K-12 pipeline works.",
+    "Book a free 30-minute discovery call with FocusedEDU. Share your staffing challenge and see how a K-12 pipeline you choose from works.",
   alternates: { canonical: "/book-a-call" },
   openGraph: {
     title: "Book a School Staffing Call",
     description:
-      "Book a free 30-minute discovery call with FocusedEDU. Share your staffing challenge and see how a dedicated, exclusive K-12 pipeline works.",
+      "Book a free 30-minute discovery call with FocusedEDU. Share your staffing challenge and see how a K-12 pipeline you choose from works.",
     url: "/book-a-call",
     type: "website",
     // Declaring openGraph replaces the inherited object, which drops the
@@ -52,9 +52,9 @@ export default function BookACallPage() {
               <li>Agree on requirements and the next action.</li>
             </ol>
             <p className="mt-6 text-slate-ink">
-              You&apos;ll see the model: how an exclusive pipeline — one we never
-              share with your competitors — gives you first pick of talent, and
-              how automated credentialing halves your time-to-hire.
+              You&apos;ll see the model: how we recruit and screen candidates you
+              meet and choose, and how automated credentialing halves your
+              time-to-hire.
             </p>
             <p className="mt-6 text-slate-ink">
               No documents to prepare. Share what you know about the opening.

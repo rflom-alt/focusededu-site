@@ -141,11 +141,10 @@ export default function CompareHubPage() {
               on the same pool as the districts around you, and on a hard morning the sub picks the school.
             </p>
             <p>
-              FocusedEDU is built the other way round. We work with one partner per market and will not staff a school
-              or district that competes with yours nearby. You send the roles that are open; we recruit, screen and set
+              FocusedEDU is built the other way round. You send the roles that are open; we recruit, screen and set
               up interviews; you make the call. Subs, certified special education teachers, paras and 1:1 aides, and
-              speech, occupational and physical therapists come from the same team. And when a person proves out, you
-              can hire them for good at no extra cost.
+              speech, occupational and physical therapists come from the same team. And when a person proves out, converting
+              them to your own staff is free after 800 hours worked.
             </p>
             <p>
               {linkifyPaths(

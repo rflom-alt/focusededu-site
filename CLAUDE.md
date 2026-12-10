@@ -29,10 +29,11 @@ sites lack real people/classroom photos (they do).
 
 ## Positioning (use this, not "we recruit staff")
 Premium, mission-driven workforce partner. Lead with the genuinely unique differentiators:
-- **One client per region.** A dedicated, exclusive talent pipeline — never shared with a competing school/org. (Strongest differentiator.)
+- **You meet the candidates and make the call.** We recruit, screen and set up interviews.
 - **Founder is a former K-12 teacher** (Robert Flom). Built by an educator, not recruiters who fell into the space. Core credibility anchor for EDU.
 - **Automated credentialing cuts hiring time in half.**
-- **Temp-to-perm at no cost** — evaluate a professional before committing.
+- **Temp-to-perm** — evaluate a professional before committing; converting a worker to your own staff is free after 800 hours worked.
+- **Contract terms (Robert, STRATEGY rule 10, FSG-1068):** converting a worker to the client's own staff is free after 800 hours worked; never "no conversion fee", "$0" or "at no cost" without the 800 hours. No exclusivity claims ("one client per region", "one partner per market", "reserved pool") and no guarantees: those need Robert's own wording.
 - **12 years** of experience.
 - **Community mission:** school-supply & backpack donation drives. Must be a real, prominent section ("Focused on Community" / "Our Impact") — not a footer line.
 

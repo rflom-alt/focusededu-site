@@ -30,7 +30,7 @@ for (const route of routes) {
  }
  if(route===""||route.startsWith("for-")){
   // Buyer pages must route buyers to buyer CTAs. (Approved marketing claims —
-  // exclusivity, credentialing speed, temp-to-perm at no cost — are allowed;
+  // credentialing speed, temp-to-perm free after 800 hours worked — are allowed;
   // this script checks structure, not messaging.)
   assert.doesNotMatch(main,/Meet our candidates|Why Focused Behavioral(?=[<])/i);
   assert.ok(main.includes('/request-staff'));

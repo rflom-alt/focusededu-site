@@ -70,7 +70,7 @@ export const substituteStatePagesNationalE: ServicePage[] = [
       },
       {
         heading: "How FocusedEDU staffs Alabama substitute programs",
-        body: "We fingerprint every Alabama candidate for the ASBI and FBI check, verify the high school diploma and lawful presence documents ALSDE requires, and hand your office a candidate ready for the Substitute License request. Because the license lets the holder substitute in any Alabama public or nonpublic school, a FocusedEDU sub licensed once is ready for every building you staff with us. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your system are not presented to the system next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
+        body: "We fingerprint every Alabama candidate for the ASBI and FBI check, verify the high school diploma and lawful presence documents ALSDE requires, and hand your office a candidate ready for the Substitute License request. Because the license lets the holder substitute in any Alabama public or nonpublic school, a FocusedEDU sub licensed once is ready for every building you staff with us. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
       },
     ],
     richHtml: `<h2 id="al-substitute-requirements">Alabama substitute teacher requirements and clearances</h2>
@@ -84,7 +84,7 @@ export const substituteStatePagesNationalE: ServicePage[] = [
 ${whereWeStaff(
   "Alabama",
   "We staff substitute programs for city and county school systems, charter schools, and nonpublic schools across Alabama, with recruiting built around the state's largest metros.",
-  "That includes Birmingham City Schools, Jefferson County, Shelby County, and Hoover City Schools; Huntsville City, Madison County, and Madison City; the Mobile County Public School System, the state's largest; Montgomery Public Schools; Tuscaloosa City and Tuscaloosa County; Baldwin County on the Gulf Coast; and Auburn City and Lee County. Because we work with one client per region, the first system or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes Birmingham City Schools, Jefferson County, Shelby County, and Hoover City Schools; Huntsville City, Madison County, and Madison City; the Mobile County Public School System, the state's largest; Montgomery Public Schools; Tuscaloosa City and Tuscaloosa County; Baldwin County on the Gulf Coast; and Auburn City and Lee County. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("Before you choose a substitute partner, ask what share of absences it actually covers. Our answer comes from an existing client, Odyssey Public Charter School in Wilmington, Delaware: since 2021, our weekly-pay, app-based substitute model has filled 95% of day-to-day absences there, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Alabama", "Alabama's Substitute License is requested by the school system that hires you, so you cannot apply for it on your own. You will need a high school diploma or ALSDE-approved equivalent and fingerprint clearance from the ASBI and FBI; we arrange the fingerprinting and get your file ready for the request.")}
@@ -104,8 +104,8 @@ ${cta("Alabama")}`,
       },
       fillRateFaq("Alabama", "school system"),
       {
-        q: "Will you also staff the system next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we recruit in your area serves only your schools. Every placement is also temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [HUB, sibling("Tennessee"), sibling("Georgia"), sibling("Florida"), SPED_HUB, PARA_HUB, K12_HUB],
@@ -145,7 +145,7 @@ ${cta("Alabama")}`,
       },
       {
         heading: "How FocusedEDU staffs Louisiana substitute programs",
-        body: "We fingerprint every Louisiana substitute before employment, screen the results against each offense R.S. 17:15 lists, check the DCFS state central registry, and verify the candidate against your system's own substitute requirements before presenting them. Our credentialing system keeps those records current and flags anything that changes. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your schools are not presented to the system next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We fingerprint every Louisiana substitute before employment, screen the results against each offense R.S. 17:15 lists, check the DCFS state central registry, and verify the candidate against your system's own substitute requirements before presenting them. Our credentialing system keeps those records current and flags anything that changes. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="la-substitute-requirements">Louisiana substitute teacher requirements and clearances</h2>
@@ -159,7 +159,7 @@ ${cta("Alabama")}`,
 ${whereWeStaff(
   "Louisiana",
   "We staff substitute programs for parish and city school systems and charter schools across Louisiana, from New Orleans and Baton Rouge to the state's northern and southwestern metros.",
-  "That includes NOLA Public Schools and its charter networks; Jefferson Parish Schools in Metairie and Kenner; St. Tammany Parish on the Northshore; the East Baton Rouge Parish School System; Caddo Parish around Shreveport; the Lafayette Parish School System; Calcasieu Parish around Lake Charles; and Ouachita Parish around Monroe. Because we work with one client per region, the first system or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes NOLA Public Schools and its charter networks; Jefferson Parish Schools in Metairie and Kenner; St. Tammany Parish on the Northshore; the East Baton Rouge Parish School System; Caddo Parish around Shreveport; the Lafayette Parish School System; Calcasieu Parish around Lake Charles; and Ouachita Parish around Monroe. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The test of a substitute program is how many classrooms have a qualified adult in them by first bell. At Odyssey Public Charter School in Wilmington, Delaware, an existing FocusedEDU client since 2021, our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Louisiana", "Every Louisiana substitute is fingerprinted before employment and screened against the criminal history and DCFS registry bars in R.S. 17:15, and each school system sets its own substitute qualifications, so we match you to the systems where you already qualify.")}
@@ -221,7 +221,7 @@ ${cta("Louisiana")}`,
       },
       {
         heading: "How FocusedEDU staffs Kentucky substitute programs",
-        body: "We record each Kentucky substitute's certificate type and the district it is valid in, count consecutive instructional days per assignment so an emergency-certificate holder never crosses the 20-day line, and place degree-holding five-year subs where long assignments are likely. Every sub clears the Kentucky State Police and FBI check and provides a clear CA/N letter before a first assignment. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
+        body: "We record each Kentucky substitute's certificate type and the district it is valid in, count consecutive instructional days per assignment so an emergency-certificate holder never crosses the 20-day line, and place degree-holding five-year subs where long assignments are likely. Every sub clears the Kentucky State Police and FBI check and provides a clear CA/N letter before a first assignment. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
       },
     ],
     richHtml: `<h2 id="ky-substitute-requirements">Kentucky substitute teacher requirements and clearances</h2>
@@ -235,7 +235,7 @@ ${cta("Louisiana")}`,
 ${whereWeStaff(
   "Kentucky",
   "We staff substitute programs for school districts across Kentucky, with recruiting built around Louisville, Lexington, and Northern Kentucky.",
-  "That includes Jefferson County Public Schools in Louisville; Fayette County Public Schools in Lexington; Boone County and Kenton County in Northern Kentucky; Warren County around Bowling Green; Daviess County around Owensboro; and Hardin County around Elizabethtown. Because we work with one client per region, the first district to sign in a metro gets the substitute pool we build there.",
+  "That includes Jefferson County Public Schools in Louisville; Fayette County Public Schools in Lexington; Boone County and Kenton County in Northern Kentucky; Warren County around Bowling Green; Daviess County around Owensboro; and Hardin County around Elizabethtown. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute program lives or dies on day-to-day coverage. Our reference point is Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school that has worked with FocusedEDU since 2021, where our weekly-pay, app-based model keeps day-to-day substitute fill at 95%, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Kentucky", "With a high school diploma and a Kentucky district's job offer you can start on the one-year emergency certificate; with a bachelor's degree you qualify for the five-year certificate, which opens longer assignments. You will also need a Kentucky State Police and FBI background check and a clear CA/N letter, and we walk you through both.")}
@@ -259,8 +259,8 @@ ${cta("Kentucky")}`,
       },
       fillRateFaq("Kentucky"),
       {
-        q: "Will you also staff the district next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we recruit in your area serves only your schools. Every placement is also temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [HUB, sibling("Tennessee"), sibling("Indiana"), sibling("Ohio"), SPED_HUB, PARA_HUB, K12_HUB],
@@ -301,7 +301,7 @@ ${cta("Kentucky")}`,
       },
       {
         heading: "How FocusedEDU staffs Oregon substitute programs",
-        body: "We record each Oregon substitute's TSPC license type, route standard-license holders to long assignments, and count consecutive days for Restricted and District Substitute holders so no one crosses the 10-day line. Every substitute we place is fingerprinted as Oregon requires of contractor employees with direct, unsupervised student contact. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We record each Oregon substitute's TSPC license type, route standard-license holders to long assignments, and count consecutive days for Restricted and District Substitute holders so no one crosses the 10-day line. Every substitute we place is fingerprinted as Oregon requires of contractor employees with direct, unsupervised student contact. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="or-substitute-requirements">Oregon substitute teacher requirements and clearances</h2>
@@ -315,7 +315,7 @@ ${cta("Kentucky")}`,
 ${whereWeStaff(
   "Oregon",
   "We staff substitute programs for school districts, education service districts, and charter schools across Oregon, from the Portland metro to the Willamette Valley and Central and Southern Oregon.",
-  "That includes Portland Public Schools, David Douglas, and Reynolds; Beaverton and Hillsboro; Gresham-Barlow; Salem-Keizer Public Schools; Eugene 4J and Springfield; Bend-La Pine Schools; and Medford. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes Portland Public Schools, David Douglas, and Reynolds; Beaverton and Hillsboro; Gresham-Barlow; Salem-Keizer Public Schools; Eugene 4J and Springfield; Bend-La Pine Schools; and Medford. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The question to put to any substitute partner is what share of absences it fills. Ours is measured at an existing client, Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has filled 95% of day-to-day absences since 2021, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Oregon", "With a bachelor's degree and a full teaching license (or a completed Oregon preparation program) you qualify for TSPC's standard Substitute Teaching License; other candidates can qualify for a district-sponsored Restricted or District Substitute license, with a 10-consecutive-day limit per assignment. We arrange the fingerprinting Oregon requires before your first assignment.")}
@@ -377,7 +377,7 @@ ${cta("Oregon")}`,
       },
       {
         heading: "How FocusedEDU staffs Oklahoma substitute programs",
-        body: "We fingerprint every Oklahoma substitute for the OSBI and FBI check each school year, run the State Board felony search Oklahoma provides for contractor employees, and track every sub's days against the annual cap that matches their credential. For special education leaves, we flag day 10 so the state's in-service training is done before the 15-day line. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
+        body: "We fingerprint every Oklahoma substitute for the OSBI and FBI check each school year, run the State Board felony search Oklahoma provides for contractor employees, and track every sub's days against the annual cap that matches their credential. For special education leaves, we flag day 10 so the state's in-service training is done before the 15-day line. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
       },
     ],
     richHtml: `<h2 id="ok-substitute-requirements">Oklahoma substitute teacher requirements and clearances</h2>
@@ -391,7 +391,7 @@ ${cta("Oregon")}`,
 ${whereWeStaff(
   "Oklahoma",
   "We staff substitute programs for school districts and charter schools across Oklahoma, with recruiting built around the Oklahoma City and Tulsa metros.",
-  "That includes Oklahoma City Public Schools, Putnam City, Edmond, Moore, and Mid-Del; Tulsa Public Schools, Union, Broken Arrow, Jenks, and Owasso; Norman Public Schools; Lawton Public Schools; and Enid Public Schools. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes Oklahoma City Public Schools, Putnam City, Edmond, Moore, and Mid-Del; Tulsa Public Schools, Union, Broken Arrow, Jenks, and Owasso; Norman Public Schools; Lawton Public Schools; and Enid Public Schools. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("Day-to-day fill rate is the number that tells you whether a substitute partner is working. Ours comes from Odyssey Public Charter School in Wilmington, Delaware, an existing client: since 2021, our weekly-pay, app-based substitute model has kept day-to-day coverage at a 95% fill rate there, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Oklahoma", "Every Oklahoma substitute needs a national, fingerprint-based criminal history check for the school year, which we arrange. How many days you can work depends on your credential: 135 a year with none, 145 with a bachelor's degree or a lapsed certificate, and no annual cap with a valid teaching certificate.")}
@@ -403,7 +403,7 @@ ${cta("Oklahoma")}`,
       },
       {
         q: "What applies to long-term special education substitutes in Oklahoma?",
-        a: "An uncertified substitute in the same special education assignment for more than 15 consecutive or 30 total school days must complete State Board in-service training, provided at no cost to the substitute. OSDE also states that a long-term substitute cannot serve as the special education teacher of record.",
+        a: "An uncertified substitute in the same special education assignment for more than 15 consecutive or 30 total school days must complete State Board in-service training, which the state provides free to the substitute. OSDE also states that a long-term substitute cannot serve as the special education teacher of record.",
       },
       {
         q: "Can Oklahoma districts use a staffing agency for substitutes?",
@@ -416,7 +416,7 @@ ${cta("Oklahoma")}`,
       fillRateFaq("Oklahoma"),
       {
         q: "What does it cost to hire one of your long-term subs permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost: if a long-term sub earns a permanent contract in your building, there is no conversion fee and no buyout.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement can be temp-to-perm, so a long-term sub who earns a permanent contract in your building can join your own staff.",
       },
     ],
     related: [HUB, sibling("Texas"), sibling("Kansas"), sibling("Arkansas"), SPED_HUB, PARA_HUB, K12_HUB],

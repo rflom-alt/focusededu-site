@@ -4,7 +4,6 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
 import { Differentiators } from "@/components/sections/Differentiators";
 import { StatBand } from "@/components/sections/StatBand";
-import { RegionScarcity } from "@/components/sections/RegionScarcity";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CaseStudyProof } from "@/components/sections/CaseStudyProof";
 import {
@@ -21,7 +20,7 @@ import { platform } from "@/lib/platform";
 
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 const DESCRIPTION =
-  "Hire the right K-12 education staff with speed and precision. A dedicated, exclusive talent pipeline, automated credentialing, and temp-to-perm at no cost.";
+  "Hire the right K-12 education staff with speed and precision. Candidates you meet and choose, automated credentialing, and temp-to-perm free after 800 hours worked.";
 
 export const metadata: Metadata = {
   title: "Staffing for K–12 Schools & Districts",
@@ -64,7 +63,6 @@ export default function BuyerPage() {
       <HiringProcess />
       <PlatformTeaser suite={platform} />
       <StaffingOptions />
-      <RegionScarcity />
       <CaseStudyProof />
       <Testimonials testimonials={edu.testimonials} />
       <BuyerFaq />

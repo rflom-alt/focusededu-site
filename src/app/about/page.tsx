@@ -15,14 +15,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about" },
   title: { absolute: "About FocusedEDU — K-12 Staffing Built by Educators" },
   description:
-    "K-12 education staffing experts who give each partner undivided focus — and never work their direct competitor. Trusted by schools and educators.",
+    "K-12 education staffing experts who give each partner undivided focus. Trusted by schools and educators.",
 };
 
 const values: Feature[] = [
   {
     icon: "Target",
     title: "Focus",
-    body: "Your partner, never your rival's. You get our full attention — never split between direct competitors.",
+    body: "You get our full attention: we recruit, screen and set up interviews, and you make the call.",
   },
   {
     icon: "Settings",
@@ -105,10 +105,9 @@ export default function AboutPage() {
               home markets.
             </p>
             <p className="mt-5 text-lg leading-relaxed text-slate-ink">
-              Unlike other staffing agencies, we dedicate our staff, resources, and attention
-              to{" "}
-              <span className="font-medium text-navy-950">one partner per market — never their rival</span>{" "}
-              — ensuring a focused result you can feel from the very first placement.
+              We recruit, screen and set up interviews;{" "}
+              <span className="font-medium text-navy-950">you meet the candidates and make the call</span>{" "}
+              — a focused result you can feel from the very first placement.
             </p>
           </Reveal>
         </div>

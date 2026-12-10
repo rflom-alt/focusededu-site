@@ -7,8 +7,8 @@
  *
  * Rules for this file:
  * - FocusedEDU facts are the approved ones used across the site (Odyssey,
- *   IDEA, Cesar Chavez, First Philadelphia case studies; one client per region;
- *   temp-to-perm at no cost; weekly pay + shift app; credentialing in half the time).
+ *   IDEA, Cesar Chavez, First Philadelphia case studies;
+ *   temp-to-perm, free after 800 hours worked; weekly pay + shift app; credentialing in half the time).
  * - Every state rule is quoted or paraphrased from the state's own page or
  *   statute and linked inline. If a source stops loading, remove the detail
  *   rather than re-sourcing it from a third party.
@@ -31,7 +31,7 @@ export const SUB_STEPS = [
   {
     n: "01",
     title: "Free 30-minute discovery call",
-    body: "We map your absence patterns, buildings, bell schedules, and substitute requirements — day-to-day volume, standing long-term leaves, and what your current fill rate actually is. No cost, no obligation.",
+    body: "We map your absence patterns, buildings, bell schedules, and substitute requirements — day-to-day volume, standing long-term leaves, and what your current fill rate actually is. Free, with no obligation.",
   },
   {
     n: "02",
@@ -46,7 +46,7 @@ export const SUB_STEPS = [
   {
     n: "04",
     title: "We stay through the placement",
-    body: "We monitor fill rates, rotate out subs your buildings flag, and stay involved for the life of the engagement. Hire any long-term sub permanently at no conversion fee.",
+    body: "We monitor fill rates, rotate out subs your buildings flag, and stay involved for the life of the engagement. Hiring a long-term sub onto your own staff is free after 800 hours worked.",
   },
 ];
 
@@ -54,17 +54,17 @@ export const ODYSSEY_STATS = [
   { value: "95%", label: "Day-to-day substitute fill rate at Odyssey Public Charter School" },
   { value: "+40%", label: "Improvement over the school's previous staffing provider" },
   { value: "120+", label: "Roles filled at that one partner school since 2021" },
-  { value: "$0", label: "Fee to hire a long-term sub as your permanent teacher" },
+  { value: "13+", label: "Distinct role types staffed at that one partner school" },
 ];
 
 export const cite = (label: string, href: string) =>
   `<span class="cite">(source: <a href="${href}" rel="noopener" target="_blank">${label}</a>)</span>`;
 
-/** The Odyssey proof block, phrased per market so no two pages repeat it verbatim. */
+/** The Odyssey proof block, phrased for each page so no two pages repeat it verbatim. */
 export const odysseyProof = (lead: string) => `<h2 id="proof-odyssey">Proof: a 95% day-to-day substitute fill rate at Odyssey</h2>
 <p class="answer-lead">${lead}</p>
 <p>Odyssey Public Charter School in Wilmington, Delaware serves more than 1,000 K-8 students drawn from five districts and protects a 12:1 student-teacher ratio. When the agencies already under contract could not fill its open roles, Odyssey brought in FocusedEDU in 2021. Since then we have made 120+ placements across 13+ distinct role types — substitute and certified teachers, SLPs, OTs, PTs, psychologists, reading specialists, one-on-one aides, paraprofessionals, bus drivers, and support staff — and day-to-day substitute coverage runs at a 95% fill rate, a 40%+ improvement over the previous provider.</p>
-<p>The mechanics behind that number are the same ones we bring to every substitute program: weekly Friday pay by direct deposit or Cash App, a mobile app where vetted subs pick up and swap shifts the moment an absence posts, and a pool recruited for one client's buildings instead of rented to every school in the county. Read the full <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School case study</a>.</p>`;
+<p>The mechanics behind that number are the same ones we bring to every substitute program: weekly Friday pay by direct deposit or Cash App, a mobile app where vetted subs pick up and swap shifts the moment an absence posts, and automated credentialing that clears every sub before day one. Read the full <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School case study</a>.</p>`;
 
 /**
  * The substitute-facing block. Its heading answers the teacher-side query
@@ -73,10 +73,10 @@ export const odysseyProof = (lead: string) => `<h2 id="proof-odyssey">Proof: a 9
  */
 export const forSubs = (state: string, extra: string) => `<h2 id="for-substitutes">How to become a substitute teacher in ${state}</h2>
 <p class="answer-lead">${extra}</p>
-<p>Substitutes who work with FocusedEDU in ${state} are paid weekly, every Friday, by direct deposit or Cash App, and choose their own shifts in a mobile app. One application puts you in front of the partner schools we staff, and our team walks you through every clearance and credential step. Browse current openings and apply on our <a href="/candidates">candidates page</a>. Long-term substitutes who prove out in a building can be hired permanently by the school with no conversion fee, which is why a FocusedEDU leave coverage is often the best teaching interview a substitute ever gets.</p>`;
+<p>Substitutes who work with FocusedEDU in ${state} are paid weekly, every Friday, by direct deposit or Cash App, and choose their own shifts in a mobile app. One application puts you in front of the partner schools we staff, and our team walks you through every clearance and credential step. Browse current openings and apply on our <a href="/candidates">candidates page</a>. Long-term substitutes who prove out in a building can be hired onto the school's own staff, free after 800 hours worked, which is why a FocusedEDU leave coverage is often the best teaching interview a substitute ever gets.</p>`;
 
 export const cta = (state: string) => `<h2 id="next-step">Need substitute teachers in ${state}?</h2>
-<p class="answer-lead">Start with a free 30-minute discovery call or send your openings by email. Either way we map your absence volume, buildings, and requirements first, then build a substitute pool that serves your schools alone — one client per region, temp-to-perm at no cost.</p>
+<p class="answer-lead">Start with a free 30-minute discovery call or send your openings by email. Either way we map your absence volume, buildings, and requirements first, then build a substitute pool around your buildings, with every sub cleared before day one. Temp-to-perm: hiring a sub onto your own staff is free after 800 hours worked.</p>
 <p><a href="/book-a-call">Book a discovery call</a> or <a href="/request-staff">send a staffing request</a>. Prefer to compare first? Read our breakdown of <a href="/blog/best-substitute-teacher-staffing-agencies-2026">the best substitute teacher staffing agencies for 2026</a>, or go back to <a href="/substitute-teacher-staffing">substitute teacher staffing for K-12 schools</a>.</p>`;
 
 export const substituteStatePages: ServicePage[] = [
@@ -87,7 +87,7 @@ export const substituteStatePages: ServicePage[] = [
     h1: "Substitute Teacher Staffing in Pennsylvania",
     metaTitle: "Substitute Teacher Staffing Agency in Pennsylvania",
     metaDescription:
-      "Pennsylvania subs need a PA certificate or Type 06/04 permit, plus Act 34, 151 and 114 clearances. FocusedEDU of Wayne, PA works with one client per region.",
+      "Pennsylvania subs need a PA certificate or Type 06/04 permit, plus Act 34, 151 and 114 clearances. FocusedEDU of Wayne, PA clears every sub before day one.",
     hero: "FocusedEDU is a Pennsylvania substitute teacher staffing agency headquartered in Wayne, PA. We recruit, clear, and place day-to-day, long-term, and special education substitutes and substitute paraprofessionals for districts, charters, and Intermediate Units, with Act 34, 151, and 114 clearances tracked before any sub sees your shifts.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher leading a lesson in a Pennsylvania classroom",
@@ -119,7 +119,7 @@ export const substituteStatePages: ServicePage[] = [
       },
       {
         heading: "How FocusedEDU staffs Pennsylvania substitute programs",
-        body: "We are a Pennsylvania firm. FocusedEDU is headquartered at 175 Strafford Avenue in Wayne, on the Main Line, and has staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. Our substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app, so your absence reaches the whole vetted pool the moment it posts instead of traveling down a phone chain one voicemail at a time.\n\nThree commitments set the model apart. One client per region: sign with us for your area and the substitute pool we build there serves your buildings alone, never a competing district down the road. Credentialing in half the time: our automated credentialing tracks every clearance, permit, and expiration, and cuts typical time-to-hire roughly in half. And temp-to-perm at no cost: a long-term substitute who proves out over a semester can become your permanent teacher with no conversion fee and no buyout.\n\nFor Pennsylvania schools beyond substitutes, see our [Pennsylvania substitute, special education, and K-12 staffing](/pennsylvania-education-staffing) page; Philadelphia schools can go straight to [substitute teacher staffing in Philadelphia](/substitute-teacher-staffing-philadelphia). For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We are a Pennsylvania firm. FocusedEDU is headquartered at 175 Strafford Avenue in Wayne, on the Main Line, and has staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. Our substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app, so your absence reaches the whole vetted pool the moment it posts instead of traveling down a phone chain one voicemail at a time.\n\nTwo commitments set the model apart. Credentialing in half the time: our automated credentialing tracks every clearance, permit, and expiration, and cuts typical time-to-hire roughly in half. And temp-to-perm: a long-term substitute who proves out over a semester can join your own staff, free after 800 hours worked.\n\nFor Pennsylvania schools beyond substitutes, see our [Pennsylvania substitute, special education, and K-12 staffing](/pennsylvania-education-staffing) page; Philadelphia schools can go straight to [substitute teacher staffing in Philadelphia](/substitute-teacher-staffing-philadelphia). For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="pa-substitute-requirements">Pennsylvania substitute teacher requirements</h2>
@@ -158,12 +158,8 @@ ${cta("Pennsylvania")}`,
         a: "Fill rates depend on your absence volume and region, so we report yours on a regular cadence rather than quoting one number in a sales meeting. Our reference point: at Odyssey Public Charter School, our model sustains a 95% day-to-day substitute fill rate, a 40%+ improvement over the previous provider.",
       },
       {
-        q: "Will you also staff the district next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we recruit in your area serves only your buildings. Your flu-season morning never competes with a neighboring client's.",
-      },
-      {
         q: "What does it cost to hire one of your long-term subs permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost — if a long-term sub earns a permanent contract in your building, there is no conversion fee and no buyout.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm, so a long-term sub who earns a permanent contract in your building can move onto your staff.",
       },
     ],
     related: [
@@ -222,7 +218,7 @@ ${cta("Pennsylvania")}`,
       },
       {
         heading: "How FocusedEDU staffs Philadelphia substitute programs",
-        body: "We are a local firm: FocusedEDU is headquartered in Wayne, on the Main Line, and has staffed Philadelphia-area schools for 12 years. Our founder, Robert Flom, is a former K-12 teacher, and the substitute screen he built asks what a candidate did the last time a room started to slide — not what a handbook says.\n\nThe model is built for a competitive market. Substitutes are paid weekly, every Friday, by direct deposit or Cash App, so they stay in our pool instead of drifting to whichever agency pays fastest. They pick up and swap shifts in a mobile app, so your absence reaches every vetted sub the moment it posts. And because we work with one client per region, the substitutes we recruit around your campuses are not presented to the competing school two blocks away. Automated credentialing cuts typical time-to-hire roughly in half, and every placement is temp-to-perm at no cost.\n\nFor the statewide picture, see [substitute teacher staffing in Pennsylvania](/substitute-teacher-staffing-pennsylvania) and our [Philadelphia education staffing](/philadelphia-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We are a local firm: FocusedEDU is headquartered in Wayne, on the Main Line, and has staffed Philadelphia-area schools for 12 years. Our founder, Robert Flom, is a former K-12 teacher, and the substitute screen he built asks what a candidate did the last time a room started to slide — not what a handbook says.\n\nThe model is built for a competitive market. Substitutes are paid weekly, every Friday, by direct deposit or Cash App, so they stay in our pool instead of drifting to whichever agency pays fastest. They pick up and swap shifts in a mobile app, so your absence reaches every vetted sub the moment it posts. Automated credentialing cuts typical time-to-hire roughly in half, and every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nFor the statewide picture, see [substitute teacher staffing in Pennsylvania](/substitute-teacher-staffing-pennsylvania) and our [Philadelphia education staffing](/philadelphia-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="philadelphia-substitute-requirements">Substitute requirements for Philadelphia schools</h2>
@@ -234,7 +230,7 @@ ${cta("Pennsylvania")}`,
 <p>Mastery operates 11 elementary and 7 secondary schools across the city with a dedicated specialized-services program ${cite("Mastery Charter Schools", "https://masterycharter.org")}; Universal Companies manages five charter schools serving roughly 4,300 students ${cite("Universal Companies", "https://www.universalcompanies.org/education/")}. A substitute model that works for one building often breaks across five, because the pool is spread thin and every campus is calling at the same hour. We build the pool campus by campus and report fill rates per building, so a network office can see exactly where coverage is slipping.</p>
 <h2 id="proof-first-philadelphia">Proof: First Philadelphia Public Charter School</h2>
 <p class="answer-lead">First Philadelphia Public Charter School has partnered with FocusedEDU since 2021 for certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides. We filled 100% of its open special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed.</p>
-<p>Working directly with the school's leadership, we built a customized recruiting plan and a dedicated pipeline, consistently presenting multiple qualified candidates per position so the school could choose the right fit, and we owned advertising, interviewing, credentialing, and screening end to end. Read the <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia case study</a>, and see the day-to-day substitute model at scale in the <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School case study</a>, where our substitutes hold a 95% fill rate — 40%+ better than the previous provider.</p>
+<p>Working directly with the school's leadership, we built a customized recruiting plan and pipeline, consistently presenting multiple qualified candidates per position so the school could choose the right fit, and we owned advertising, interviewing, credentialing, and screening end to end. Read the <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia case study</a>, and see the day-to-day substitute model at scale in the <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School case study</a>, where our substitutes hold a 95% fill rate — 40%+ better than the previous provider.</p>
 ${forSubs("Philadelphia", "Philadelphia substitutes need a Pennsylvania certificate or the qualifications for a school-requested emergency permit, and current Act 34, 151, and 114 clearances. We work across the city and the surrounding counties, so you can tell us which neighborhoods and grade bands you want.")}
 ${cta("Philadelphia")}`,
     faqs: [
@@ -251,12 +247,8 @@ ${cta("Philadelphia")}`,
         a: "Timing depends on how many of a candidate's clearances are already current. Our automated credentialing cuts typical time-to-hire roughly in half, and daily absences post to our full vetted pool in the app the moment you enter them.",
       },
       {
-        q: "Will you also staff the charter down the street?",
-        a: "No. We work with one client per region. The substitute pool we recruit around your campuses serves only your schools.",
-      },
-      {
         q: "Can we hire a long-term sub permanently?",
-        a: "Yes, at no cost. Every FocusedEDU placement is temp-to-perm with no conversion fee and no buyout.",
+        a: "Yes. Every FocusedEDU placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
       },
       {
         q: "Where is FocusedEDU based?",
@@ -281,7 +273,7 @@ ${cta("Philadelphia")}`,
     h1: "Substitute Teacher Staffing in New Jersey",
     metaTitle: "Substitute Teacher Staffing Agency in New Jersey",
     metaDescription:
-      "New Jersey subs need a substitute credential (30 college credits, not 60) and a criminal history check. FocusedEDU works with one client per region.",
+      "New Jersey subs need a substitute credential (30 college credits, not 60) and a criminal history check. FocusedEDU walks every sub through both.",
     hero: "FocusedEDU is a substitute teacher staffing agency for New Jersey districts and charter schools. We recruit and place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, and we walk every candidate through the county substitute credential and the criminal history record check before a first assignment.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher working with students in a New Jersey classroom",
@@ -313,7 +305,7 @@ ${cta("Philadelphia")}`,
       },
       {
         heading: "How FocusedEDU staffs New Jersey substitute programs",
-        body: "We serve New Jersey from just across the river in Wayne, Pennsylvania, and New Jersey schools are part of our track record — Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield, and Hope Community Charter School in Camden have each put their recommendation in writing (see /references).\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app, so your morning absence is visible to the whole vetted pool at once. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Our automated credentialing tracks each sub's credential, criminal history approval, and days served per classroom, and cuts typical time-to-hire roughly in half. Every item a New Jersey substitute needs before day one, with the official source for each, is on VerifAI's [New Jersey substitute teacher clearance checklist](https://verif-ai.co/clearance-checklist/new-jersey/substitute-teacher). And every placement is temp-to-perm at no cost: a long-term sub who proves out can become your teacher with no conversion fee.\n\nFor special education, paraprofessional, and related-services staffing beyond substitutes, see our [New Jersey substitute, special education, and K-12 staffing](/new-jersey-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We serve New Jersey from just across the river in Wayne, Pennsylvania, and New Jersey schools are part of our track record — Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield, and Hope Community Charter School in Camden have each put their recommendation in writing (see /references).\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app, so your morning absence is visible to the whole vetted pool at once. Our automated credentialing tracks each sub's credential, criminal history approval, and days served per classroom, and cuts typical time-to-hire roughly in half. Every item a New Jersey substitute needs before day one, with the official source for each, is on VerifAI's [New Jersey substitute teacher clearance checklist](https://verif-ai.co/clearance-checklist/new-jersey/substitute-teacher). And every placement is temp-to-perm: a long-term sub who proves out can join your own staff, free after 800 hours worked.\n\nFor special education, paraprofessional, and related-services staffing beyond substitutes, see our [New Jersey substitute, special education, and K-12 staffing](/new-jersey-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="nj-substitute-requirements">New Jersey substitute teacher requirements</h2>
@@ -351,12 +343,8 @@ ${cta("New Jersey")}`,
         a: "Yes. The Barack Obama Green Charter Schools in Plainfield and Hope Community Charter School in Camden have both written letters of recommendation for Focused Staffing Group, alongside Bridgeton Public Schools.",
       },
       {
-        q: "Will your substitute pool also serve the district next to ours?",
-        a: "No. We work with one client per region, so the subs we recruit in your area serve only your schools.",
-      },
-      {
         q: "What does it cost to hire a long-term sub permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost, with no conversion fee and no buyout.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm, so a long-term sub who proves out can move onto your staff.",
       },
     ],
     related: [
@@ -418,7 +406,7 @@ ${cta("New Jersey")}`,
       },
       {
         heading: "How FocusedEDU staffs Delaware substitute programs",
-        body: "Our substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app — the logistics that keep a pool active in January, not just September. We work with one client per region, so the substitutes we recruit for your schools are not rented to a competing school down Route 202. Automated credentialing tracks every SBI, FBI, and registry check and cuts typical time-to-hire roughly in half. And every placement is temp-to-perm at no cost, which is exactly what Odyssey's CEO, Elias Pappas, put in writing.\n\nWe have staffed K-12 schools for 12 years from Wayne, Pennsylvania, under a screening standard built by our founder, Robert Flom, a former K-12 teacher. Christina School District, Brandywine School District, and Odyssey Charter School are on our client list. For Delaware special education and related services, see our [Delaware substitute, special education, and K-12 staffing](/delaware-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "Our substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app — the logistics that keep a pool active in January, not just September. Automated credentialing tracks every SBI, FBI, and registry check and cuts typical time-to-hire roughly in half. And every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked. Odyssey's CEO, Elias Pappas, credits the temp-to-perm clause in his letter of recommendation.\n\nWe have staffed K-12 schools for 12 years from Wayne, Pennsylvania, under a screening standard built by our founder, Robert Flom, a former K-12 teacher. Christina School District, Brandywine School District, and Odyssey Charter School are on our client list. For Delaware special education and related services, see our [Delaware substitute, special education, and K-12 staffing](/delaware-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="de-substitute-requirements">Delaware substitute teacher requirements</h2>
@@ -430,7 +418,7 @@ ${cta("New Jersey")}`,
 <p>Our credentialing system, VerifAI, tracks all three checks for every FocusedEDU substitute and counts days served across the year, so a returning sub's status is known before the first assignment, not discovered after it. VerifAI publishes the full <a href="https://verif-ai.co/clearance-checklist/delaware/substitute-teacher">Delaware substitute teacher clearance checklist</a>, with the official source for each item.</p>
 <h2 id="wilmington">Substitute teacher staffing in Wilmington</h2>
 <p class="answer-lead">Wilmington is FocusedEDU's flagship Delaware market. We have staffed Odyssey Public Charter School in Wilmington since 2021 — 120+ placements across 13+ role types, with a 95% day-to-day substitute fill rate — and Christina School District, Brandywine School District, and Serviam Girls Academy in New Castle are part of our Delaware record.</p>
-<p>Wilmington-area schools face a concentrated version of the state's challenge: district schools, a dense charter sector, and independent schools all within a short drive of one another, all calling the same substitutes on the same mornings. A sub who can reach six campuses by 7:30 commits to whoever confirms first and pays on time. Our weekly Friday pay and app-based shift pickup are built for exactly that market, and our one-client-per-region policy means the pool we build around your Wilmington campus is not presented to the school across town.</p>
+<p>Wilmington-area schools face a concentrated version of the state's challenge: district schools, a dense charter sector, and independent schools all within a short drive of one another, all calling the same substitutes on the same mornings. A sub who can reach six campuses by 7:30 commits to whoever confirms first and pays on time. Our weekly Friday pay and app-based shift pickup are built for exactly that market, and automated credentialing means every sub is cleared before they reach your Wilmington campus.</p>
 <p>Dr. Heather Brooks, principal of Serviam Girls Academy in New Castle, wrote that she "would highly recommend Focused Staffing Group to any school or organization seeking reliable, professional, and efficient staffing services." Read the full letters on our <a href="/references">references page</a>.</p>
 ${odysseyProof("Odyssey Public Charter School in Wilmington is our clearest substitute result: since partnering with FocusedEDU in 2021, the school's day-to-day substitute fill rate has reached 95%, a 40%+ improvement over its previous provider, inside a partnership that has filled 120+ roles across 13+ role types.")}
 ${forSubs("Delaware", "Delaware substitutes need a fingerprinted SBI and FBI background check and a Child Protection Registry check, plus whatever degree or certification the specific district or charter requires. We work across New Castle County and statewide.")}
@@ -458,11 +446,7 @@ ${cta("Delaware")}`,
       },
       {
         q: "Can we hire one of your subs permanently?",
-        a: "Yes, at no cost. Every placement is temp-to-perm with no conversion fee — Odyssey's CEO, Elias Pappas, cites that clause in his letter of recommendation.",
-      },
-      {
-        q: "Will you also staff a competing school near us?",
-        a: "No. We work with one client per region, so the substitute pool we build for your schools serves only your buildings.",
+        a: "Yes. Every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked. Odyssey's CEO, Elias Pappas, credits the temp-to-perm clause in his letter of recommendation.",
       },
     ],
     related: [
@@ -522,7 +506,7 @@ ${cta("Delaware")}`,
       },
       {
         heading: "How FocusedEDU staffs DC substitute programs",
-        body: "We build a dedicated pipeline for each DC partner and source deep enough that the school chooses rather than settles — at Cesar Chavez Public Charter School that means an average of four qualified candidates for every open position. Our substitutes are paid weekly, every Friday, by direct deposit or Cash App, and pick up and swap shifts in a mobile app, so daily absences reach the whole vetted pool at once.\n\nWe work with one client per region, so the candidates we recruit for your campuses are not shopped to a competing charter across the river. Automated credentialing tracks every clearance and its expiration and cuts typical time-to-hire roughly in half, and every placement is temp-to-perm at no cost. For DC special education and paraprofessional staffing beyond substitutes, see our [Washington, DC substitute, special education, and K-12 staffing](/washington-dc-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We build a recruiting pipeline for each DC partner and source deep enough that the school chooses rather than settles — at Cesar Chavez Public Charter School that means an average of four qualified candidates for every open position. Our substitutes are paid weekly, every Friday, by direct deposit or Cash App, and pick up and swap shifts in a mobile app, so daily absences reach the whole vetted pool at once.\n\nAutomated credentialing tracks every clearance and its expiration and cuts typical time-to-hire roughly in half, and every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For DC special education and paraprofessional staffing beyond substitutes, see our [Washington, DC substitute, special education, and K-12 staffing](/washington-dc-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="dc-substitute-requirements">DC substitute teacher requirements</h2>
@@ -534,7 +518,7 @@ ${cta("Delaware")}`,
 <h2 id="proof-dc">Proof: IDEA Public Charter School and Cesar Chavez Public Charter School</h2>
 <p class="answer-lead">Two DC public charter schools have partnered with FocusedEDU since 2022. At IDEA Public Charter School we filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention. At Cesar Chavez Public Charter School we present an average of four qualified candidates per opening, including subject-certified long-term substitutes.</p>
 <p>IDEA PCS came to us short on special education teachers, substitute teachers, and one-on-one aides, and fighting an uphill reputation in the local talent market. We built a recruiting plan around the real, positive experiences of the contractors we placed there; the perception of IDEA as a place to work shifted, and every certified special education role was filled. Read the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a>.</p>
-<p>Cesar Chavez PCS runs a rigorous college-prep program for 414 students in grades 6-12. A thin local pool left it short on dedicated aides, special education teachers, and subject-certified long-term subs; we built a dedicated pipeline and sourced deep, so the final call was always the school's. Read the <a href="/case-studies/cesar-chavez-public-charter-school">Cesar Chavez Public Charter School case study</a>. For the daily-coverage model at scale, see <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School</a>, where our substitutes hold a 95% day-to-day fill rate.</p>
+<p>Cesar Chavez PCS runs a rigorous college-prep program for 414 students in grades 6-12. A thin local pool left it short on dedicated aides, special education teachers, and subject-certified long-term subs; we built a recruiting pipeline and sourced deep, so the final call was always the school's. Read the <a href="/case-studies/cesar-chavez-public-charter-school">Cesar Chavez Public Charter School case study</a>. For the daily-coverage model at scale, see <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School</a>, where our substitutes hold a 95% day-to-day fill rate.</p>
 ${forSubs("Washington, DC", "DC does not issue a substitute license, so you qualify with the school system that hires you. DCPS asks for a bachelor's degree from an accredited institution, or 60 or more college credit hours plus one to two years of classroom experience, and a cleared criminal background check; charter schools set their own requirements, and we match you to the campuses where you qualify.")}
 ${cta("Washington, DC")}`,
     faqs: [
@@ -559,12 +543,8 @@ ${cta("Washington, DC")}`,
         a: "Yes. Subject-certified long-term substitutes are part of our Cesar Chavez PCS partnership, alongside dedicated aides and special education teachers.",
       },
       {
-        q: "Will you also staff a competing charter near us?",
-        a: "No. We work with one client per region, so the pipeline we build for your campuses serves only your schools.",
-      },
-      {
         q: "What does it cost to hire a substitute permanently?",
-        a: "Nothing extra. Every FocusedEDU placement is temp-to-perm at no cost, with no conversion fee and no buyout.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every FocusedEDU placement is temp-to-perm.",
       },
     ],
     related: [
@@ -586,7 +566,7 @@ ${cta("Washington, DC")}`,
     h1: "Substitute Teacher Staffing in Maryland",
     metaTitle: "Substitute Teacher Staffing Agency in Maryland",
     metaDescription:
-      "Maryland subs need no state certificate; each county sets its rules and checks MSDE's disqualified list. FocusedEDU works with one client per region.",
+      "Maryland subs need no state certificate; each county sets its rules and checks MSDE's disqualified list. FocusedEDU runs both checks before day one.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Maryland's local school systems and charter schools. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, screened against Maryland's statewide disqualified-substitute database and run through the employment-history review state law requires for anyone working with minors.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in a Maryland classroom",
@@ -618,7 +598,7 @@ ${cta("Washington, DC")}`,
       },
       {
         heading: "How FocusedEDU staffs Maryland substitute programs",
-        body: "We build each Maryland substitute program around the hiring school system's own qualifications, then add the screening the state requires everywhere: the disqualified-substitute database check and the employment-history review. Frederick County Public Schools is on our client list.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the substitutes we recruit for your system are not presented to the neighboring county. Automated credentialing cuts typical time-to-hire roughly in half, and every placement is temp-to-perm at no cost. Our founder, Robert Flom, is a former K-12 teacher, and our screen reflects it. For Maryland special education and related services beyond substitutes, see our [Maryland substitute, special education, and K-12 staffing](/maryland-special-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We build each Maryland substitute program around the hiring school system's own qualifications, then add the screening the state requires everywhere: the disqualified-substitute database check and the employment-history review. Frederick County Public Schools is on our client list.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app, so your absence reaches the whole vetted pool the moment it posts. Automated credentialing cuts typical time-to-hire roughly in half, and every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked. Our founder, Robert Flom, is a former K-12 teacher, and our screen reflects it. For Maryland special education and related services beyond substitutes, see our [Maryland substitute, special education, and K-12 staffing](/maryland-special-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="md-substitute-requirements">Maryland substitute teacher requirements</h2>
@@ -655,12 +635,8 @@ ${cta("Maryland")}`,
         a: "Yes. Charter networks are our highest-priority partner segment, and we staff charters alongside county school systems. Frederick County Public Schools is on our client list.",
       },
       {
-        q: "Will you also staff the neighboring county?",
-        a: "No. We work with one client per region, so the substitute pool we build for your system serves only your schools.",
-      },
-      {
         q: "What does it cost to keep a long-term sub permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost, with no conversion fee and no buyout.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm, so a long-term sub who proves out can move onto your staff.",
       },
     ],
     related: [
@@ -713,7 +689,7 @@ ${cta("Maryland")}`,
       },
       {
         heading: "How FocusedEDU staffs New York substitute programs",
-        body: "Every FocusedEDU substitute in New York is fingerprint-cleared through TEACH before a first assignment, and our credentialing system records each sub's certification category and days served per school, so an uncertified sub is never scheduled past the limit by accident. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We work with one client per region, so the subs we recruit for your district or BOCES component are not presented to the district next door. Every placement is temp-to-perm at no cost. For New York special education and related services beyond substitutes, see our [New York substitute, special education, and K-12 staffing](/new-york-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "Every FocusedEDU substitute in New York is fingerprint-cleared through TEACH before a first assignment, and our credentialing system records each sub's certification category and days served per school, so an uncertified sub is never scheduled past the limit by accident. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For New York special education and related services beyond substitutes, see our [New York substitute, special education, and K-12 staffing](/new-york-education-staffing) page. For roles beyond substitutes in any state, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="ny-substitute-requirements">New York substitute teacher requirements</h2>
@@ -749,12 +725,8 @@ ${cta("New York")}`,
         a: "Yes. We staff New York school districts, BOCES, and charter networks, and we track substitute days per school and per BOCES because the 40-day limit is counted that way.",
       },
       {
-        q: "Will you also staff the district next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we build for you serves only your schools.",
-      },
-      {
         q: "What does it cost to hire a long-term sub permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost, with no conversion fee and no buyout.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm, so a long-term sub who proves out can move onto your staff.",
       },
     ],
     related: [

@@ -61,8 +61,8 @@ const STEPS = [
 
 const PROMISES = [
   { t: "You choose who works in your building.", b: "No one starts until you say yes." },
-  { t: "Try before you hire.", b: "Want to keep someone for good? Hiring them costs your school nothing extra." },
-  { t: "Your people stay yours.", b: "We will not staff a school nearby that competes with you." },
+  { t: "Try before you hire.", b: "Want to keep someone for good? Converting a worker to your own staff is free after 800 hours worked." },
+  { t: "You make the call.", b: "We recruit, screen and set up interviews. You meet the candidates and choose." },
 ];
 
 export default function StartPage() {

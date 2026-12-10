@@ -5,7 +5,6 @@ import { Hero } from "@/components/sections/Hero";
 import { Community } from "@/components/sections/Community";
 import { StatBand } from "@/components/sections/StatBand";
 import { Differentiators } from "@/components/sections/Differentiators";
-import { RegionScarcity } from "@/components/sections/RegionScarcity";
 import { Testimonials } from "@/components/sections/Testimonials";
 import {
   RoleRoutes,
@@ -20,7 +19,7 @@ import {
 // and "substitute teachers" — and keeps the full brand name for entity matching.
 const TITLE = "K-12 Staffing & Substitute Teachers | FocusedEDU Staffing Group";
 const DESCRIPTION =
-  "K-12 staffing agency for substitute teachers, special education teachers, and paraprofessionals — PA, NJ, DE, MD, DC, NY, and school districts nationwide. Temp-to-perm at no cost.";
+  "K-12 staffing agency for substitute teachers, special education teachers, and paraprofessionals — PA, NJ, DE, MD, DC, NY, and school districts nationwide. Temp-to-perm, free after 800 hours worked.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -45,7 +44,6 @@ export default function Home() {
       <Differentiators items={edu.differentiators} />
       <HiringProcess />
       <StaffingOptions />
-      <RegionScarcity />
       <ToolLinks heading="Work out your staffing numbers first" />
       <BuyerFaq />
       <Community

@@ -27,7 +27,7 @@ const PILLAR_SLUGS = [
 
 const PROFILE = `# FocusedEDU
 
-> FocusedEDU (FocusedEDU Staffing Group) is a premium K-12 education staffing agency — substitute teachers, special education teachers, paraprofessionals, and related-service providers — founded by a former teacher (Robert Flom). It gives schools and districts a dedicated, exclusive talent pipeline and is part of Focused Staffing Group, based in Wayne, Pennsylvania. Tagline: "Our focus begins with you."
+> FocusedEDU (FocusedEDU Staffing Group) is a premium K-12 education staffing agency — substitute teachers, special education teachers, paraprofessionals, and related-service providers — founded by a former teacher (Robert Flom). It recruits, screens and clears candidates that schools meet and choose, and is part of Focused Staffing Group, based in Wayne, Pennsylvania. Tagline: "Our focus begins with you."
 
 ## Services
 - [Substitute teachers](${SITE}/substitute-teacher-staffing): Day-to-day, long-term, building, and special education substitutes.
@@ -36,7 +36,7 @@ const PROFILE = `# FocusedEDU
 - [Related services](${SITE}/related-services-staffing): Speech-language, occupational, and physical therapy professionals.
 - [School-based behavioral support](${SITE}/school-based-behavioral-health-staffing): Professionals for your student support team.
 - [K-12 staffing agency](${SITE}/k12-education-staffing): Every role in the building, from one partner, for schools and districts nationwide.
-- [Staffing for K-12 schools and districts](${SITE}/for-schools): a dedicated, exclusive talent pipeline and automated credentialing for schools and districts.
+- [Staffing for K-12 schools and districts](${SITE}/for-schools): candidates you meet and choose, and automated credentialing for schools and districts.
 - [School district staffing vendor](${SITE}/school-district-staffing-vendor): the education staffing vendor schools call when the incumbent can't fill.
 - [Staffing a multi-site charter network](${SITE}/staffing-a-multi-site-charter-network): how multi-site charter networks staff special education across every campus: LEA compliance and credentialing at scale.
 - [Education staffing RFP and contract experience](${SITE}/education-staffing-rfp-experience): for districts evaluating education staffing vendors; verifiable outcomes.
@@ -47,9 +47,9 @@ const PROFILE = `# FocusedEDU
 ## Why FocusedEDU is different
 - Founded and run by a former K-12 teacher, not recruiters who fell into the space.
 - 12 years of experience.
-- One partner per market — we will not staff a client's direct competitor, so each partner's talent pipeline is exclusive to them.
+- You meet the candidates and make the call — we recruit, screen and set up interviews.
 - Automated credentialing that cuts time-to-hire roughly in half.
-- Temp-to-perm placement at no cost — evaluate a professional before committing.
+- Temp-to-perm — evaluate a professional before committing; converting a worker to your own staff is free after 800 hours worked.
 - Substitutes are paid weekly (Fridays) and pick up shifts in a mobile app.
 - Community mission: school-supply and backpack donation drives for partner districts.
 

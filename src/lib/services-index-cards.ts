@@ -20,23 +20,23 @@ export const servicesIndexCards: Record<string, string> = {
   "staffing-a-multi-site-charter-network":
     "How charter networks with many campuses staff special ed at every site. LEA compliance, credentialing at scale, and how we do it.",
   "related-services-staffing":
-    "SLPs, OTs, PTs, school psychologists, and BCBAs. License-checked and fully cleared before you meet them. Recruited into a pipeline we build for one client per region.",
+    "SLPs, OTs, PTs, school psychologists, and BCBAs. License-checked and fully cleared before you meet them. Interviewed by people who know classrooms.",
   "school-based-behavioral-health-staffing":
-    "BCBAs, RBTs, and behavior techs for schools. Certificate-checked and fully cleared before you meet them. Recruited into a pipeline we keep for one client per region.",
+    "BCBAs, RBTs, and behavior techs for schools. Certificate-checked and fully cleared before you meet them. Interviewed by people who know classrooms.",
   "education-staffing-rfp-experience":
     "Scoring staffing vendors? Score us on the record. We filled 120+ roles at Odyssey Public Charter School after the agencies under contract could not. Named districts serve as references.",
   "substitute-teacher-staffing":
     "Day-to-day and long-term subs who show up. Weekly Friday pay, and a mobile app instead of a 5 a.m. phone chain. A 95% daily fill rate at Odyssey Public Charter School, 40% better than the provider before us.",
   "education-staffing-agency-cost":
-    "An honest answer, not a rate card. How staffing pricing works, and which contract terms quietly move the total. Plus what we can state flatly: $0 to convert a temp to your permanent hire, and candidates are never charged.",
+    "An honest answer, not a rate card. How staffing pricing works, and which contract terms quietly move the total. Plus what we can state flatly: converting a worker to your own staff is free after 800 hours worked, and candidates are never charged.",
 
   // States and cities
   "pennsylvania-education-staffing":
     "Based in Wayne, PA, a drive from districts across the Philadelphia region and beyond. We track every candidate's Act 34, 151, and 114 clearances before you meet them.",
   "new-jersey-education-staffing":
-    "We staff NJ schools from just across the river. Cleared, certificate-checked teachers, paras, and clinicians, in a pipeline we keep for one client per region.",
+    "We staff NJ schools from just across the river. Cleared, certificate-checked teachers, paras, and clinicians, interviewed by people who know classrooms.",
   "maryland-special-education-staffing":
-    "Special ed teachers, paras, and clinicians for MD schools. Certificate-checked and fully cleared, in a pipeline we keep for one client per region.",
+    "Special ed teachers, paras, and clinicians for MD schools. Certificate-checked and fully cleared before you meet them.",
   "delaware-education-staffing":
     "Our strongest record is in Delaware. We filled 120+ roles across 13+ role types at Odyssey Public Charter School in Wilmington. We hold a 95% daily sub fill rate. Christina School District is a client.",
   "new-york-education-staffing":
@@ -46,7 +46,7 @@ export const servicesIndexCards: Record<string, string> = {
   "washington-dc-education-staffing":
     "Two DC public charter schools have worked with us since 2022. At IDEA Public Charter School, we filled 100% of open certified special ed roles with 100% retention, two weeks from request to filled. At Cesar Chavez Public Charter School, we present four qualified candidates per opening.",
   "colorado-education-staffing":
-    "CDE-licensed teachers, paras, subs, and clinicians for Colorado schools. When you want to keep one, the conversion costs nothing. Lotus School for Excellence in Aurora put that in writing.",
+    "CDE-licensed teachers, paras, subs, and clinicians for Colorado schools. When you want to keep one, hiring them onto your own staff is free after 800 hours worked. Lotus School for Excellence in Aurora used temp-to-perm to fill its special education coordinator role.",
   "north-carolina-education-staffing":
     "NCDPI-licensed teachers, paras, subs, and clinicians for NC schools, screened by a firm founded by a former K-12 teacher. Charlotte-Mecklenburg Schools, one of the largest districts in the state, is a client.",
 
@@ -168,15 +168,15 @@ export const servicesIndexCards: Record<string, string> = {
 
   // Paraprofessionals by state
   "paraprofessional-staffing-pennsylvania":
-    "Instructional paras, personal care assistants, 1:1 aides, and classroom aides. For districts, charters, and Intermediate Units. Every para is screened against the 22 Pa. Code § 14.105 standard and cleared under Acts 34, 151, and 114. Paid weekly, and temp-to-perm at no cost to your school.",
+    "Instructional paras, personal care assistants, 1:1 aides, and classroom aides. For districts, charters, and Intermediate Units. Every para is screened against the 22 Pa. Code § 14.105 standard and cleared under Acts 34, 151, and 114. Paid weekly, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "paraprofessional-staffing-new-jersey":
-    "Classroom aides, teacher aides, personal aides, and paras. For districts, charter schools, and renaissance schools. Every aide is cleared through the NJ criminal history review and screened for the IEP role. Paid weekly, and temp-to-perm with no conversion fee.",
+    "Classroom aides, teacher aides, personal aides, and paras. For districts, charter schools, and renaissance schools. Every aide is cleared through the NJ criminal history review and screened for the IEP role. Paid weekly, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "paraprofessional-staffing-delaware":
     "Instructional and service paraeducators, 1:1 aides, and RBTs. For districts and charter schools, with our deepest record at Odyssey Public Charter School in Wilmington. Each is matched to the right Paraeducator Permit, cleared through the SBI, the FBI, and the Child Protection Registry, and paid weekly.",
   "paraprofessional-staffing-maryland":
-    "Paras, paraeducators, 1:1 aides, and special ed classroom aides. For MD school systems and charter schools. Each is screened against the federal Title I standard and run through the job history review the state requires of contracting agencies. Paid weekly, and temp-to-perm at no cost.",
+    "Paras, paraeducators, 1:1 aides, and special ed classroom aides. For MD school systems and charter schools. Each is screened against the federal Title I standard and run through the job history review the state requires of contracting agencies. Paid weekly, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "paraprofessional-staffing-washington-dc":
     "Paras, dedicated aides, and one-on-one aides. For DCPS schools and DC public charter LEAs. We present four qualified candidates per opening at Cesar Chavez Public Charter School, dedicated aides among them. At IDEA Public Charter School, our partnership covers one-on-one aides, subs, and certified special ed teachers.",
   "paraprofessional-staffing-new-york":
-    "Certified teaching assistants, teacher aides, 1:1 aides, and special class paras. For districts, BOCES, and charter schools. Each is matched to the right NYSED role and fingerprint-cleared. Paid weekly, and temp-to-perm with no conversion fee, so your 12:1+1 and 8:1+1 rooms stay staffed.",
+    "Certified teaching assistants, teacher aides, 1:1 aides, and special class paras. For districts, BOCES, and charter schools. Each is matched to the right NYSED role and fingerprint-cleared. Paid weekly, and temp-to-perm, free after 800 hours worked, so your 12:1+1 and 8:1+1 rooms stay staffed.",
 };

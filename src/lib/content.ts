@@ -117,7 +117,7 @@ export const edu: SiteContent = {
     title:
       "K-12 staffing and substitute teachers, so your principal stops covering classes.",
     subtitle:
-      "We find, screen and clear subs, special ed teachers, paras and therapists. You meet them and choose. Your people are never shared with a school that competes with yours. Built by a former teacher.",
+      "We find, screen and clear subs, special ed teachers, paras and therapists. You meet them and choose. Built by a former teacher.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt:
       "A teacher leading an engaged lesson in a bright, modern classroom of diverse students",
@@ -138,8 +138,8 @@ export const edu: SiteContent = {
   differentiators: [
     {
       icon: "ShieldCheck",
-      title: "One partner per market",
-      body: "The people we find for you stay yours. We will not staff a school or district that competes with you nearby. Your staff are never shared with the school down the road.",
+      title: "You meet them and choose",
+      body: "We recruit, screen and set up interviews. You meet the candidates and make the call.",
     },
     {
       icon: "GraduationCap",
@@ -153,13 +153,13 @@ export const edu: SiteContent = {
     },
     {
       icon: "Handshake",
-      title: "Temp-to-perm, at no cost",
-      body: "Try a person on the job first. Then hire them for good. It costs your school nothing extra.",
+      title: "Temp-to-perm, free after 800 hours worked",
+      body: "Try a person on the job first. Then hire them onto your own staff. Converting a worker to your own staff is free after 800 hours worked.",
     },
   ] as Differentiator[],
   stats: [
     { value: "12 yrs", label: "Working with K-12 schools." },
-    { value: "0", label: "Schools we staff that compete with yours." },
+    { value: "4", label: "Qualified candidates per opening, on average, at one partner school." },
     { value: "<10%", label: "Vacancy rate at one partner, down from 35%." },
     { value: "+25%", label: "Higher sub fill rate at a partner school." },
   ] as Stat[],

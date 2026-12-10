@@ -310,7 +310,7 @@ export default async function BlogPostPage({ params }: Params) {
 
       <CtaBand
         title="Ready to build a stronger team?"
-        body="See how a dedicated, exclusive talent pipeline changes the way your school hires."
+        body="See how a K-12 pipeline you choose from changes the way your school hires."
         primary={edu.cta.primary}
         secondary={{ label: "Read more articles", href: "/resources" }}
         note="Free 30-minute call · No cost · No obligation"

@@ -86,7 +86,7 @@ export default function CaseStudiesPage() {
 
       <CtaBand
         title="Let's build your school's story."
-        body="Book a 30-minute discovery call and see how a dedicated, exclusive talent pipeline changes the way your school hires."
+        body="Book a 30-minute discovery call and see how a K-12 pipeline you choose from changes the way your school hires."
         primary={edu.cta.primary}
         secondary={edu.cta.secondary}
         note="Free 30-minute call · No cost · No obligation"

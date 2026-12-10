@@ -65,7 +65,7 @@ const inside = [
   { n: "04", t: "The ESSER funding cliff meets the shortage", d: "A paradoxical labor market: short-staffed and shedding jobs at once." },
   { n: "05", t: "The student mental-health staffing gap", d: "Counselor, psychologist, and social-worker ratios against the standards." },
   { n: "06", t: "The substitute & paraprofessional squeeze", d: "How the support layer buckles — and feeds teacher burnout." },
-  { n: "07", t: "What works: a flexible, exclusive staffing model", d: "Practical strategies districts are using to break the cycle." },
+  { n: "07", t: "What works: a flexible staffing model", d: "Practical strategies districts are using to break the cycle." },
 ];
 
 const odyssey = [
@@ -224,7 +224,7 @@ export default function K12ReportPage() {
               <Reveal delay={0.14}>
                 <p className="mt-6 text-lg leading-relaxed text-slate-ink">
                   Odyssey Public Charter School in Wilmington, DE faced persistent vacancies and a
-                  shrinking local talent pool. With a dedicated, exclusive FocusedEDU pipeline, the
+                  shrinking local talent pool. With a FocusedEDU recruiting pipeline, the
                   results landed fast — and they&apos;re in the report.
                 </p>
               </Reveal>

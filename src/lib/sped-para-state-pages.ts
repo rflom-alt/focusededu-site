@@ -10,8 +10,8 @@
  *
  * Rules for this file:
  * - FocusedEDU facts are the approved ones used across the site (Odyssey,
- *   IDEA, Cesar Chavez, First Philadelphia case studies; one client per region;
- *   temp-to-perm at no cost; weekly pay + shift app; credentialing in half the
+ *   IDEA, Cesar Chavez, First Philadelphia case studies;
+ *   temp-to-perm, free after 800 hours worked; weekly pay + shift app; credentialing in half the
  *   time; certified special education teachers placed within two weeks).
  * - Every state or federal rule is quoted or paraphrased from the agency's own
  *   page, regulation, or statute and linked inline. If a source stops loading,
@@ -78,7 +78,7 @@ const SPED_STEPS = [
   {
     n: "01",
     title: "Free 30-minute discovery call",
-    body: "We map your open special education roles building by building — self-contained, resource, co-taught, and itinerant — along with the caseloads behind them and the certification each assignment requires. No cost, no obligation.",
+    body: "We map your open special education roles building by building — self-contained, resource, co-taught, and itinerant — along with the caseloads behind them and the certification each assignment requires. Free, with no obligation.",
   },
   {
     n: "02",
@@ -93,7 +93,7 @@ const SPED_STEPS = [
   {
     n: "04",
     title: "We stay through the placement",
-    body: "We stay involved for the life of the placement, and any special educator you want to keep converts to your permanent staff with no conversion fee.",
+    body: "We stay involved for the life of the placement, and any special educator you want to keep can join your own staff, free after 800 hours worked.",
   },
 ];
 
@@ -116,7 +116,7 @@ const PARA_STEPS = [
   {
     n: "04",
     title: "We stay through the placement",
-    body: "Weekly pay and a shift app keep your aides showing up. Hire any para permanently at no conversion fee.",
+    body: "Weekly pay and a shift app keep your aides showing up. Hiring a para onto your own staff is free after 800 hours worked.",
   },
 ];
 
@@ -138,20 +138,20 @@ const ODYSSEY_PARA_STATS = [
   { value: "95%", label: "Day-to-day fill rate at Odyssey Public Charter School, on the weekly-pay model our paras work under" },
   { value: "+40%", label: "Improvement over the school's previous staffing provider" },
   { value: "120+", label: "Roles filled at Odyssey, including paraprofessionals and 1:1 aides" },
-  { value: "$0", label: "Fee to hire a FocusedEDU para as your permanent employee" },
+  { value: "13+", label: "Distinct role types staffed at Odyssey from one partnership" },
 ];
 
 const DC_PARA_STATS = [
   { value: "4", label: "Qualified candidates per opening, dedicated aides included, at Cesar Chavez PCS" },
   { value: "100%", label: "Retention of the educators we placed at IDEA Public Charter School" },
   { value: "95%", label: "Day-to-day fill rate at Odyssey Public Charter School on the same weekly-pay model" },
-  { value: "$0", label: "Fee to hire a FocusedEDU aide as your permanent employee" },
+  { value: "120+", label: "Roles filled at Odyssey Public Charter School since 2021" },
 ];
 
-/** First Philadelphia proof, phrased per market so no two pages repeat it verbatim. */
+/** First Philadelphia proof, phrased for each page so no two pages repeat it verbatim. */
 const firstPhillyProof = (lead: string, close: string) => `<h2 id="proof-first-philadelphia">Proof: every special education teacher we placed at First Philadelphia stayed</h2>
 <p class="answer-lead">${lead}</p>
-<p>First Philadelphia came to FocusedEDU for its most difficult roles — certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides, the positions where a vacancy lands directly on the students who can least afford it. We built a customized recruiting plan and a dedicated pipeline, presented multiple qualified candidates per position so the school could choose the right fit, and owned advertising, interviewing, credentialing, and screening end to end. ${close} Read the full <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Public Charter School case study</a>.</p>`;
+<p>First Philadelphia came to FocusedEDU for its most difficult roles — certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides, the positions where a vacancy lands directly on the students who can least afford it. We built a customized recruiting plan and pipeline, presented multiple qualified candidates per position so the school could choose the right fit, and owned advertising, interviewing, credentialing, and screening end to end. ${close} Read the full <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Public Charter School case study</a>.</p>`;
 
 /** Odyssey proof for the paraprofessional pages. */
 const odysseyParaProof = (lead: string, close: string) => `<h2 id="proof-odyssey">Proof: a 95% day-to-day fill rate on the model our paras work under</h2>
@@ -225,7 +225,7 @@ export const spedParaStatePages: ServicePage[] = [
       },
       {
         heading: "How FocusedEDU staffs Pennsylvania special education",
-        body: `FocusedEDU is headquartered in Wayne, on the Main Line, and has staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. ${SPED_SCREEN}\n\nThree commitments set the model apart. One client per region: the special education teachers we recruit in your area are presented to you and to no competing district. Credentialing in half the time: our automated system tracks every certificate, clearance, and expiration, and in past engagements we have placed certified special education teachers within two weeks. Temp-to-perm at no cost: evaluate a special educator in your building, then hire them with no conversion fee.\n\nFor the adults who support those classrooms, see [paraprofessional staffing in Pennsylvania](/paraprofessional-staffing-pennsylvania); for leave coverage, see [substitute teacher staffing in Pennsylvania](/substitute-teacher-staffing-pennsylvania); for every other role, see [Pennsylvania K-12 staffing](/pennsylvania-education-staffing).`,
+        body: `FocusedEDU is headquartered in Wayne, on the Main Line, and has staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. ${SPED_SCREEN}\n\nTwo commitments set the model apart. Credentialing in half the time: our automated system tracks every certificate, clearance, and expiration, and in past engagements we have placed certified special education teachers within two weeks. Temp-to-perm, free after 800 hours worked: evaluate a special educator in your building, then hire them onto your own staff.\n\nFor the adults who support those classrooms, see [paraprofessional staffing in Pennsylvania](/paraprofessional-staffing-pennsylvania); for leave coverage, see [substitute teacher staffing in Pennsylvania](/substitute-teacher-staffing-pennsylvania); for every other role, see [Pennsylvania K-12 staffing](/pennsylvania-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="pa-sped-certification">Pennsylvania special education teacher certification</h2>
@@ -244,11 +244,11 @@ ${firstPhillyProof(
   "Pennsylvania special education clients also include Chester Community Charter School and Delta School in Philadelphia, whose CEO's words appear on this page.",
 )}
 <h2 id="for-candidates">For special education teachers looking for work in Pennsylvania</h2>
-<p class="answer-lead">Certified special education teachers who work with FocusedEDU in Pennsylvania are presented to partner schools that interview them from a short, vetted list, with clearances and certification paperwork handled by our credentialing team. Every placement is temp-to-perm with no conversion fee to the school, so a strong fit can become a permanent contract.</p>
+<p class="answer-lead">Certified special education teachers who work with FocusedEDU in Pennsylvania are presented to partner schools that interview them from a short, vetted list, with clearances and certification paperwork handled by our credentialing team. Every placement is temp-to-perm, so a strong fit can become a permanent contract; converting a worker to a school's own staff is free after 800 hours worked.</p>
 <p>You will need a PDE special education certificate (or an out-of-state certificate you are converting), your bachelor's degree transcript, and current Act 34, 151, and 114 clearances — we tell you exactly which documents to gather and in what order. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need special education teachers in Pennsylvania?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your caseloads, buildings, and certification needs first, then recruit a special education pipeline that serves your schools alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your caseloads, buildings, and certification needs first, then recruit a special education pipeline for your schools. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "Comparing partners first? Read our guide to <a href=\"/blog/best-k12-staffing-agencies-for-schools-2026\">the best K-12 staffing agencies for schools</a>, see <a href=\"/special-education-staffing-new-jersey\">special education staffing in New Jersey</a>, or go back to <a href=\"/special-education-staffing\">special education staffing for school districts</a>. For every other open role in the building, see our <a href=\"/k12-education-staffing\">K-12 staffing agency</a> page.",
 )}`,
     faqs: [
@@ -269,12 +269,8 @@ ${cta(
         a: "Fast, and the record is concrete: at First Philadelphia Public Charter School we filled every open special education teacher role within two weeks of the request, and our automated credentialing cuts typical time-to-hire roughly in half.",
       },
       {
-        q: "Will FocusedEDU also staff a competing district near us?",
-        a: "No. We work with one client per region, so the special education teachers, paraprofessionals, and clinicians we recruit in your area are presented only to you — never to the district or charter competing with you for the same candidates.",
-      },
-      {
         q: "What does it cost to hire a FocusedEDU special education teacher permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost — if a special educator earns a permanent contract in your building, there is no conversion fee and no buyout.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm, so a special educator who earns a permanent contract in your building can move onto your staff.",
       },
     ],
     related: [
@@ -339,7 +335,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs New Jersey special education",
-        body: `FocusedEDU is headquartered in Wayne, Pennsylvania — a drive over the bridges to South Jersey and up the Turnpike, not a flight — and has staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. ${SPED_SCREEN}\n\nWe work with one client per region, so the teachers of students with disabilities we recruit in your county are presented to you and to no competing district. Our automated credentialing tracks every endorsement, criminal history approval, and expiration, cuts typical time-to-hire roughly in half, and in past engagements has put certified special education teachers in classrooms within two weeks. Every placement is temp-to-perm at no cost.\n\nNew Jersey clients include Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield, and Hope Community Charter School in Camden. For the aides those programs require, see [paraprofessional staffing in New Jersey](/paraprofessional-staffing-new-jersey); for daily coverage, see [substitute teacher staffing in New Jersey](/substitute-teacher-staffing-new-jersey); for every other role, see [New Jersey K-12 staffing](/new-jersey-education-staffing).`,
+        body: `FocusedEDU is headquartered in Wayne, Pennsylvania — a drive over the bridges to South Jersey and up the Turnpike, not a flight — and has staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. ${SPED_SCREEN}\n\nOur automated credentialing tracks every endorsement, criminal history approval, and expiration, cuts typical time-to-hire roughly in half, and in past engagements has put certified special education teachers in classrooms within two weeks. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nNew Jersey clients include Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield, and Hope Community Charter School in Camden. For the aides those programs require, see [paraprofessional staffing in New Jersey](/paraprofessional-staffing-new-jersey); for daily coverage, see [substitute teacher staffing in New Jersey](/substitute-teacher-staffing-new-jersey); for every other role, see [New Jersey K-12 staffing](/new-jersey-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="nj-sped-certification">New Jersey special education teacher certification</h2>
@@ -358,11 +354,11 @@ ${firstPhillyProof(
   "The same recruiting engine serves our New Jersey partners, from Bridgeton in Cumberland County to Plainfield in Union County.",
 )}
 <h2 id="for-candidates">For special education teachers looking for work in New Jersey</h2>
-<p class="answer-lead">Teachers of students with disabilities who work with FocusedEDU in New Jersey are presented to partner schools that interview them from a short, vetted list, with endorsement verification and criminal history paperwork handled by our credentialing team. Every placement is temp-to-perm with no conversion fee to the school.</p>
+<p class="answer-lead">Teachers of students with disabilities who work with FocusedEDU in New Jersey are presented to partner schools that interview them from a short, vetted list, with endorsement verification and criminal history paperwork handled by our credentialing team. Every placement is temp-to-perm, and converting a worker to a school's own staff is free after 800 hours worked.</p>
 <p>You will need your Teacher of Students with Disabilities endorsement (or a CE or CEAS on the path to it), the instructional endorsement for your subject or grade, and an approval from New Jersey's Office of Student Protection, which runs criminal background checks for public, charter, and nonpublic school applicants and for authorized vendors through the State Police and the FBI ${cite("NJDOE, Criminal History Review", SRC.njCrim)}. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need special education teachers in New Jersey?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your programs, group sizes, and endorsement needs first, then recruit a special education pipeline for your schools alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your programs, group sizes, and endorsement needs first, then recruit a special education pipeline for your schools. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "Comparing partners first? Read our guide to <a href=\"/blog/best-k12-staffing-agencies-for-schools-2026\">the best K-12 staffing agencies for schools</a>, see <a href=\"/special-education-staffing-pennsylvania\">special education staffing in Pennsylvania</a>, or go back to <a href=\"/special-education-staffing\">special education staffing for school districts</a>. For every other open role in the building, see our <a href=\"/k12-education-staffing\">K-12 staffing agency</a> page.",
 )}`,
     faqs: [
@@ -385,10 +381,6 @@ ${cta(
       {
         q: "How fast can FocusedEDU fill a special education teacher opening in New Jersey?",
         a: "Our automated credentialing cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks — at First Philadelphia Public Charter School, every open special education teacher role was filled within two weeks of the request.",
-      },
-      {
-        q: "Will FocusedEDU also staff the district next to ours?",
-        a: "No. We work with one client per region, so the special education teachers and aides we recruit in your county are presented only to you. And every placement is temp-to-perm at no cost if you want to hire the person permanently.",
       },
     ],
     related: [
@@ -451,7 +443,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs DC special education",
-        body: `Two of our four published case studies are DC public charter schools, both partners since 2022. ${SPED_SCREEN} The methodology was built by our founder, Robert Flom, a former K-12 teacher, and it is applied the same way to DCPS and charter candidates.\n\nWe work with one client per region, so the special educators we recruit for your LEA are never shopped to the charter competing with you for the same families. Our automated credentialing tracks every credential, clearance, and expiration and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm at no cost.\n\nFor the aides who support those classrooms, see [paraprofessional staffing in Washington, DC](/paraprofessional-staffing-washington-dc); for leave and daily coverage, see [substitute teacher staffing in Washington, DC](/substitute-teacher-staffing-washington-dc); for every other role, see [Washington, DC K-12 staffing](/washington-dc-education-staffing).`,
+        body: `Two of our four published case studies are DC public charter schools, both partners since 2022. ${SPED_SCREEN} The methodology was built by our founder, Robert Flom, a former K-12 teacher, and it is applied the same way to DCPS and charter candidates.\n\nOur automated credentialing tracks every credential, clearance, and expiration and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nFor the aides who support those classrooms, see [paraprofessional staffing in Washington, DC](/paraprofessional-staffing-washington-dc); for leave and daily coverage, see [substitute teacher staffing in Washington, DC](/substitute-teacher-staffing-washington-dc); for every other role, see [Washington, DC K-12 staffing](/washington-dc-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="dc-who-can-teach-sped">Who can teach special education in DC: DCPS versus charter LEAs</h2>
@@ -466,13 +458,13 @@ ${cta(
 <p>DC Code § 38-951.03 bars an LEA "or a contracted service provider of the local education agency" from employing or contracting anyone for such a position unless it collects contact information for prior employers whose work involved children, a written affirmation about any abuse or misconduct investigation, a criminal background check under Chapter 15 of Title 4, and a review of each former employer in the preceding seven years or the last three employers, whichever is longer ${cite("DC Code § 38-951.03", SRC.dcDiligence)}. The check itself is "by means of fingerprint and National Criminal Information Center checks conducted by the Mayor and the FBI" ${cite("DC Code § 4-1501.05", SRC.dcFingerprint)}, and DCPS notes that its clearance "expires two years from the date listed on your letter" ${cite("DCPS, Fingerprinting and Background Check Requirements", SRC.dcps)}. Our credentialing system completes and tracks all of it before a candidate is shortlisted.</p>
 <h2 id="proof-idea-chavez">Proof: IDEA Public Charter School and Cesar Chavez Public Charter School</h2>
 <p class="answer-lead">At IDEA Public Charter School, a FocusedEDU partner since 2022, we filled 100% of open certified special education teacher roles, each within two weeks of the request, with 100% retention of the educators we placed. At Cesar Chavez Public Charter School we present an average of four qualified candidates per opening.</p>
-<p>IDEA was not only short on special education teachers, substitutes, and one-on-one aides — it was fighting an uphill reputation in the local talent market, and the agencies already under contract could not move the needle. We built a recruiting campaign around the real experiences of the contractors we placed there and let satisfied educators tell the story; the perception of IDEA as a place to work shifted, and every certified special education role filled. Read the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a>. Cesar Chavez runs a college-prep, public-policy program for 414 students in grades 6-12; we built it a dedicated pipeline for dedicated aides, special education teachers, and subject-certified long-term substitutes so the school chooses rather than settles. Read the <a href="/case-studies/cesar-chavez-public-charter-school">Cesar Chavez Public Charter School case study</a>.</p>
+<p>IDEA was not only short on special education teachers, substitutes, and one-on-one aides — it was fighting an uphill reputation in the local talent market, and the agencies already under contract could not move the needle. We built a recruiting campaign around the real experiences of the contractors we placed there and let satisfied educators tell the story; the perception of IDEA as a place to work shifted, and every certified special education role filled. Read the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a>. Cesar Chavez runs a college-prep, public-policy program for 414 students in grades 6-12; we built it a recruiting pipeline for dedicated aides, special education teachers, and subject-certified long-term substitutes so the school chooses rather than settles. Read the <a href="/case-studies/cesar-chavez-public-charter-school">Cesar Chavez Public Charter School case study</a>.</p>
 <h2 id="for-candidates">For special education teachers looking for work in DC</h2>
-<p class="answer-lead">Special educators who work with FocusedEDU in DC are presented to DCPS schools and charter LEAs that interview them from a short, vetted list, with credential and clearance paperwork handled by our team. Every placement is temp-to-perm with no conversion fee to the school, so a strong fit can become a permanent role.</p>
+<p class="answer-lead">Special educators who work with FocusedEDU in DC are presented to DCPS schools and charter LEAs that interview them from a short, vetted list, with credential and clearance paperwork handled by our team. Every placement is temp-to-perm, so a strong fit can become a permanent role; converting a worker to a school's own staff is free after 800 hours worked.</p>
 <p>DCPS roles call for an OSSE credential; charter roles call for at least a bachelor's degree and the skills the job demands. Either way you will complete DC's fingerprint background check and employment-history review, and we walk you through each step. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need special education teachers in Washington, DC?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your campuses, caseloads, and credential needs first, then recruit a special education pipeline for your LEA alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your campuses, caseloads, and credential needs first, then recruit a special education pipeline for your LEA. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "Comparing partners first? Read our guide to <a href=\"/blog/best-k12-staffing-agencies-for-schools-2026\">the best K-12 staffing agencies for schools</a>, see <a href=\"/special-education-staffing-new-york\">special education staffing in New York</a>, or go back to <a href=\"/special-education-staffing\">special education staffing for school districts</a>. For every other open role in the building, see our <a href=\"/k12-education-staffing\">K-12 staffing agency</a> page.",
 )}`,
     faqs: [
@@ -495,10 +487,6 @@ ${cta(
       {
         q: "What has FocusedEDU done for DC charter schools?",
         a: "At IDEA Public Charter School we filled 100% of open certified special education teacher roles, each within two weeks of the request, with 100% retention of the educators we placed. At Cesar Chavez Public Charter School we present an average of four qualified candidates per opening.",
-      },
-      {
-        q: "Will FocusedEDU also staff the charter LEA competing with ours?",
-        a: "No. We work with one client per region, so the special educators and aides we recruit for your LEA are presented only to you. Every placement is also temp-to-perm at no cost.",
       },
     ],
     related: [
@@ -567,7 +555,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs New York special education",
-        body: `FocusedEDU has staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. ${SPED_SCREEN} For ICT candidates we add the question that decides whether a co-taught room works: how the candidate shares planning and instruction with a general educator.\n\nWe work with one client per region, so the special education teachers and teaching assistants we recruit for your district or network are presented to you alone. Our automated credentialing tracks every certificate, fingerprint clearance, and expiration, cuts typical time-to-hire roughly in half, and in past engagements has placed certified special education teachers within two weeks. Every placement is temp-to-perm at no cost.\n\nFor teaching assistants and aides, see [paraprofessional staffing in New York](/paraprofessional-staffing-new-york); for daily coverage, see [substitute teacher staffing in New York](/substitute-teacher-staffing-new-york); for every other role, see [New York K-12 staffing](/new-york-education-staffing).`,
+        body: `FocusedEDU has staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. ${SPED_SCREEN} For ICT candidates we add the question that decides whether a co-taught room works: how the candidate shares planning and instruction with a general educator.\n\nOur automated credentialing tracks every certificate, fingerprint clearance, and expiration, cuts typical time-to-hire roughly in half, and in past engagements has placed certified special education teachers within two weeks. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nFor teaching assistants and aides, see [paraprofessional staffing in New York](/paraprofessional-staffing-new-york); for daily coverage, see [substitute teacher staffing in New York](/substitute-teacher-staffing-new-york); for every other role, see [New York K-12 staffing](/new-york-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="ny-sped-certification">New York special education teacher certification</h2>
@@ -580,13 +568,13 @@ ${cta(
 <p>Supplementary school personnel means "a teacher aide or a teaching assistant" ${cite("8 NYCRR 200.1", SRC.ny2001)}, so every 12:1+1, 8:1+1, and 6:1+1 room depends on a paraprofessional as much as on its teacher. We staff both; the teaching assistant certificate changes that took effect in October 2025 are covered on our <a href="/paraprofessional-staffing-new-york">New York paraprofessional staffing</a> page.</p>
 <h2 id="proof-idea">Proof: 100% of special education teacher roles filled, each within two weeks</h2>
 <p class="answer-lead">At IDEA Public Charter School in Washington, DC, a FocusedEDU partner since 2022, we filled 100% of open certified special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed. At First Philadelphia Public Charter School we posted the same results.</p>
-<p>IDEA was fighting an uphill reputation in its local talent market, and the agencies already under contract could not move the needle. We built a recruiting campaign around the real experiences of the contractors we had placed and let satisfied educators tell the story — and every certified special education role filled. Read the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a> and the <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Public Charter School case study</a>. The same pipeline method — recruited for one client, credentialed before the interview — is what we bring to New York districts, BOCES, and charter networks.</p>
+<p>IDEA was fighting an uphill reputation in its local talent market, and the agencies already under contract could not move the needle. We built a recruiting campaign around the real experiences of the contractors we had placed and let satisfied educators tell the story — and every certified special education role filled. Read the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a> and the <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Public Charter School case study</a>. The same pipeline method — recruited against your openings, credentialed before the interview — is what we bring to New York districts, BOCES, and charter networks.</p>
 <h2 id="for-candidates">For special education teachers looking for work in New York</h2>
-<p class="answer-lead">Certified special educators who work with FocusedEDU in New York are presented to partner schools that interview them from a short, vetted list, with certificate verification and fingerprint paperwork handled by our credentialing team. Every placement is temp-to-perm with no conversion fee to the school, so a strong fit can become a permanent position.</p>
+<p class="answer-lead">Certified special educators who work with FocusedEDU in New York are presented to partner schools that interview them from a short, vetted list, with certificate verification and fingerprint paperwork handled by our credentialing team. Every placement is temp-to-perm, so a strong fit can become a permanent position; converting a worker to a school's own staff is free after 800 hours worked.</p>
 <p>You will need a NYSED Students with Disabilities certificate (and subject certification for a grades 7-12 special class), plus fingerprint clearance — NYSED requires it for applicants to public schools, charter schools, and BOCES, and for "employees of contract service providers who are placed within the school" ${cite("NYSED, Who Must Be Fingerprinted", SRC.nyPrints)}. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need special education teachers in New York?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your Part 200 settings, caseloads, and certification needs first, then recruit a special education pipeline for your schools alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your Part 200 settings, caseloads, and certification needs first, then recruit a special education pipeline for your schools. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "Comparing partners first? Read our guide to <a href=\"/blog/best-k12-staffing-agencies-for-schools-2026\">the best K-12 staffing agencies for schools</a>, see <a href=\"/special-education-staffing-new-jersey\">special education staffing in New Jersey</a>, or go back to <a href=\"/special-education-staffing\">special education staffing for school districts</a>. For every other open role in the building, see our <a href=\"/k12-education-staffing\">K-12 staffing agency</a> page.",
 )}`,
     faqs: [
@@ -612,7 +600,7 @@ ${cta(
       },
       {
         q: "How fast can FocusedEDU fill a special education opening, and what does conversion cost?",
-        a: "Our automated credentialing cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks. Every placement is temp-to-perm at no cost, and we work with one client per region.",
+        a: "Our automated credentialing cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -633,7 +621,7 @@ ${cta(
     metaTitle: "Paraprofessional Staffing in Pennsylvania",
     metaDescription:
       "Instructional paraprofessionals, personal care assistants, and 1:1 aides for Pennsylvania schools — Chapter 14-qualified, Act 34/151/114-cleared, paid weekly.",
-    hero: "FocusedEDU places instructional paraprofessionals, personal care assistants, 1:1 aides, and classroom aides in Pennsylvania districts, charters, and Intermediate Units. Every para is screened against the 22 Pa. Code § 14.105 qualification standard, cleared under Acts 34, 151, and 114, paid weekly, and available temp-to-perm at no cost to your school.",
+    hero: "FocusedEDU places instructional paraprofessionals, personal care assistants, 1:1 aides, and classroom aides in Pennsylvania districts, charters, and Intermediate Units. Every para is screened against the 22 Pa. Code § 14.105 qualification standard, cleared under Acts 34, 151, and 114, paid weekly, and available temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A paraprofessional supporting a student during a lesson in a Pennsylvania classroom",
     updated: UPDATED,
@@ -672,7 +660,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs Pennsylvania paraprofessionals",
-        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe are a Pennsylvania firm, headquartered in Wayne, with a screening standard built by our founder, Robert Flom, a former K-12 teacher who worked alongside paras daily. We work with one client per region, so the aides we recruit in your area are never offered to the district or charter down the road. Our automated credentialing tracks every clearance and expiration and cuts typical time-to-hire roughly in half. And every placement is temp-to-perm at no cost.\n\nFor the certified teachers those paras work for, see [special education staffing in Pennsylvania](/special-education-staffing-pennsylvania); for substitutes, see [substitute teacher staffing in Pennsylvania](/substitute-teacher-staffing-pennsylvania); for every other role, see [Pennsylvania K-12 staffing](/pennsylvania-education-staffing).`,
+        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe are a Pennsylvania firm, headquartered in Wayne, with a screening standard built by our founder, Robert Flom, a former K-12 teacher who worked alongside paras daily. Our automated credentialing tracks every clearance and expiration and cuts typical time-to-hire roughly in half. And every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nFor the certified teachers those paras work for, see [special education staffing in Pennsylvania](/special-education-staffing-pennsylvania); for substitutes, see [substitute teacher staffing in Pennsylvania](/substitute-teacher-staffing-pennsylvania); for every other role, see [Pennsylvania K-12 staffing](/pennsylvania-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="pa-para-requirements">Pennsylvania paraprofessional requirements</h2>
@@ -692,11 +680,11 @@ ${odysseyParaProof(
   "In Pennsylvania, <a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has partnered with us since 2021 for paraprofessionals, one-on-one aides, and certified special education teachers.",
 )}
 <h2 id="for-candidates">For paraprofessionals looking for work in Pennsylvania</h2>
-<p class="answer-lead">Paraprofessionals who work with FocusedEDU in Pennsylvania are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and schools can hire you permanently with no conversion fee.</p>
+<p class="answer-lead">Paraprofessionals who work with FocusedEDU in Pennsylvania are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and schools can hire you onto their own staff, free after 800 hours worked.</p>
 <p>You will need a high school diploma plus one of the Chapter 14 routes — two years of college, an associate degree, or a passing assessment — and current Act 34, 151, and 114 clearances. We tell you which route fits your education and which documents to gather first. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need paraprofessionals in Pennsylvania?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your 1:1, classroom, and personal care assignments first, then build a para pipeline for your buildings alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your 1:1, classroom, and personal care assignments first, then build a para pipeline for your buildings. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "See also <a href=\"/paraprofessional-staffing-new-jersey\">paraprofessional staffing in New Jersey</a> and <a href=\"/paraprofessional-staffing-delaware\">paraprofessional staffing in Delaware</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
@@ -721,8 +709,8 @@ ${cta(
         a: "Weekly, every Friday, by direct deposit or Cash App, with a mobile app for picking up and swapping shifts. Reliable pay keeps the pool active — at Odyssey Public Charter School, the same model sustains a 95% day-to-day fill rate, 40% better than the previous provider.",
       },
       {
-        q: "Can we hire a FocusedEDU para permanently, and will you staff our neighbor?",
-        a: "Yes, at no cost — every placement is temp-to-perm with no conversion fee. And no, we work with one client per region, so the aides we recruit in your area are never offered to a competing school.",
+        q: "Can we hire a FocusedEDU para permanently?",
+        a: "Yes. Every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -743,7 +731,7 @@ ${cta(
     metaTitle: "Paraprofessional Staffing Agency in New Jersey",
     metaDescription:
       "Classroom aides, personal aides, and paraprofessionals for New Jersey schools — cleared through NJ criminal history review, matched to the IEP, paid weekly.",
-    hero: "FocusedEDU places classroom aides, teacher aides, personal aides, and paraprofessionals in New Jersey districts, charter schools, and renaissance schools. Every aide is cleared through New Jersey's criminal history review, screened for the IEP role they will fill, paid weekly, and available temp-to-perm with no conversion fee.",
+    hero: "FocusedEDU places classroom aides, teacher aides, personal aides, and paraprofessionals in New Jersey districts, charter schools, and renaissance schools. Every aide is cleared through New Jersey's criminal history review, screened for the IEP role they will fill, paid weekly, and available temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
     photo: "/photography/discovery-support.jpg",
     photoAlt: "A classroom aide supporting students during small-group work in a New Jersey school",
     updated: UPDATED,
@@ -781,7 +769,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs New Jersey paraprofessionals",
-        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe work with one client per region, so the aides we recruit in your county are never offered to the district or charter competing with you for them. Our automated credentialing tracks every criminal history approval and expiration and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm at no cost. New Jersey clients include Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield, and Hope Community Charter School in Camden, whose hiring manager is quoted on this page.\n\nFor the certified teachers those aides work for, see [special education staffing in New Jersey](/special-education-staffing-new-jersey); for substitutes, see [substitute teacher staffing in New Jersey](/substitute-teacher-staffing-new-jersey); for every other role, see [New Jersey K-12 staffing](/new-jersey-education-staffing).`,
+        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nOur automated credentialing tracks every criminal history approval and expiration and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked. New Jersey clients include Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield, and Hope Community Charter School in Camden, whose hiring manager is quoted on this page.\n\nFor the certified teachers those aides work for, see [special education staffing in New Jersey](/special-education-staffing-new-jersey); for substitutes, see [substitute teacher staffing in New Jersey](/substitute-teacher-staffing-new-jersey); for every other role, see [New Jersey K-12 staffing](/new-jersey-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="nj-para-requirements">New Jersey paraprofessional requirements</h2>
@@ -800,11 +788,11 @@ ${odysseyParaProof(
   "Just across the river, <a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has partnered with us since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
 )}
 <h2 id="for-candidates">For aides and paraprofessionals looking for work in New Jersey</h2>
-<p class="answer-lead">Aides who work with FocusedEDU in New Jersey are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you permanently with no conversion fee.</p>
+<p class="answer-lead">Aides who work with FocusedEDU in New Jersey are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you onto its own staff, free after 800 hours worked.</p>
 <p>You will need a high school diploma, an approval from the Office of Student Protection, and — for Title I instructional roles — two years of college, an associate degree, or a passing assessment. We tell you which documents to gather and in what order. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need classroom aides or paraprofessionals in New Jersey?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your special class, in-class, and personal aide assignments first, then build an aide pipeline for your schools alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your special class, in-class, and personal aide assignments first, then build an aide pipeline for your schools. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "See also <a href=\"/paraprofessional-staffing-pennsylvania\">paraprofessional staffing in Pennsylvania</a> and <a href=\"/paraprofessional-staffing-new-york\">paraprofessional staffing in New York</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
@@ -829,8 +817,8 @@ ${cta(
         a: "Through New Jersey's Office of Student Protection, which runs State Police and FBI background checks for school applicants and authorized vendors. Our credentialing system tracks each aide's approval, TB test, and references before you meet them.",
       },
       {
-        q: "Can we hire a FocusedEDU aide permanently, and will you staff our neighbor?",
-        a: "Yes, at no cost — every placement is temp-to-perm with no conversion fee. And no, we work with one client per region, so the aides we recruit in your county are never offered to a competing school.",
+        q: "Can we hire a FocusedEDU aide permanently?",
+        a: "Yes. Every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -892,7 +880,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs Delaware paraprofessionals",
-        body: `Delaware is where our record is deepest. At Odyssey Public Charter School in Wilmington we have filled 120+ roles since 2021, including one-on-one aides and paraprofessionals. ${PAY_MODEL}\n\n${PARA_SCREEN} We work with one client per region, so the paraeducators we recruit for your part of Delaware are never offered to the school competing with you for the same families. Our automated credentialing tracks every permit, SBI and FBI report, and registry check, and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm at no cost — exactly the clause Odyssey's CEO put in writing. Christina School District and Brandywine School District are also on our client list.\n\nFor substitutes, see [substitute teacher staffing in Delaware](/substitute-teacher-staffing-delaware); for special education teachers and related services, see [Delaware special education and K-12 staffing](/delaware-education-staffing).`,
+        body: `Delaware is where our record is deepest. At Odyssey Public Charter School in Wilmington we have filled 120+ roles since 2021, including one-on-one aides and paraprofessionals. ${PAY_MODEL}\n\n${PARA_SCREEN} Our automated credentialing tracks every permit, SBI and FBI report, and registry check, and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked. Odyssey's CEO credits the temp-to-perm clause in his letter of recommendation. Christina School District and Brandywine School District are also on our client list.\n\nFor substitutes, see [substitute teacher staffing in Delaware](/substitute-teacher-staffing-delaware); for special education teachers and related services, see [Delaware special education and K-12 staffing](/delaware-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="de-paraeducator-permit">Delaware Paraeducator Permit requirements</h2>
@@ -907,14 +895,14 @@ ${cta(
 <p>The operative regulation, 14 DE Admin. Code § 745, applies to "Employee, Contractors or Volunteers of a Child Serving Entity" ${cite("14 DE Admin. Code § 745", SRC.deChecks)}, so agency paraeducators clear exactly what a direct hire clears. Our credentialing system completes the SBI, FBI, and registry checks, documents the permit route, and tracks every expiration before a paraeducator is shortlisted.</p>
 ${odysseyParaProof(
   "In Wilmington, at Odyssey Public Charter School, FocusedEDU's weekly-pay, shift-app model sustains a 95% day-to-day fill rate — a 40%+ improvement over the school's previous provider — in a partnership since 2021 that has filled 120+ roles, including one-on-one aides and paraprofessionals.",
-  "Odyssey's CEO, Elias Pappas, credits the temp-to-perm clause in his letter of recommendation: the school evaluates every professional before making a permanent hire, at no cost.",
+  "Odyssey's CEO, Elias Pappas, credits the temp-to-perm clause in his letter of recommendation: the school evaluates every professional before making a permanent hire. Our term: converting a worker to your own staff is free after 800 hours worked.",
 )}
 <h2 id="for-candidates">For paraeducators looking for work in Delaware</h2>
-<p class="answer-lead">Paraeducators who work with FocusedEDU in Delaware are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you permanently with no conversion fee.</p>
+<p class="answer-lead">Paraeducators who work with FocusedEDU in Delaware are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you onto its own staff, free after 800 hours worked.</p>
 <p>For an instructional role you will need a high school diploma plus a ParaPro score of 459, 60 college credits, an associate degree, or an RBT or ABAT certificate; for a service role, a high school diploma. We tell you which permit route fits your background and walk you through the SBI, FBI, and registry checks. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need paraeducators in Delaware?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your 1:1, classroom, and behavior support assignments and the permit each requires, then build a paraeducator pipeline for your school alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your 1:1, classroom, and behavior support assignments and the permit each requires, then build a paraeducator pipeline for your school. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "See also <a href=\"/paraprofessional-staffing-pennsylvania\">paraprofessional staffing in Pennsylvania</a> and <a href=\"/paraprofessional-staffing-maryland\">paraprofessional staffing in Maryland</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
@@ -940,7 +928,7 @@ ${cta(
       },
       {
         q: "What has FocusedEDU done for Delaware schools?",
-        a: "At Odyssey Public Charter School in Wilmington we have filled 120+ roles since 2021, including one-on-one aides and paraprofessionals, with day-to-day coverage at a 95% fill rate — a 40%+ improvement over the previous provider. We work with one client per region, and every placement is temp-to-perm at no cost.",
+        a: "At Odyssey Public Charter School in Wilmington we have filled 120+ roles since 2021, including one-on-one aides and paraprofessionals, with day-to-day coverage at a 95% fill rate — a 40%+ improvement over the previous provider. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -961,7 +949,7 @@ ${cta(
     metaTitle: "Paraprofessional Staffing Agency in Maryland",
     metaDescription:
       "Paraeducators, 1:1 aides, and special education aides for Maryland school systems and charters — Title I-qualified, background-reviewed, paid weekly.",
-    hero: "FocusedEDU places paraprofessionals, paraeducators, 1:1 aides, and special education classroom aides in Maryland school systems and charter schools. Every candidate is screened against the federal Title I qualification standard, run through the employment-history review Maryland requires of contracting agencies, paid weekly, and available temp-to-perm at no cost.",
+    hero: "FocusedEDU places paraprofessionals, paraeducators, 1:1 aides, and special education classroom aides in Maryland school systems and charter schools. Every candidate is screened against the federal Title I qualification standard, run through the employment-history review Maryland requires of contracting agencies, paid weekly, and available temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
     photo: "/photography/community-school-walk.jpg",
     photoAlt: "A paraeducator walking with students outside a Maryland school",
     updated: UPDATED,
@@ -999,7 +987,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs Maryland paraprofessionals",
-        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher, and Frederick County Public Schools is on our client list. Next door in the District, we place dedicated and one-on-one aides at Cesar Chavez and IDEA public charter schools. We work with one client per region, so the aides we recruit for your school system are never offered to a competing school. Our automated credentialing cuts typical time-to-hire roughly in half, and every placement is temp-to-perm at no cost.\n\nFor special education teachers and other roles, see [Maryland special education and K-12 staffing](/maryland-special-education-staffing); for substitutes, see [substitute teacher staffing in Maryland](/substitute-teacher-staffing-maryland).`,
+        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher, and Frederick County Public Schools is on our client list. Nearby in the District, we place dedicated and one-on-one aides at Cesar Chavez and IDEA public charter schools. Our automated credentialing cuts typical time-to-hire roughly in half, and every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nFor special education teachers and other roles, see [Maryland special education and K-12 staffing](/maryland-special-education-staffing); for substitutes, see [substitute teacher staffing in Maryland](/substitute-teacher-staffing-maryland).`,
       },
     ],
     richHtml: `<h2 id="md-para-requirements">Maryland paraprofessional requirements</h2>
@@ -1014,11 +1002,11 @@ ${odysseyParaProof(
   "Closer to Maryland, <a href=\"/case-studies/cesar-chavez-public-charter-school\">Cesar Chavez Public Charter School</a> in Washington, DC receives an average of four qualified candidates per opening, dedicated aides included.",
 )}
 <h2 id="for-candidates">For paraeducators looking for work in Maryland</h2>
-<p class="answer-lead">Paraeducators who work with FocusedEDU in Maryland are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you permanently with no conversion fee.</p>
+<p class="answer-lead">Paraeducators who work with FocusedEDU in Maryland are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you onto its own staff, free after 800 hours worked.</p>
 <p>You will need a high school diploma and, for Title I instructional roles, two years of college, an associate degree, or a passing assessment. Expect to provide your employment history and a records release, as Maryland law requires of every applicant for work with minors. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need paraeducators in Maryland?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your 1:1, classroom, and behavior support assignments first, then build a paraeducator pipeline for your schools alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your 1:1, classroom, and behavior support assignments first, then build a paraeducator pipeline for your schools. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "See also <a href=\"/paraprofessional-staffing-washington-dc\">paraprofessional staffing in Washington, DC</a> and <a href=\"/paraprofessional-staffing-delaware\">paraprofessional staffing in Delaware</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
@@ -1043,8 +1031,8 @@ ${cta(
         a: "Weekly, every Friday, by direct deposit or Cash App, with a mobile app for picking up and swapping shifts. Reliable pay keeps the pool active — at Odyssey Public Charter School the same model sustains a 95% day-to-day fill rate.",
       },
       {
-        q: "Can we hire a FocusedEDU para permanently, and will you staff our neighbor?",
-        a: "Yes, at no cost — every placement is temp-to-perm with no conversion fee. And no, we work with one client per region, so the aides we recruit for your school system are never offered to a competing school.",
+        q: "Can we hire a FocusedEDU para permanently?",
+        a: "Yes. Every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -1102,7 +1090,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs DC paraprofessionals",
-        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nAt Cesar Chavez Public Charter School we built a dedicated pipeline that presents an average of four qualified candidates per opening, so the school chooses its dedicated aides rather than settling. At IDEA Public Charter School we staff one-on-one aides alongside substitutes and certified special education teachers. We work with one client per region, our automated credentialing cuts typical time-to-hire roughly in half, and every placement is temp-to-perm at no cost.\n\nFor special education teachers, see [special education staffing in Washington, DC](/special-education-staffing-washington-dc); for substitutes, see [substitute teacher staffing in Washington, DC](/substitute-teacher-staffing-washington-dc); for every other role, see [Washington, DC K-12 staffing](/washington-dc-education-staffing).`,
+        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nAt Cesar Chavez Public Charter School we built a recruiting pipeline that presents an average of four qualified candidates per opening, so the school chooses its dedicated aides rather than settling. At IDEA Public Charter School we staff one-on-one aides alongside substitutes and certified special education teachers. Our automated credentialing cuts typical time-to-hire roughly in half, and every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nFor special education teachers, see [special education staffing in Washington, DC](/special-education-staffing-washington-dc); for substitutes, see [substitute teacher staffing in Washington, DC](/substitute-teacher-staffing-washington-dc); for every other role, see [Washington, DC K-12 staffing](/washington-dc-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="dc-para-requirements">DC paraprofessional requirements</h2>
@@ -1115,11 +1103,11 @@ ${cta(
 <p class="answer-lead">At Cesar Chavez Public Charter School, a FocusedEDU partner since 2022, we present an average of four qualified candidates per opening across dedicated aides, special education teachers, and subject-certified long-term substitutes. At IDEA Public Charter School, also since 2022, we staff one-on-one aides alongside certified special education teachers with 100% retention of the educators we placed.</p>
 <p>Cesar Chavez runs a rigorous college-prep program and public-policy curriculum for 414 students in grades 6-12, and a thin local talent pool had left it short on dedicated aides. We handled the advertising, interviewing, credentialing, and screening, then put a vetted shortlist in front of the school so the final call was always theirs. Read the <a href="/case-studies/cesar-chavez-public-charter-school">Cesar Chavez Public Charter School case study</a> and the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a>.</p>
 <h2 id="for-candidates">For aides and paraprofessionals looking for work in DC</h2>
-<p class="answer-lead">Aides who work with FocusedEDU in DC are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the DCPS and charter schools we staff, and a school can hire you permanently with no conversion fee.</p>
+<p class="answer-lead">Aides who work with FocusedEDU in DC are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the DCPS and charter schools we staff, and a school can hire you onto its own staff, free after 800 hours worked.</p>
 <p>If you want to become a teacher, OSSE's Apprenticeship in Teaching offers current paraprofessionals without a bachelor's degree a route in: apprentices "work full-time in a DC school under the guidance of a mentor teacher," complete evening coursework that is "cost-free to apprentices" in exchange for a commitment to teach in DC schools, and become "eligible for an OSSE standard teaching credential" on completion ${cite("OSSE, Apprenticeship in Teaching", SRC.dcApprentice)}. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need dedicated aides or paraprofessionals in Washington, DC?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your dedicated, one-on-one, and classroom aide assignments first, then build an aide pipeline for your LEA alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your dedicated, one-on-one, and classroom aide assignments first, then build an aide pipeline for your LEA. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "See also <a href=\"/paraprofessional-staffing-maryland\">paraprofessional staffing in Maryland</a> and <a href=\"/paraprofessional-staffing-new-york\">paraprofessional staffing in New York</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
@@ -1144,8 +1132,8 @@ ${cta(
         a: "At Cesar Chavez Public Charter School we present an average of four qualified candidates per opening, including dedicated aides. At IDEA Public Charter School we staff one-on-one aides alongside certified special education teachers, with 100% of certified special education roles filled and 100% retention of the educators we placed.",
       },
       {
-        q: "Can we hire a FocusedEDU aide permanently, and will you staff our neighbor?",
-        a: "Yes, at no cost — every placement is temp-to-perm with no conversion fee. And no, we work with one client per region, so the aides we recruit for your LEA are never offered to a competing school.",
+        q: "Can we hire a FocusedEDU aide permanently?",
+        a: "Yes. Every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -1166,7 +1154,7 @@ ${cta(
     metaTitle: "Paraprofessional Staffing Agency in New York",
     metaDescription:
       "Certified teaching assistants, teacher aides, and 1:1 aides for New York districts, BOCES, and charters — NYSED fingerprint-cleared and paid weekly.",
-    hero: "FocusedEDU places certified teaching assistants, teacher aides, 1:1 aides, and special class paraprofessionals in New York districts, BOCES, and charter schools. Every candidate is matched to the right NYSED role, fingerprint-cleared through NYSED, paid weekly, and available temp-to-perm with no conversion fee — so your 12:1+1 and 8:1+1 rooms stay staffed.",
+    hero: "FocusedEDU places certified teaching assistants, teacher aides, 1:1 aides, and special class paraprofessionals in New York districts, BOCES, and charter schools. Every candidate is matched to the right NYSED role, fingerprint-cleared through NYSED, paid weekly, and available temp-to-perm (free to convert to your own staff after 800 hours worked), so your 12:1+1 and 8:1+1 rooms stay staffed.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A teaching assistant working with a small group in a New York special class",
     updated: "2026-12-10",
@@ -1203,7 +1191,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs New York paraprofessionals",
-        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. We work with one client per region, so the teaching assistants and aides we recruit for your district or network are never offered to a competing school. Our automated credentialing tracks every certificate, fingerprint clearance, and expiration and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm at no cost.\n\nFor the special education teachers those paraprofessionals work beside, see [special education staffing in New York](/special-education-staffing-new-york); for substitutes, see [substitute teacher staffing in New York](/substitute-teacher-staffing-new-york); for every other role, see [New York K-12 staffing](/new-york-education-staffing). Staffing a school in the five boroughs? [Paraprofessional staffing in New York City](/paraprofessional-staffing-new-york-city) covers what the city adds: NYC Public Schools' nomination route, the charter school difference and fingerprint transfers.`,
+        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. Our automated credentialing tracks every certificate, fingerprint clearance, and expiration and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nFor the special education teachers those paraprofessionals work beside, see [special education staffing in New York](/special-education-staffing-new-york); for substitutes, see [substitute teacher staffing in New York](/substitute-teacher-staffing-new-york); for every other role, see [New York K-12 staffing](/new-york-education-staffing). Staffing a school in the five boroughs? [Paraprofessional staffing in New York City](/paraprofessional-staffing-new-york-city) covers what the city adds: NYC Public Schools' nomination route, the charter school difference and fingerprint transfers.`,
       },
     ],
     richHtml: `<h2 id="ny-ta-and-aides">Teaching assistant or teacher aide: New York's two paraprofessional roles</h2>
@@ -1222,11 +1210,11 @@ ${odysseyParaProof(
   "<a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has relied on the same pipeline since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
 )}
 <h2 id="for-candidates">For teaching assistants and aides looking for work in New York</h2>
-<p class="answer-lead">Paraprofessionals who work with FocusedEDU in New York are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you permanently with no conversion fee.</p>
+<p class="answer-lead">Paraprofessionals who work with FocusedEDU in New York are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you onto its own staff, free after 800 hours worked.</p>
 <p>If you are new to New York teaching assistant work, the Initial TA certificate is the entry point on the new pathway; if you hold a TA Level I, II, or III certificate, NYSED's timeline tells you how long it remains usable. Either way you will need fingerprint clearance. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need teaching assistants or aides in New York?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your special class ratios, 1:1 assignments, and the certificate each seat requires, then build a paraprofessional pipeline for your schools alone — one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your special class ratios, 1:1 assignments, and the certificate each seat requires, then build a paraprofessional pipeline for your schools. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "See also <a href=\"/paraprofessional-staffing-new-jersey\">paraprofessional staffing in New Jersey</a> and <a href=\"/paraprofessional-staffing-pennsylvania\">paraprofessional staffing in Pennsylvania</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
@@ -1251,8 +1239,8 @@ ${cta(
         a: "Weekly, every Friday, by direct deposit or Cash App, with a mobile app for picking up and swapping shifts. Reliable pay keeps the pool active — at Odyssey Public Charter School, the same model sustains a 95% day-to-day fill rate, 40% better than the previous provider.",
       },
       {
-        q: "Can we hire a FocusedEDU para permanently, and will you staff our neighbor?",
-        a: "Yes, at no cost — every placement is temp-to-perm with no conversion fee. And no, we work with one client per region, so the paraprofessionals we recruit for your schools are never offered to a competing district or network.",
+        q: "Can we hire a FocusedEDU para permanently?",
+        a: "Yes. Every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -1315,7 +1303,7 @@ ${cta(
       },
       {
         heading: "How FocusedEDU staffs New York City paraprofessionals",
-        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. We work with one client per region, so the teaching assistants and aides we recruit for your school or network are never offered to a competing school. Our automated credentialing tracks every certificate, fingerprint clearance and expiration, and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm at no cost.\n\nThe statewide rules are on [paraprofessional staffing in New York](/paraprofessional-staffing-new-york). For substitutes and special education teachers in the city, see [New York City school staffing](/new-york-city-education-staffing).`,
+        body: `${PAY_MODEL} ${PARA_SCREEN}\n\nWe have staffed K-12 schools for 12 years under a screening standard built by our founder, Robert Flom, a former K-12 teacher. Our automated credentialing tracks every certificate, fingerprint clearance and expiration, and cuts typical time-to-hire roughly in half. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.\n\nThe statewide rules are on [paraprofessional staffing in New York](/paraprofessional-staffing-new-york). For substitutes and special education teachers in the city, see [New York City school staffing](/new-york-city-education-staffing).`,
       },
     ],
     richHtml: `<h2 id="nyc-district-vs-charter">NYC Public Schools or a charter school: who hires the paraprofessional</h2>
@@ -1352,17 +1340,17 @@ ${odysseyParaProof(
   "<a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has relied on the same pipeline since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
 )}
 <h2 id="for-candidates">For teaching assistants and aides looking for work in New York City</h2>
-<p class="answer-lead">Paraprofessionals who work with FocusedEDU are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. A school can hire you permanently with no conversion fee.</p>
+<p class="answer-lead">Paraprofessionals who work with FocusedEDU are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. A school can hire you onto its own staff, free after 800 hours worked.</p>
 <p>If you are new to the work, the Initial TA certificate is the entry point, and you will need fingerprint clearance either way. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
 ${cta(
   "Need teaching assistants or aides in New York City?",
-  "Start with a free 30-minute discovery call or send your openings by email. We map your special classes, 1:1 assignments and the certificate each seat requires, then build a paraprofessional pipeline for your school alone: one client per region, temp-to-perm at no cost.",
+  "Start with a free 30-minute discovery call or send your openings by email. We map your special classes, 1:1 assignments and the certificate each seat requires, then build a paraprofessional pipeline for your school. Temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "Comparing agencies first? See <a href=\"/compare\">how FocusedEDU compares with ESS, Kelly Education, Edustaff and Swing Education</a>. The statewide rules are on <a href=\"/paraprofessional-staffing-new-york\">paraprofessional staffing in New York</a>.",
 )}`,
     faqs: [
       {
         q: "Which staffing agencies supply paraprofessionals to schools in New York City?",
-        a: "FocusedEDU supplies teaching assistants, 1:1 aides, special class paraprofessionals and substitute paraprofessionals to charter schools and private special education schools in New York City. We work with one client per region, so the aides we recruit near your school are presented only to you, and every placement is temp-to-perm at no cost.",
+        a: "FocusedEDU supplies teaching assistants, 1:1 aides, special class paraprofessionals and substitute paraprofessionals to charter schools and private special education schools in New York City. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
       {
         q: "How does someone become a paraprofessional in NYC Public Schools?",
@@ -1382,7 +1370,7 @@ ${cta(
       },
       {
         q: "Can our school hire a FocusedEDU paraprofessional permanently?",
-        a: "Yes, at no cost. Every placement is temp-to-perm with no conversion fee and no buyout.",
+        a: "Yes. Every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [

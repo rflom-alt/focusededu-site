@@ -190,11 +190,11 @@ export const metadata: Metadata = {
     template: "%s \u00b7 FocusedEDU",
   },
   description:
-    "K-12 staffing for substitutes, special education, and paraprofessionals: an exclusive pipeline built by a former teacher, with temp-to-perm at no cost.",
+    "K-12 staffing for substitutes, special education, and paraprofessionals: candidates you meet and choose, from an agency built by a former teacher, with temp-to-perm free after 800 hours worked.",
   openGraph: {
     title: "K-12 Staffing & Substitute Teachers | FocusedEDU",
     description:
-      "K-12 staffing for substitutes, special education, and paraprofessionals: an exclusive pipeline built by a former teacher, with temp-to-perm at no cost.",
+      "K-12 staffing for substitutes, special education, and paraprofessionals: candidates you meet and choose, from an agency built by a former teacher, with temp-to-perm free after 800 hours worked.",
     type: "website",
     locale: "en_US",
     siteName: "FocusedEDU",

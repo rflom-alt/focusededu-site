@@ -124,8 +124,8 @@ export const buyerContent = {
       body: "Bring in a person for an assignment. You pay the agreed rate for hours worked.",
     },
     {
-      title: "Temp-to-perm, at no cost",
-      body: "Try a person on the job before you hire them for good. It costs your school nothing extra.",
+      title: "Temp-to-perm, free after 800 hours worked",
+      body: "Try a person on the job before you hire them for good. Converting a worker to your own staff is free after 800 hours worked.",
     },
     {
       title: "Direct hire",
@@ -151,15 +151,11 @@ export const buyerContent = {
     },
     {
       q: "How are staffing and conversion priced?",
-      a: "Billing is simple. It is most often a markup on contract staff or a flat fee for a direct hire, based on the role. There are no surprises. Hiring a contract person for good costs nothing extra.",
-    },
-    {
-      q: "Will you also staff our competitors?",
-      a: "No. Once we staff your school or district, we will not take on a school nearby that competes with you. The people we find for you stay yours. It is our strongest promise to you.",
+      a: "Billing is simple. It is most often a markup on contract staff or a flat fee for a direct hire, based on the role. There are no surprises. Converting a worker to your own staff is free after 800 hours worked.",
     },
     {
       q: "What if our needs change or a placement is not a fit?",
-      a: "With temp-to-perm, you try a person on the job before you commit. It costs your school nothing. If someone is not right, we make it right.",
+      a: "With temp-to-perm, you try a person on the job before you commit. Converting a worker to your own staff is free after 800 hours worked. If someone is not right, we make it right.",
     },
   ],
 };

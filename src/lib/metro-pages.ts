@@ -10,7 +10,7 @@
  *
  * Rules for this file:
  * - FocusedEDU facts are the approved ones used across the site, worded as the state pages word them
- *   (one client per region; temp-to-perm at no cost; weekly Friday pay and the shift app; credentialing
+ *   (temp-to-perm, free after 800 hours worked; weekly Friday pay and the shift app; credentialing
  *   in half the time; the 95% fill rate is Odyssey Public Charter School's, in Wilmington, Delaware).
  *   Client names appear only where a live page already names them. No new numbers, names or rates.
  * - People we place are contractors. Never write that they are on our payroll or work "for" us as staff.
@@ -24,7 +24,7 @@
 import type { ServiceLink, ServicePage } from "./service-pages";
 import { ODYSSEY_STATS } from "./substitute-state-pages";
 
-export const METROS_UPDATED = "2026-12-07";
+export const METROS_UPDATED = "2026-12-10";
 const METRO_SUFFIX = "education-staffing";
 
 const K12_HUB = { label: "K-12 Staffing Agency", slug: "k12-education-staffing" };
@@ -90,7 +90,7 @@ const METRO_STEPS = [
   {
     n: "01",
     title: "Free 30-minute discovery call",
-    body: "We map your open roles, buildings and schedules: daily absences, long-term leaves, aide seats and special education vacancies. No cost, no obligation.",
+    body: "We map your open roles, buildings and schedules: daily absences, long-term leaves, aide seats and special education vacancies. No obligation.",
   },
   {
     n: "02",
@@ -105,7 +105,7 @@ const METRO_STEPS = [
   {
     n: "04",
     title: "We stay through the placement",
-    body: "We stay involved for the life of the placement. Hire any substitute or paraprofessional permanently at no conversion fee.",
+    body: "We stay involved for the life of the placement. Converting a substitute or paraprofessional to your own staff is free after 800 hours worked.",
   },
 ];
 
@@ -777,8 +777,8 @@ function buildMetro(m: Metro): ServicePage {
     h1: `${m.place} Staffing Agency for Substitutes, Paraprofessionals and Special Education`,
     metaTitle: metroTitle(m.title),
     titleAbsolute: true,
-    metaDescription: `Substitutes, paraprofessionals and special education staff for ${m.place} schools. One client per region. Temp-to-perm at no cost.`,
-    hero: `FocusedEDU is a K-12 staffing agency that supplies substitute teachers, paraprofessionals and special education staff to district, charter and private special education schools in ${m.place}, with one client per region and temp-to-perm at no cost. To start, book a free 30-minute discovery call or send a staffing request, and our team responds within 48 hours.`,
+    metaDescription: `Substitutes, paraprofessionals and special education staff for ${m.place} schools. Every person cleared before day one. Temp-to-perm, free after 800 hours worked.`,
+    hero: `FocusedEDU is a K-12 staffing agency that supplies substitute teachers, paraprofessionals and special education staff to district, charter and private special education schools in ${m.place}. Every person is cleared before day one, and converting a worker to your own staff is free after 800 hours worked. To start, book a free 30-minute discovery call or send a staffing request, and our team responds within 48 hours.`,
     photo: m.photo,
     photoAlt: "An educator working with students in a classroom",
     updated: METROS_UPDATED,
@@ -798,7 +798,7 @@ function buildMetro(m: Metro): ServicePage {
       },
       {
         heading: `How supply works for ${m.city} schools`,
-        body: `Our substitutes and paraprofessionals are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app. So your absence reaches the whole vetted pool the moment it posts. At Odyssey Public Charter School in Wilmington, Delaware, that model holds a 95% day-to-day substitute fill rate, a 40%+ improvement over the school's previous provider.\n\nThree commitments come with it. One client per region: the pool we recruit for your schools is not presented to the school down the road. Credentialing in half the time: our automated credentialing tracks every clearance and credential, and cuts typical time-to-hire roughly in half. Temp-to-perm at no cost: a substitute or paraprofessional who proves out in your building converts to your payroll with no conversion fee and no buyout. In past engagements we have placed certified special education teachers within two weeks. FocusedEDU has staffed K-12 schools for 12 years, under a screening standard built by our founder, Robert Flom, a former K-12 teacher.`,
+        body: `Our substitutes and paraprofessionals are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts through a mobile app. So your absence reaches the whole vetted pool the moment it posts. At Odyssey Public Charter School in Wilmington, Delaware, that model holds a 95% day-to-day substitute fill rate, a 40%+ improvement over the school's previous provider.\n\nThree commitments come with it. You make the call: we recruit, screen and set up interviews, and your principals choose who starts. Credentialing in half the time: our automated credentialing tracks every clearance and credential, and cuts typical time-to-hire roughly in half. Temp-to-perm, free after 800 hours worked: a substitute or paraprofessional who proves out in your building can join your own staff, and converting a worker to your own staff is free after 800 hours worked. In past engagements we have placed certified special education teachers within two weeks. FocusedEDU has staffed K-12 schools for 12 years, under a screening standard built by our founder, Robert Flom, a former K-12 teacher.`,
       },
       { heading: st.subHeading, body: rules.sub },
       { heading: st.paraHeading, body: rules.para },
@@ -815,7 +815,7 @@ function buildMetro(m: Metro): ServicePage {
     faqs: [
       {
         q: `Which agencies supply paraprofessionals to charter schools in ${m.city}?`,
-        a: `FocusedEDU does. We supply paraprofessionals, 1:1 aides and substitute paraprofessionals to charter schools, school districts and private special education schools in ${m.place}. Charter networks are our highest-priority partner segment. We work with one client per region, so the aides we recruit near your campus are presented only to you.`,
+        a: `FocusedEDU does. We supply paraprofessionals, 1:1 aides and substitute paraprofessionals to charter schools, school districts and private special education schools in ${m.place}. Charter networks are our highest-priority partner segment. We recruit, screen and set up interviews; you meet the candidates and make the call.`,
       },
       {
         q: `How fast can we get a long-term substitute in ${m.city}?`,
@@ -828,7 +828,7 @@ function buildMetro(m: Metro): ServicePage {
       },
       {
         q: `Can a ${m.city} school hire one of your substitutes or paraprofessionals permanently?`,
-        a: "Yes, at no cost. Every FocusedEDU placement is temp-to-perm with no conversion fee and no buyout.",
+        a: "Yes. Every FocusedEDU placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [

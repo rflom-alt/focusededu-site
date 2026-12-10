@@ -86,7 +86,7 @@ const corePages: ServicePage[] = [
     metaDescription: "Certified special education teachers, paraprofessionals, and related service providers, vetted by a former K-12 teacher. SPED teachers placed in two weeks.",
     hero: "Certified special education teachers, paraprofessionals, and related service providers — sourced, credentialed, and reference-checked by a firm founded by a former K-12 teacher. In past engagements we have placed certified special education teachers within two weeks.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-12-07",
+    updated: "2026-12-10",
     roles: [
       "Special education teachers",
       "Paraprofessionals",
@@ -121,7 +121,7 @@ const corePages: ServicePage[] = [
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We map your open special education roles, buildings, caseloads, and certification requirements. No cost, no obligation, and you leave with a clear read on whether we can help.",
+        body: "We map your open special education roles, buildings, caseloads, and certification requirements. No obligation, and you leave with a clear read on whether we can help.",
       },
       {
         n: "02",
@@ -136,7 +136,7 @@ const corePages: ServicePage[] = [
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We manage onboarding paperwork and stay involved for the life of the placement. If you decide to hire a temp permanently, there is no conversion fee.",
+        body: "We manage onboarding paperwork and stay involved for the life of the placement. If you decide to hire a temp onto your own staff, that conversion is free after 800 hours worked.",
       },
     ],
     verify: [
@@ -169,11 +169,11 @@ const corePages: ServicePage[] = [
       },
       {
         heading: "How districts use contracted special education staff",
-        body: "A vacancy does not pause a district's IEP obligations. As soon as possible after an IEP is developed, special education and related services must be \"made available to the child in accordance with the child's IEP\" ([34 CFR 300.323(c)(2)](https://www.ecfr.gov/current/title-34/part-300/section-300.323)). Districts bring in contracted special education staff in four situations.\n\nLong-term vacancies. A certified position has been posted since summer without a qualified applicant, or it opened mid-year with no recruiting season left. A contracted special education teacher takes the caseload now, and because every placement is temp-to-perm at no cost, that teacher can become your permanent hire with no conversion fee.\n\nLeaves. A parental or medical leave runs a semester or longer, and the classroom needs a certified special education teacher who writes IEPs, runs meetings, and directs the paras for the whole leave, not a rotation of day-to-day substitutes.\n\nCaseload overflow. Enrollment growth, new evaluations, or a student moving in mid-year push a teacher's or therapist's caseload past what one person can serve. A contracted teacher or clinician carries the overflow until your budget supports another position.\n\nCompensatory services. When IEP minutes were missed and a state resolving a complaint finds a failure to provide appropriate services, it must address it with corrective action \"such as compensatory services or monetary reimbursement\" ([34 CFR 300.151(b)(1)](https://www.ecfr.gov/current/title-34/part-300/section-300.151)). Those make-up sessions sit on top of the regular caseload, and a contracted provider delivers them without pulling your own staff off their students.\n\nWe put numbers on an open seat in [what an unfilled classroom costs a school district](/resources/cost-of-an-unfilled-classroom), and the funding side is in [funding contract staff with IDEA, Title I and Medicaid](/resources/funding-contract-staff-idea-title-i-medicaid).",
+        body: "A vacancy does not pause a district's IEP obligations. As soon as possible after an IEP is developed, special education and related services must be \"made available to the child in accordance with the child's IEP\" ([34 CFR 300.323(c)(2)](https://www.ecfr.gov/current/title-34/part-300/section-300.323)). Districts bring in contracted special education staff in four situations.\n\nLong-term vacancies. A certified position has been posted since summer without a qualified applicant, or it opened mid-year with no recruiting season left. A contracted special education teacher takes the caseload now, and because every placement is temp-to-perm, that teacher can become your permanent hire: converting a worker to your own staff is free after 800 hours worked.\n\nLeaves. A parental or medical leave runs a semester or longer, and the classroom needs a certified special education teacher who writes IEPs, runs meetings, and directs the paras for the whole leave, not a rotation of day-to-day substitutes.\n\nCaseload overflow. Enrollment growth, new evaluations, or a student moving in mid-year push a teacher's or therapist's caseload past what one person can serve. A contracted teacher or clinician carries the overflow until your budget supports another position.\n\nCompensatory services. When IEP minutes were missed and a state resolving a complaint finds a failure to provide appropriate services, it must address it with corrective action \"such as compensatory services or monetary reimbursement\" ([34 CFR 300.151(b)(1)](https://www.ecfr.gov/current/title-34/part-300/section-300.151)). Those make-up sessions sit on top of the regular caseload, and a contracted provider delivers them without pulling your own staff off their students.\n\nWe put numbers on an open seat in [what an unfilled classroom costs a school district](/resources/cost-of-an-unfilled-classroom), and the funding side is in [funding contract staff with IDEA, Title I and Medicaid](/resources/funding-contract-staff-idea-title-i-medicaid).",
       },
       {
         heading: "Which K-12 staffing agencies handle long-term special education placements?",
-        body: "FocusedEDU is a K-12 staffing agency that handles long-term special education placements: certified special education teachers who take the whole caseload for a leave or a vacancy that runs for months. At IDEA Public Charter School and First Philadelphia Public Charter School it filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention.\n\nAsk any agency three things before a long-term placement: whether the teacher holds full state special education certification rather than an emergency or provisional one ([34 CFR 300.156(c)](https://www.ecfr.gov/current/title-34/part-300/section-300.156)), what named results it has in certified roles, and what it costs to keep the teacher. Every FocusedEDU placement is temp-to-perm at no cost, so a teacher who carries a caseload well through spring can join your faculty in the fall with no conversion fee. Our ranking of [the best K-12 staffing agencies for schools](/blog/best-k12-staffing-agencies-for-schools-2026) covers other providers. Where a leave is covered by substitutes rather than a certified teacher, track your state's day limits; see [long-term substitute teacher placement](/blog/mastering-long-term-substitute-teacher-placement-a-strategic-guide-for-k-12-districts).",
+        body: "FocusedEDU is a K-12 staffing agency that handles long-term special education placements: certified special education teachers who take the whole caseload for a leave or a vacancy that runs for months. At IDEA Public Charter School and First Philadelphia Public Charter School it filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention.\n\nAsk any agency three things before a long-term placement: whether the teacher holds full state special education certification rather than an emergency or provisional one ([34 CFR 300.156(c)](https://www.ecfr.gov/current/title-34/part-300/section-300.156)), what named results it has in certified roles, and what it costs to keep the teacher. Every FocusedEDU placement is temp-to-perm, so a teacher who carries a caseload well through spring can join your faculty in the fall; converting a worker to your own staff is free after 800 hours worked. Our ranking of [the best K-12 staffing agencies for schools](/blog/best-k12-staffing-agencies-for-schools-2026) covers other providers. Where a leave is covered by substitutes rather than a certified teacher, track your state's day limits; see [long-term substitute teacher placement](/blog/mastering-long-term-substitute-teacher-placement-a-strategic-guide-for-k-12-districts).",
       },
       {
         heading: "What we screen for in special education candidates",
@@ -184,12 +184,12 @@ const corePages: ServicePage[] = [
         body: "Focused Staffing Group was founded by Robert Flom, a former K-12 teacher. That changes how candidates get screened. A recruiter who has never run a classroom reads a résumé; a former teacher asks how a candidate handles an IEP meeting that runs long, a self-contained room with two staff out, or a parent call that starts badly. Candidates who cannot answer those questions do not reach your shortlist.\n\nWe have spent 12 years staffing K-12 schools from our headquarters in Wayne, Pennsylvania, serving districts across PA, DE, NJ, and MD as well as clients nationally. Our special education placements include Christina School District, Chester Community Charter, Breakthrough Public Schools, Leadership Public Schools, and Charlotte-Mecklenburg Schools.\n\nEvery special education candidate we present has already passed a background check, the state-required clearances, certification verification for the specific role, a TB test, reference checks with prior schools, and a skills screen. You interview finished candidates, not applicants.",
       },
       {
-        heading: "One client per region — your pipeline is not shared",
-        body: "Most agencies present the same certified special education teacher to three or four districts at once and let you bid for the candidate. We do not. FSG works with one client per region: if you sign with us for your region, we will not supply a competing school or district next door. The special education teacher we recruit in your county is presented to you and only you.\n\nThat exclusivity matters most in special education, where certified candidates are the scarcest people in the market. It also changes recruiter behavior on our side — our team recruits against your specific openings rather than filling a general pool, because your openings are the only ones we are allowed to fill in your area.",
+        heading: "A shortlist recruited against your openings",
+        body: "We recruit, screen and set up interviews; you meet the candidates and make the call. Our team recruits against your specific openings rather than sending whoever happens to be available, and at Cesar Chavez Public Charter School we present four qualified candidates per opening on average.\n\nThat matters most in special education, where certified candidates are the scarcest people in the market. Every person is cleared before you meet them, so the shortlist you see is one you can actually hire from.",
       },
       {
         heading: "Credentialing that halves the wait",
-        body: "The slowest part of most special education hires is not finding the person — it is the paperwork. Our automated credentialing system tracks each candidate's clearances, certifications, TB test, and vaccination documentation, flags anything approaching expiration, and keeps files audit-ready. In practice it cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks.\n\nSpeed shows up in outcomes. At Odyssey Public Charter School in Wilmington, Delaware, we filled 120+ roles across the school after the incumbent agencies under contract could not — the full case study is at /case-studies. We have also run engagements where 100% of open roles were filled with 100% candidate retention.\n\nEvery placement is temp-to-perm at no cost. Evaluate a special education teacher in your building for as long as you need; if you hire them permanently, there is no conversion fee and no buyout.\n\nWe staff special education programs nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets; the state pages below cover each one in detail. Schools that also need day-to-day or long-term substitute coverage can start with [substitute teacher staffing for K-12 schools](/substitute-teacher-staffing), which links to every state we cover.",
+        body: "The slowest part of most special education hires is not finding the person — it is the paperwork. Our automated credentialing system tracks each candidate's clearances, certifications, TB test, and vaccination documentation, flags anything approaching expiration, and keeps files audit-ready. In practice it cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks.\n\nSpeed shows up in outcomes. At Odyssey Public Charter School in Wilmington, Delaware, we filled 120+ roles across the school after the incumbent agencies under contract could not — the full case study is at /case-studies. We have also run engagements where 100% of open roles were filled with 100% candidate retention.\n\nEvery placement is temp-to-perm. Evaluate a special education teacher in your building on the job; if you hire them onto your own staff, converting a worker to your own staff is free after 800 hours worked.\n\nWe staff special education programs nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets; the state pages below cover each one in detail. Schools that also need day-to-day or long-term substitute coverage can start with [substitute teacher staffing for K-12 schools](/substitute-teacher-staffing), which links to every state we cover.",
       },
       {
         heading: "Hours and invoices a grant file can hold",
@@ -220,11 +220,7 @@ const corePages: ServicePage[] = [
       },
       {
         q: "What does temp-to-perm cost?",
-        a: "Nothing beyond the placement itself. You can evaluate a professional in your building before committing, and if you hire them permanently there is no conversion fee. We cover engagement pricing openly on the free 30-minute discovery call.",
-      },
-      {
-        q: "Will FSG also staff a competing district near us?",
-        a: "No. We work with one client per region, so the pipeline we build is exclusively yours. If you sign with us for your region, we will not supply a neighboring competitor, and the candidates we recruit in your area are presented only to you.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. You can evaluate a professional in your building before committing, then hire them onto your own staff. We cover engagement pricing openly on the free 30-minute discovery call.",
       },
       {
         q: "What do you verify before we meet a candidate?",
@@ -286,7 +282,7 @@ const corePages: ServicePage[] = [
     metaDescription: "Paraprofessionals, 1:1 aides, and classroom support for K-12 schools — weekly pay and a shift app that held a 95% daily fill rate at one partner school.",
     hero: "Paraprofessionals, 1:1 aides, and classroom support staff — recruited, cleared, and reference-checked before you meet them. The same model that holds a 95% day-to-day fill rate at Odyssey Public Charter School.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-12-07",
+    updated: "2026-12-10",
     roles: [
       "Paraprofessionals",
       "Instructional aides",
@@ -306,8 +302,8 @@ const corePages: ServicePage[] = [
         label: "Improvement over the school's previous staffing provider",
       },
       {
-        value: "$0",
-        label: "Fee to convert a temp paraprofessional to your permanent hire",
+        value: "800 hrs",
+        label: "Converting a para to your own staff is free after 800 hours worked",
       },
       {
         value: "120+",
@@ -318,7 +314,7 @@ const corePages: ServicePage[] = [
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We map your para and aide openings building by building — which are 1:1 assignments, which support classrooms, and what certifications or clearances each requires. No cost, no obligation.",
+        body: "We map your para and aide openings building by building — which are 1:1 assignments, which support classrooms, and what certifications or clearances each requires. No obligation.",
       },
       {
         n: "02",
@@ -333,7 +329,7 @@ const corePages: ServicePage[] = [
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We handle onboarding and stay involved for the life of the placement. Hire any temp para permanently at no conversion fee.",
+        body: "We handle onboarding and stay involved for the life of the placement. Hire any temp para onto your own staff, free after 800 hours worked.",
       },
     ],
     verify: [
@@ -368,8 +364,8 @@ const corePages: ServicePage[] = [
         body: "Our founder, Robert Flom, is a former K-12 teacher, and he built the para screening process around one fact: a paraprofessional works inches from students, often the students with the highest needs in the building. So every candidate clears a full background check, the state-required clearances (in Pennsylvania, Acts 34, 151, and 114, with equivalents in neighboring states), a TB test, vaccination documentation, reference checks with prior schools, and a skills screen matched to the assignment.\n\nOur automated credentialing system tracks all of it — every clearance, every expiration date — and cuts typical time-to-hire roughly in half, because candidates arrive with complete files instead of pending paperwork. Districts we have staffed include Christina School District, Chester Community Charter, Breakthrough Public Schools, and Charlotte-Mecklenburg Schools.",
       },
       {
-        heading: "Try before you commit, and keep your pipeline to yourself",
-        body: "Every para placement is temp-to-perm at no cost. Put an aide in the classroom, watch how they work with your students and teachers, and if you want to hire them permanently, there is no conversion fee. Good paras become your employees without a buyout negotiation.\n\nWe also work with one client per region. If you sign with us for your area, we will not supply the district or charter competing with you for the same aides. In a role category where schools routinely poach from each other, an exclusive pipeline is the difference between staffing and churn.\n\nWe place paraprofessionals and aides nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets. Schools that also need substitute paraprofessionals and substitute teachers can start with the substitute staffing page for their state: [California](/substitute-teacher-staffing-california), [Texas](/substitute-teacher-staffing-texas), [Florida](/substitute-teacher-staffing-florida), [Illinois](/substitute-teacher-staffing-illinois), [Ohio](/substitute-teacher-staffing-ohio), [Georgia](/substitute-teacher-staffing-georgia), [Arizona](/substitute-teacher-staffing-arizona), [Washington](/substitute-teacher-staffing-washington), [Massachusetts](/substitute-teacher-staffing-massachusetts), [Michigan](/substitute-teacher-staffing-michigan), [Colorado](/substitute-teacher-staffing-colorado), [Connecticut](/substitute-teacher-staffing-connecticut), [Wisconsin](/substitute-teacher-staffing-wisconsin), [Virginia](/substitute-teacher-staffing-virginia), [North Carolina](/substitute-teacher-staffing-north-carolina), [Tennessee](/substitute-teacher-staffing-tennessee), [Indiana](/substitute-teacher-staffing-indiana), [Missouri](/substitute-teacher-staffing-missouri), [Minnesota](/substitute-teacher-staffing-minnesota), [South Carolina](/substitute-teacher-staffing-south-carolina), [Alabama](/substitute-teacher-staffing-alabama), [Louisiana](/substitute-teacher-staffing-louisiana), [Kentucky](/substitute-teacher-staffing-kentucky), [Oregon](/substitute-teacher-staffing-oregon), [Oklahoma](/substitute-teacher-staffing-oklahoma), [Nevada](/substitute-teacher-staffing-nevada), [Utah](/substitute-teacher-staffing-utah), [Iowa](/substitute-teacher-staffing-iowa), [Arkansas](/substitute-teacher-staffing-arkansas), [Kansas](/substitute-teacher-staffing-kansas), [Nebraska](/substitute-teacher-staffing-nebraska), [New Mexico](/substitute-teacher-staffing-new-mexico), [Idaho](/substitute-teacher-staffing-idaho), [Montana](/substitute-teacher-staffing-montana), [Wyoming](/substitute-teacher-staffing-wyoming), [North Dakota](/substitute-teacher-staffing-north-dakota), [South Dakota](/substitute-teacher-staffing-south-dakota), [New Hampshire](/substitute-teacher-staffing-new-hampshire), [Vermont](/substitute-teacher-staffing-vermont), [Maine](/substitute-teacher-staffing-maine), [Rhode Island](/substitute-teacher-staffing-rhode-island), [West Virginia](/substitute-teacher-staffing-west-virginia), [Mississippi](/substitute-teacher-staffing-mississippi), [Hawaii](/substitute-teacher-staffing-hawaii), [Alaska](/substitute-teacher-staffing-alaska).",
+        heading: "Try before you commit",
+        body: "Every para placement is temp-to-perm. Put an aide in the classroom, watch how they work with your students and teachers, and if you want to hire them onto your own staff, converting a worker to your own staff is free after 800 hours worked.\n\nYou meet every candidate and make the call yourself; at Cesar Chavez Public Charter School we present four qualified candidates per opening on average. In a role category where schools compete for the same aides, a shortlist you can actually choose from is the difference between staffing and churn.\n\nWe place paraprofessionals and aides nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets. Schools that also need substitute paraprofessionals and substitute teachers can start with the substitute staffing page for their state: [California](/substitute-teacher-staffing-california), [Texas](/substitute-teacher-staffing-texas), [Florida](/substitute-teacher-staffing-florida), [Illinois](/substitute-teacher-staffing-illinois), [Ohio](/substitute-teacher-staffing-ohio), [Georgia](/substitute-teacher-staffing-georgia), [Arizona](/substitute-teacher-staffing-arizona), [Washington](/substitute-teacher-staffing-washington), [Massachusetts](/substitute-teacher-staffing-massachusetts), [Michigan](/substitute-teacher-staffing-michigan), [Colorado](/substitute-teacher-staffing-colorado), [Connecticut](/substitute-teacher-staffing-connecticut), [Wisconsin](/substitute-teacher-staffing-wisconsin), [Virginia](/substitute-teacher-staffing-virginia), [North Carolina](/substitute-teacher-staffing-north-carolina), [Tennessee](/substitute-teacher-staffing-tennessee), [Indiana](/substitute-teacher-staffing-indiana), [Missouri](/substitute-teacher-staffing-missouri), [Minnesota](/substitute-teacher-staffing-minnesota), [South Carolina](/substitute-teacher-staffing-south-carolina), [Alabama](/substitute-teacher-staffing-alabama), [Louisiana](/substitute-teacher-staffing-louisiana), [Kentucky](/substitute-teacher-staffing-kentucky), [Oregon](/substitute-teacher-staffing-oregon), [Oklahoma](/substitute-teacher-staffing-oklahoma), [Nevada](/substitute-teacher-staffing-nevada), [Utah](/substitute-teacher-staffing-utah), [Iowa](/substitute-teacher-staffing-iowa), [Arkansas](/substitute-teacher-staffing-arkansas), [Kansas](/substitute-teacher-staffing-kansas), [Nebraska](/substitute-teacher-staffing-nebraska), [New Mexico](/substitute-teacher-staffing-new-mexico), [Idaho](/substitute-teacher-staffing-idaho), [Montana](/substitute-teacher-staffing-montana), [Wyoming](/substitute-teacher-staffing-wyoming), [North Dakota](/substitute-teacher-staffing-north-dakota), [South Dakota](/substitute-teacher-staffing-south-dakota), [New Hampshire](/substitute-teacher-staffing-new-hampshire), [Vermont](/substitute-teacher-staffing-vermont), [Maine](/substitute-teacher-staffing-maine), [Rhode Island](/substitute-teacher-staffing-rhode-island), [West Virginia](/substitute-teacher-staffing-west-virginia), [Mississippi](/substitute-teacher-staffing-mississippi), [Hawaii](/substitute-teacher-staffing-hawaii), [Alaska](/substitute-teacher-staffing-alaska).",
       },
       {
         heading: "Approving a paraprofessional's hours",
@@ -400,11 +396,7 @@ const corePages: ServicePage[] = [
       },
       {
         q: "What does it cost to hire one of your paras permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost — you evaluate the person in your building first, and if you hire them there is no conversion fee.",
-      },
-      {
-        q: "Will you also staff the school down the road?",
-        a: "No. We work with one client per region, so the para pipeline we build in your area is exclusively yours. We will not supply a competing school with the candidates we recruit for you.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm: you evaluate the person in your building first, then decide whether to hire them.",
       },
       {
         q: "What do you verify before a para reaches our building?",
@@ -447,10 +439,10 @@ const corePages: ServicePage[] = [
     eyebrow: "Education staffing",
     h1: "School District Staffing Vendor",
     metaTitle: "School District Staffing Vendor",
-    metaDescription: "The education staffing vendor schools call when the incumbent can't fill: 120+ roles filled at one school, 13+ role types, one client per region.",
+    metaDescription: "The education staffing vendor schools call when the incumbent can't fill: 120+ roles filled at one school, 13+ role types, 12 years in K-12.",
     hero: "When Odyssey Public Charter School's contracted agencies couldn't fill their openings, FSG stepped in and filled 120+ roles across 13+ role types. That is the standard we are hired against.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-12-07",
+    updated: "2026-12-10",
     stats: [
       {
         value: "120+",
@@ -473,7 +465,7 @@ const corePages: ServicePage[] = [
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We walk your open roles, buildings, contract requirements, and timelines. No cost, no obligation — and if we are not the right vendor, we say so on the call.",
+        body: "We walk your open roles, buildings, contract requirements, and timelines. No obligation — and if we are not the right vendor, we say so on the call.",
       },
       {
         n: "02",
@@ -488,7 +480,7 @@ const corePages: ServicePage[] = [
       {
         n: "04",
         title: "We stay through the placement",
-        body: "Onboarding, coverage questions, renewals — we stay involved for the life of the placement, and any temp converts to your permanent hire at no fee.",
+        body: "Onboarding, coverage questions, renewals — we stay involved for the life of the placement, and any temp can convert to your own staff, free after 800 hours worked.",
       },
     ],
     verify: [
@@ -512,7 +504,7 @@ const corePages: ServicePage[] = [
       },
       {
         heading: "How should a district evaluate and consolidate special education staffing vendors?",
-        body: "To evaluate and consolidate special education staffing vendors, list each vendor by role and fill rate, then score each on four checks: named results in hard-to-fill roles, how licenses and clearances are verified, retention of placed staff, and the written fee to hire permanently. Consolidate to the fewest vendors that cover every role. FocusedEDU staffs special education teachers, paraprofessionals and related-services clinicians, so one partner can cover the whole team.\n\nBefore you consolidate, read each contract's conversion fee, notice period and replacement terms, so a switch does not strand a placed teacher mid-year. Then hold the remaining vendor to named results. FocusedEDU's record: 100% of open certified special education teacher roles filled at IDEA Public Charter School and First Philadelphia Public Charter School, each within two weeks, with 100% retention, from a pipeline reserved for one client per region. See [special education staffing for school districts](/special-education-staffing) and [related services staffing](/related-services-staffing).",
+        body: "To evaluate and consolidate special education staffing vendors, list each vendor by role and fill rate, then score each on four checks: named results in hard-to-fill roles, how licenses and clearances are verified, retention of placed staff, and the written fee to hire permanently. Consolidate to the fewest vendors that cover every role. FocusedEDU staffs special education teachers, paraprofessionals and related-services clinicians, so one partner can cover the whole team.\n\nBefore you consolidate, read each contract's terms for hiring a placed person onto your staff, notice period and replacement terms, so a switch does not strand a placed teacher mid-year. Then hold the remaining vendor to named results. FocusedEDU's record: 100% of open certified special education teacher roles filled at IDEA Public Charter School and First Philadelphia Public Charter School, each within two weeks, with 100% retention. See [special education staffing for school districts](/special-education-staffing) and [related services staffing](/related-services-staffing).",
       },
       {
         heading: "What we screen for before a candidate carries our name",
@@ -523,12 +515,12 @@ const corePages: ServicePage[] = [
         body: "Odyssey Public Charter School in Wilmington, Delaware serves 1,000+ K-8 students drawn from five districts. The school had staffing agencies under contract, and those agencies could not fill the openings. FSG stepped in.\n\nSince then we have filled 120+ roles across the school, spanning 13+ distinct role types — from bus drivers to certified teachers. Day-to-day substitute coverage runs at a 95% fill rate, a 40% improvement over the previous provider. The full case study, with the school's own account, is at /case-studies.\n\nWe lead with that story because it is the honest test of a staffing vendor: not the pitch deck, but what happens when the roles are hard and the incumbent has already failed.",
       },
       {
-        heading: "One client per region, in writing",
-        body: "The structural problem with most education staffing vendors is that they serve your competitors. The same agency staffing your district is shopping the same candidates to the charter across town, and whoever pays more wins. FSG removed that conflict from the model: we work with one client per region. If you sign with us for your region, we will not supply a competing school or district, full stop.\n\nPractically, that means the pipeline we build — the certified teachers, the paras, the clinicians we recruit in your area — is presented to you alone. Our clients include Christina School District, Charlotte-Mecklenburg Schools, Chambersburg Area SD, Chester Community Charter, Carmen Schools of Science & Tech, Breakthrough Public Schools, Leadership Public Schools, First PA, TRECA, and Odyssey Charter.",
+        heading: "References you can call",
+        body: "Ask any vendor for named schools that will take a call. We recruit, screen and set up interviews against your specific openings; you meet the candidates and make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.\n\nOur clients include Christina School District, Charlotte-Mecklenburg Schools, Chambersburg Area SD, Chester Community Charter, Carmen Schools of Science & Tech, Breakthrough Public Schools, Leadership Public Schools, First PA, TRECA, and Odyssey Charter. Eight signed letters from school leaders in NJ, PA, DE and CO are on our [references page](/references).",
       },
       {
         heading: "A founder from the classroom and a system that halves the wait",
-        body: "FSG was founded by Robert Flom, a former K-12 teacher, and we have spent 12 years staffing schools from our headquarters in Wayne, Pennsylvania. The founder's classroom background shapes vetting: candidates are interviewed by people who know what the job actually demands, then cleared, certification-verified, TB-tested, and reference-checked before you meet them.\n\nOur automated credentialing system tracks every clearance and certification, flags expirations before they lapse, and keeps files audit-ready — which is why it cuts typical time-to-hire roughly in half. In past engagements we have placed certified special education teachers within two weeks, and we have run engagements where 100% of open roles were filled with 100% candidate retention.\n\nEvery placement is temp-to-perm at no cost: evaluate a professional in your building, and hire them permanently with no conversion fee. We also run school-supply and backpack donation drives for our partner schools, because we staff the communities we work in, not just the payrolls.",
+        body: "FSG was founded by Robert Flom, a former K-12 teacher, and we have spent 12 years staffing schools from our headquarters in Wayne, Pennsylvania. The founder's classroom background shapes vetting: candidates are interviewed by people who know what the job actually demands, then cleared, certification-verified, TB-tested, and reference-checked before you meet them.\n\nOur automated credentialing system tracks every clearance and certification, flags expirations before they lapse, and keeps files audit-ready — which is why it cuts typical time-to-hire roughly in half. In past engagements we have placed certified special education teachers within two weeks, and we have run engagements where 100% of open roles were filled with 100% candidate retention.\n\nEvery placement is temp-to-perm: evaluate a professional in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. We also run school-supply and backpack donation drives for our partner schools, because we staff the communities we work in, not just the payrolls.",
       },
       {
         heading: "What the business office gets from the vendor",
@@ -542,15 +534,11 @@ const corePages: ServicePage[] = [
       },
       {
         q: "What makes FSG different from a general staffing agency?",
-        a: "Three things you can check: we work with one client per region so we never staff your competitor; our founder is a former K-12 teacher, which shapes how candidates are vetted; and our track record is specific — 120+ roles filled at Odyssey Public Charter School across 13+ role types after the incumbent agencies could not deliver.",
+        a: "Three things you can check: automated credentialing tracks every clearance and permit, so every person is cleared before you meet them; our founder is a former K-12 teacher, which shapes how candidates are vetted; and our track record is specific — 120+ roles filled at Odyssey Public Charter School across 13+ role types after the incumbent agencies could not deliver.",
       },
       {
         q: "How is FSG paid, and what does temp-to-perm cost?",
-        a: "Engagement pricing is covered openly on the free 30-minute discovery call. What is unusual about our model: temp-to-perm is at no cost. If you hire one of our placements permanently, there is no conversion fee and no buyout.",
-      },
-      {
-        q: "Will you staff a neighboring or competing district?",
-        a: "No. One client per region is the model. The candidates we recruit in your area go to you and only you, which is precisely why the pipeline stays deep instead of being auctioned across three districts.",
+        a: "Engagement pricing is covered openly on the free 30-minute discovery call. Our temp-to-perm term: converting a worker to your own staff is free after 800 hours worked.",
       },
       {
         q: "How fast can you fill our openings?",
@@ -600,7 +588,7 @@ const corePages: ServicePage[] = [
     metaDescription: "K-12 staffing for the whole building — 13+ role types at a single school, from bus drivers to certified teachers. Founded by a former teacher, 12 years in.",
     hero: "One partner for the whole building: at a single school we have staffed 13+ distinct role types, from bus drivers to certified teachers, and filled 120+ roles along the way.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-12-07",
+    updated: "2026-12-10",
     roles: [
       "Teachers",
       "Special education teachers",
@@ -631,7 +619,7 @@ const corePages: ServicePage[] = [
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We map every open role across the building — instructional, support, transportation — plus certifications and timelines. No cost, no obligation.",
+        body: "We map every open role across the building — instructional, support, transportation — plus certifications and timelines. No obligation.",
       },
       {
         n: "02",
@@ -646,7 +634,7 @@ const corePages: ServicePage[] = [
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We support onboarding and stay involved for the life of the placement. Any temp becomes your permanent hire at no conversion fee.",
+        body: "We support onboarding and stay involved for the life of the placement. Any temp can join your own staff, free after 800 hours worked.",
       },
     ],
     verify: [
@@ -680,12 +668,12 @@ const corePages: ServicePage[] = [
         body: "FSG's founder, Robert Flom, taught in K-12 classrooms before starting the firm 12 years ago. That background is not a bio line; it is the vetting standard. Candidates are interviewed by people who know the difference between someone who can talk about classroom management and someone who has done it in February with a full room.\n\nWe are headquartered in Wayne, Pennsylvania and staff schools across PA, DE, NJ, and MD, plus districts nationally. Every candidate clears a background check, the state-required clearances, certification verification where the role demands it, a TB test, references, and a skills screen before you meet them.",
       },
       {
-        heading: "The model: exclusive pipeline, no conversion fee, half the wait",
-        body: "Three mechanics separate our engagements from a standard staffing contract. First, one client per region: if you sign with us for your area, we will not supply a competing school, so the pipeline we recruit is exclusively yours. Second, temp-to-perm at no cost — evaluate any placement in your building and hire them permanently with no conversion fee. Third, automated credentialing that tracks every clearance and certification, flags expirations, and cuts typical time-to-hire roughly in half.\n\nThose mechanics produce the outcomes on this page: certified special education teachers placed within two weeks in past engagements, and engagements where 100% of open roles were filled with 100% candidate retention. We also run school-supply and backpack donation drives for partner schools each year.",
+        heading: "The model: your shortlist, temp-to-perm, half the wait",
+        body: "Three mechanics separate our engagements from a standard staffing contract. First, we recruit, screen and set up interviews; you meet the candidates and make the call, and at Cesar Chavez Public Charter School we present four qualified candidates per opening on average. Second, temp-to-perm: evaluate any placement in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. Third, automated credentialing that tracks every clearance and certification, flags expirations, and cuts typical time-to-hire roughly in half.\n\nThose mechanics produce the outcomes on this page: certified special education teachers placed within two weeks in past engagements, and engagements where 100% of open roles were filled with 100% candidate retention. We also run school-supply and backpack donation drives for partner schools each year.",
       },
       {
         heading: "How FocusedEDU compares with other K-12 staffing agencies",
-        body: "If you are weighing national staffing firms against a specialist, we compare the field on the measures districts actually score — coverage evidence, compliance, whether your pipeline is shared with the district next door, and what it costs to keep a great hire — in [the best K-12 staffing agencies for schools in 2026](/blog/best-k12-staffing-agencies-for-schools-2026). For daily and long-term coverage specifically, see [the best substitute teacher staffing agencies for 2026](/blog/best-substitute-teacher-staffing-agencies-2026), and our state pages for [Pennsylvania](/substitute-teacher-staffing-pennsylvania), [New Jersey](/substitute-teacher-staffing-new-jersey), [Delaware](/substitute-teacher-staffing-delaware), [Washington, DC](/substitute-teacher-staffing-washington-dc), [Maryland](/substitute-teacher-staffing-maryland), and [New York](/substitute-teacher-staffing-new-york) substitute staffing.",
+        body: "If you are weighing national staffing firms against a specialist, we compare the field on the measures districts actually score — coverage evidence, compliance, how candidates are screened, and what it costs to keep a great hire — in [the best K-12 staffing agencies for schools in 2026](/blog/best-k12-staffing-agencies-for-schools-2026). For daily and long-term coverage specifically, see [the best substitute teacher staffing agencies for 2026](/blog/best-substitute-teacher-staffing-agencies-2026), and our state pages for [Pennsylvania](/substitute-teacher-staffing-pennsylvania), [New Jersey](/substitute-teacher-staffing-new-jersey), [Delaware](/substitute-teacher-staffing-delaware), [Washington, DC](/substitute-teacher-staffing-washington-dc), [Maryland](/substitute-teacher-staffing-maryland), and [New York](/substitute-teacher-staffing-new-york) substitute staffing.",
       },
       {
         heading: "One approval email a week, one record per invoice",
@@ -702,12 +690,8 @@ const corePages: ServicePage[] = [
         a: "Yes, extensively. Odyssey Charter, Chester Community Charter, Leadership Public Schools, Carmen Schools of Science & Tech, and Breakthrough Public Schools are all clients, alongside traditional districts like Christina School District and Charlotte-Mecklenburg Schools.",
       },
       {
-        q: "Will you staff our competitor too?",
-        a: "No. We work with one client per region. Sign with us for your area and we will not supply a neighboring competing school — the candidates we recruit locally are presented only to you.",
-      },
-      {
         q: "What does temp-to-perm cost us?",
-        a: "There is no conversion fee. Evaluate any FSG placement in your building for as long as you need; if you hire them permanently, you owe nothing extra for the conversion.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Evaluate any FSG placement in your building first, then decide whether to hire them onto your own staff.",
       },
       {
         q: "How quickly can you move?",
@@ -753,7 +737,7 @@ const corePages: ServicePage[] = [
     metaDescription: "How multi-site charter networks staff special education across every campus — LEA compliance, credentialing at scale, and FocusedEDU's approach.",
     hero: "How charter networks with many campuses staff special ed at every site. LEA compliance, credentialing at scale, and how FocusedEDU does it.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-11-28",
+    updated: "2026-12-10",
     roles: [
       "Teachers",
       "Special education teachers",
@@ -836,10 +820,10 @@ const corePages: ServicePage[] = [
     eyebrow: "Education staffing",
     h1: "Related Services Staffing for Schools",
     metaTitle: "Related Services Staffing for Schools",
-    metaDescription: "SLPs, OTs, PTs, school psychologists, and BCBAs for schools — license-verified, clearance-complete, and never shared with a competing district.",
-    hero: "SLPs, OTs, PTs, school psychologists, and BCBAs. Each one is license-checked and fully cleared before you meet them, and recruited into a pipeline we build for one client per region.",
+    metaDescription: "SLPs, OTs, PTs, school psychologists, and BCBAs for schools — license-verified, clearance-complete, and vetted by a firm founded by a former K-12 teacher.",
+    hero: "SLPs, OTs, PTs, school psychologists, and BCBAs. Each one is license-checked and fully cleared before you meet them, and you make the final call on every hire.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-11-30",
+    updated: "2026-12-10",
     roles: [
       "SLPs",
       "OTs",
@@ -850,16 +834,16 @@ const corePages: ServicePage[] = [
       "Behavior support staff",
     ],
     stats: [
-      { value: "1", label: "Client per region. Your clinician pipeline is never shared with a competitor." },
+      { value: "4", label: "Qualified candidates per opening, on average, at Cesar Chavez Public Charter School." },
       { value: "½", label: "Automated credentialing cuts the usual time to hire about in half." },
       { value: "100%", label: "Fill and retention in past work. Every role filled, every candidate kept." },
       { value: "12 yrs", label: "Staffing K-12 schools and student-support roles." },
     ],
     steps: [
-      { n: "01", title: "Free 30-minute discovery call", body: "We map your related-services caseloads: which fields, how many hours, and which buildings. We note the license each role needs. No cost, no obligation." },
+      { n: "01", title: "Free 30-minute discovery call", body: "We map your related-services caseloads: which fields, how many hours, and which buildings. We note the license each role needs. No obligation." },
       { n: "02", title: "We source, screen, and credential", body: "We recruit licensed clinicians for your openings and interview them. We verify the license and certificate for the role, and complete clearances and references." },
       { n: "03", title: "You choose from a vetted shortlist", body: "Your special ed director interviews a short list of fully credentialed clinicians. You make the final call." },
-      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any clinician you want to keep can become your permanent hire at no fee." },
+      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any clinician you want to keep can join your own staff, free after 800 hours worked." },
     ],
     verify: [
       "State license and certificate checked for the exact field: SLP, OT, PT, psychologist, BCBA, or RBT.",
@@ -885,7 +869,7 @@ A strong clinician runs the caseload as carefully as the therapy. Notes stay cur
       },
       {
         heading: "What are the best ways to recruit school therapists?",
-        body: "The best ways to recruit school therapists are to post early, recruit outside your county, sell the school calendar and caseload honestly, verify the license for the exact discipline before interviews, and use contract placements to cover the gap with a path to hire. FocusedEDU recruits SLPs, OTs, PTs and school psychologists for one client per region, and converting a placement to your permanent hire costs nothing.\n\nMost therapist searches fail on the license, not the interest. An SLP, OT or PT needs the state license for the exact role, plus a school certificate where the state requires one, and IDEA bars related-services staff whose licensure was waived on an emergency, temporary or provisional basis ([34 CFR 300.156](https://www.ecfr.gov/current/title-34/part-300/section-300.156)). A contract clinician can carry the caseload while you recruit, and the one who fits can stay as your permanent hire. For SLP hiring, see [reliable school-based SLP staffing](/blog/reliable-school-based-slp-staffing-solutions-for-k-12); for OTs, [the school OT staffing shortage](/blog/solving-the-school-occupational-therapist-staffing-shortage); for PTs, [hiring contract physical therapists](/blog/hiring-contract-physical-therapists-for-school-districts).",
+        body: "The best ways to recruit school therapists are to post early, recruit outside your county, sell the school calendar and caseload honestly, verify the license for the exact discipline before interviews, and use contract placements to cover the gap with a path to hire. FocusedEDU recruits SLPs, OTs, PTs and school psychologists, and converting a worker to your own staff is free after 800 hours worked.\n\nMost therapist searches fail on the license, not the interest. An SLP, OT or PT needs the state license for the exact role, plus a school certificate where the state requires one, and IDEA bars related-services staff whose licensure was waived on an emergency, temporary or provisional basis ([34 CFR 300.156](https://www.ecfr.gov/current/title-34/part-300/section-300.156)). A contract clinician can carry the caseload while you recruit, and the one who fits can stay as your permanent hire. For SLP hiring, see [reliable school-based SLP staffing](/blog/reliable-school-based-slp-staffing-solutions-for-k-12); for OTs, [the school OT staffing shortage](/blog/solving-the-school-occupational-therapist-staffing-shortage); for PTs, [hiring contract physical therapists](/blog/hiring-contract-physical-therapists-for-school-districts).",
       },
       {
         heading: "What we screen for in a related-services clinician",
@@ -894,10 +878,10 @@ A strong clinician runs the caseload as carefully as the therapy. Notes stay cur
 Our founder, Robert Flom, is a former K-12 teacher. He has sat on the school side of those IEP tables. That is where our school-first lens comes from.`,
       },
       {
-        heading: "Scarce clinicians should not be auctioned",
-        body: `Licensed school clinicians are the hardest people in K-12 to hire. That means SLPs, OTs, PTs, school psychologists, and BCBAs. The usual agency model makes it worse. One candidate is shopped to every district in the county and placed with whoever bids highest. FSG works with one client per region. If you sign with us for your area, the clinicians we recruit there go to you and no one else. We will not supply a competing school.
+        heading: "Scarce clinicians, recruited for your caseload",
+        body: `Licensed school clinicians are the hardest people in K-12 to hire. That means SLPs, OTs, PTs, school psychologists, and BCBAs. Most are not browsing job boards, so we reach out to them directly. We recruit, screen and set up interviews; you meet the candidates and make the call.
 
-That is why the pipeline holds. Our recruiters work on your caseload gaps, not a general pool. In your region, your openings are the only ones we are allowed to fill. We have run engagements where 100% of open roles were filled with 100% candidate retention.`,
+Our recruiters work on your caseload gaps, not a general pool. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average. We have run engagements where 100% of open roles were filled with 100% candidate retention.`,
       },
       {
         heading: "License-verified before you ever see a name",
@@ -906,8 +890,8 @@ That is why the pipeline holds. Our recruiters work on your caseload gaps, not a
 Our automated credentialing system tracks it all. It flags anything close to its end date. That is how it cuts the usual time to hire about in half. Your compliance office gets a full, current file on day one. No one is chasing paperwork in week three.`,
       },
       {
-        heading: "Evaluate first, hire without a fee",
-        body: `Every related-services placement is temp-to-perm at no cost. Bring an SLP or school psychologist onto a caseload. Watch how they run evaluations and work with your teams. If you want to keep them, there is no conversion fee.
+        heading: "Evaluate first, then hire",
+        body: `Every related-services placement is temp-to-perm. Bring an SLP or school psychologist onto a caseload. Watch how they run evaluations and work with your teams. If you want to keep them, converting a worker to your own staff is free after 800 hours worked.
 
 FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robert Flom, taught in K-12 classrooms himself. Our clients include Christina School District, Charlotte-Mecklenburg Schools, Leadership Public Schools, Chester Community Charter, and Odyssey Charter. At Odyssey, we have filled 120+ roles across 13+ role types. That case study is at /case-studies.`,
       },
@@ -934,7 +918,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     faqs: [
       {
         q: "What are the best ways to recruit school therapists?",
-        a: "The best ways to recruit school therapists are to post early, recruit outside your county, sell the school calendar and caseload honestly, verify the license for the exact discipline before interviews, and use contract placements to cover the gap with a path to hire. FocusedEDU recruits SLPs, OTs, PTs and school psychologists for one client per region, and converting a placement to your permanent hire costs nothing.",
+        a: "The best ways to recruit school therapists are to post early, recruit outside your county, sell the school calendar and caseload honestly, verify the license for the exact discipline before interviews, and use contract placements to cover the gap with a path to hire. FocusedEDU recruits SLPs, OTs, PTs and school psychologists, and converting a worker to your own staff is free after 800 hours worked.",
       },
       {
         q: "Is a district legally required to fill a related-services vacancy, or can it wait until next semester?",
@@ -1002,10 +986,10 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     eyebrow: "Education staffing",
     h1: "School-Based Behavioral Health Staffing",
     metaTitle: "School-Based Behavioral Health Staffing",
-    metaDescription: "BCBAs, RBTs, and behavior technicians for schools — certification-verified, fully cleared, and recruited into an exclusive one-client-per-region pipeline.",
-    hero: "BCBAs, RBTs, and behavior technicians for schools — certification-verified and fully cleared before you meet them, recruited into a pipeline reserved for one client per region.",
+    metaDescription: "BCBAs, RBTs, and behavior technicians for schools — certification-verified, fully cleared, and vetted by a firm founded by a former K-12 teacher.",
+    hero: "BCBAs, RBTs, and behavior technicians for schools — certification-verified and fully cleared before you meet them, with your team making the final call on every hire.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-10-18",
+    updated: "2026-12-10",
     roles: [
       "BCBAs",
       "RBTs",
@@ -1016,8 +1000,8 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     ],
     stats: [
       {
-        value: "1",
-        label: "Client per region — we will not staff a competing school with your pipeline",
+        value: "4",
+        label: "Qualified candidates per opening, on average, at Cesar Chavez Public Charter School",
       },
       {
         value: "½",
@@ -1036,7 +1020,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We map your behavioral caseloads — BCBA supervision hours, RBT assignments, 1:1 behavioral support — and the certifications each seat requires. No cost, no obligation.",
+        body: "We map your behavioral caseloads — BCBA supervision hours, RBT assignments, 1:1 behavioral support — and the certifications each seat requires. No obligation.",
       },
       {
         n: "02",
@@ -1051,7 +1035,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We stay involved through onboarding and the life of the placement. Keep anyone permanently at no conversion fee.",
+        body: "We stay involved through onboarding and the life of the placement. Keep anyone on your own staff, free after 800 hours worked.",
       },
     ],
     verify: [
@@ -1076,22 +1060,18 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
         body: "A behavior technician in a school is not doing clinic work with a lobby between sessions. They are in hallways, cafeterias, and classrooms, working the hardest moments of a student's day in front of thirty witnesses. FSG's founder, Robert Flom, taught in K-12 classrooms before building this firm, and the screening reflects it: we interview for how a candidate operates inside a school, not just whether their certification is current.\n\nEvery behavioral candidate has certification verified for the specific role — BCBA or RBT — plus a full background check, the state-required clearances (in Pennsylvania, Acts 34, 151, and 114, with equivalents in Delaware, New Jersey, and Maryland), TB test, vaccination documentation, references, and a skills screen matched to the assignment.",
       },
       {
-        heading: "An exclusive pipeline where scarcity bites hardest",
-        body: "BCBAs and trained behavior staff are scarce, and most agencies respond by presenting the same candidate to every district in the region. We work with one client per region instead. Sign with us for your area, and we will not supply a competing school; the behavioral staff we recruit there are presented to you alone.\n\nThat structure has produced engagements where 100% of open roles were filled with 100% candidate retention. And because behavioral roles sit alongside everything else a school needs, we can carry the whole load: at Odyssey Public Charter School in Wilmington, Delaware, we have filled 120+ roles across 13+ role types — the case study is at /case-studies.",
+        heading: "A real shortlist where scarcity bites hardest",
+        body: "BCBAs and trained behavior staff are scarce. We recruit against your specific openings, verify every certification at the source, and present only people who are cleared; you meet the candidates and make the call.\n\nThat approach has produced engagements where 100% of open roles were filled with 100% candidate retention. And because behavioral roles sit alongside everything else a school needs, we can carry the whole load: at Odyssey Public Charter School in Wilmington, Delaware, we have filled 120+ roles across 13+ role types — the case study is at /case-studies.",
       },
       {
-        heading: "Evaluate on a real caseload, hire without a fee",
-        body: "Every placement is temp-to-perm at no cost. Put an RBT on a 1:1 assignment or a BCBA over a caseload, watch how they work with your students and teachers, and hire them permanently with no conversion fee if it is a fit.\n\nOur automated credentialing system tracks certifications, clearances, and expiration dates for every candidate, which cuts typical time-to-hire roughly in half — your compliance file is complete before day one, not assembled after it. FSG has staffed schools for 12 years from Wayne, Pennsylvania, for clients including Christina School District, Charlotte-Mecklenburg Schools, and Chester Community Charter.",
+        heading: "Evaluate on a real caseload, then hire",
+        body: "Every placement is temp-to-perm. Put an RBT on a 1:1 assignment or a BCBA over a caseload, watch how they work with your students and teachers, and hire them onto your own staff if it is a fit; converting a worker to your own staff is free after 800 hours worked.\n\nOur automated credentialing system tracks certifications, clearances, and expiration dates for every candidate, which cuts typical time-to-hire roughly in half — your compliance file is complete before day one, not assembled after it. FSG has staffed schools for 12 years from Wayne, Pennsylvania, for clients including Christina School District, Charlotte-Mecklenburg Schools, and Chester Community Charter.",
       },
     ],
     faqs: [
       {
         q: "Does FSG place BCBAs and RBTs in schools?",
         a: "Yes. BCBAs, RBTs, behavior technicians, and behavioral support staff are core placements, and each candidate's certification is verified for the specific role before you meet them.",
-      },
-      {
-        q: "Will you also supply behavioral staff to the school competing with us?",
-        a: "No. One client per region is the model. The BCBAs and RBTs we recruit in your area are presented only to you, and we will not staff a neighboring competitor from your pipeline.",
       },
       {
         q: "How quickly can you fill a behavioral role?",
@@ -1103,7 +1083,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       },
       {
         q: "Can we hire a placed behavior tech permanently?",
-        a: "Yes, with no conversion fee. Every placement is temp-to-perm at no cost — evaluate the person in your building first, then hire them without a buyout.",
+        a: "Yes. Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm: evaluate the person in your building first, then hire them.",
       },
       {
         q: "What does an engagement look like?",
@@ -1143,10 +1123,10 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     eyebrow: "Education staffing",
     h1: "Education Staffing RFP Experience",
     metaTitle: "Education Staffing RFP & Contract Experience",
-    metaDescription: "Evaluating education staffing vendors? FSG replaced the incumbents at Odyssey Charter and filled 120+ roles — verifiable outcomes, one client per region.",
+    metaDescription: "Evaluating education staffing vendors? FSG replaced the incumbents at Odyssey Charter and filled 120+ roles — verifiable outcomes, named references.",
     hero: "If you are scoring staffing vendors, score us on the record: 120+ roles filled at Odyssey Public Charter School after the agencies under contract could not deliver, with named districts as references.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-12-07",
+    updated: "2026-12-10",
     stats: [
       {
         value: "120+",
@@ -1184,7 +1164,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We remain accountable through onboarding and the life of each placement, with temp-to-perm conversion at no fee written into how we operate.",
+        body: "We remain accountable through onboarding and the life of each placement, with temp-to-perm written into how we operate: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     verify: [
@@ -1215,7 +1195,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       },
       {
         heading: "Contract terms that favor the district",
-        body: "Two of our standard terms are worth flagging for evaluators. First, one client per region: when you contract with FSG for your region, we will not supply a competing school or district — the pipeline funded by your contract serves only you. Second, temp-to-perm at no cost: any contracted placement can convert to your permanent employee with no conversion fee, which simplifies long-range budget math considerably.\n\nFSG has operated for 12 years from Wayne, Pennsylvania, founded by Robert Flom, a former K-12 teacher. Scope conversations start with a free 30-minute discovery call, and we will tell you honestly if a solicitation is not a fit.",
+        body: "Two of our working terms are worth flagging for evaluators. First, the district decides: we recruit, screen and set up interviews, and your administrators meet the candidates and make every hiring call. Second, temp-to-perm: converting a worker to your own staff is free after 800 hours worked, which simplifies long-range budget math considerably.\n\nFSG has operated for 12 years from Wayne, Pennsylvania, founded by Robert Flom, a former K-12 teacher. Scope conversations start with a free 30-minute discovery call, and we will tell you honestly if a solicitation is not a fit.",
       },
       {
         heading: "Time approval and invoicing to require in the RFP",
@@ -1237,11 +1217,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       },
       {
         q: "What does temp-to-perm conversion cost under your contracts?",
-        a: "Nothing. There is no conversion fee when a district hires an FSG placement permanently — a term worth weighing when you model total contract cost against vendors who charge buyouts.",
-      },
-      {
-        q: "Will you hold contracts with competing districts in our region?",
-        a: "No. One client per region is how we operate: the recruiting pipeline built under your contract is exclusively yours, and we will not supply a competing school in your area.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. That term is worth weighing when you model total contract cost across vendors.",
       },
       {
         q: "How do we start a scope conversation?",
@@ -1284,10 +1260,10 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     eyebrow: "Education staffing · Pennsylvania",
     h1: "Pennsylvania Substitute, Special Education & K-12 Staffing",
     metaTitle: "Pennsylvania Substitute, Special Ed & K-12 Staffing Agency",
-    metaDescription: "Substitute teachers, special education staff, and paras for Pennsylvania schools, Act 34/151/114-cleared from our Wayne, PA HQ. One client per region.",
+    metaDescription: "Substitute teachers, special education staff, and paras for Pennsylvania schools, Act 34/151/114-cleared from our Wayne, PA HQ. Founded by a former teacher.",
     hero: "We are based in Wayne, PA, a short drive from districts across the Philly region and beyond. We track every candidate's Act 34, 151, and 114 clearances before you meet them.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-11-28",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "State",
@@ -1316,7 +1292,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       { n: "01", title: "Free 30-minute discovery call", body: "We map your openings, your buildings, and the PA certificates each role needs. We are based in Wayne, so a visit in person is a drive, not a flight." },
       { n: "02", title: "We source, screen, and credential", body: "We recruit PA candidates for your roles and interview each one. We complete Act 34, 151, and 114 clearances, check certificates, and get TB tests and references." },
       { n: "03", title: "You choose from a vetted shortlist", body: "Your leaders interview fully cleared candidates. You make the final call on every hire." },
-      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any temp can become your permanent hire at no fee." },
+      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any temp can join your own staff, free after 800 hours worked." },
     ],
     verify: [
       "Act 34 Pennsylvania criminal history clearance.",
@@ -1371,10 +1347,10 @@ Our PA clients include Chester Community Charter, Chambersburg Area SD, and Firs
 That system is why our usual time to hire runs about half the norm. In past work, we have placed certified special ed teachers within two weeks. Candidates come to your interview with full, current files.`,
       },
       {
-        heading: "One PA client per region, and temp-to-perm without a fee",
-        body: `Districts in southeastern PA compete for the same certified teachers and licensed clinicians. Most agencies profit from that by shopping each candidate around. We do the opposite: one client per region. Sign with FSG for your part of the state, and we will not supply a competing district or charter nearby. The people we recruit in your area go to you alone.
+        heading: "A real shortlist, and temp-to-perm",
+        body: `Districts in southeastern PA compete for the same certified teachers and licensed clinicians. We recruit against your specific openings, screen and clear every candidate, and set up interviews; you meet the candidates and make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.
 
-Every placement is temp-to-perm at no cost. Try a teacher or clinician in your building, then hire them for good with no conversion fee. For daily coverage, our subs are paid weekly on Fridays and manage shifts in a mobile app. That model holds a 95% day-to-day fill rate at Odyssey Public Charter School, just across the Delaware line (case study at /case-studies). We also run school-supply and backpack drives for our partner schools each year. Districts outside PA can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+Every placement is temp-to-perm. Try a teacher or clinician in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. For daily coverage, our subs are paid weekly on Fridays and manage shifts in a mobile app. That model holds a 95% day-to-day fill rate at Odyssey Public Charter School, just across the Delaware line (case study at /case-studies). We also run school-supply and backpack drives for our partner schools each year. Districts outside PA can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>PA superintendents, special ed directors, and charter leaders face the same problem from different chairs. A certified special ed teacher or a related-service provider leaves mid-year. An IEP clock is already running. And the usual route to a hire takes longer than the seat can wait: post, wait, screen, clear, hope. FocusedEDU is a K-12 staffing partner for PA districts, Intermediate Units, and charter networks. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top partner group. This page covers what drives the shortage here and what the state requires before anyone steps into a classroom. It also covers how Intermediate Units fit in, and which charter operators are growing in the state today.</p>
@@ -1468,10 +1444,10 @@ Every placement is temp-to-perm at no cost. Try a teacher or clinician in your b
     eyebrow: "Education staffing · New Jersey",
     h1: "New Jersey Substitute, Special Education & K-12 Staffing",
     metaTitle: "New Jersey Substitute, Special Ed & K-12 Staffing Agency",
-    metaDescription: "Substitute teachers, special education staff, and paraprofessionals for New Jersey schools — cleared, credential-verified, one client per region.",
-    hero: "We staff New Jersey schools from just across the river. Cleared, certificate-checked teachers, paras, and clinicians, in a pipeline we keep for one client per region.",
+    metaDescription: "Substitute teachers, special education staff, and paraprofessionals for New Jersey schools — cleared, credential-verified, founded by a former teacher.",
+    hero: "We staff New Jersey schools from just across the river. Cleared, certificate-checked teachers, paras, and clinicians, and you make the final call on every hire.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-11-28",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "State",
@@ -1501,7 +1477,7 @@ Every placement is temp-to-perm at no cost. Try a teacher or clinician in your b
       { n: "01", title: "Free 30-minute discovery call", body: "We map your NJ openings, your buildings, and the certificates each role needs. Our head office is in Wayne, PA, so your district is a drive away, not a dot on a map." },
       { n: "02", title: "We source, screen, and credential", body: "We recruit for your roles and interview every candidate. We complete the clearances and background checks NJ requires, check certificates, and get TB tests and references." },
       { n: "03", title: "You choose from a vetted shortlist", body: "Your leaders interview fully credentialed candidates. You make the final call on every hire." },
-      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Temp-to-perm moves come at no fee." },
+      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Temp-to-perm moves are free after 800 hours worked." },
     ],
     verify: [
       "The clearances and criminal background checks NJ requires. These are the NJ match for PA's Acts 34, 151, and 114.",
@@ -1555,10 +1531,10 @@ Our record in the region is concrete. Odyssey Public Charter School is a K-8 sch
 That is how we cut the usual time to hire about in half. In past work, we have placed certified special ed teachers within two weeks.`,
       },
       {
-        heading: "One New Jersey client per region",
-        body: `When you sign with FSG for your region, we will not supply a competing school or district nearby. The teachers, paras, and clinicians we recruit in your area go to you alone. Most agencies will not offer that, because shopping one candidate to three districts pays them better. We have run engagements where 100% of open roles were filled with 100% candidate retention. Our one-client rule is a large part of why.
+        heading: "Candidates recruited for your openings",
+        body: `We recruit the teachers, paras, and clinicians for your specific openings, clear every one before you meet them, and set up the interviews; you make the call. Automated credentialing tracks every clearance and permit, which cuts hiring time roughly in half. We have run engagements where 100% of open roles were filled with 100% candidate retention.
 
-Every placement is temp-to-perm at no cost. Try the person in your building, then hire them for good with no conversion fee. Daily subs are paid weekly on Fridays, by direct deposit or Cash App. They manage shifts in a mobile app. That keeps the pool showing up in January, not just September. Districts outside NJ can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+Every placement is temp-to-perm. Try the person in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. Daily subs are paid weekly on Fridays, by direct deposit or Cash App. They manage shifts in a mobile app. That keeps the pool showing up in January, not just September. Districts outside NJ can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>NJ districts and charter schools need to fill skilled roles where the rules are strict. But the pool of new teachers has been shrinking for years. FocusedEDU is a K-12 staffing partner for NJ districts, county offices, and charter networks. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top partner group. Below is what the state's own data says about the shortage. It covers what NJ requires before anyone can work in a school, and how the county offices fit in. It also names the charter operators growing in NJ today.</p>
@@ -1637,10 +1613,10 @@ Every placement is temp-to-perm at no cost. Try the person in your building, the
     eyebrow: "Education staffing · Maryland",
     h1: "Maryland Substitute, Special Education & K-12 Staffing",
     metaTitle: "Maryland Substitute, Special Ed & K-12 Staffing Agency",
-    metaDescription: "Substitute teachers, special education staff, and paraprofessionals for Maryland schools — certification-verified, cleared, one client per region.",
-    hero: "Special education teachers, paras, and clinicians for Maryland schools. Each one is certificate-checked and fully cleared, in a pipeline we keep for one client per region.",
+    metaDescription: "Substitute teachers, special education staff, and paraprofessionals for Maryland schools — certification-verified, cleared, founded by a former teacher.",
+    hero: "Special education teachers, paras, and clinicians for Maryland schools. Each one is certificate-checked and fully cleared before you meet them.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-11-28",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "State",
@@ -1666,10 +1642,10 @@ Every placement is temp-to-perm at no cost. Try the person in your building, the
       { value: "12 yrs", label: "Staffing schools across the PA, NJ, DE, and MD region." },
     ],
     steps: [
-      { n: "01", title: "Free 30-minute discovery call", body: "We map your MD special ed openings: the classrooms, the caseloads, and the certificates each role needs. No cost, no obligation." },
+      { n: "01", title: "Free 30-minute discovery call", body: "We map your MD special ed openings: the classrooms, the caseloads, and the certificates each role needs. No obligation." },
       { n: "02", title: "We source, screen, and credential", body: "We recruit for your roles and interview every candidate. We complete the clearances and background checks MD requires, check certificates, and get TB tests and references." },
       { n: "03", title: "You choose from a vetted shortlist", body: "Your special ed director interviews fully credentialed candidates. You make the final call on every hire." },
-      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any temp can become your permanent hire at no fee." },
+      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any temp can join your own staff, free after 800 hours worked." },
     ],
     verify: [
       "The clearances and criminal background checks MD requires. These are the state's match for PA's Acts 34, 151, and 114.",
@@ -1718,10 +1694,10 @@ Our record in the region is specific. At Odyssey Public Charter School, we fille
 That file is done before you meet the candidate. So the usual time to hire drops by about half. Your compliance office gets full paperwork on day one.`,
       },
       {
-        heading: "Your pipeline, no one else's — and no conversion fee",
-        body: `We work with one client per region. If you sign with FSG for your part of Maryland, we will not supply a competing school or district. The special ed teachers and clinicians we recruit in your area go to you alone. In special ed, certified people are the scarcest thing in the building. Our one-client rule keeps your roles filled instead of fought over.
+        heading: "A shortlist you choose from, and temp-to-perm",
+        body: `In special ed, certified people are the scarcest thing in the building. We recruit the special ed teachers and clinicians for your specific openings, clear every one before you meet them, and set up interviews; you make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.
 
-Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, then hire them for good with no conversion fee. For daily coverage, our subs are paid weekly on Fridays, by direct deposit or Cash App. They manage shifts in a mobile app. That model holds a 95% daily fill rate at our flagship partner school. Our client list is public, with Christina School District and Charlotte-Mecklenburg Schools on it, so you can check references. Districts outside Maryland can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+Every placement is temp-to-perm. Try a teacher on a real caseload, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. For daily coverage, our subs are paid weekly on Fridays, by direct deposit or Cash App. They manage shifts in a mobile app. That model holds a 95% daily fill rate at our flagship partner school. Our client list is public, with Christina School District and Charlotte-Mecklenburg Schools on it, so you can check references. Districts outside Maryland can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>Maryland has 24 local school systems, plus charter schools. The teacher shortage is getting better on paper. But it has not closed where it matters most. FocusedEDU is a K-12 staffing partner for MD local education agencies and charter schools. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top priority. Here is what the state's own data shows, and what MD requires before anyone works in a school. We also cover how the LEAs are set up, and which charter operators are active today.</p>
@@ -1802,7 +1778,7 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
     metaDescription: "Substitute teacher staffing agency for K-12 schools: daily and long-term subs, weekly pay, and a shift app behind a 95% daily fill rate at Odyssey Charter.",
     hero: "Day-to-day and long-term substitutes who actually show up: weekly Friday pay, a mobile app instead of a 5 a.m. phone chain, and a 95% daily fill rate at Odyssey Public Charter School — 40% better than the provider before us.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-12-07",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "Country",
@@ -1831,15 +1807,15 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
         label: "K-8 students at the Wilmington, DE school where that rate holds",
       },
       {
-        value: "$0",
-        label: "Fee to hire a long-term sub as your permanent teacher",
+        value: "800 hrs",
+        label: "Hiring a long-term sub onto your own staff is free after 800 hours worked",
       },
     ],
     steps: [
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We map your absence patterns, buildings, bell schedules, and substitute requirements — day-to-day volume, standing long-term leaves, and what your current fill rate actually is. No cost, no obligation.",
+        body: "We map your absence patterns, buildings, bell schedules, and substitute requirements — day-to-day volume, standing long-term leaves, and what your current fill rate actually is. No obligation.",
       },
       {
         n: "02",
@@ -1854,7 +1830,7 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We monitor fill rates, rotate out subs your buildings flag, and stay involved for the life of the engagement. Hire any long-term sub permanently at no conversion fee.",
+        body: "We monitor fill rates, rotate out subs your buildings flag, and stay involved for the life of the engagement. Hire any long-term sub onto your own staff, free after 800 hours worked.",
       },
     ],
     verify: [
@@ -1890,8 +1866,8 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
         body: "Substitute staffing fails at the level of logistics, so that is where we built. Our substitutes are paid weekly, every Friday, by direct deposit or Cash App — not on a month-delayed cycle that pushes them toward whichever agency pays fastest. And they pick up and swap shifts through a mobile app, so open assignments in your buildings are visible to the whole pool the moment they exist, instead of traveling one voicemail at a time down a 5 a.m. phone chain. Fast pay keeps subs in the pool; the app gets them matched to your absence before first bell.\n\nThe result is measurable. At Odyssey Public Charter School in Wilmington, Delaware — a school serving 1,000+ K-8 students drawn from five districts — that model holds a 95% day-to-day substitute fill rate, a 40% improvement over the school's previous provider. Across the engagement we have filled 120+ roles at that one school. The full case study is at /case-studies.",
       },
       {
-        heading: "One client per region, and subs you can keep",
-        body: "The structural reason substitute pools feel shallow is that agencies rent the same pool to every school in the area — on a flu-season morning, your absence competes with every other client's. FSG works with one client per region: sign with us for your area and the substitute pool we build there serves your buildings alone. We will not supply a competing school or district with the subs recruited for you.\n\nEvery placement is also temp-to-perm at no cost. A long-term sub who proves out over a semester can become your permanent teacher with no conversion fee and no buyout — which matters, because a leave coverage is the best teaching interview a school ever gets. We have staffed K-12 schools this way for 12 years from Wayne, Pennsylvania, under a screening standard set by a founder who taught in the classroom himself. For long-term special education roles that need a certified teacher rather than a substitute, see [special education staffing for school districts](/special-education-staffing); for every other open role, see our [K-12 staffing agency](/k12-education-staffing) page.",
+        heading: "Subs who answer, and subs you can keep",
+        body: "Substitute pools feel shallow when the people in them have no reason to pick up on a flu-season morning. Ours are paid weekly and pick up shifts in a mobile app, which is how Odyssey Public Charter School holds a 95% day-to-day substitute fill rate, 40% better than the previous provider.\n\nEvery placement is also temp-to-perm. A long-term sub who proves out over a semester can join your own staff; converting a worker to your own staff is free after 800 hours worked — which matters, because a leave coverage is the best teaching interview a school ever gets. We have staffed K-12 schools this way for 12 years from Wayne, Pennsylvania, under a screening standard set by a founder who taught in the classroom himself. For long-term special education roles that need a certified teacher rather than a substitute, see [special education staffing for school districts](/special-education-staffing); for every other open role, see our [K-12 staffing agency](/k12-education-staffing) page.",
       },
       {
         heading: "How FocusedEDU compares with other substitute staffing agencies",
@@ -2139,11 +2115,7 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
       },
       {
         q: "What does it cost to hire one of your subs permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost — if a long-term sub earns a permanent contract in your building, there is no conversion fee and no buyout. Engagement pricing overall is covered openly on the free 30-minute discovery call.",
-      },
-      {
-        q: "Will your sub pool also serve the school down the road?",
-        a: "No. We work with one client per region, so the substitute pool we recruit in your area serves only your buildings. Your flu-season morning never competes with a neighboring client's, because there isn't one.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm, so a long-term sub who earns a permanent contract in your building can join your own staff. Engagement pricing overall is covered openly on the free 30-minute discovery call.",
       },
       {
         q: "What qualifications does a substitute teacher need?",
@@ -2185,7 +2157,7 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
     metaDescription: "Substitute, special education, and K-12 staffing for Delaware schools: 120+ roles filled at Odyssey Charter in Wilmington and a 95% substitute fill rate.",
     hero: "Our strongest record on the map is in Delaware. We filled 120+ roles across 13+ role types at Odyssey Public Charter School in Wilmington. We hold a 95% daily sub fill rate. And Christina School District is on our client list.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-11-28",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "State",
@@ -2214,7 +2186,7 @@ Every placement is temp-to-perm at no cost. Try a teacher on a real caseload, th
       { n: "01", title: "Free 30-minute discovery call", body: "We map your DE openings, your buildings, and the certificates each role needs. Our head office is in Wayne, PA. Your school is a drive down I-95, not a dot on a national map." },
       { n: "02", title: "We source, screen, and credential", body: "We recruit for your roles and interview every candidate ourselves. We complete the background checks and child safety clearances DE requires, check certificates, and get TB tests and references." },
       { n: "03", title: "You choose from a vetted shortlist", body: "Your leaders interview fully credentialed candidates. You make the final call on every hire." },
-      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any temp can become your permanent hire at no fee." },
+      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any temp can join your own staff, free after 800 hours worked." },
     ],
     verify: [
       "The background checks and child safety clearances DE requires.",
@@ -2268,10 +2240,10 @@ Odyssey is not our only Delaware proof. Christina School District, one of the la
 That system is what makes us fast. Our usual time to hire runs about half the norm, because candidates reach your interview with full files. In past work, we have placed certified special ed teachers within two weeks.`,
       },
       {
-        heading: "One Delaware client per region, and subs who show up",
-        body: `In a state this small, the agency that staffs your school is likely shopping the same people to the school next door. That school competes with you for the same students. FSG removed that conflict: one client per region. Sign with us for your part of Delaware, and we will not supply a competing school or district. The teachers, paras, and clinicians we recruit in your area go to you alone.
+        heading: "Candidates you choose, and subs who show up",
+        body: `We recruit the teachers, paras, and clinicians for your specific openings, clear every one before you meet them, and set up interviews; you make the call. Automated credentialing tracks every clearance and permit, so each file is complete before day one.
 
-Daily coverage runs on the model proven at Odyssey. Subs are paid weekly on Fridays, by direct deposit or Cash App. They pick up and swap shifts in a mobile app, not a phone chain at dawn. Every placement is temp-to-perm at no cost. Try a person in your building, then hire them for good with no conversion fee. We also run school-supply and backpack drives for partner schools. We serve the communities we work in, not just their open jobs. Districts outside Delaware can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+Daily coverage runs on the model proven at Odyssey. Subs are paid weekly on Fridays, by direct deposit or Cash App. They pick up and swap shifts in a mobile app, not a phone chain at dawn. Every placement is temp-to-perm. Try a person in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. We also run school-supply and backpack drives for partner schools. We serve the communities we work in, not just their open jobs. Districts outside Delaware can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>Delaware is a small state, but each district carries a heavy compliance load. It has 19 traditional public school districts and 23 charter schools with their own charters. They all try to staff from the same small pool of certified special ed teachers, SLPs, OTs, PTs, and school psychologists. FocusedEDU is a K-12 staffing partner for DE districts and charter schools. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top priority. Below is what the state's own watchdogs say about special ed staffing, and what DE requires before anyone works in a school. We also cover how districts and charters are set up, and which charter schools are building programs today.</p>
@@ -2357,7 +2329,7 @@ Daily coverage runs on the model proven at Odyssey. Subs are paid weekly on Frid
     metaDescription: "Substitute, special education, and K-12 staffing for New York districts, BOCES, and charters — fingerprint-cleared teachers, subs, paras, and clinicians.",
     hero: "FocusedEDU staffs New York districts, BOCES, and charter networks. We place special ed teachers, paras, SLPs, OTs, PTs, and school psychologists.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-11-28",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "State",
@@ -2471,10 +2443,10 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     eyebrow: "Education staffing · Philadelphia",
     h1: "Philadelphia Education Staffing",
     metaTitle: "Philadelphia Education Staffing Agency",
-    metaDescription: "Philadelphia-area schools staffed from our Main Line headquarters — Act 34/151/114-cleared teachers, paras, and clinicians, one client per region.",
+    metaDescription: "Philadelphia-area schools staffed from our Main Line headquarters — Act 34/151/114-cleared teachers, paras, and clinicians, 12 years in K-12.",
     hero: "An education staffing partner 30 minutes from your building: headquartered on the Main Line in Wayne, PA, staffing Philadelphia-area schools with Act 34, 151, and 114-cleared teachers, paras, and clinicians for 12 years.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-11-23",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "City",
@@ -2530,7 +2502,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We stay involved through onboarding and the life of the placement, and any temp converts to your permanent hire at no fee.",
+        body: "We stay involved through onboarding and the life of the placement, and any temp can convert to your own staff, free after 800 hours worked.",
       },
     ],
     verify: [
@@ -2570,8 +2542,8 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         body: "Pennsylvania requires three clearances for anyone working in a school: the Act 34 Pennsylvania State Police criminal history check, the Act 151 child abuse clearance, and the Act 114 FBI fingerprint-based background check. Our automated credentialing system completes all three for every candidate up front, verifies PDE certification for the specific role, tracks TB tests and vaccination documentation, and flags any clearance approaching its renewal date — so files stay audit-ready for the life of the placement.\n\nIn a market where candidates hold multiple offers, that system is the difference between winning and losing the hire: typical time-to-hire runs roughly half the norm because the paperwork is finished before your interview, and in past engagements we have placed certified special education teachers within two weeks.",
       },
       {
-        heading: "One client per region in a city full of competitors",
-        body: "In a charter-dense city, the agency staffing your school is very often staffing the school recruiting your students — and shopping the same certified SPED teacher to both. FSG works with one client per region: sign with us for your part of the metro and we will not supply a competing school, and the candidates we recruit in your area are presented only to you. In Philadelphia's market, exclusivity is not a nice-to-have; it is the only structure under which a pipeline stays yours.\n\nEvery placement is temp-to-perm at no cost — evaluate a teacher or para in your building, then hire them permanently with no conversion fee. Daily coverage runs on our substitute model: weekly Friday pay by direct deposit or Cash App and a mobile app for picking up and swapping shifts, the same model that holds a 95% daily fill rate at Odyssey Public Charter School, 30 minutes down I-95 (case study at /case-studies). We also run school-supply and backpack drives for partner schools each year. Schools outside the Philadelphia area can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.",
+        heading: "A real shortlist in a city full of competitors",
+        body: "In a charter-dense city, every school is recruiting from the same small pool of certified SPED teachers. We recruit against your specific openings, screen and clear every candidate, and set up interviews; you meet the candidates and make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.\n\nEvery placement is temp-to-perm — evaluate a teacher or para in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. Daily coverage runs on our substitute model: weekly Friday pay by direct deposit or Cash App and a mobile app for picking up and swapping shifts, the same model that holds a 95% daily fill rate at Odyssey Public Charter School, 30 minutes down I-95 (case study at /case-studies). We also run school-supply and backpack drives for partner schools each year. Schools outside the Philadelphia area can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.",
       },
     ],
     faqs: [
@@ -2592,12 +2564,8 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         a: "That is the deepest part of our practice. The Delta School's CEO has attested to the quality of the special education teachers, paraprofessionals, personal care assistants, and related service providers we placed, and in past engagements we have placed certified special education teachers within two weeks.",
       },
       {
-        q: "Will you also staff the school competing with ours?",
-        a: "No. We work with one client per region — in a city this dense with schools, that is the whole point. The candidates we recruit in your part of the metro are presented only to you.",
-      },
-      {
         q: "What does temp-to-perm cost?",
-        a: "Nothing beyond the placement. Evaluate a teacher, para, or clinician in your building for as long as you need; if you hire them permanently, there is no conversion fee and no buyout. Engagement pricing is covered openly on the free 30-minute discovery call.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Evaluate a teacher, para, or clinician in your building first, then decide whether to hire them onto your own staff. Engagement pricing is covered openly on the free 30-minute discovery call.",
       },
       {
         q: "What clearances do Philadelphia school staff need?",
@@ -2636,22 +2604,22 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     eyebrow: "Education staffing",
     h1: "How Much Does a Teacher Staffing Agency Cost?",
     metaTitle: "How Much Does a Teacher Staffing Agency Cost?",
-    metaDescription: "How education staffing pricing works — what a bill rate covers, where fees hide, and what FSG attests: $0 temp-to-perm conversion, free discovery call.",
-    hero: "An honest answer instead of a rate card: how education staffing pricing actually works, which contract terms quietly move the total, and the parts of our own model we can state flatly — $0 to convert a temp to your permanent hire, and candidates are never charged.",
+    metaDescription: "How education staffing pricing works — what a bill rate covers, where fees hide, and what FSG attests: temp-to-perm free after 800 hours worked, free discovery call.",
+    hero: "An honest answer instead of a rate card: how education staffing pricing actually works, which contract terms quietly move the total, and the parts of our own model we can state flatly — converting a worker to your own staff is free after 800 hours worked, and candidates are never charged.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-12-07",
+    updated: "2026-12-10",
     stats: [
       {
-        value: "$0",
-        label: "Fee to convert any FSG temp to your permanent hire — no buyout",
+        value: "800 hrs",
+        label: "Converting any FSG temp to your own staff is free after 800 hours worked",
       },
       {
         value: "Free",
         label: "30-minute discovery call, where we quote real rates for your roles",
       },
       {
-        value: "1",
-        label: "Client per region — the pipeline you fund is never resold to a competitor",
+        value: "12 yrs",
+        label: "Staffing K-12 schools from Wayne, PA",
       },
       {
         value: "½",
@@ -2662,7 +2630,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We map your roles, buildings, and requirements, and quote real rates for your specific situation — role by role, in plain terms. No cost, no obligation, and no rate games later.",
+        body: "We map your roles, buildings, and requirements, and quote real rates for your specific situation — role by role, in plain terms. No obligation, and no rate games later.",
       },
       {
         n: "02",
@@ -2677,7 +2645,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       {
         n: "04",
         title: "We stay through the placement",
-        body: "Onboarding, coverage questions, replacements — included in the engagement. And when you want to hire a placement permanently, the conversion costs nothing.",
+        body: "Onboarding, coverage questions, replacements — included in the engagement. And when you want to hire a placement onto your own staff, that conversion is free after 800 hours worked.",
       },
     ],
     verify: [
@@ -2697,7 +2665,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     sections: [
       {
         heading: "What do teacher recruitment agencies charge?",
-        body: "Teacher recruitment agencies charge in one of three ways: an hourly bill rate for temporary and long-term placements, which is the educator's pay rate plus the agency's markup; a one-time placement fee for direct hires, often a flat fee or a share of first-year salary; or a conversion fee when a school hires a temp permanently. FocusedEDU charges no conversion fee: every placement is temp-to-perm at no cost.\n\nThe markup is the gap between what the school pays per hour and what the educator receives. It covers recruiting, screening, clearances, certification checks, insurance and the agency's margin, and it rises with scarcity: a certified special education teacher or a licensed SLP costs more than a day-to-day substitute. Before you compare quotes, ask each agency for four things in writing: the bill rate per role, what the markup covers, any minimum hours or assignment length, and the fee to hire the person permanently. FocusedEDU quotes your actual roles on a free 30-minute discovery call.",
+        body: "Teacher recruitment agencies charge in one of three ways: an hourly bill rate for temporary and long-term placements, which is the educator's pay rate plus the agency's markup; a one-time placement fee for direct hires, often a flat fee or a share of first-year salary; or a conversion charge when a school hires a temp permanently. At FocusedEDU every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.\n\nThe markup is the gap between what the school pays per hour and what the educator receives. It covers recruiting, screening, clearances, certification checks, insurance and the agency's margin, and it rises with scarcity: a certified special education teacher or a licensed SLP costs more than a day-to-day substitute. Before you compare quotes, ask each agency for four things in writing: the bill rate per role, what the markup covers, any minimum hours or assignment length, and the fee to hire the person permanently. FocusedEDU quotes your actual roles on a free 30-minute discovery call.",
       },
       {
         heading: "How education staffing pricing actually works",
@@ -2709,11 +2677,11 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "The costs that hide in the contract",
-        body: "The hourly rate is the visible number; the contract terms are where totals quietly move. The largest hidden cost in education staffing is the conversion fee — the buyout an agency charges when a school wants to hire a placed educator permanently. Buyouts commonly run to thousands of dollars per hire, and they invert the school's incentives: the better the placement, the more it costs to keep them. Other terms worth reading twice: replacement provisions when a placement fails early, minimum-hour guarantees, and who pays when a clearance or credential needs renewing mid-year.\n\nThere is also a structural cost that never appears on an invoice. Most agencies serve multiple schools in the same region — so the recruiting pipeline your contract funds is simultaneously serving the school competing with you, and when a strong candidate surfaces, you may be bidding against another client of your own vendor. You pay the rate either way; whether the pipeline is actually yours depends on the agency's model.",
+        body: "The hourly rate is the visible number; the contract terms are where totals quietly move. The largest hidden cost in education staffing is the conversion term — the buyout an agency charges when a school wants to hire a placed educator permanently. Buyouts commonly run to thousands of dollars per hire, and they invert the school's incentives: the better the placement, the more it costs to keep them. Other terms worth reading twice: replacement provisions when a placement fails early, minimum-hour commitments, and who pays when a clearance or credential needs renewing mid-year.",
       },
       {
         heading: "What FSG attests about its own pricing",
-        body: "Here is what we can state flatly, because each is how our engagements are structured. The discovery call is free — 30 minutes, no obligation, and you leave with real rates for your actual roles. Candidates are never charged: educators pay nothing to be recruited, screened, or placed by FSG, ever. Temp-to-perm conversion costs nothing — evaluate a teacher, para, or clinician in your building for as long as you need, and if you hire them permanently there is no conversion fee and no buyout, a term attested publicly by the CEO of a Delaware public school district we serve. And we work with one client per region, which means the pipeline your engagement funds is never resold to the school down the road.\n\nSchools pay for hours worked and placements made — not for searches, shortlists, or the screening behind them. If we present ten candidates and you hire one, you pay for the one who works in your building.",
+        body: "Here is what we can state flatly, because each is how our engagements are structured. The discovery call is free — 30 minutes, no obligation, and you leave with real rates for your actual roles. Candidates are never charged: educators pay nothing to be recruited, screened, or placed by FSG, ever. Temp-to-perm has one written term: evaluate a teacher, para, or clinician in your building, and converting a worker to your own staff is free after 800 hours worked.\n\nSchools pay for hours worked and placements made — not for searches, shortlists, or the screening behind them. If we present ten candidates and you hire one, you pay for the one who works in your building.",
       },
       {
         heading: "How to compare agency quotes honestly",
@@ -2727,11 +2695,11 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     faqs: [
       {
         q: "What do teacher recruitment agencies charge?",
-        a: "Teacher recruitment agencies charge in one of three ways: an hourly bill rate for temporary and long-term placements, which is the educator's pay rate plus the agency's markup; a one-time placement fee for direct hires, often a flat fee or a share of first-year salary; or a conversion fee when a school hires a temp permanently. FocusedEDU charges no conversion fee: every placement is temp-to-perm at no cost.",
+        a: "Teacher recruitment agencies charge in one of three ways: an hourly bill rate for temporary and long-term placements, which is the educator's pay rate plus the agency's markup; a one-time placement fee for direct hires, often a flat fee or a share of first-year salary; or a conversion charge when a school hires a temp permanently. At FocusedEDU every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
       },
       {
         q: "What does temp-to-perm conversion cost with FSG?",
-        a: "Zero dollars. Every FSG placement is temp-to-perm at no cost: evaluate the educator in your building, and if you hire them permanently there is no conversion fee and no buyout. This is the single largest pricing difference between us and agencies that charge thousands per conversion.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every FSG placement is temp-to-perm: evaluate the educator in your building first, then decide whether to hire them onto your own staff.",
       },
       {
         q: "Do you charge schools a search fee?",
@@ -2752,10 +2720,6 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       {
         q: "Is a staffing agency more expensive than hiring directly?",
         a: "Per hour, usually — the bill rate covers employment costs a salary figure hides, plus the agency's margin. Per vacancy, often not: an unfilled special education seat generates compensatory-services exposure, substitute churn, and administrator hours that rarely get costed. The honest comparison is agency cost versus the full cost of the seat staying empty, and it depends on how hard the role is to fill.",
-      },
-      {
-        q: "How does one client per region affect what we pay?",
-        a: "It changes what your money buys. With a shared-pipeline agency, the recruiting your contract funds also serves your competitors, and strong candidates get shopped to whoever pays more. With FSG, the pipeline built in your region serves only you — so the same engagement spend produces a deeper, exclusive pool instead of a bidding war.",
       },
     ],
     related: [
@@ -2785,7 +2749,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     metaDescription: "Substitute, SPED, and K-12 staffing for DC schools: every certified SPED role at IDEA PCS filled, 100% retention, 4 candidates per opening at Cesar Chavez.",
     hero: "Two DC public charter schools have partnered with us since 2022. At IDEA Public Charter School we filled 100% of open certified special education roles with 100% retention, two weeks from request to filled. At Cesar Chavez Public Charter School we present four qualified candidates per opening.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-12-07",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "City",
@@ -2841,7 +2805,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We stay involved through onboarding and the life of the placement, and any temp converts to your permanent hire at no fee.",
+        body: "We stay involved through onboarding and the life of the placement, and any temp can convert to your own staff, free after 800 hours worked.",
       },
     ],
     verify: [
@@ -2868,15 +2832,15 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "The record is in DC: IDEA and Cesar Chavez",
-        body: "Two of our four published case studies are DC public charter schools, both partners since 2022.\n\nIDEA Public Charter School was not only short on special education teachers, substitutes, and one-on-one aides — it was fighting an uphill reputation in the local talent market, and the agencies already under contract could not move the needle. Rather than recruit around the problem, we built a campaign around the real experiences of the contractors we had placed there, and let satisfied educators tell the story. The result: 100% of open certified special education teacher roles filled, 100% retention of the educators placed, and roles filled within two weeks of the request. The partnership has held since. The full case study is at /case-studies/idea-public-charter-school.\n\nCesar Chavez Public Charter School runs a rigorous college-prep program with a public-policy curriculum for 414 students in grades 6–12 — an environment that demands well-matched educators, not whoever is available. We built a dedicated pipeline and sourced deep enough to present, on average, four qualified candidates per opening across dedicated aides, special education teachers, and subject-certified long-term substitutes. The full case study is at /case-studies/cesar-chavez-public-charter-school.",
+        body: "Two of our four published case studies are DC public charter schools, both partners since 2022.\n\nIDEA Public Charter School was not only short on special education teachers, substitutes, and one-on-one aides — it was fighting an uphill reputation in the local talent market, and the agencies already under contract could not move the needle. Rather than recruit around the problem, we built a campaign around the real experiences of the contractors we had placed there, and let satisfied educators tell the story. The result: 100% of open certified special education teacher roles filled, 100% retention of the educators placed, and roles filled within two weeks of the request. The partnership has held since. The full case study is at /case-studies/idea-public-charter-school.\n\nCesar Chavez Public Charter School runs a rigorous college-prep program with a public-policy curriculum for 414 students in grades 6–12 — an environment that demands well-matched educators, not whoever is available. We recruited against the school's openings and sourced deep enough to present, on average, four qualified candidates per opening across dedicated aides, special education teachers, and subject-certified long-term substitutes. The full case study is at /case-studies/cesar-chavez-public-charter-school.",
       },
       {
         heading: "What we screen for in DC candidates",
         body: "Clearances get a candidate to the starting line; the screen decides who reaches your shortlist. It is matched to the role: special education teachers on IEP writing, meeting experience, and behavior-plan implementation; dedicated and one-on-one aides on de-escalation, personal-care comfort, and IEP data collection; subject-certified long-term substitutes on holding a course through a full marking period rather than covering a day; clinicians on DC licensure and multi-campus caseload management.\n\nThe methodology was built by our founder, Robert Flom, a former K-12 teacher — which is why the interview sounds like a case review of the job rather than a personality screen. Credentials are verified for the specific role, not read off a résumé.",
       },
       {
-        heading: "One DC client per region, and a pipeline that is yours",
-        body: "In a charter sector this dense, the agency staffing your school is very likely presenting the same candidate to the school competing with you for the same families. We removed that conflict: one client per region. Sign with us for your part of the District and we will not supply a competing LEA — the teachers, aides, and clinicians we recruit there are presented to you alone.\n\nThat is the mechanism behind the Chavez number. Four qualified candidates per opening is not a sourcing trick; it is what happens when a pipeline is built for one school instead of auctioned across five. And every placement is temp-to-perm at no cost — evaluate a professional in your building, then hire them permanently with no conversion fee.",
+        heading: "A shortlist you choose from, and temp-to-perm",
+        body: "In a charter sector this dense, every LEA is recruiting from the same small pool of certified teachers and clinicians. We recruit the teachers, aides, and clinicians for your specific openings, clear every one before you meet them, and set up interviews; you make the call.\n\nThat is the mechanism behind the Chavez number. Four qualified candidates per opening is not a sourcing trick; it is what happens when recruiting starts from the school's actual openings instead of whoever happens to be available. And every placement is temp-to-perm — evaluate a professional in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked.",
       },
       {
         heading: "Clearances completed before the interview",
@@ -2946,10 +2910,10 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     eyebrow: "Education staffing · Colorado",
     h1: "Colorado Substitute, Special Education & K-12 Staffing",
     metaTitle: "Colorado Substitute, Special Ed & K-12 Staffing Agency",
-    metaDescription: "Substitute, special education, and K-12 staffing for Colorado schools — CDE-licensed teachers, subs, paras, and clinicians, kept with no buyout fee.",
-    hero: "We staff Colorado schools with CDE-licensed teachers, paraprofessionals, substitutes, and clinicians — and when you want to keep one, the conversion costs nothing. Lotus School for Excellence in Aurora put that in writing.",
+    metaDescription: "Substitute, special education, and K-12 staffing for Colorado schools — CDE-licensed teachers, subs, paras, and clinicians, founded by a former teacher.",
+    hero: "We staff Colorado schools with CDE-licensed teachers, paraprofessionals, substitutes, and clinicians — and when you want to keep one, converting a worker to your own staff is free after 800 hours worked. Lotus School for Excellence in Aurora is a Colorado client.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-11-23",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "State",
@@ -2970,8 +2934,8 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     ],
     stats: [
       {
-        value: "$0",
-        label: "Temp-to-perm conversion fee — no buyout when you keep someone",
+        value: "800 hrs",
+        label: "Keeping someone on your own staff is free after 800 hours worked",
       },
       {
         value: "½",
@@ -2982,15 +2946,15 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         label: "Staffing K-12 schools, founded by a former classroom teacher",
       },
       {
-        value: "1",
-        label: "Client per region — your pipeline is not shared with a competing school",
+        value: "4",
+        label: "Qualified candidates per opening, on average, at Cesar Chavez Public Charter School",
       },
     ],
     steps: [
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We map your open roles, buildings, and Colorado licensure requirements, and you leave with a straight read on whether we can help. No cost, no obligation.",
+        body: "We map your open roles, buildings, and Colorado licensure requirements, and you leave with a straight read on whether we can help. No obligation.",
       },
       {
         n: "02",
@@ -3005,7 +2969,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We stay involved through onboarding and the life of the placement — and if you want to keep someone, they convert to your permanent employee with no buyout fee.",
+        body: "We stay involved through onboarding and the life of the placement — and if you want to keep someone, converting them to your own staff is free after 800 hours worked.",
       },
     ],
     verify: [
@@ -3029,19 +2993,19 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "Substitute teacher staffing in Colorado",
-        body: "We staff day-to-day and long-term substitutes for Colorado schools alongside licensed teachers, paraprofessionals, and clinicians. Our substitutes are paid weekly and pick up shifts in a mobile app — the model behind a 95% day-to-day substitute fill rate at Odyssey Public Charter School — and a long-term sub who proves out can become your permanent teacher with no conversion fee. See how the model works on our [substitute teacher staffing](/substitute-teacher-staffing) page.",
+        body: "We staff day-to-day and long-term substitutes for Colorado schools alongside licensed teachers, paraprofessionals, and clinicians. Our substitutes are paid weekly and pick up shifts in a mobile app — the model behind a 95% day-to-day substitute fill rate at Odyssey Public Charter School — and a long-term sub who proves out can join your own staff, free after 800 hours worked. See how the model works on our [substitute teacher staffing](/substitute-teacher-staffing) page.",
       },
       {
-        heading: "Keeping the person you want, without a buyout",
-        body: "Most staffing contracts penalize a school for wanting to keep someone. You bring in a contract educator, they work out, and converting them to staff triggers a buyout or a percentage of first-year salary. That fee is why schools hesitate to try someone at all.\n\nWe do not charge it. Every placement is temp-to-perm at no cost — evaluate a professional in your building through a real marking period, then hire them permanently with no conversion fee. Kelly Hamm, HR Director at Lotus School for Excellence in Aurora, put it plainly in a letter she wrote us in October 2024: the school was thrilled to transition a contract employee to permanent status without a buyout fee. That letter, and seven others from named school leaders, are published in full at /references.",
+        heading: "Keeping the person you want",
+        body: "Before you sign any staffing contract, read what it takes to keep someone. You bring in a contract educator, they work out, and the contract decides what converting them to your staff involves.\n\nOur term is plain: every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked. Evaluate a professional in your building through a real marking period, then decide. Kelly Hamm, HR Director at Lotus School for Excellence in Aurora, wrote us a reference letter in October 2024. That letter, and seven others from named school leaders, are published in full at /references.",
       },
       {
         heading: "What we screen for in Colorado candidates",
         body: "Clearances get a candidate to the starting line; the screen decides who reaches your shortlist. It is matched to the role: special education teachers on IEP writing, meeting experience, and behavior-plan implementation; paraprofessionals on de-escalation, personal-care comfort, and IEP data collection; substitutes on classroom management under ambiguity and a morning-of reliability record we verify with prior schools; clinicians on Colorado licensure and multi-building caseload management.\n\nThe methodology was built by our founder, Robert Flom, a former K-12 teacher — which is why the interview sounds like a case review of the job rather than a personality screen. Licensure is verified with the state for the specific role, not read off a résumé.",
       },
       {
-        heading: "One Colorado client per region",
-        body: "Along the Front Range, the agency staffing your school is very likely presenting the same candidate to the district competing with you for the same families. We removed that conflict: one client per region. Sign with us for your part of Colorado and we will not supply a competing school or district — the teachers, paras, and clinicians we recruit there are presented to you alone.\n\nWe also run school-supply and backpack drives for partner schools, because we staff the communities we work in, not just the payrolls.",
+        heading: "A shortlist you choose from",
+        body: "Along the Front Range, every district and charter is recruiting from the same metro pool. We recruit the teachers, paras, and clinicians for your specific openings, clear every one before you meet them, and set up interviews; you make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.\n\nWe also run school-supply and backpack drives for partner schools, because we staff the communities we work in, not just the payrolls.",
       },
       {
         heading: "Clearances completed before the interview",
@@ -3055,15 +3019,11 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         q: "What does it cost to hire one of your contract educators permanently in Colorado?",
-        a: "Nothing. Every placement is temp-to-perm at no cost — no buyout, no percentage of first-year salary. Lotus School for Excellence specifically cited that in their reference letter: they were able to transition a contract employee to permanent status without a buyout fee.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm, so you can evaluate a professional in your building before you decide to hire them.",
       },
       {
         q: "Do candidates arrive with Colorado clearances complete?",
         a: "Yes. Our credentialing system completes and tracks Colorado's fingerprint-based criminal background check, CDE licensure verification for the specific role, discipline licensure for clinicians, and TB and vaccination documentation before any candidate reaches your shortlist.",
-      },
-      {
-        q: "Will you also staff the district competing with ours?",
-        a: "No. We work with one client per region, so the candidates we recruit in your part of Colorado are presented only to you. Along the Front Range, where several large districts and a dense charter sector recruit from one metro pool, that exclusivity is most of the point.",
       },
       {
         q: "Do you staff outside the Denver metro?",
@@ -3101,7 +3061,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     metaDescription: "Substitute, SPED, and K-12 staffing for North Carolina schools — NCDPI-licensed teachers, subs, and paras. Charlotte-Mecklenburg Schools is a client.",
     hero: "We staff North Carolina schools with NCDPI-licensed teachers, paraprofessionals, substitutes, and clinicians — screened by a firm founded by a former K-12 teacher. Charlotte-Mecklenburg Schools, one of the largest districts in the state, is a client.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-11-23",
+    updated: "2026-12-10",
     areaServed: [
       {
         type: "State",
@@ -3130,19 +3090,19 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         label: "Automated credentialing cuts typical time-to-hire roughly in half",
       },
       {
-        value: "$0",
-        label: "Temp-to-perm conversion fee",
+        value: "800 hrs",
+        label: "Converting a worker to your own staff is free after 800 hours worked",
       },
       {
-        value: "1",
-        label: "Client per region — your pipeline is not shared with a competing district",
+        value: "4",
+        label: "Qualified candidates per opening, on average, at Cesar Chavez Public Charter School",
       },
     ],
     steps: [
       {
         n: "01",
         title: "Free 30-minute discovery call",
-        body: "We map your open roles, schools, and North Carolina licensure requirements, and you leave with a straight read on whether we can help. No cost, no obligation.",
+        body: "We map your open roles, schools, and North Carolina licensure requirements, and you leave with a straight read on whether we can help. No obligation.",
       },
       {
         n: "02",
@@ -3157,7 +3117,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       {
         n: "04",
         title: "We stay through the placement",
-        body: "We stay involved through onboarding and the life of the placement, and any temp converts to your permanent hire at no fee.",
+        body: "We stay involved through onboarding and the life of the placement, and any temp can convert to your own staff, free after 800 hours worked.",
       },
     ],
     verify: [
@@ -3183,8 +3143,8 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         body: "Clearances get a candidate to the starting line; the screen decides who reaches your shortlist. It is matched to the role: special education teachers on IEP writing, meeting experience, and behavior-plan implementation; paraprofessionals on de-escalation, personal-care comfort, and IEP data collection; substitutes on classroom management under ambiguity and a morning-of reliability record we verify with prior schools; clinicians on North Carolina licensure and multi-building caseload management.\n\nThe methodology was built by our founder, Robert Flom, a former K-12 teacher — which is why the interview sounds like a case review of the job rather than a personality screen. Licensure is verified with the state for the specific role, not read off a résumé.",
       },
       {
-        heading: "One North Carolina client per region",
-        body: "In a metro like Charlotte or the Triangle, the agency staffing your schools is very likely presenting the same candidate to the district competing with you. We removed that conflict: one client per region. Sign with us for your part of North Carolina and we will not supply a competing school or district — the teachers, paras, and clinicians we recruit there are presented to you alone.\n\nCharlotte-Mecklenburg Schools, one of the largest districts in the state, is a Focused Staffing Group client. And every placement is temp-to-perm at no cost — evaluate a professional in your building, then hire them permanently with no conversion fee.",
+        heading: "A shortlist you choose from",
+        body: "In a metro like Charlotte or the Triangle, districts and charters recruit from the same pool. We recruit the teachers, paras, and clinicians for your specific openings, clear every one before you meet them, and set up interviews; you make the call.\n\nCharlotte-Mecklenburg Schools, one of the largest districts in the state, is a Focused Staffing Group client. And every placement is temp-to-perm — evaluate a professional in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked.",
       },
       {
         heading: "Clearances completed before the interview",
@@ -3205,16 +3165,12 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         a: "Yes. Our credentialing system completes and tracks the criminal background check, NCDPI licensure verification for the specific role, discipline licensure for clinicians, and TB and vaccination documentation before any candidate reaches your shortlist.",
       },
       {
-        q: "Will you also staff the district competing with ours?",
-        a: "No. We work with one client per region, so the candidates we recruit in your part of North Carolina are presented only to you. In the Charlotte and Triangle markets, where several large districts and a substantial charter sector recruit from one pool, that exclusivity is most of the point.",
-      },
-      {
         q: "Do you staff rural North Carolina districts?",
         a: "Yes, and we scope them differently. A shallow local pool with candidates who would need to relocate is a different problem from a crowded metro market, and pretending otherwise is how vendors overpromise. We will tell you honestly on the discovery call what a given role looks like in your county.",
       },
       {
         q: "What does it cost to hire one of your contract educators permanently?",
-        a: "Nothing. Every placement is temp-to-perm at no cost — no buyout and no percentage of first-year salary — so you can evaluate a professional in your building through a real marking period before committing.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement is temp-to-perm, so you can evaluate a professional in your building through a real marking period before committing.",
       },
       {
         q: "How fast can you fill North Carolina openings?",

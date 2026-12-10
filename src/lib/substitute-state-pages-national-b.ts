@@ -53,7 +53,7 @@ export const substituteStatePagesNationalB: ServicePage[] = [
       },
       {
         heading: "How FocusedEDU staffs Georgia substitute programs",
-        body: "We record each Georgia substitute's degree level and training at onboarding, so a diploma-only sub is never scheduled past day 10 in one room and a leave approaching day 46 is flagged for a certified in-field teacher well in advance. Every sub arrives with an FBI fingerprint check complete and a Clearance Certificate file your district can request through MyPSC. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district are not presented to the county next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [staffing a multi-site charter network](/staffing-a-multi-site-charter-network). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We record each Georgia substitute's degree level and training at onboarding, so a diploma-only sub is never scheduled past day 10 in one room and a leave approaching day 46 is flagged for a certified in-field teacher well in advance. Every sub arrives with an FBI fingerprint check complete and a Clearance Certificate file your district can request through MyPSC. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [staffing a multi-site charter network](/staffing-a-multi-site-charter-network). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="ga-substitute-requirements">Georgia substitute teacher requirements and clearances</h2>
@@ -67,7 +67,7 @@ export const substituteStatePagesNationalB: ServicePage[] = [
 ${whereWeStaff(
   "Georgia",
   "We staff substitute programs for districts, charter systems, and charter schools across Georgia, with recruiting built around metro Atlanta and the state's other major cities.",
-  "That includes Gwinnett, Cobb, DeKalb, Fulton, Clayton, Henry, Cherokee, Forsyth, and Paulding counties around Atlanta, along with Atlanta Public Schools; Savannah-Chatham County; Columbus and Muscogee County; Augusta and Richmond County; and Houston County around Warner Robins. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes Gwinnett, Cobb, DeKalb, Fulton, Clayton, Henry, Cherokee, Forsyth, and Paulding counties around Atlanta, along with Atlanta Public Schools; Savannah-Chatham County; Columbus and Muscogee County; Augusta and Richmond County; and Houston County around Warner Robins. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Georgia", "Georgia substitutes need an FBI fingerprint check and a GaPSC Clearance Certificate requested by the hiring district, plus whatever degree and training the district requires. If you hold only a high school diploma or GED, assignments are limited to 10 consecutive days in one classroom; a bachelor's degree opens longer work, and a Georgia certificate opens long-term in-field assignments.")}
@@ -94,8 +94,8 @@ ${cta("Georgia")}`,
         a: "Fill rates depend on your absence volume and region, so we report yours on a regular cadence rather than quoting one number. Our reference point is an existing client: at Odyssey Public Charter School in Wilmington, Delaware, our model sustains a 95% day-to-day substitute fill rate, a 40%+ improvement over the previous provider.",
       },
       {
-        q: "Will you also staff the county next to ours?",
-        a: "No. We work with one client per region, so the substitute pool we build for your district serves only your schools. Every placement is temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -148,7 +148,7 @@ ${cta("Georgia")}`,
       },
       {
         heading: "How FocusedEDU staffs Arizona substitute programs",
-        body: "Arizona law expressly allows a governing board to obtain substitute teachers by contracting with a private entity that employs them, and we built our Arizona program to fit that structure: every substitute carries an ADE Substitute Certificate and a valid IVP Fingerprint Clearance Card before a first assignment, and our credentialing system tracks the six-year certificate cycle, the clearance card's expiration, and days served per school for anyone on an Emergency Substitute Certificate. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district or charter network are not presented to the campus down the street. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [staffing a multi-site charter network](/staffing-a-multi-site-charter-network). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "Arizona law expressly allows a governing board to obtain substitute teachers by contracting with a private entity that employs them, and we built our Arizona program to fit that structure: every substitute carries an ADE Substitute Certificate and a valid IVP Fingerprint Clearance Card before a first assignment, and our credentialing system tracks the six-year certificate cycle, the clearance card's expiration, and days served per school for anyone on an Emergency Substitute Certificate. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [staffing a multi-site charter network](/staffing-a-multi-site-charter-network). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="az-substitute-requirements">Arizona substitute teacher requirements and clearances</h2>
@@ -162,7 +162,7 @@ ${cta("Georgia")}`,
 ${whereWeStaff(
   "Arizona",
   "We staff substitute programs for districts and charter schools across Arizona, with recruiting built around metro Phoenix and Tucson.",
-  "That includes the East Valley — Mesa, Chandler, Gilbert, and Scottsdale; Phoenix itself, including the Phoenix Union, Paradise Valley, and Deer Valley districts; the West Valley around Peoria, Surprise, and Dysart; and Tucson. Because we work with one client per region, the first district or charter network to sign in a metro gets the substitute pool we build there.",
+  "That includes the East Valley — Mesa, Chandler, Gilbert, and Scottsdale; Phoenix itself, including the Phoenix Union, Paradise Valley, and Deer Valley districts; the West Valley around Peoria, Surprise, and Dysart; and Tucson. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The measure that matters in a substitute program is day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has sustained a 95% day-to-day fill rate since 2021, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Arizona", "Arizona substitutes need an ADE Substitute Certificate, which requires a bachelor's degree, and a valid DPS IVP Fingerprint Clearance Card. If you do not yet hold a degree, a partner district can request an Emergency Substitute Certificate for you with a high school diploma, GED, or associate degree, limited to 120 days in the same school each year. We walk you through the IVP card and the ADE application in order.")}
@@ -189,8 +189,8 @@ ${cta("Arizona")}`,
         a: "Fill rates depend on your absence volume and region, so we report yours on a regular cadence rather than quoting one number. Our reference point is an existing client: at Odyssey Public Charter School in Wilmington, Delaware, our model sustains a 95% day-to-day substitute fill rate, a 40%+ improvement over the previous provider.",
       },
       {
-        q: "Will you also staff the charter down the street?",
-        a: "No. We work with one client per region, so the substitute pool we build for your schools serves only your campuses. Every placement is temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -239,11 +239,11 @@ ${cta("Arizona")}`,
     sections: [
       {
         heading: "What Washington schools need from a substitute partner",
-        body: "Washington's substitute certificate is reserved for people who hold or have held a state educator certificate, which keeps the standard high and the pool thin. When a district has exhausted, or expects to exhaust, its list of qualified substitutes, it can request emergency substitute certificates for people who are not fully qualified — but those certificates are tied to the requesting employer, last two years or less, and have to be reissued on the district's request. The paperwork sits with the district, and so does the risk of running out of names in February.\n\nDistricts, ESDs, and charters in the Puget Sound corridor — Seattle, Lake Washington, Kent, Federal Way, Northshore, Edmonds, Everett, Bellevue, Tacoma, Puyallup, Bethel — draw on one regional pool, and Spokane and Vancouver each have their own. Schools ask us for day-to-day substitutes confirmed before first bell, long-term substitutes who can carry a leave within the 180-day limit, and special education substitutes and substitute paraprofessionals who keep IEP services running.",
+        body: "Washington's substitute certificate is limited to people who hold or have held a state educator certificate, which keeps the standard high and the pool thin. When a district has exhausted, or expects to exhaust, its list of qualified substitutes, it can request emergency substitute certificates for people who are not fully qualified — but those certificates are tied to the requesting employer, last two years or less, and have to be reissued on the district's request. The paperwork sits with the district, and so does the risk of running out of names in February.\n\nDistricts, ESDs, and charters in the Puget Sound corridor — Seattle, Lake Washington, Kent, Federal Way, Northshore, Edmonds, Everett, Bellevue, Tacoma, Puyallup, Bethel — draw on one regional pool, and Spokane and Vancouver each have their own. Schools ask us for day-to-day substitutes confirmed before first bell, long-term substitutes who can carry a leave within the 180-day limit, and special education substitutes and substitute paraprofessionals who keep IEP services running.",
       },
       {
         heading: "How FocusedEDU staffs Washington substitute programs",
-        body: "We recruit certificate holders first, and when a district asks us to use the emergency substitute route we prepare the request so your office can file it in E-Certification and the candidate can complete the application the same week. Every substitute's WSP and FBI record check is completed and dated before a first assignment, and our credentialing system tracks the two-year check window, the emergency certificate's validity, and days served per assignment against the 180-day limit. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We recruit certificate holders first, and when a district asks us to use the emergency substitute route we prepare the request so your office can file it in E-Certification and the candidate can complete the application the same week. Every substitute's WSP and FBI record check is completed and dated before a first assignment, and our credentialing system tracks the two-year check window, the emergency certificate's validity, and days served per assignment against the 180-day limit. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="wa-substitute-requirements">Washington substitute teacher requirements and clearances</h2>
@@ -257,7 +257,7 @@ ${cta("Arizona")}`,
 ${whereWeStaff(
   "Washington",
   "We staff substitute programs for districts, educational service districts, and charter schools across Washington, with recruiting built around the Puget Sound corridor, Spokane, and Southwest Washington.",
-  "That includes Seattle and the Eastside — Lake Washington, Bellevue, and Northshore; South King County — Kent and Federal Way; Snohomish County — Everett and Edmonds; Pierce County — Tacoma, Puyallup, and Bethel; Spokane; and Vancouver, including the Evergreen district. Because we work with one client per region, the first district or charter to sign in a metro gets the substitute pool we build there.",
+  "That includes Seattle and the Eastside — Lake Washington, Bellevue, and Northshore; South King County — Kent and Federal Way; Snohomish County — Everett and Edmonds; Pierce County — Tacoma, Puyallup, and Bethel; Spokane; and Vancouver, including the Evergreen district. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Washington", "If you hold or have held a Washington teaching, administrator, or ESA certificate, you qualify for the lifetime substitute certificate. If not, a partner district can request an emergency substitute certificate for you, valid for up to two years in that district. Every substitute completes a Washington State Patrol and FBI fingerprint record check, and we tell you which step comes first.")}
@@ -285,7 +285,7 @@ ${cta("Washington")}`,
       },
       {
         q: "What does it cost to hire a long-term sub permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost, with no conversion fee and no buyout. We also work with one client per region, so the pool we build for you serves only your schools.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement can be temp-to-perm, so a long-term sub who earns a permanent contract in your building can join your own staff.",
       },
     ],
     related: [
@@ -338,7 +338,7 @@ ${cta("Washington")}`,
       },
       {
         heading: "How FocusedEDU staffs Massachusetts substitute programs",
-        body: "We complete the CORI and fingerprint checks to your district's standard before a substitute is presented, and our credentialing system tracks the three-year CORI refresh, consecutive days in the same role, and license status, so a leave approaching day 90 is flagged for a licensed teacher or a hardship waiver with time to act. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district or charter are not presented to the school across town. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
+        body: "We complete the CORI and fingerprint checks to your district's standard before a substitute is presented, and our credentialing system tracks the three-year CORI refresh, consecutive days in the same role, and license status, so a leave approaching day 90 is flagged for a licensed teacher or a hardship waiver with time to act. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [K-12 education staffing](/k12-education-staffing).",
       },
     ],
     richHtml: `<h2 id="ma-substitute-requirements">Massachusetts substitute teacher requirements and clearances</h2>
@@ -352,7 +352,7 @@ ${cta("Washington")}`,
 ${whereWeStaff(
   "Massachusetts",
   "We staff substitute programs for districts, charter schools, and collaboratives across Massachusetts, with recruiting built around Greater Boston and the state's Gateway Cities.",
-  "That includes Boston and its suburbs, among them Newton, Quincy, and Framingham; Worcester; Springfield; the North Shore, including Lynn; Brockton on the South Shore; the Merrimack Valley, including Lowell and Lawrence; and the South Coast, including New Bedford and Fall River. Because we work with one client per region, the first district or charter to sign in a metro gets the substitute pool we build there.",
+  "That includes Boston and its suburbs, among them Newton, Quincy, and Framingham; Worcester; Springfield; the North Shore, including Lynn; Brockton on the South Shore; the Merrimack Valley, including Lowell and Lawrence; and the South Coast, including New Bedford and Fall River. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The measure that matters in a substitute program is day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has sustained a 95% day-to-day fill rate since 2021, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Massachusetts", "Massachusetts does not require a license to work as a temporary substitute, but each district sets its own qualifications and every substitute needs a CORI check and a state and national fingerprint check. We match you to the districts where you already qualify and complete the checks with you up front; licensed teachers can also take assignments beyond 90 days.")}
@@ -379,8 +379,8 @@ ${cta("Massachusetts")}`,
         a: "Fill rates depend on your absence volume and region, so we report yours on a regular cadence rather than quoting one number. Our reference point is an existing client: at Odyssey Public Charter School in Wilmington, Delaware, our model sustains a 95% day-to-day substitute fill rate, a 40%+ improvement over the previous provider.",
       },
       {
-        q: "Will you also staff a competing school in our area?",
-        a: "No. We work with one client per region, so the substitute pool we build for your schools serves only your buildings. Every placement is temp-to-perm at no cost, with no conversion fee if you hire a sub permanently.",
+        q: "Can we hire one of your substitutes permanently?",
+        a: "Yes. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
       },
     ],
     related: [
@@ -433,7 +433,7 @@ ${cta("Massachusetts")}`,
       },
       {
         heading: "How FocusedEDU staffs Michigan substitute programs",
-        body: "We hand your MOECS user a complete Daily Substitute Permit file for every candidate — official transcripts showing the 60 semester hours or associate degree, and current MSP and FBI fingerprint checks — so the permit can be submitted and paid the day you decide to use the sub. Our credentialing system then counts consecutive calendar days per assignment, flags day 90 in advance, and tracks the extension and the full-year permit routes. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We work with one client per region, so the subs we recruit for your district are not presented to the district next door. Every placement is temp-to-perm at no cost. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "We hand your MOECS user a complete Daily Substitute Permit file for every candidate — official transcripts showing the 60 semester hours or associate degree, and current MSP and FBI fingerprint checks — so the permit can be submitted and paid the day you decide to use the sub. Our credentialing system then counts consecutive calendar days per assignment, flags day 90 in advance, and tracks the extension and the full-year permit routes. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool the moment it posts. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="mi-substitute-requirements">Michigan substitute teacher requirements and clearances</h2>
@@ -447,7 +447,7 @@ ${cta("Massachusetts")}`,
 ${whereWeStaff(
   "Michigan",
   "We staff substitute programs for districts, intermediate school districts, and public school academies across Michigan, with recruiting built around metro Detroit and the state's regional centers.",
-  "That includes Detroit; the Macomb County suburbs — Utica, Chippewa Valley, and Warren; the Oakland County suburbs — Rochester and Troy; Dearborn, Livonia, and Plymouth-Canton in Wayne County; Ann Arbor; Grand Rapids; and Kalamazoo. Because we work with one client per region, the first district or academy to sign in a metro gets the substitute pool we build there.",
+  "That includes Detroit; the Macomb County suburbs — Utica, Chippewa Valley, and Warren; the Oakland County suburbs — Rochester and Troy; Dearborn, Livonia, and Plymouth-Canton in Wayne County; Ann Arbor; Grand Rapids; and Kalamazoo. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Michigan", "Michigan substitutes need at least 60 semester hours of college credit or an associate degree, plus Michigan State Police and FBI fingerprint checks; the hiring school requests your Daily Substitute Permit in MOECS, and special education assignments require a bachelor's degree. We assemble the transcripts and checks so a partner school can submit the permit the day you are matched.")}
@@ -480,7 +480,7 @@ ${cta("Michigan")}`,
       },
       {
         q: "What does it cost to hire a long-term sub permanently?",
-        a: "Nothing extra. Every placement is temp-to-perm at no cost, with no conversion fee and no buyout. We also work with one client per region, so the pool we build for you serves only your schools.",
+        a: "Converting a worker to your own staff is free after 800 hours worked. Every placement can be temp-to-perm, so a long-term sub who earns a permanent contract in your building can join your own staff.",
       },
     ],
     related: [

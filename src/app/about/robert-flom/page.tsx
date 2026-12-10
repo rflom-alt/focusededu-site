@@ -123,8 +123,7 @@ export default function RobertFlomPage() {
                   requisition. Today the firm places special education teachers,
                   paraprofessionals, school nurses, behavioral health clinicians, and
                   direct support professionals across the Mid-Atlantic and beyond,
-                  backed by faster credentialing, ~85% retention, and a
-                  one-partner-per-market commitment no competitor offers.
+                  backed by faster credentialing and ~85% retention.
                 </p>
               </div>
             </Reveal>

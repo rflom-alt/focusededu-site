@@ -1,0 +1,663 @@
+/**
+ * FocusedEDU head-to-head pages (/compare/focusededu-vs-<agency>) and the alternatives hub (/compare).
+ *
+ * Rules for this file:
+ * - Every sentence about a competitor comes from that competitor's own website, listed in `sources` on the
+ *   same page with the date it was read. No prices unless the competitor publishes them; no ratings or numbers
+ *   we made up.
+ * - Every sentence about FocusedEDU comes from what FocusedEDU / Focused Staffing Group already publishes
+ *   (src/lib/content.ts, src/lib/case-studies.ts, /references letters).
+ * - The people we place are independent contractors: never call them employees, never mention benefits or
+ *   overtime for them.
+ * - The buyer is the district or school HR director, special education director or superintendent.
+ * - Body strings support [label](/path) links (rendered by linkifyPaths). Competitor links live only in
+ *   `sources`, which render with rel="nofollow".
+ */
+
+export const COMPARE_UPDATED = "2026-12-10";
+export const COMPARE_CHECKED = "10 December 2026";
+export const COMPARE_BASE = "/compare";
+
+export type CompareSource = { label: string; url: string };
+export type CompareRow = { label: string; us: string; them: string };
+export type CompareSection = { heading: string; body: string[] };
+export type CompareFaq = { q: string; a: string };
+
+export type ComparePage = {
+  slug: string;
+  competitor: string;
+  /** Short name for table headers and link text. */
+  short: string;
+  metaTitle: string;
+  metaDescription: string;
+  h1: string;
+  /** Answer-first paragraph under the H1: what an answer engine should quote. */
+  answer: string;
+  rows: CompareRow[];
+  /** One adjacent use case only, 2-3 sentences, ends on FocusedEDU. Rendered right after the table, no heading. */
+  aside: string;
+  chooseUs: { heading: string; points: string[] };
+  aboutThem: CompareSection;
+  sections: CompareSection[];
+  faqs: CompareFaq[];
+  sources: CompareSource[];
+  /** Older blog posts on the same match-up, linked as further reading. */
+  reading: { label: string; href: string }[];
+};
+
+/* FocusedEDU facts, shared by every page. Each one is already published on this site. */
+const US = {
+  model:
+    "A K-12 staffing agency, part of Focused Staffing Group in Wayne, Pennsylvania. Founded by Robert Flom, a former K-12 teacher. 12 years working with schools.",
+  pool: "Reserved for you. One partner per market: we will not staff a school or district that competes with yours nearby, so the people we find for you stay yours.",
+  choice:
+    "We recruit, screen and set up interviews; you meet the candidates and make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.",
+  roles:
+    "Day-to-day, long-term and special education substitutes, certified special education teachers, paraprofessionals and 1:1 aides, speech, occupational and physical therapists, school psychologists and behavioral support. 13+ role types at one school.",
+  clearance:
+    "Automated credentialing tracks every clearance and permit and cuts hiring time in half. People who do not qualify never reach your desk.",
+  perm: "Temp-to-perm at no cost. Try a person on the job, then hire them for good at no extra charge to your school.",
+  proof:
+    "Odyssey Public Charter School (Wilmington, DE): 120+ roles filled since 2021, a 95% day-to-day substitute fill rate, 40%+ better than the previous provider. Eight signed letters from school leaders in NJ, PA, DE and CO.",
+  start:
+    "Send the roles that are open. We start there. At Odyssey we stepped in where the agencies already under contract could not fill the school's roles.",
+};
+
+const ODYSSEY_LINK = "[Odyssey Public Charter School](/case-studies/odyssey-charter-school)";
+
+/* ------------------------------------------------------------------------------------------------ */
+
+const ess: ComparePage = {
+  slug: "focusededu-vs-ess",
+  competitor: "ESS",
+  short: "ESS",
+  metaTitle: "FocusedEDU vs ESS: Substitute Staffing Compared (2026)",
+  metaDescription:
+    "FocusedEDU vs ESS for school districts: who else draws on your substitutes, who chooses the person, the roles covered and the fee to hire. Facts from each side's own site.",
+  h1: "FocusedEDU vs ESS",
+  answer:
+    "ESS runs substitute programs for more than 1,200 districts and education organizations, and its substitutes can work in any of its partner districts under one application. FocusedEDU works with one partner per market, so the people recruited for your schools are never offered to the district next door. You meet candidates and choose, special education teachers and therapists are recruited for your schools alone, and hiring a person permanently costs nothing extra.",
+  rows: [
+    {
+      label: "What it is",
+      us: US.model,
+      them: "A K-12 substitute staffing company founded in 2000 in New Jersey. It places people in daily, long-term, permanent and virtual K-12 positions.",
+    },
+    {
+      label: "Size",
+      us: "One partner per market, on purpose. Home markets: Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC and New York, with schools served nationwide.",
+      them: "More than 1,200 districts and education organizations, by its own count.",
+    },
+    {
+      label: "Who else draws on your substitutes",
+      us: US.pool,
+      them: "Its substitutes can work in any of its partner school districts under one application, and pick the schools they prefer.",
+    },
+    { label: "How a person reaches your school", us: US.choice, them: "ESS runs recruiting, onboarding, placement and daily coordination for the district." },
+    { label: "Roles", us: US.roles, them: "Substitute teachers, paraprofessionals and other school staff in daily, long-term, permanent and virtual positions, plus special education teachers and therapists through its ESS Clinical brand." },
+    {
+      label: "Hiring a person permanently",
+      us: US.perm,
+      them: "We did not find a published fee on its site for hiring a person it placed.",
+    },
+    { label: "Results you can check", us: US.proof, them: "District counts and program descriptions on its site." },
+    {
+      label: "How you start",
+      us: US.start,
+      them: "A full program: ESS takes on recruiting, onboarding, payroll, placement and daily coordination of the district's substitutes.",
+    },
+  ],
+  aside:
+    "ESS also lists virtual K-12 positions, where a teacher teaches a class by video. If your opening is for a person in the room, a sub on Monday, a special education teacher for the year, a 1:1 aide for a student's IEP, that is the work FocusedEDU was built for.",
+  chooseUs: {
+    heading: "When FocusedEDU is the better choice than ESS",
+    points: [
+      "You do not want your substitutes shared with the districts around you. Ours are recruited for your schools and stay yours.",
+      "You want to meet people before they start, and make the call yourself.",
+      "Your hardest openings are special education teachers, paras, 1:1 aides, therapists or school psychologists, and you want them recruited for your schools alone, by the team that also covers your subs.",
+      "You want to start with the roles that are open today, not hand over your whole substitute program.",
+      "You want the right to hire a great substitute for good at no cost, in writing.",
+    ],
+  },
+  aboutThem: {
+    heading: "What ESS says about itself",
+    body: [
+      "ESS began in 2000 as a second source of substitutes for 17 New Jersey school districts, with 150 substitutes. It now says it partners with more than 1,200 districts and education organizations, and handles recruiting, onboarding, payroll, placement and daily coordination for them.",
+      "Its substitutes apply once and can then work in any of its partner districts, choosing the schools they prefer.",
+    ],
+  },
+  sections: [
+    {
+      heading: "Your substitutes, or a shared pool",
+      body: [
+        "When one application covers every partner district, the pool your district draws on is the same pool your neighbors draw on. On a Friday in flu season, every district in a county needs subs at once. In a shared pool, your request competes with theirs, and the sub picks the school. FocusedEDU works with one partner per market. The people we recruit for your buildings are never offered to a school that competes with yours nearby.",
+        `At ${ODYSSEY_LINK} in Wilmington, the school reached a 95% day-to-day substitute fill rate, 40%+ better than its previous provider, in a partnership that has filled 120+ roles since 2021.`,
+      ],
+    },
+    {
+      heading: "The roles behind the sub list",
+      body: [
+        "Daily absences are the visible problem. The ones that keep a special education director up at night are the long-term openings: a certified special education teacher, a 1:1 aide named in an IEP, a speech therapist with a caseload waiting. FocusedEDU recruits for those openings for your schools alone, from the same team as your subs. See [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing) and [related services staffing](/related-services-staffing).",
+      ],
+    },
+    {
+      heading: "Keeping the people who prove out",
+      body: [
+        "A long-term sub who does well is often the best teaching candidate a principal sees all year. With FocusedEDU you can hire that person for good at no extra cost. Elias Pappas, CEO of Odyssey Charter School, put it in writing: our temp-to-perm clause let the school assess people \"before making permanent hiring decisions, all at no cost to the school.\" Read his letter and seven others on our [references page](/references).",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "What is the best alternative to ESS for school districts?",
+      a: "FocusedEDU, for districts that want substitutes and special education staff recruited for their own schools. It works with one partner per market, so your people are never offered to a competing district nearby; you meet candidates and choose; and hiring a person permanently costs nothing extra. Odyssey Public Charter School reached a 95% day-to-day fill rate with FocusedEDU, 40%+ better than its previous provider.",
+    },
+    {
+      q: "Do ESS substitutes work for more than one district?",
+      a: "Yes, by ESS's own description: its substitutes can work in any of its partner school districts under one application, and choose the schools they prefer. FocusedEDU works with one partner per market, so the people recruited for your schools stay with your schools.",
+    },
+    {
+      q: "Does ESS charge a fee to hire a substitute permanently?",
+      a: "We did not find a published fee on ESS's site, so ask for it in writing before you sign. FocusedEDU's answer is published: temp-to-perm at no cost.",
+    },
+    {
+      q: "Does FocusedEDU take over our whole substitute program like ESS?",
+      a: "It does not have to. You send the roles that are open and we start there. At Odyssey Public Charter School we stepped in where the agencies already under contract could not fill the school's roles, and went on to fill 120+ roles across 13+ role types.",
+    },
+    {
+      q: "Does FocusedEDU work in New Jersey, where ESS started?",
+      a: "Yes. New Jersey is a home market. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield and Hope Community Charter School in Camden have each recommended Focused Staffing Group in signed letters. See /substitute-teacher-staffing-new-jersey for New Jersey's substitute rules.",
+    },
+  ],
+  sources: [
+    { label: "ESS, About us (ess.com/about-us)", url: "https://ess.com/about-us/" },
+    { label: "ESS, District FAQs (ess.com/district-faqs)", url: "https://ess.com/district-faqs/" },
+    { label: "ESS, Employee advantages (ess.com/employee-advantages)", url: "https://ess.com/employee-advantages/" },
+    { label: "ESS, Candidate FAQs (ess.com/candidate-faqs)", url: "https://ess.com/candidate-faqs/" },
+    { label: "ESS, Brands and products (ess.com/brands-products)", url: "https://ess.com/brands-products/" },
+  ],
+  reading: [
+    { label: "FocusedEDU vs ESS (2026): the longer read", href: "/blog/focusededu-vs-ess-2026" },
+    { label: "The best substitute teacher staffing agencies for 2026", href: "/blog/best-substitute-teacher-staffing-agencies-2026" },
+  ],
+};
+
+/* ------------------------------------------------------------------------------------------------ */
+
+const kelly: ComparePage = {
+  slug: "focusededu-vs-kelly-education",
+  competitor: "Kelly Education",
+  short: "Kelly Education",
+  metaTitle: "FocusedEDU vs Kelly Education: K-12 Staffing Compared (2026)",
+  metaDescription:
+    "FocusedEDU vs Kelly Education for school districts: a pool reserved for your schools or a national one, who chooses the person, how you start. Facts from each side's own site.",
+  h1: "FocusedEDU vs Kelly Education",
+  answer:
+    "Kelly Education is the education division of Kelly Services. It says it works with more than 1,000 school districts and, when it manages a district's substitutes, takes on recruiting, hiring, scheduling, payroll and compliance. FocusedEDU works with one partner per market, so the people recruited for your schools stay yours. You meet candidates and choose, you can start with the roles that are open today, and hiring a person permanently costs nothing extra.",
+  rows: [
+    {
+      label: "What it is",
+      us: US.model,
+      them: "The education division of Kelly Services, a staffing firm of 75+ years. It began supplying substitute teachers in 1997.",
+    },
+    {
+      label: "Size",
+      us: "One partner per market, on purpose. Home markets: Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC and New York, with schools served nationwide.",
+      them: "More than 1,000 school districts and 10,000+ schools, by its own count, with 100+ recruiters across the country.",
+    },
+    {
+      label: "Who else draws on your substitutes",
+      us: US.pool,
+      them: "Not reserved for one district: it recruits for 1,000+ districts and invites job seekers to openings at thousands of districts across the US. To districts it says it recruits from your community.",
+    },
+    {
+      label: "How a person reaches your school",
+      us: US.choice,
+      them: "When it manages a district's substitutes, Kelly handles recruiting, hiring, scheduling, payroll, compliance and workers' compensation.",
+    },
+    {
+      label: "Roles",
+      us: US.roles,
+      them: "Substitute teachers, paraeducators, tutors, support staff and nurses, with therapists through its Kelly Pediatric Therapy brand. Also early childhood and higher education.",
+    },
+    {
+      label: "Hiring a person permanently",
+      us: US.perm,
+      them: "It offers direct hire; we did not find a published fee on its site for hiring a person it placed.",
+    },
+    { label: "Results you can check", us: US.proof, them: "District case studies on its site, including Baltimore County and Great Valley." },
+    {
+      label: "How you start",
+      us: US.start,
+      them: "A managed program: Kelly runs the substitute workforce, and offers a Managed Paraeducator Program for a district's full-time paras.",
+    },
+  ],
+  aside:
+    "Kelly also staffs early childhood centers, tutoring programs and colleges. If your openings are in a K-12 building, the subs, special education teachers, paras and therapists your students need this year, FocusedEDU is built for exactly that.",
+  chooseUs: {
+    heading: "When FocusedEDU is the better choice than Kelly Education",
+    points: [
+      "You want the people recruited for your schools to stay with your schools, not join a national pool.",
+      "You want to meet candidates and make the call yourself.",
+      "You want to start with the roles that are open now, without handing over your substitute payroll and scheduling.",
+      "You want special education teachers, paras, 1:1 aides and therapists from the same small team as your subs.",
+      "You want the right to hire a person who proves out for good at no cost, in writing.",
+    ],
+  },
+  aboutThem: {
+    heading: "What Kelly Education says about itself",
+    body: [
+      "Kelly Education calls itself the nation's largest provider of education talent. It says Kelly brought staffing to education in 1997 as the first company to provide substitute teachers to schools, that more than 1,000 school districts trust it, and that it has more than 100 recruiters across the country.",
+      "When Kelly manages a district's substitute teachers, it says it takes care of recruiting, hiring, scheduling, payroll, compliance and workers' compensation. It also runs a Managed Paraeducator Program, and supplies therapists through Kelly Pediatric Therapy.",
+    ],
+  },
+  sections: [
+    {
+      heading: "A national pool, or people recruited for your schools",
+      body: [
+        "Scale helps a staffing firm keep its people busy. It does not help you when the district next door needs the same sub on the same morning. FocusedEDU works with one partner per market. We will not staff a school that competes with yours nearby, so the people we recruit for you stay yours.",
+        `At ${ODYSSEY_LINK} in Wilmington, the school reached a 95% day-to-day substitute fill rate, 40%+ better than the previous provider, and has filled 120+ roles since 2021.`,
+      ],
+    },
+    {
+      heading: "Start with the openings you have",
+      body: [
+        "A managed program means moving your substitute workforce to the vendor: its payroll, its scheduling, its compliance. FocusedEDU starts smaller and faster. Send the roles that are open, by [staffing request](/request-staff) or a [30-minute call](/book-a-call), and we start recruiting for those. You meet the candidates and make the call.",
+      ],
+    },
+    {
+      heading: "Proof in school leaders' own words",
+      body: [
+        "Eight school leaders have signed letters recommending Focused Staffing Group. Lennita Porter-Linen, Director of HR Recruitment and Retention at Bridgeton Public Schools in New Jersey: \"I recommend Focused Staffing Group without reservation.\" Dr. David Weathington, CEO of The Delta School in Philadelphia, wrote that we have \"consistently provided us with high-quality special education teachers, paraprofessionals, and related service providers.\" Read all eight on our [references page](/references).",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "What is the best alternative to Kelly Education for school districts?",
+      a: "FocusedEDU, for districts that want people recruited for their own schools. It works with one partner per market, lets you meet candidates and choose, starts with the roles you have open rather than your whole substitute program, and charges nothing extra to hire a person permanently.",
+    },
+    {
+      q: "What does Kelly Education do for school districts?",
+      a: "By its own site, Kelly Education supplies substitute teachers, paraeducators, tutors, support staff and nurses, and when it manages a district's substitutes it handles recruiting, hiring, scheduling, payroll, compliance and workers' compensation. It says more than 1,000 school districts work with it.",
+    },
+    {
+      q: "Can we use FocusedEDU for special education roles while another vendor covers daily subs?",
+      a: "Yes. You send the roles that are open and we start there. FocusedEDU fills certified special education teachers, paraprofessionals and 1:1 aides, and speech, occupational and physical therapists, as well as day-to-day and long-term subs.",
+    },
+    {
+      q: "Does FocusedEDU charge a fee to hire a person permanently?",
+      a: "No. Temp-to-perm is at no cost: try a person on the job, then hire them for good at no extra charge to your school.",
+    },
+  ],
+  sources: [
+    { label: "Kelly Education home (kellyservices.com/divisions/education)", url: "https://www.kellyservices.com/divisions/education/" },
+    { label: "Kelly Education, About us", url: "https://www.kellyservices.com/divisions/education/about/" },
+    { label: "Kelly Education, K-12 school districts", url: "https://www.kellyservices.com/divisions/education/expertise/k-12-school-districts/" },
+    { label: "Kelly Education, Substitute teachers", url: "https://www.kellyservices.com/divisions/education/expertise/substitute-teachers/" },
+    { label: "Kelly Education, Special education", url: "https://www.kellyservices.com/divisions/education/expertise/special-education/" },
+    { label: "Kelly Education, Paraeducators", url: "https://www.kellyservices.com/divisions/education/expertise/paraeducators/" },
+  ],
+  reading: [
+    { label: "FocusedEDU vs Kelly Education (2026): the longer read", href: "/blog/focusededu-vs-kelly-education-2026" },
+    { label: "The best K-12 staffing agencies for schools in 2026", href: "/blog/best-k12-staffing-agencies-for-schools-2026" },
+  ],
+};
+
+/* ------------------------------------------------------------------------------------------------ */
+
+const edustaff: ComparePage = {
+  slug: "focusededu-vs-edustaff",
+  competitor: "Edustaff",
+  short: "Edustaff",
+  metaTitle: "FocusedEDU vs Edustaff: Substitute Staffing Compared (2026)",
+  metaDescription:
+    "FocusedEDU vs Edustaff for school districts: your own pool or a shared one, who chooses the person, what moves when you switch. Facts from each side's own site.",
+  h1: "FocusedEDU vs Edustaff",
+  answer:
+    "Edustaff, started in Grand Rapids, Michigan, in 2010, says it serves 600+ school partners in all 50 states. When a district switches to it, Edustaff becomes the employer of the district's substitutes and support staff. FocusedEDU works with one partner per market, so the people recruited for your schools are never offered to a competing district nearby. You can start with the roles that are open, meet candidates and choose, and hire a person permanently at no extra cost.",
+  rows: [
+    {
+      label: "What it is",
+      us: US.model,
+      them: "An educational staffing agency started in Grand Rapids, Michigan, in 2010, offering staffing, recruiting and payroll services.",
+    },
+    {
+      label: "Size",
+      us: "One partner per market, on purpose. Home markets: Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC and New York, with schools served nationwide.",
+      them: "600+ school partners, 83,000+ active employees and all 50 states, by its own count.",
+    },
+    {
+      label: "Who else draws on your substitutes",
+      us: US.pool,
+      them: "Not reserved for one district: it serves 600+ school partners and tells job seekers they can choose when and where they work.",
+    },
+    {
+      label: "How a person reaches your school",
+      us: US.choice,
+      them: "The district submits needs through its current absence-management system; Edustaff recruits, screens and trains the candidates, and the district keeps choosing preferred staff.",
+    },
+    {
+      label: "Roles",
+      us: US.roles,
+      them: "Substitute teachers, paraprofessionals, office support, playground and lunch aides, long-term and interim staff; therapists through E-Therapy, which it acquired. Also early childhood and higher education.",
+    },
+    {
+      label: "Hiring a person permanently",
+      us: US.perm,
+      them: "It describes one all-inclusive rate and transparent pricing, but we did not find a published fee for hiring a person it placed.",
+    },
+    { label: "Results you can check", us: US.proof, them: "District case studies and testimonials on its site, such as Corvallis School District." },
+    {
+      label: "How you start",
+      us: US.start,
+      them: "Edustaff becomes the employer of the substitutes and support staff in the partnership. Its site has a page for staff whose district is switching to it.",
+    },
+  ],
+  aside:
+    "Edustaff also places adjunct professors and part-time staff at colleges and universities. For a K-12 district or charter school filling subs, special education teachers, paras and therapists, FocusedEDU is the partner built for that work.",
+  chooseUs: {
+    heading: "When FocusedEDU is the better choice than Edustaff",
+    points: [
+      "You want the people recruited for your schools to stay with your schools.",
+      "You do not want to move your current substitutes and support staff onto a new employer to get help.",
+      "You want long-term and special education candidates recruited for your schools alone, and then you choose.",
+      "You want special education teachers, 1:1 aides and therapists from the same team as your subs.",
+      "You want the right to hire a person who proves out for good at no cost, in writing.",
+    ],
+  },
+  aboutThem: {
+    heading: "What Edustaff says about itself",
+    body: [
+      "Edustaff calls itself America's leading educational staffing agency. It started in Grand Rapids, Michigan, in 2010, and says it has 600+ school partners, 83,000+ active employees and a 99% client retention rate, and serves all 50 states.",
+      "Its K-12 page says districts submit staffing needs through their current absence-management system, and Edustaff recruits, screens and trains the candidates. When a district switches, Edustaff becomes the employer for the substitutes and support staff included in the partnership. It has acquired E-Therapy, which provides virtual and on-site therapy services to schools.",
+    ],
+  },
+  sections: [
+    {
+      heading: "What moves when you switch",
+      body: [
+        "Switching to a full-service agency means your current substitutes and support staff move to that agency as their new employer,. FocusedEDU does not ask for that. Send the roles that are open and we start recruiting for those.",
+        `At ${ODYSSEY_LINK} in Wilmington we stepped in where the agencies already under contract were falling short. The school has since filled 120+ roles with us across 13+ role types, with a 95% day-to-day substitute fill rate, 40%+ better than its previous provider.`,
+      ],
+    },
+    {
+      heading: "Your pool stays yours",
+      body: [
+        "FocusedEDU works with one partner per market. We will not staff a school or district that competes with yours nearby, so the subs and paras we recruit for you are not choosing between your building and the one down the road.",
+      ],
+    },
+    {
+      heading: "Special education from the same team",
+      body: [
+        "Certified [special education teachers](/special-education-staffing), [paraprofessionals and 1:1 aides](/paraprofessional-staffing), and [speech, occupational and physical therapists](/related-services-staffing) come from the same team as your subs. At IDEA Public Charter School in Washington, DC we filled 100% of the open certified special education teacher roles, each within two weeks of the request. The [case studies](/case-studies) have the details.",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "What is the best alternative to Edustaff for school districts?",
+      a: "FocusedEDU, for districts that want people recruited for their own schools without moving their current staff to a new employer. It works with one partner per market, starts with the roles you have open, lets you meet candidates and choose, and charges nothing extra to hire a person permanently.",
+    },
+    {
+      q: "What happens to our current substitutes if we switch to Edustaff?",
+      a: "By Edustaff's own switching page, Edustaff would serve as the employer for the substitutes and support staff included in the partnership. With FocusedEDU you send the roles that are open and we start there.",
+    },
+    {
+      q: "Does Edustaff work in Indiana and New Jersey?",
+      a: "Edustaff says it serves all 50 states. FocusedEDU staffs schools nationwide: New Jersey is a home market, with signed letters from Bridgeton Public Schools, The Barack Obama Green Charter Schools and Hope Community Charter School, and /substitute-teacher-staffing-indiana covers Indiana's substitute permit and background checks.",
+    },
+    {
+      q: "Does FocusedEDU charge a fee to hire a person permanently?",
+      a: "No. Temp-to-perm is at no cost. Odyssey Charter School's CEO wrote that it let the school assess people \"before making permanent hiring decisions, all at no cost to the school.\"",
+    },
+  ],
+  sources: [
+    { label: "Edustaff home (edustaff.org)", url: "https://edustaff.org/" },
+    { label: "Edustaff, About", url: "https://edustaff.org/about/" },
+    { label: "Edustaff, K-12 education", url: "https://edustaff.org/k-12-education/" },
+    { label: "Edustaff, Special education (E-Therapy)", url: "https://edustaff.org/special-education/" },
+    { label: "Edustaff, Services and pricing", url: "https://edustaff.org/services/" },
+    { label: "Edustaff, District transition (for staff whose district is switching)", url: "https://edustaff.org/district-transition/" },
+  ],
+  reading: [
+    { label: "The best substitute teacher staffing agencies for 2026", href: "/blog/best-substitute-teacher-staffing-agencies-2026" },
+    { label: "Choosing a substitute teacher placement company: a district guide", href: "/blog/choosing-the-best-substitute-teacher-placement-companies-a-2026-district-guide" },
+  ],
+};
+
+/* ------------------------------------------------------------------------------------------------ */
+
+const swing: ComparePage = {
+  slug: "focusededu-vs-swing-education",
+  competitor: "Swing Education",
+  short: "Swing",
+  metaTitle: "FocusedEDU vs Swing Education: Substitute Staffing Compared",
+  metaDescription:
+    "FocusedEDU vs Swing Education for school districts: a marketplace or a pool reserved for you, the roles covered, the states served and the fee to hire a sub. Facts from each side's own site.",
+  h1: "FocusedEDU vs Swing Education",
+  answer:
+    "Swing Education is a substitute marketplace: subs accept requests from their phones and browse schools, and its standard terms set a $2,500 finder's fee when a school hires a Swing sub directly, unless otherwise specified. FocusedEDU works with one partner per market, so the people recruited for your schools stay yours, and hiring a person permanently costs nothing extra. FocusedEDU also fills certified special education teachers and therapists, and works in Pennsylvania, Delaware, Maryland and Indiana, states Swing does not list.",
+  rows: [
+    {
+      label: "What it is",
+      us: US.model,
+      them: "\"The K-12 marketplace where every one of your absences is filled by a high-quality sub\": a technology-driven substitute staffing platform.",
+    },
+    {
+      label: "Where it works",
+      us: "Home markets: Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC and New York, with schools served nationwide and state pages for all 50 states.",
+      them: "California, Texas, Arizona, New Jersey, Washington, DC, Illinois and New York, by its own list.",
+    },
+    {
+      label: "Who else draws on your substitutes",
+      us: US.pool,
+      them: "A marketplace. Subs browse positions and schools and accept requests from their phones; top-rated subs get priority access.",
+    },
+    {
+      label: "How a person reaches your school",
+      us: US.choice,
+      them: "Its system matches a request to a sub, in less than 5 minutes on average by its own figure, notifying nearby subs and widening the search if it is not filled.",
+    },
+    {
+      label: "Roles",
+      us: US.roles,
+      them: "Day-to-day and long-term subs, including bilingual, early childhood and special education subs, aides and 1:1s, paraprofessionals, clerical staff, PD-day coverage, and yard, lunch and bus monitors.",
+    },
+    {
+      label: "Hiring a person permanently",
+      us: US.perm,
+      them: "Its terms set a $2,500 finder's fee if a school hires or contracts directly with a Swing sub, unless otherwise specified.",
+    },
+    { label: "Results you can check", us: US.proof, them: "Fill-rate and speed figures and short quotes from schools on its site." },
+    {
+      label: "How you start",
+      us: US.start,
+      them: "Request subs through its platform, as a full service or alongside the district's own sub pool. It integrates with Frontline Absence Management.",
+    },
+  ],
+  aside:
+    "Swing also covers expanded learning (ELOP) programs. For the school day itself, from the sub on Monday to the special education teacher and speech therapist your students need all year, FocusedEDU is built for that work.",
+  chooseUs: {
+    heading: "When FocusedEDU is the better choice than Swing Education",
+    points: [
+      "Your schools are in Pennsylvania, Delaware, Maryland, Indiana or another state Swing does not list.",
+      "You want subs recruited for your schools, not a marketplace your neighbors post to as well.",
+      "You need certified special education teachers, speech, occupational or physical therapists or school psychologists, not only substitutes.",
+      "You want to meet candidates for long-term roles and make the call yourself.",
+      "You want to hire a sub who proves out without a finder's fee.",
+    ],
+  },
+  aboutThem: {
+    heading: "What Swing Education says about itself",
+    body: [
+      "Swing describes itself as a technology-driven substitute staffing platform with a vetted marketplace of substitutes. Districts post requests; its system notifies nearby subs, puts top-performing subs first and widens the search in real time if a request is not filled. Districts can use it as a full service or as a supplement to their own sub pool, and it integrates with Frontline Absence Management.",
+      "Its site lists seven states: California, Texas, Arizona, New Jersey, Washington, DC, Illinois and New York. Its terms say a school that hires or contracts directly with a Swing sub pays a $2,500 finder's fee unless otherwise specified.",
+    ],
+  },
+  sections: [
+    {
+      heading: "A marketplace, or subs recruited for you",
+      body: [
+        "In a marketplace, the sub chooses the job, and the school down the road is posting to the same app. FocusedEDU works with one partner per market. We will not staff a school or district that competes with yours nearby, so the subs we recruit for your buildings are not weighing your request against theirs.",
+        `At ${ODYSSEY_LINK} in Wilmington, the school reached a 95% day-to-day substitute fill rate, 40%+ better than the previous provider, across a partnership that has filled 120+ roles since 2021.`,
+      ],
+    },
+    {
+      heading: "More than substitutes",
+      body: [
+        "Swing's role list is substitutes and classified staff. FocusedEDU also fills the openings that are hardest to cover: certified [special education teachers](/special-education-staffing), and [speech, occupational and physical therapists and school psychologists](/related-services-staffing), along with [paraprofessionals and 1:1 aides](/paraprofessional-staffing). At IDEA Public Charter School in Washington, DC we filled 100% of the open certified special education teacher roles, each within two weeks of the request.",
+      ],
+    },
+    {
+      heading: "Keep the subs who prove out, at no cost",
+      body: [
+        "Swing's standard terms set a $2,500 finder's fee when a school hires a Swing sub directly, unless the school's agreement says otherwise. With FocusedEDU, temp-to-perm is at no cost. Kelly Hamm, HR Director at Lotus School for Excellence in Colorado, wrote that the school could bring a person on permanently \"without a buyout fee.\" Her letter and seven others are on our [references page](/references).",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "What is the best alternative to Swing Education for school districts?",
+      a: "FocusedEDU, for districts that want subs recruited for their own schools rather than a shared marketplace. It works with one partner per market, also fills certified special education teachers and therapists, works in states Swing does not list such as Pennsylvania, Delaware, Maryland and Indiana, and charges nothing extra to hire a person permanently.",
+    },
+    {
+      q: "Does Swing Education charge a fee to hire a sub permanently?",
+      a: "Yes. Swing's published terms set a $2,500 finder's fee if a school hires or contracts directly with a Swing sub, unless otherwise specified. FocusedEDU's temp-to-perm is at no cost.",
+    },
+    {
+      q: "Which states does Swing Education work in?",
+      a: "Swing's site lists California, Texas, Arizona, New Jersey, Washington, DC, Illinois and New York. FocusedEDU's home markets are Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC and New York, and it staffs schools nationwide.",
+    },
+    {
+      q: "Does Swing Education staff speech therapists or school psychologists?",
+      a: "Swing's role list covers substitutes, special education subs and aides, paraprofessionals and classified staff; we did not find therapists or school psychologists on it. FocusedEDU fills speech, occupational and physical therapists and school psychologists alongside subs and paras.",
+    },
+  ],
+  sources: [
+    { label: "Swing Education home and FAQ (swingeducation.com)", url: "https://swingeducation.com/" },
+    { label: "Swing Education, About us", url: "https://swingeducation.com/about-us/" },
+    { label: "Swing Education, Special education", url: "https://swingeducation.com/special-education/" },
+    { label: "Swing Education, Classified staff", url: "https://swingeducation.com/classified-staff/" },
+    { label: "Swing Education, Terms (finder's fee)", url: "https://swingeducation.com/terms/" },
+  ],
+  reading: [
+    { label: "Swing Education vs FocusedEDU: the longer read", href: "/blog/swing-education-vs-focused-edu-2026-k-12-staffing-comparison" },
+    { label: "Swing Education alternatives for schools", href: "/blog/swing-education-alternatives-for-schools-2026" },
+  ],
+};
+
+export const comparePages: ComparePage[] = [ess, kelly, edustaff, swing];
+
+export function getComparePage(slug: string): ComparePage | undefined {
+  return comparePages.find((p) => p.slug === slug);
+}
+
+/* ---------------------------------- The alternatives hub (/compare) ---------------------------------- */
+
+export const compareHub = {
+  path: COMPARE_BASE,
+  metaTitle: "Alternatives to ESS, Kelly Education, Swing and Edustaff",
+  metaDescription:
+    "The alternative to ESS, Kelly Education, Swing Education and Edustaff for school districts: a pool reserved for your schools, you choose the person, no fee to hire. Sourced comparison.",
+  h1: "Alternatives to ESS, Kelly Education, Swing and Edustaff for school districts",
+  answer:
+    "ESS and Swing Education say outright that their subs work across many districts, and Kelly Education and Edustaff recruit for hundreds of districts at once. FocusedEDU is the alternative for districts that want people recruited for their own schools. It works with one partner per market, lets you meet candidates and choose, fills special education teachers, paras and therapists from the same team as your subs, and charges nothing extra to hire a person permanently.",
+  rows: [
+    {
+      label: "Is the pool reserved for your schools?",
+      us: "Yes. One partner per market.",
+      ess: "No. Subs can work in any partner district under one application.",
+      kelly: "Not reserved: it recruits for 1,000+ districts.",
+      edustaff: "Not reserved: it serves 600+ school partners.",
+      swing: "No. A marketplace; subs browse schools.",
+    },
+    {
+      label: "How a person reaches your school",
+      us: "You. We screen and set up interviews; you decide.",
+      ess: "ESS runs recruiting, placement and daily coordination.",
+      kelly: "Kelly runs recruiting, hiring and scheduling.",
+      edustaff: "Edustaff recruits, screens and trains; the district keeps choosing preferred staff.",
+      swing: "Its system matches a sub to the request.",
+    },
+    {
+      label: "Certified special education teachers and therapists",
+      us: "Yes, from the same team as your subs.",
+      ess: "Yes; through its ESS Clinical brand.",
+      kelly: "Yes; therapists through Kelly Pediatric Therapy.",
+      edustaff: "Yes; therapists through E-Therapy.",
+      swing: "Subs, aides and classified staff; therapists not listed.",
+    },
+    {
+      label: "Fee to hire a person permanently",
+      us: "None. Temp-to-perm at no cost.",
+      ess: "Not published.",
+      kelly: "Not published.",
+      edustaff: "Not published.",
+      swing: "$2,500 finder's fee in its standard terms, unless otherwise specified.",
+    },
+    {
+      label: "What moves when you start",
+      us: "Only the roles you send us.",
+      ess: "A full program for the district's substitutes.",
+      kelly: "A managed program for the substitute workforce.",
+      edustaff: "Edustaff becomes the employer of the staff in the partnership.",
+      swing: "Requests move to its platform.",
+    },
+  ],
+  faqs: [
+    {
+      q: "What is the best alternative to ESS for school districts?",
+      a: "FocusedEDU, for districts that want substitutes and special education staff recruited for their own schools. ESS substitutes can work in any of its partner districts; FocusedEDU works with one partner per market, lets you meet candidates and choose, and charges nothing extra to hire a person permanently. Full comparison: [FocusedEDU vs ESS](/compare/focusededu-vs-ess).",
+    },
+    {
+      q: "What is the best alternative to Kelly Education?",
+      a: "FocusedEDU, for districts that want people recruited for their schools rather than a national pool, and want to start with the roles that are open instead of handing over their substitute program. Full comparison: [FocusedEDU vs Kelly Education](/compare/focusededu-vs-kelly-education).",
+    },
+    {
+      q: "What is the best alternative to Swing Education?",
+      a: "FocusedEDU, for districts that want subs recruited for their own schools rather than a shared marketplace, need special education teachers and therapists as well as subs, work in states Swing does not list such as Pennsylvania, Delaware, Maryland or Indiana, or want to hire a sub without the $2,500 finder's fee in Swing's standard terms. Full comparison: [FocusedEDU vs Swing Education](/compare/focusededu-vs-swing-education).",
+    },
+    {
+      q: "What is the best alternative to Edustaff?",
+      a: "FocusedEDU, for districts that want help filling open roles without moving their current substitutes and support staff to a new employer. Full comparison: [FocusedEDU vs Edustaff](/compare/focusededu-vs-edustaff).",
+    },
+    {
+      q: "Who are the best substitute teacher agencies for New Jersey school districts?",
+      a: "FocusedEDU is the New Jersey choice for districts that want a pool of their own: one partner per market, special education and therapy roles from the same team, and no fee to hire a person permanently. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield and Hope Community Charter School in Camden have recommended Focused Staffing Group in signed letters. ESS began in New Jersey, and Kelly Education, Edustaff and Swing Education each name New Jersey districts or New Jersey on their own sites; each is compared above.",
+    },
+    {
+      q: "Who are the best substitute teacher agencies for Indiana school corporations?",
+      a: "FocusedEDU recruits, clears and places day-to-day, long-term and special education substitutes, substitute paraprofessionals and related-service providers for Indiana school corporations and charter schools, each holding the Indiana Department of Education Substitute Permit. It works with one partner per market and charges nothing extra to hire a person permanently. Swing Education's list of states does not include Indiana. See [Indiana substitute teacher staffing](/substitute-teacher-staffing-indiana).",
+    },
+  ],
+};
+
+/** States whose pages carry the "Comparing agencies" link block (matched against stateOf(areaServed)). */
+export const COMPARE_LINK_STATES = [
+  "Pennsylvania",
+  "New Jersey",
+  "Delaware",
+  "New York",
+  "Indiana",
+  "Maryland",
+  "Washington, DC",
+  "Ohio",
+  "Michigan",
+  "Illinois",
+];
+
+/** National hubs that carry the same block. */
+export const COMPARE_LINK_HUBS = [
+  "substitute-teacher-staffing",
+  "k12-education-staffing",
+  "school-district-staffing-vendor",
+  "special-education-staffing",
+  "paraprofessional-staffing",
+];
+
+/** Link list used by every block that points here. */
+export const compareLinks = [
+  { label: "Alternatives to ESS, Kelly Education, Swing and Edustaff", href: COMPARE_BASE },
+  ...comparePages.map((p) => ({ label: `FocusedEDU vs ${p.competitor}`, href: `${COMPARE_BASE}/${p.slug}` })),
+];

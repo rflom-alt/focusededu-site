@@ -1,0 +1,208 @@
+import type { Metadata } from "next";
+import Link from "@/components/AppLink";
+import { ArrowRight } from "lucide-react";
+import { edu } from "@/lib/content";
+import {
+  comparePages,
+  compareHub,
+  COMPARE_BASE,
+  COMPARE_CHECKED,
+  COMPARE_UPDATED,
+} from "@/lib/compare-pages";
+import { PageHero } from "@/components/ui/PageHero";
+import { Button } from "@/components/ui/Button";
+import { FAQ } from "@/components/sections/FAQ";
+import { CtaBand } from "@/components/sections/CtaBand";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { linkifyPaths } from "@/components/seo/LinkifyPaths";
+
+const SITE = "https://www.focusedu-staffing.com";
+
+export const metadata: Metadata = {
+  // Past 60 characters with the brand suffix, so the title goes out whole.
+  title: { absolute: compareHub.metaTitle },
+  description: compareHub.metaDescription,
+  alternates: { canonical: COMPARE_BASE },
+  openGraph: {
+    title: compareHub.h1,
+    description: compareHub.metaDescription,
+    url: COMPARE_BASE,
+    type: "website",
+  },
+};
+
+const plain = (t: string) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+const COLS = [
+  { key: "us", label: "FocusedEDU" },
+  { key: "ess", label: "ESS" },
+  { key: "kelly", label: "Kelly Education" },
+  { key: "edustaff", label: "Edustaff" },
+  { key: "swing", label: "Swing Education" },
+] as const;
+
+export default function CompareHubPage() {
+  const url = `${SITE}${COMPARE_BASE}`;
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: compareHub.faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: plain(f.a) },
+    })),
+  };
+  const pageSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${url}#page`,
+    name: compareHub.h1,
+    description: compareHub.metaDescription,
+    url,
+    dateModified: COMPARE_UPDATED,
+    publisher: { "@id": `${SITE}/#organization` },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: comparePages.map((p, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: `FocusedEDU vs ${p.competitor}`,
+        url: `${url}/${p.slug}`,
+      })),
+    },
+    citation: comparePages.flatMap((p) => p.sources.map((s) => s.url)),
+  };
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name: "Compare", item: url },
+    ],
+  };
+
+  return (
+    <>
+      <JsonLd data={faqSchema} />
+      <JsonLd data={pageSchema} />
+      <JsonLd data={breadcrumbSchema} />
+
+      <PageHero eyebrow="Compare staffing agencies" title={compareHub.h1} subtitle={compareHub.answer}>
+        <Button href={edu.cta.primary.href} variant="primary" size="lg">
+          Book a staffing call
+        </Button>
+        <Button href="/request-staff" variant="ghost" size="lg" className="border border-white/25 hover:bg-white/5">
+          Send a staffing request
+        </Button>
+      </PageHero>
+
+      <section className="bg-white py-16 lg:py-24">
+        <div className="container-x mx-auto max-w-6xl">
+          <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">Five agencies, five questions</h2>
+          <p className="mt-3 max-w-3xl text-slate-ink">
+            {`Each agency's column comes from its own website, read on ${COMPARE_CHECKED}; the pages are listed on each head-to-head below. FocusedEDU's column comes from our case studies and signed client letters.`}
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-cloud">
+            <table className="w-full min-w-[860px] border-collapse text-sm">
+              <caption className="sr-only">FocusedEDU compared with ESS, Kelly Education, Edustaff and Swing Education</caption>
+              <thead>
+                <tr className="bg-mist">
+                  <th scope="col" className="w-[18%] p-3 text-left font-semibold text-navy-950">Question</th>
+                  {COLS.map((c) => (
+                    <th key={c.key} scope="col" className="border-l border-cloud p-3 text-left font-semibold text-navy-950">
+                      {c.label}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {compareHub.rows.map((r, i) => (
+                  <tr key={`row${i}`} className="border-t border-cloud align-top">
+                    <th scope="row" className="p-3 text-left font-medium text-navy-900">{r.label}</th>
+                    {COLS.map((c) => (
+                      <td
+                        key={c.key}
+                        className={`border-l border-cloud p-3 leading-relaxed ${c.key === "us" ? "bg-teal-500/[0.04] text-navy-950" : "text-slate-ink"}`}
+                      >
+                        {r[c.key]}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="mx-auto mt-12 max-w-3xl space-y-5 text-lg leading-relaxed text-slate-ink">
+            <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">Why districts look for an alternative</h2>
+            <p>
+              The four big names are built on scale. ESS says it works with more than 1,200 districts and education
+              organizations, Kelly Education with more than 1,000 school districts, Edustaff with 600+ school partners.
+              Swing Education runs a marketplace. Scale keeps a large pool of subs busy. It also means your district draws
+              on the same pool as the districts around you, and on a hard morning the sub picks the school.
+            </p>
+            <p>
+              FocusedEDU is built the other way round. We work with one partner per market and will not staff a school
+              or district that competes with yours nearby. You send the roles that are open; we recruit, screen and set
+              up interviews; you make the call. Subs, certified special education teachers, paras and 1:1 aides, and
+              speech, occupational and physical therapists come from the same team. And when a person proves out, you
+              can hire them for good at no extra cost.
+            </p>
+            <p>
+              {linkifyPaths(
+                "At [Odyssey Public Charter School](/case-studies/odyssey-charter-school) in Wilmington, Delaware, we stepped in where the agencies already under contract could not fill the school's roles. Since 2021 we have filled 120+ roles there, with a 95% day-to-day substitute fill rate, 40%+ better than the previous provider. Eight school leaders in New Jersey, Pennsylvania, Delaware and Colorado have recommended Focused Staffing Group in [signed letters](/references).",
+              )}
+            </p>
+          </div>
+
+          <h2 className="mx-auto mt-16 max-w-3xl text-2xl font-semibold text-navy-950 sm:text-3xl">The head-to-heads</h2>
+          <div className="mx-auto mt-6 grid max-w-3xl gap-4 sm:grid-cols-2">
+            {comparePages.map((p) => (
+              <Link
+                key={p.slug}
+                href={`${COMPARE_BASE}/${p.slug}`}
+                className="group flex h-full flex-col rounded-2xl border border-cloud bg-white p-6 transition hover:-translate-y-0.5 hover:border-teal-500/40"
+              >
+                <span className="text-lg font-semibold text-navy-950">{`FocusedEDU vs ${p.competitor}`}</span>
+                <span className="mt-2 flex-1 text-sm leading-relaxed text-slate-ink">{p.metaDescription}</span>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700">
+                  Read the comparison
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                </span>
+              </Link>
+            ))}
+          </div>
+
+          <div className="mx-auto mt-16 max-w-3xl space-y-5 text-lg leading-relaxed text-slate-ink">
+            <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">For New Jersey districts</h2>
+            <p>
+              {linkifyPaths(
+                "New Jersey is a FocusedEDU home market. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield and Hope Community Charter School in Camden have each recommended Focused Staffing Group in signed letters. Lennita Porter-Linen, Director of HR Recruitment and Retention at Bridgeton: \"I recommend Focused Staffing Group without reservation.\" New Jersey's substitute rules, including the 20-day limit in one classroom, are on [New Jersey substitute teacher staffing](/substitute-teacher-staffing-new-jersey); the wider picture is on [New Jersey education staffing](/new-jersey-education-staffing).",
+              )}
+            </p>
+            <h2 className="pt-6 text-2xl font-semibold text-navy-950 sm:text-3xl">For Indiana school corporations</h2>
+            <p>
+              {linkifyPaths(
+                "FocusedEDU recruits, clears and places day-to-day, long-term and special education substitutes, substitute paraprofessionals and related-service providers for Indiana school corporations and charter schools, each holding the Indiana Department of Education Substitute Permit. Swing Education's own list of states does not include Indiana. The permit and background-check rules are on [Indiana substitute teacher staffing](/substitute-teacher-staffing-indiana).",
+              )}
+            </p>
+            <p>
+              {linkifyPaths(
+                "Other states: [Pennsylvania](/substitute-teacher-staffing-pennsylvania), [Delaware](/substitute-teacher-staffing-delaware), [New York](/substitute-teacher-staffing-new-york), [Maryland](/substitute-teacher-staffing-maryland), [Washington, DC](/substitute-teacher-staffing-washington-dc), or every state on [our services page](/services).",
+              )}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <FAQ eyebrow="FAQ" title="Choosing a substitute staffing agency" items={compareHub.faqs} />
+
+      <CtaBand
+        title="Want a pool of your own?"
+        body="Tell us the roles that are open. We recruit, screen and set up interviews, and you make the call."
+        primary={edu.cta.primary}
+        secondary={{ label: "Send a staffing request", href: "/request-staff" }}
+        note="30 minutes. Bring your open roles."
+      />
+    </>
+  );
+}

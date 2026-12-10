@@ -12,6 +12,7 @@ import { caseStudies } from "./case-studies";
 import { platform } from "./platform";
 import { ISSUES } from "./briefing";
 import { metroIndex, metroPages } from "./metro-pages";
+import { comparePages, compareHub, COMPARE_BASE, COMPARE_CHECKED } from "./compare-pages";
 
 export const SITE = "https://www.focusedu-staffing.com";
 
@@ -183,6 +184,39 @@ const CONTACT = `## Contact
 - Phone: (484) 482-8223
 - Address: 175 Strafford Avenue, Suite One #208, Wayne, PA 19087`;
 
+const stripLinks = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+
+/** Short form for /llms.txt: the alternatives hub and each head-to-head, with its answer. */
+function compareIndex(): string[] {
+  return [
+    "## Comparisons: FocusedEDU vs ESS, Kelly Education, Edustaff and Swing Education",
+    `Every fact about another agency comes from that agency's own website, listed on each page and read on ${COMPARE_CHECKED}.`,
+    `- [${compareHub.h1}](${SITE}${COMPARE_BASE}): ${compareHub.answer}`,
+    ...comparePages.map((p) => `- [FocusedEDU vs ${p.competitor}](${SITE}${COMPARE_BASE}/${p.slug}): ${p.answer}`),
+    "",
+  ];
+}
+
+/** Full form for /llms-full.txt: every table row, the questions and the sources. */
+function compareFull(): string[] {
+  const out: string[] = ["---", "", "# Comparisons (FocusedEDU vs other K-12 staffing agencies)", "", `## ${compareHub.h1}`, `URL: ${SITE}${COMPARE_BASE}`, "", compareHub.answer];
+  for (const r of compareHub.rows) {
+    out.push(`- ${r.label} FocusedEDU: ${r.us} ESS: ${r.ess} Kelly Education: ${r.kelly} Edustaff: ${r.edustaff} Swing Education: ${r.swing}`);
+  }
+  for (const f of compareHub.faqs) out.push("", `Q: ${f.q}`, `A: ${stripLinks(f.a)}`);
+  for (const p of comparePages) {
+    out.push("", `## ${p.h1}`, `URL: ${SITE}${COMPARE_BASE}/${p.slug}`, "", p.answer);
+    for (const r of p.rows) out.push(`- ${r.label}. FocusedEDU: ${r.us} ${p.competitor}: ${r.them}`);
+    out.push("", stripLinks(p.aside));
+    for (const s of p.sections) out.push("", `### ${s.heading}`, ...s.body.map(stripLinks));
+    out.push("", `### ${p.aboutThem.heading}`, ...p.aboutThem.body);
+    for (const f of p.faqs) out.push("", `Q: ${f.q}`, `A: ${stripLinks(f.a)}`);
+    out.push("", `Sources (read ${COMPARE_CHECKED}): ${p.sources.map((x) => `${x.label} <${x.url}>`).join("; ")}`);
+  }
+  out.push("");
+  return out;
+}
+
 function byDateDesc<T extends { iso: string }>(a: T, b: T) {
   return b.iso.localeCompare(a.iso);
 }
@@ -236,6 +270,7 @@ export async function buildLlmsTxt(): Promise<string> {
       (p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.excerpt}`,
     ),
     "",
+    ...compareIndex(),
     "## Case studies",
     ...caseStudies.map(
       (c) =>
@@ -336,6 +371,8 @@ export function buildLlmsFullTxt(): string {
     out.push("", "### Questions");
     for (const f of m.faqs) out.push("", `Q: ${f.q}`, `A: ${f.a}`);
   }
+
+  out.push("", ...compareFull());
 
   out.push("", "---", "", `# Case studies (${caseStudies.length})`);
 

@@ -13,6 +13,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { linkifyPaths } from "@/components/seo/LinkifyPaths";
 import { ToolLinks, stateOf } from "@/components/tools/ToolLinks";
 import { getOpenSchoolJobs } from "@/app/jobs/jobs-feed";
+import { CompareLinks } from "@/components/compare/CompareLinks";
+import { COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
 
 type Params = { params: Promise<{ service: string }> };
 
@@ -382,6 +384,27 @@ export default async function ServicePageRoute({ params }: Params) {
           </div>
         </section>
       )}
+
+      {(() => {
+        // "Comparing agencies?" block: the alternatives hub and the four head-to-heads (src/lib/compare-pages.ts),
+        // on the national hubs and on state and metro pages in the states listed there.
+        const st = stateOf(page.areaServed);
+        if (!COMPARE_LINK_HUBS.includes(page.slug) && !(st && COMPARE_LINK_STATES.includes(st))) return null;
+        return (
+          <section className="bg-white pb-6">
+            <div className="container-x mx-auto max-w-3xl">
+              <CompareLinks
+                heading={st ? `Comparing staffing agencies in ${st}?` : undefined}
+                intro={
+                  st
+                    ? `How FocusedEDU compares with ESS, Kelly Education, Edustaff and Swing Education for ${st} schools, with every fact about them taken from their own websites.`
+                    : undefined
+                }
+              />
+            </div>
+          </section>
+        );
+      })()}
 
       <ToolLinks state={stateOf(page.areaServed)} tone="white" />
 

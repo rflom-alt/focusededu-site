@@ -4,6 +4,7 @@ import { edu } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { BlogExplorer } from "@/components/blog/BlogExplorer";
 import { CtaBand } from "@/components/sections/CtaBand";
+import { CompareLinks } from "@/components/compare/CompareLinks";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/blog" },
@@ -34,6 +35,11 @@ export default function BlogIndexPage() {
         subtitle="Practical articles on hiring, retention, compliance, interview prep, and building stronger school teams."
       />
       <BlogExplorer posts={cards} categories={categories} />
+      <section className="bg-white py-16">
+        <div className="container-x mx-auto max-w-3xl">
+          <CompareLinks />
+        </div>
+      </section>
       <CtaBand
         title="Ready to build a stronger team?"
         body="See how a dedicated, exclusive talent pipeline changes the way your school hires."

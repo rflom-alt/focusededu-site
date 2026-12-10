@@ -3,6 +3,8 @@ import { posts } from "@/lib/posts";
 import { guides } from "@/lib/guides";
 import { caseStudies } from "@/lib/case-studies";
 import { servicePages } from "@/lib/service-pages";
+import { comparePages, COMPARE_BASE, COMPARE_UPDATED, COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
+import { stateOf } from "@/components/tools/ToolLinks";
 import { BRIEFING_PATH, BRIEFING_UPDATED, ISSUES } from "@/lib/briefing";
 import { getOpenSchoolJobsFresh } from "@/app/jobs/jobs-feed";
 import {
@@ -64,7 +66,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...ISSUES.map((i) => ({ path: `${BRIEFING_PATH}/${i.slug}`, updated: i.published })),
     { path: "/case-studies", updated: "2026-07-21" },
     { path: "/references", updated: "2026-08-12" },
-    { path: "/services", updated: "2026-11-28" },
+    { path: "/services", updated: "2026-12-10" },
     { path: "/platform", updated: "2026-12-07" },
     { path: "/platform/fsg-match", updated: "2026-11-13" },
     { path: "/platform/verifai", updated: "2026-12-10" },
@@ -72,8 +74,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/book-a-call", updated: "2026-10-18" },
     { path: "/request-staff", updated: "2026-11-28" },
     { path: "/jobs", updated: "2026-10-18" },
-    { path: "/blog", updated: "2026-11-28" },
+    { path: "/blog", updated: "2026-12-10" },
     { path: "/resources/2026-k12-staffing-report", updated: "2026-09-29" },
+    // FocusedEDU vs ESS / Kelly Education / Edustaff / Swing Education, and the alternatives hub (src/lib/compare-pages.ts).
+    { path: COMPARE_BASE, updated: COMPARE_UPDATED },
+    ...comparePages.map((p) => ({ path: `${COMPARE_BASE}/${p.slug}`, updated: COMPARE_UPDATED })),
     { path: "/privacy", updated: "2026-10-13" },
     { path: "/terms", updated: "2026-10-15" },
     { path: "/cookies", updated: "2026-07-21" },
@@ -114,9 +119,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 2026-11-28: every service and state page gained the "Work out your numbers" block (tools, state substitute
   // limit), so none is older than that day.
   const TOOL_LINKS_DAY = "2026-11-28";
+  // 2026-12-10: the national hubs and the state and metro pages in COMPARE_LINK_STATES gained the
+  // "Comparing staffing agencies?" block.
+  const comparedOn = (p: (typeof servicePages)[number]) => {
+    const st = stateOf(p.areaServed);
+    return COMPARE_LINK_HUBS.includes(p.slug) || (st !== null && COMPARE_LINK_STATES.includes(st));
+  };
   const services = servicePages.map((p) => ({
     url: `${BASE}/${p.slug}`,
-    lastModified: p.updated > TOOL_LINKS_DAY ? p.updated : TOOL_LINKS_DAY,
+    lastModified: [p.updated, TOOL_LINKS_DAY, comparedOn(p) ? COMPARE_UPDATED : ""].sort().at(-1)!,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));

@@ -9,6 +9,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/motion/Reveal";
 import { CtaBand } from "@/components/sections/CtaBand";
+import { CompareLinks } from "@/components/compare/CompareLinks";
 
 export const metadata: Metadata = {
   title: "Education Staffing Services",
@@ -100,6 +101,12 @@ export default function ServicesIndexPage() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="bg-white pb-20 lg:pb-24">
+        <div className="container-x mx-auto max-w-3xl">
+          <CompareLinks />
         </div>
       </section>
 

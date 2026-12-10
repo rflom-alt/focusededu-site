@@ -31,6 +31,16 @@ import g_how_michigan_districts_hire_paraprofessionals_through_an_agency from ".
 import g_how_illinois_districts_hire_paraprofessionals_through_an_agency from "./how-illinois-districts-hire-paraprofessionals-through-an-agency.json";
 import g_how_indiana_districts_hire_paraprofessionals_through_an_agency from "./how-indiana-districts-hire-paraprofessionals-through-an-agency.json";
 import g_how_dc_schools_hire_paraprofessionals_through_an_agency from "./how-dc-schools-hire-paraprofessionals-through-an-agency.json";
+import g_how_pennsylvania_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-pennsylvania-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_new_jersey_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-new-jersey-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_delaware_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-delaware-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_maryland_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-maryland-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_new_york_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-new-york-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_ohio_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-ohio-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_michigan_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-michigan-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_illinois_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-illinois-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_indiana_districts_fill_a_special_education_teacher_vacancy_mid_year from "./how-indiana-districts-fill-a-special-education-teacher-vacancy-mid-year.json";
+import g_how_dc_schools_fill_a_special_education_teacher_vacancy_mid_year from "./how-dc-schools-fill-a-special-education-teacher-vacancy-mid-year.json";
 
 const data: Record<string, GuideData> = {
   "cost-of-an-unfilled-classroom": g_cost_of_an_unfilled_classroom as GuideData,
@@ -62,6 +72,16 @@ const data: Record<string, GuideData> = {
   "how-illinois-districts-hire-paraprofessionals-through-an-agency": g_how_illinois_districts_hire_paraprofessionals_through_an_agency as GuideData,
   "how-indiana-districts-hire-paraprofessionals-through-an-agency": g_how_indiana_districts_hire_paraprofessionals_through_an_agency as GuideData,
   "how-dc-schools-hire-paraprofessionals-through-an-agency": g_how_dc_schools_hire_paraprofessionals_through_an_agency as GuideData,
+  "how-pennsylvania-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_pennsylvania_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-new-jersey-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_new_jersey_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-delaware-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_delaware_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-maryland-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_maryland_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-new-york-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_new_york_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-ohio-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_ohio_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-michigan-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_michigan_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-illinois-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_illinois_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-indiana-districts-fill-a-special-education-teacher-vacancy-mid-year": g_how_indiana_districts_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
+  "how-dc-schools-fill-a-special-education-teacher-vacancy-mid-year": g_how_dc_schools_fill_a_special_education_teacher_vacancy_mid_year as GuideData,
 };
 
 // The leadership guides on this site. The page, the hub, the sitemap and the llms files all read this list.

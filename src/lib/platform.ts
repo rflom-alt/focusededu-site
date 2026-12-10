@@ -330,6 +330,12 @@ const fsgGo: PlatformProduct = {
       "FSG Go puts every day in front of the person at your school who knows, records their name against it, and attaches that record to the invoice.",
     ],
   },
+  ownSite: {
+    before: "Run a staffing agency? FSG Go is also offered to other agencies, as ",
+    label: "timesheet, client approval and invoicing software for staffing agencies",
+    href: "https://www.focused-staffing.com/software/fsg-go",
+    after: ".",
+  },
   visual: {
     kind: "approvalEmail",
     subject: "9 timesheets to approve for the week of Nov 9 - Demo Charter School",

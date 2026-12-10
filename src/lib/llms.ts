@@ -67,6 +67,7 @@ ${platform.products
     [
       `- [${p.name}](${SITE}/platform/${p.slug}): ${p.summary}`,
       ...(p.answer ? [`  ${p.answer.body}`] : []),
+      ...(p.ownSite ? [`  ${p.ownSite.before}[${p.ownSite.label}](${p.ownSite.href})${p.ownSite.after}`] : []),
       ...(p.reading?.guides ?? []).map((g) => `  - Guide: [${g.title}](${SITE}${g.href}): ${g.body}`),
     ].join("\n"),
   )

@@ -624,7 +624,7 @@ ${cta(
     hero: "FocusedEDU places instructional paraprofessionals, personal care assistants, 1:1 aides, and classroom aides in Pennsylvania districts, charters, and Intermediate Units. Every para is screened against the 22 Pa. Code § 14.105 qualification standard, cleared under Acts 34, 151, and 114, paid weekly, and available temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A paraprofessional supporting a student during a lesson in a Pennsylvania classroom",
-    updated: UPDATED,
+    updated: "2026-12-10",
     areaServed: [{ type: "State", name: "Pennsylvania" }],
     parent: PARA_HUB,
     roles: [
@@ -689,6 +689,10 @@ ${cta(
 )}`,
     faqs: [
       {
+        q: "Can a Pennsylvania district hire paraprofessionals through an agency?",
+        a: "Yes. PDE names staffing agencies as independent contractors in its background-check guidance: the agency documents each para's Chapter 14 or Title I qualification and the Act 34, 151 and 114 reports, and your school reviews the FBI report, decides fitness and keeps the copy. Our guide, [how Pennsylvania districts hire paraprofessionals through an agency](/resources/how-pennsylvania-districts-hire-paraprofessionals-through-an-agency), covers each step.",
+      },
+      {
         q: "What qualifications does a paraprofessional need in Pennsylvania?",
         a: "Instructional paraprofessionals working with students with disabilities need at least two years of postsecondary study, an associate degree or higher, or a passing result on a state or local assessment under 22 Pa. Code § 14.105, plus 20 hours of staff development each school year and current Act 34, 151, and 114 clearances.",
       },
@@ -734,7 +738,7 @@ ${cta(
     hero: "FocusedEDU places classroom aides, teacher aides, personal aides, and paraprofessionals in New Jersey districts, charter schools, and renaissance schools. Every aide is cleared through New Jersey's criminal history review, screened for the IEP role they will fill, paid weekly, and available temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
     photo: "/photography/discovery-support.jpg",
     photoAlt: "A classroom aide supporting students during small-group work in a New Jersey school",
-    updated: UPDATED,
+    updated: "2026-12-10",
     areaServed: [{ type: "State", name: "New Jersey" }],
     parent: PARA_HUB,
     roles: [
@@ -797,6 +801,10 @@ ${cta(
 )}`,
     faqs: [
       {
+        q: "Can a New Jersey district hire paraprofessionals through an agency?",
+        a: "Yes. NJDOE says a district that outsources paraprofessionals to a vendor still completes the biannual statement of assurance for them, and a contracting district processes the criminal history check unless the vendor has its own Office of Student Protection code. Our guide, [how New Jersey districts hire paraprofessionals through an agency](/resources/how-new-jersey-districts-hire-paraprofessionals-through-an-agency), covers each step.",
+      },
+      {
         q: "What qualifications does a paraprofessional need in New Jersey?",
         a: "Every school aide needs a criminal history approval through the Office of Student Protection. Special education classroom aides work from a county-approved job description, and paraprofessionals supported by Title I funds need two years of college, an associate degree, or a passing formal academic assessment under 34 CFR 200.58.",
       },
@@ -842,7 +850,7 @@ ${cta(
     hero: "FocusedEDU places instructional paraeducators, service paraeducators, 1:1 aides, and RBTs in Delaware districts and charter schools, with our deepest record at Odyssey Public Charter School in Wilmington. Every candidate is matched to the right Delaware Paraeducator Permit, cleared through the SBI, the FBI, and the Child Protection Registry, and paid weekly.",
     photo: "/photography/impact-students.jpg",
     photoAlt: "A paraeducator working with students in a Delaware charter school classroom",
-    updated: UPDATED,
+    updated: "2026-12-10",
     areaServed: [
       { type: "State", name: "Delaware" },
       { type: "City", name: "Wilmington, DE" },
@@ -907,6 +915,10 @@ ${cta(
 )}`,
     faqs: [
       {
+        q: "Can a Delaware school hire paraprofessionals through an agency?",
+        a: "Yes. 14 Del. C. §1313 lets a contractor work in a public school if the person meets the permit requirements and makes the vendor responsible for compliance; DDOE's 2026 Contractor Permit is written for people employed by an outside agency. Our guide, [how Delaware districts hire paraprofessionals through an agency](/resources/how-delaware-districts-hire-paraprofessionals-through-an-agency), covers each step.",
+      },
+      {
         q: "Do paraprofessionals need a permit in Delaware?",
         a: "Yes. 14 DE Admin. Code 1517 requires a Paraeducator Permit of all instructional and service paraeducators, regardless of their employment date. Instructional paraeducators hold an Instructional Paraeducator Permit; paraeducators who provide non-instructional support hold a Service Paraeducator Permit. Bus aides are not service paraeducators.",
       },
@@ -952,7 +964,7 @@ ${cta(
     hero: "FocusedEDU places paraprofessionals, paraeducators, 1:1 aides, and special education classroom aides in Maryland school systems and charter schools. Every candidate is screened against the federal Title I qualification standard, run through the employment-history review Maryland requires of contracting agencies, paid weekly, and available temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
     photo: "/photography/community-school-walk.jpg",
     photoAlt: "A paraeducator walking with students outside a Maryland school",
-    updated: UPDATED,
+    updated: "2026-12-10",
     areaServed: [{ type: "State", name: "Maryland" }],
     parent: PARA_HUB,
     roles: [
@@ -1011,6 +1023,10 @@ ${cta(
 )}`,
     faqs: [
       {
+        q: "Can a Maryland school system hire paraprofessionals through an agency?",
+        a: "Yes. Maryland has no state para license, and Md. Educ. §6-113.2 gives a contracting agency its own employment history review duties. Paras in Title I programs still need 48 credits, an associate degree or an MSDE-approved exam. Our guide, [how Maryland districts hire paraprofessionals through an agency](/resources/how-maryland-districts-hire-paraprofessionals-through-an-agency), covers each step.",
+      },
+      {
         q: "What qualifications does a paraprofessional need in Maryland?",
         a: "Instructional paraprofessionals in Title I programs need a high school diploma or equivalent plus two years of college, an associate degree or higher, or a passing formal academic assessment under 34 CFR 200.58. Under IDEA, paraeducators supporting students with disabilities must be appropriately trained and supervised.",
       },
@@ -1056,7 +1072,7 @@ ${cta(
     hero: "FocusedEDU places paraprofessionals, dedicated aides, and one-on-one aides in DCPS schools and DC public charter LEAs. Our DC record includes four qualified candidates per opening, dedicated aides among them, at Cesar Chavez Public Charter School, and a partnership at IDEA Public Charter School covering one-on-one aides, substitutes, and certified special education teachers.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A dedicated aide supporting a student in a Washington, DC public charter school",
-    updated: UPDATED,
+    updated: "2026-12-10",
     areaServed: [{ type: "City", name: "Washington, DC" }],
     parent: PARA_HUB,
     roles: [
@@ -1111,6 +1127,10 @@ ${cta(
   "See also <a href=\"/paraprofessional-staffing-maryland\">paraprofessional staffing in Maryland</a> and <a href=\"/paraprofessional-staffing-new-york\">paraprofessional staffing in New York</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
+      {
+        q: "Can DC schools hire paraprofessionals through an agency?",
+        a: "Yes. D.C. Code §38-951.03 applies its hiring checks to an LEA's contracted service providers, and DCPS has sought contracted dedicated aides itself. There is no OSSE para license. Our guide, [how Washington, DC schools hire paraprofessionals through an agency](/resources/how-dc-schools-hire-paraprofessionals-through-an-agency), covers each step.",
+      },
       {
         q: "What qualifications does a paraprofessional need in DC?",
         a: "Instructional paraprofessionals in Title I programs need a high school diploma plus two years of college, an associate degree, or a passing formal academic assessment under 34 CFR 200.58. Under IDEA, aides supporting students with disabilities must be appropriately trained and supervised. Every aide also clears DC's fingerprint background check.",
@@ -1218,6 +1238,10 @@ ${cta(
   "See also <a href=\"/paraprofessional-staffing-new-jersey\">paraprofessional staffing in New Jersey</a> and <a href=\"/paraprofessional-staffing-pennsylvania\">paraprofessional staffing in Pennsylvania</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
+      {
+        q: "Can a New York district hire paraprofessionals through an agency?",
+        a: "For aides, yes: NYSED's fingerprint chart covers employees of contract service providers placed in a school. Instructional work needs a Teaching Assistant certificate, and the regulation says boards of education appoint teaching assistants, so check TA positions with counsel. Our guide, [how New York districts hire paraprofessionals through an agency](/resources/how-new-york-districts-hire-paraprofessionals-through-an-agency), covers each step.",
+      },
       {
         q: "What is the difference between a teaching assistant and a teacher aide in New York?",
         a: "Both count as supplementary school personnel under 8 NYCRR 200.1. A teaching assistant holds a NYSED teaching assistant certificate and supports instruction under a teacher's supervision within NYSED's published scope of practice. Which role a seat needs depends on the duties your program and the student's IEP call for.",
@@ -1348,6 +1372,10 @@ ${cta(
   "Comparing agencies first? See <a href=\"/compare\">how FocusedEDU compares with ESS, Kelly Education, Edustaff and Swing Education</a>. The statewide rules are on <a href=\"/paraprofessional-staffing-new-york\">paraprofessional staffing in New York</a>.",
 )}`,
     faqs: [
+      {
+        q: "Can a New York City school hire paraprofessionals through an agency?",
+        a: "For aides, yes: NYSED's fingerprint chart covers employees of contract service providers placed in a school. Instructional work needs a Teaching Assistant certificate, and the regulation says boards of education appoint teaching assistants, so check TA positions with counsel. Our guide, [how New York districts hire paraprofessionals through an agency](/resources/how-new-york-districts-hire-paraprofessionals-through-an-agency), covers each step.",
+      },
       {
         q: "Which staffing agencies supply paraprofessionals to schools in New York City?",
         a: "FocusedEDU supplies teaching assistants, 1:1 aides, special class paraprofessionals and substitute paraprofessionals to charter schools and private special education schools in New York City. Every placement is temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",

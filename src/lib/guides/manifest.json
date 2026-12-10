@@ -259,6 +259,96 @@
         "title": "How Washington, DC Schools Hire Substitute Teachers Through an Agency",
         "body": "No OSSE substitute license, DCPS minimums, the §38-951.03 checks an LEA or its contractor must run, and DCPS's two-year clearance."
       }
+    },
+    {
+      "slug": "how-pennsylvania-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Pennsylvania Districts Hire Paraprofessionals Through an Agency",
+        "body": "The 22 Pa. Code 14.105 standard, 20 training hours a year, Title I's 48 credits, and who reviews the FBI report for an agency para."
+      }
+    },
+    {
+      "slug": "how-new-jersey-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How New Jersey Districts Hire Paraprofessionals Through an Agency",
+        "body": "The statement of assurance for vendor paras, county-approved aide job descriptions, fingerprinting through the district, and Pass the Trash."
+      }
+    },
+    {
+      "slug": "how-delaware-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Delaware Districts Hire Paraprofessionals Through an Agency",
+        "body": "The vendor's duty under §1313, the 2026 Contractor Permit, Paraeducator Permit routes, and §309 checks."
+      }
+    },
+    {
+      "slug": "how-maryland-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Maryland Districts Hire Paraprofessionals Through an Agency",
+        "body": "MSDE's 2026 Title I para policy and approved tests, county-set qualifications, and the agency's employment history review."
+      }
+    },
+    {
+      "slug": "how-new-york-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How New York Districts Hire Paraprofessionals Through an Agency",
+        "body": "Teacher aides versus certified teaching assistants, the 2025 Initial TA, 1:1 aide rules and fingerprinting for contract staff."
+      }
+    },
+    {
+      "slug": "how-ohio-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Ohio Districts Hire Paraprofessionals Through an Agency",
+        "body": "The educational aide permit and who requests it, properly certified Title I aides, and the 2027 test change."
+      }
+    },
+    {
+      "slug": "how-michigan-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Michigan Districts Hire Paraprofessionals Through an Agency",
+        "body": "MDE's Title I routes, ISD-set special education standards, required aides, and checks for contract workers."
+      }
+    },
+    {
+      "slug": "how-illinois-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Illinois Districts Hire Paraprofessionals Through an Agency",
+        "body": "The ELS-PARA license and its ROE registration, special education rules, and Faith's Law for contractors."
+      }
+    },
+    {
+      "slug": "how-indiana-districts-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Indiana Districts Hire Paraprofessionals Through an Agency",
+        "body": "IDOE's para requirements, ParaPro to ParaPathways, Ed-Flex options and expanded checks for contractor staff."
+      }
+    },
+    {
+      "slug": "how-dc-schools-hire-paraprofessionals-through-an-agency",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "card": {
+        "title": "How Washington, DC Schools Hire Paraprofessionals Through an Agency",
+        "body": "No OSSE para license, the DCPS standard, OSSE's dedicated-aide guidance and the §38-951.03 checks contractors must run."
+      }
     }
   ],
   "hub": [
@@ -295,6 +385,16 @@
     "how-ohio-districts-hire-substitute-teachers-through-an-agency",
     "how-michigan-districts-hire-substitute-teachers-through-an-agency",
     "how-illinois-districts-hire-substitute-teachers-through-an-agency",
-    "how-dc-schools-hire-substitute-teachers-through-an-agency"
+    "how-dc-schools-hire-substitute-teachers-through-an-agency",
+    "how-pennsylvania-districts-hire-paraprofessionals-through-an-agency",
+    "how-new-jersey-districts-hire-paraprofessionals-through-an-agency",
+    "how-delaware-districts-hire-paraprofessionals-through-an-agency",
+    "how-maryland-districts-hire-paraprofessionals-through-an-agency",
+    "how-new-york-districts-hire-paraprofessionals-through-an-agency",
+    "how-ohio-districts-hire-paraprofessionals-through-an-agency",
+    "how-michigan-districts-hire-paraprofessionals-through-an-agency",
+    "how-illinois-districts-hire-paraprofessionals-through-an-agency",
+    "how-indiana-districts-hire-paraprofessionals-through-an-agency",
+    "how-dc-schools-hire-paraprofessionals-through-an-agency"
   ]
 }

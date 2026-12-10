@@ -91,7 +91,7 @@ export const substituteStatePages: ServicePage[] = [
     hero: "FocusedEDU is a Pennsylvania substitute teacher staffing agency headquartered in Wayne, PA. We recruit, clear, and place day-to-day, long-term, and special education substitutes and substitute paraprofessionals for districts, charters, and Intermediate Units, with Act 34, 151, and 114 clearances tracked before any sub sees your shifts.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher leading a lesson in a Pennsylvania classroom",
-    updated: UPDATED,
+    updated: "2026-12-10",
     areaServed: [{ type: "State", name: "Pennsylvania" }],
     parent: HUB,
     roles: SUB_ROLES,
@@ -148,6 +148,10 @@ ${cta("Pennsylvania")}`,
       {
         q: "Can a staffing agency request the emergency permit for our substitutes?",
         a: "No. PDE places that responsibility on the school entity, including for substitutes provided by private agencies or contractors. FocusedEDU prepares each candidate's transcript, clearances, and application details so your certification office can submit a complete request quickly.",
+      },
+      {
+        q: "Can a Pennsylvania school hire substitutes through a staffing agency?",
+        a: "Yes. PDE expects it: the LEA requests the emergency permit for substitutes provided by private agencies or contractors, Acts 34, 151 and 114 cover contractors' employees, and an agency's Act 168 employment history review counts for every school entity using that agency. The school still reviews each FBI report itself. Our guide, [how Pennsylvania districts hire substitute teachers through an agency](/resources/how-pennsylvania-districts-hire-substitute-teachers-through-an-agency), walks through each step.",
       },
       {
         q: "What fill rate can a Pennsylvania school expect?",
@@ -438,7 +442,11 @@ ${cta("Delaware")}`,
       },
       {
         q: "What background checks do Delaware substitutes need?",
-        a: "Under 14 DE Admin. Code 745, a fingerprinted Delaware and national background check completed by the State Bureau of Identification and the FBI, plus a Child Protection Registry check completed by DSCYF.",
+        a: "Under 31 Del. C. §309, a fingerprinted Delaware and national background check completed by the State Bureau of Identification and the FBI, plus a Child Protection Registry check completed by DSCYF.",
+      },
+      {
+        q: "Can a Delaware school hire substitutes through a staffing agency?",
+        a: "Yes. A substitute serving less than 12 consecutive weeks in one school needs no permit; for long-term positions, Regulation 1523 requires a Long-Term Substitute Permit from August 1, 2026, and agency substitutes are not issued the Contractor Permit. Agency substitutes need the same 31 Del. C. §309 fingerprint and Child Protection Registry checks. Our guide, [how Delaware districts hire substitute teachers through an agency](/resources/how-delaware-districts-hire-substitute-teachers-through-an-agency), walks through each step.",
       },
       {
         q: "What substitute fill rate have you achieved in Delaware?",
@@ -539,6 +547,10 @@ ${cta("Washington, DC")}`,
         a: "Two years. DCPS clearance letters expire two years from the date listed on the letter, and a background check is required before anyone provides services to DCPS students, schools, or offices.",
       },
       {
+        q: "Can a DC school hire substitutes through a staffing agency?",
+        a: "Yes. D.C. Code §38-951.03 applies to a local education agency or its contracted service provider: neither may hire or contract with someone for work with students until it has run the fingerprint and FBI check, employment history review, sex offender registry and NASDTEC Clearinghouse checks. DCPS also clears contractors itself, valid two years. Our guide, [how DC schools hire substitute teachers through an agency](/resources/how-dc-schools-hire-substitute-teachers-through-an-agency), walks through each step.",
+      },
+      {
         q: "Which DC schools has FocusedEDU staffed?",
         a: "IDEA Public Charter School and Cesar Chavez Public Charter School, both since 2022. At IDEA we filled 100% of certified special education roles with 100% retention; at Cesar Chavez we present an average of four qualified candidates per opening.",
       },
@@ -578,7 +590,7 @@ ${cta("Washington, DC")}`,
     hero: "FocusedEDU is a substitute teacher staffing agency for Maryland's local school systems and charter schools. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, screened against Maryland's statewide disqualified-substitute database and run through the employment-history review state law requires for anyone working with minors.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in a Maryland classroom",
-    updated: UPDATED,
+    updated: "2026-12-10",
     areaServed: [{ type: "State", name: "Maryland" }],
     parent: HUB,
     roles: SUB_ROLES,
@@ -633,6 +645,10 @@ ${cta("Maryland")}`,
       {
         q: "Does Maryland's employment-history review apply to agency substitutes?",
         a: "Yes. Education §6-113.2 covers applicants for positions involving direct contact with minors and states that a contracting agency shall conduct an employment history review of an applicant. FocusedEDU completes it before presenting a candidate.",
+      },
+      {
+        q: "Can a Maryland school system hire substitutes through a staffing agency?",
+        a: "Yes. Education Article §6-113.2 names contracting agencies that provide substitute staffing, a review the agency completes at initial hiring counts for every school system using it, and the school system can object to an assignment after the agency discloses an affirmative answer. Agency substitutes with unsupervised access to children need state and FBI fingerprint checks. Our guide, [how Maryland districts hire substitute teachers through an agency](/resources/how-maryland-districts-hire-substitute-teachers-through-an-agency), walks through each step.",
       },
       {
         q: "Do you staff Maryland charter schools?",
@@ -726,7 +742,7 @@ ${cta("New York")}`,
       },
       {
         q: "Can a New York district or charter school use substitutes from an agency?",
-        a: "Yes. NYSED's fingerprinting chart lists substitute teachers and employees of contract service providers placed within a school among the people who must be fingerprinted when the work lasts more than five days and involves direct contact with students under 21, so NYSED clears agency substitutes the same way. The 40-day and 90-day limits on this page turn on the substitute's certification. For aides and teaching assistants in the city, see [paraprofessional staffing in New York City](/paraprofessional-staffing-new-york-city).",
+        a: "Yes. NYSED's fingerprinting chart lists substitute teachers and employees of contract service providers placed within a school among the people who must be fingerprinted when the work lasts more than five days and involves direct contact with students under 21, so NYSED clears agency substitutes the same way. The 40-day and 90-day limits on this page turn on the substitute's certification. For aides and teaching assistants in the city, see [paraprofessional staffing in New York City](/paraprofessional-staffing-new-york-city). Our guide, [how New York districts hire substitute teachers through an agency](/resources/how-new-york-districts-hire-substitute-teachers-through-an-agency), walks through each step.",
       },
       {
         q: "Do you work with BOCES?",

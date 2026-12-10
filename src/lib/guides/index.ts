@@ -13,6 +13,14 @@ import g_approving_staffing_agency_timesheets from "./approving-staffing-agency-
 import g_what_a_staffing_agency_invoice_should_show from "./what-a-staffing-agency-invoice-should-show.json";
 import g_how_new_jersey_districts_hire_substitute_teachers_through_an_agency from "./how-new-jersey-districts-hire-substitute-teachers-through-an-agency.json";
 import g_how_indiana_districts_hire_substitute_teachers_through_an_agency from "./how-indiana-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_pennsylvania_districts_hire_substitute_teachers_through_an_agency from "./how-pennsylvania-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_delaware_districts_hire_substitute_teachers_through_an_agency from "./how-delaware-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_maryland_districts_hire_substitute_teachers_through_an_agency from "./how-maryland-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_new_york_districts_hire_substitute_teachers_through_an_agency from "./how-new-york-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_ohio_districts_hire_substitute_teachers_through_an_agency from "./how-ohio-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_michigan_districts_hire_substitute_teachers_through_an_agency from "./how-michigan-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_illinois_districts_hire_substitute_teachers_through_an_agency from "./how-illinois-districts-hire-substitute-teachers-through-an-agency.json";
+import g_how_dc_schools_hire_substitute_teachers_through_an_agency from "./how-dc-schools-hire-substitute-teachers-through-an-agency.json";
 
 const data: Record<string, GuideData> = {
   "cost-of-an-unfilled-classroom": g_cost_of_an_unfilled_classroom as GuideData,
@@ -26,6 +34,14 @@ const data: Record<string, GuideData> = {
   "what-a-staffing-agency-invoice-should-show": g_what_a_staffing_agency_invoice_should_show as GuideData,
   "how-new-jersey-districts-hire-substitute-teachers-through-an-agency": g_how_new_jersey_districts_hire_substitute_teachers_through_an_agency as GuideData,
   "how-indiana-districts-hire-substitute-teachers-through-an-agency": g_how_indiana_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-pennsylvania-districts-hire-substitute-teachers-through-an-agency": g_how_pennsylvania_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-delaware-districts-hire-substitute-teachers-through-an-agency": g_how_delaware_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-maryland-districts-hire-substitute-teachers-through-an-agency": g_how_maryland_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-new-york-districts-hire-substitute-teachers-through-an-agency": g_how_new_york_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-ohio-districts-hire-substitute-teachers-through-an-agency": g_how_ohio_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-michigan-districts-hire-substitute-teachers-through-an-agency": g_how_michigan_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-illinois-districts-hire-substitute-teachers-through-an-agency": g_how_illinois_districts_hire_substitute_teachers_through_an_agency as GuideData,
+  "how-dc-schools-hire-substitute-teachers-through-an-agency": g_how_dc_schools_hire_substitute_teachers_through_an_agency as GuideData,
 };
 
 // The leadership guides on this site. The page, the hub, the sitemap and the llms files all read this list.

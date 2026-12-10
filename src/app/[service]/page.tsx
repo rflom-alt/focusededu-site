@@ -306,7 +306,10 @@ export default async function ServicePageRoute({ params }: Params) {
           {page.verify && page.verify.length > 0 && (
             <Reveal>
               <div className="mt-14 rounded-2xl border border-cloud bg-mist p-7 lg:p-8">
-                <h2 className="text-xl font-semibold text-navy-950 sm:text-2xl">
+                <h2
+                  id="documents-before-day-one"
+                  className="scroll-mt-24 text-xl font-semibold text-navy-950 sm:text-2xl"
+                >
                   Documentation we coordinate for an approved start
                 </h2>
                 <p className="mt-3 text-slate-ink">

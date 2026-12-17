@@ -14,6 +14,7 @@ import { linkifyPaths } from "@/components/seo/LinkifyPaths";
 import { ToolLinks, stateOf } from "@/components/tools/ToolLinks";
 import { getOpenSchoolJobs } from "@/app/jobs/jobs-feed";
 import { CompareLinks } from "@/components/compare/CompareLinks";
+import { stateCompareFor } from "@/lib/compare-state-pages";
 import { COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
 import { RANKING, RANKING_PATH, rankingRowFor } from "@/lib/support-staff-ranking";
 
@@ -395,6 +396,7 @@ export default async function ServicePageRoute({ params }: Params) {
           <section className="bg-white pb-6">
             <div className="container-x mx-auto max-w-3xl">
               <CompareLinks
+                lead={stateCompareFor(st ?? undefined)?.href}
                 heading={st ? `Comparing staffing agencies in ${st}?` : undefined}
                 intro={
                   st

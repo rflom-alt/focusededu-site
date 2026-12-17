@@ -7,8 +7,11 @@ import {
   compareHub,
   COMPARE_BASE,
   COMPARE_CHECKED,
-  COMPARE_UPDATED,
+  COMPARE_HUB_UPDATED,
+  SCOOT_CHECKED,
+  scootSources,
 } from "@/lib/compare-pages";
+import { stateComparePages } from "@/lib/compare-state-pages";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
 import { FAQ } from "@/components/sections/FAQ";
@@ -38,6 +41,7 @@ const COLS = [
   { key: "kelly", label: "Kelly Education" },
   { key: "edustaff", label: "Edustaff" },
   { key: "swing", label: "Swing Education" },
+  { key: "scoot", label: "Scoot Education" },
 ] as const;
 
 export default function CompareHubPage() {
@@ -58,18 +62,16 @@ export default function CompareHubPage() {
     name: compareHub.h1,
     description: compareHub.metaDescription,
     url,
-    dateModified: COMPARE_UPDATED,
+    dateModified: COMPARE_HUB_UPDATED,
     publisher: { "@id": `${SITE}/#organization` },
     mainEntity: {
       "@type": "ItemList",
-      itemListElement: comparePages.map((p, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        name: `FocusedEDU vs ${p.competitor}`,
-        url: `${url}/${p.slug}`,
-      })),
+      itemListElement: [
+        ...comparePages.map((p) => ({ name: `FocusedEDU vs ${p.competitor}`, url: `${url}/${p.slug}` })),
+        ...stateComparePages.map((p) => ({ name: p.h1, url: `${url}/${p.slug}` })),
+      ].map((it, i) => ({ "@type": "ListItem", position: i + 1, ...it })),
     },
-    citation: comparePages.flatMap((p) => p.sources.map((s) => s.url)),
+    citation: [...comparePages.flatMap((p) => p.sources.map((s) => s.url)), ...scootSources.map((s) => s.url)],
   };
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -97,13 +99,13 @@ export default function CompareHubPage() {
 
       <section className="bg-white py-16 lg:py-24">
         <div className="container-x mx-auto max-w-6xl">
-          <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">Five agencies, five questions</h2>
+          <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">Six agencies, five questions</h2>
           <p className="mt-3 max-w-3xl text-slate-ink">
-            {`Each agency's column comes from its own website, read on ${COMPARE_CHECKED}; the pages are listed on each head-to-head below. FocusedEDU's column comes from our case studies and signed client letters.`}
+            {`Each agency's column comes from its own website, read on ${COMPARE_CHECKED} (Scoot Education on ${SCOOT_CHECKED}); the pages are listed on each head-to-head below and, for Scoot, under the table. FocusedEDU's column comes from our case studies and signed client letters.`}
           </p>
           <div className="mt-6 overflow-x-auto rounded-2xl border border-cloud">
-            <table className="w-full min-w-[860px] border-collapse text-sm">
-              <caption className="sr-only">FocusedEDU compared with ESS, Kelly Education, Edustaff and Swing Education</caption>
+            <table className="w-full min-w-[1000px] border-collapse text-sm">
+              <caption className="sr-only">FocusedEDU compared with ESS, Kelly Education, Edustaff, Swing Education and Scoot Education</caption>
               <thead>
                 <tr className="bg-mist">
                   <th scope="col" className="w-[18%] p-3 text-left font-semibold text-navy-950">Question</th>
@@ -132,10 +134,22 @@ export default function CompareHubPage() {
             </table>
           </div>
 
+          <p className="mt-3 text-sm text-slate-ink">
+            {`Scoot Education, read ${SCOOT_CHECKED}: `}
+            {scootSources.map((s, i) => (
+              <span key={s.url}>
+                {i > 0 && " · "}
+                <a href={s.url} rel="nofollow noopener" target="_blank" className="text-teal-700 underline underline-offset-2">
+                  {s.label}
+                </a>
+              </span>
+            ))}
+          </p>
+
           <div className="mx-auto mt-12 max-w-3xl space-y-5 text-lg leading-relaxed text-slate-ink">
             <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">Why districts look for an alternative</h2>
             <p>
-              The four big names are built on scale. ESS says it works with more than 1,200 districts and education
+              The big names are built on scale. ESS says it works with more than 1,200 districts and education
               organizations, Kelly Education with more than 1,000 school districts, Edustaff with 600+ school partners.
               Swing Education runs a marketplace. Scale keeps a large pool of subs busy. It also means your district draws
               on the same pool as the districts around you, and on a hard morning the sub picks the school.
@@ -183,13 +197,13 @@ export default function CompareHubPage() {
             <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">For New Jersey districts</h2>
             <p>
               {linkifyPaths(
-                "New Jersey is a FocusedEDU home market. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield and Hope Community Charter School in Camden have each recommended Focused Staffing Group in signed letters. Lennita Porter-Linen, Director of HR Recruitment and Retention at Bridgeton: \"I recommend Focused Staffing Group without reservation.\" New Jersey's substitute rules, including the 20-day limit in one classroom, are on [New Jersey substitute teacher staffing](/substitute-teacher-staffing-new-jersey); the wider picture is on [New Jersey education staffing](/new-jersey-education-staffing).",
+                "New Jersey is a FocusedEDU home market. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield and Hope Community Charter School in Camden have each recommended Focused Staffing Group in signed letters. Lennita Porter-Linen, Director of HR Recruitment and Retention at Bridgeton: \"I recommend Focused Staffing Group without reservation.\" New Jersey's substitute rules, including the 20-day limit in one classroom, are on [New Jersey substitute teacher staffing](/substitute-teacher-staffing-new-jersey); the wider picture is on [New Jersey education staffing](/new-jersey-education-staffing). ESS, Kelly Education, Edustaff, Swing Education and Scoot Education are side by side with FocusedEDU in [New Jersey substitute teacher staffing agencies compared](/compare/new-jersey-substitute-teacher-agencies).",
               )}
             </p>
             <h2 className="pt-6 text-2xl font-semibold text-navy-950 sm:text-3xl">For Indiana school corporations</h2>
             <p>
               {linkifyPaths(
-                "FocusedEDU recruits, clears and places day-to-day, long-term and special education substitutes, substitute paraprofessionals and related-service providers for Indiana school corporations and charter schools, each holding the Indiana Department of Education Substitute Permit. Swing Education's own list of states does not include Indiana. The permit and background-check rules are on [Indiana substitute teacher staffing](/substitute-teacher-staffing-indiana).",
+                "FocusedEDU recruits, clears and places day-to-day, long-term and special education substitutes, substitute paraprofessionals and related-service providers for Indiana school corporations and charter schools, each holding the Indiana Department of Education Substitute Permit. Swing Education's own list of states does not include Indiana. The permit and background-check rules are on [Indiana substitute teacher staffing](/substitute-teacher-staffing-indiana). Kelly Education, ESS, Edustaff, Parallel Education Division, Dedicated School Staffing and Sub Teacher Source are side by side with FocusedEDU in [Indiana substitute teacher staffing agencies compared](/compare/indiana-substitute-teacher-agencies).",
               )}
             </p>
             <p>

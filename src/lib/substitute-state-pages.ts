@@ -277,7 +277,7 @@ ${cta("Philadelphia")}`,
     hero: "FocusedEDU is a substitute teacher staffing agency for New Jersey districts and charter schools. We recruit and place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, and we walk every candidate through the county substitute credential and the criminal history record check before a first assignment.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher working with students in a New Jersey classroom",
-    updated: "2026-12-10",
+    updated: "2026-12-17",
     areaServed: [{ type: "State", name: "New Jersey" }],
     parent: HUB,
     roles: SUB_ROLES,
@@ -322,6 +322,10 @@ ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. A
 ${forSubs("New Jersey", "To substitute in New Jersey you need the substitute credential (30 college credits) or a New Jersey certificate, a sponsoring district, and an approved criminal history record check. We tell you which steps to take first so the county can issue your credential without delays.")}
 ${cta("New Jersey")}`,
     faqs: [
+      {
+        q: "How does FocusedEDU compare with other substitute agencies in New Jersey?",
+        a: "ESS, Kelly Education, Edustaff, Swing Education and Scoot Education are side by side with FocusedEDU in [New Jersey substitute teacher staffing agencies compared](/compare/new-jersey-substitute-teacher-agencies), with every fact about them from their own websites. With FocusedEDU you meet the candidates and make the call, and converting a worker to your own staff is free after 800 hours worked.",
+      },
       {
         q: "How many college credits do you need to substitute in New Jersey?",
         a: "30 semester-hour credits from an accredited college or university. The New Jersey Department of Education reduced the requirement from 60 to 30 credits in revised regulations announced to districts in October 2023.",

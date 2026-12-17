@@ -12,7 +12,8 @@ import { caseStudies } from "./case-studies";
 import { platform } from "./platform";
 import { ISSUES } from "./briefing";
 import { metroIndex, metroPages } from "./metro-pages";
-import { comparePages, compareHub, COMPARE_BASE, COMPARE_CHECKED } from "./compare-pages";
+import { comparePages, compareHub, COMPARE_BASE, COMPARE_CHECKED, SCOOT_CHECKED, scootSources } from "./compare-pages";
+import { stateComparePages, STATE_COMPARE_BASE } from "./compare-state-pages";
 
 export const SITE = "https://www.focusedu-staffing.com";
 
@@ -196,6 +197,7 @@ function compareIndex(): string[] {
     `Every fact about another agency comes from that agency's own website, listed on each page and read on ${COMPARE_CHECKED}.`,
     `- [${compareHub.h1}](${SITE}${COMPARE_BASE}): ${compareHub.answer}`,
     ...comparePages.map((p) => `- [FocusedEDU vs ${p.competitor}](${SITE}${COMPARE_BASE}/${p.slug}): ${p.answer}`),
+    ...stateComparePages.map((p) => `- [${p.h1}](${SITE}${STATE_COMPARE_BASE}/${p.slug}): ${p.answer}`),
     "",
   ];
 }
@@ -204,8 +206,9 @@ function compareIndex(): string[] {
 function compareFull(): string[] {
   const out: string[] = ["---", "", "# Comparisons (FocusedEDU vs other K-12 staffing agencies)", "", `## ${compareHub.h1}`, `URL: ${SITE}${COMPARE_BASE}`, "", compareHub.answer];
   for (const r of compareHub.rows) {
-    out.push(`- ${r.label} FocusedEDU: ${r.us} ESS: ${r.ess} Kelly Education: ${r.kelly} Edustaff: ${r.edustaff} Swing Education: ${r.swing}`);
+    out.push(`- ${r.label} FocusedEDU: ${r.us} ESS: ${r.ess} Kelly Education: ${r.kelly} Edustaff: ${r.edustaff} Swing Education: ${r.swing} Scoot Education: ${r.scoot}`);
   }
+  out.push("", `Scoot Education sources (read ${SCOOT_CHECKED}): ${scootSources.map((x) => `${x.label} <${x.url}>`).join("; ")}`);
   for (const f of compareHub.faqs) out.push("", `Q: ${f.q}`, `A: ${stripLinks(f.a)}`);
   for (const p of comparePages) {
     out.push("", `## ${p.h1}`, `URL: ${SITE}${COMPARE_BASE}/${p.slug}`, "", p.answer);
@@ -215,6 +218,17 @@ function compareFull(): string[] {
     out.push("", `### ${p.aboutThem.heading}`, ...p.aboutThem.body);
     for (const f of p.faqs) out.push("", `Q: ${f.q}`, `A: ${stripLinks(f.a)}`);
     out.push("", `Sources (read ${COMPARE_CHECKED}): ${p.sources.map((x) => `${x.label} <${x.url}>`).join("; ")}`);
+  }
+  for (const p of stateComparePages) {
+    out.push("", `## ${p.h1}`, `URL: ${SITE}${STATE_COMPARE_BASE}/${p.slug}`, "", p.answer);
+    for (const a of p.agencies) {
+      out.push(`- ${a.name}. Where it works: ${a.inState} Roles: ${a.roles} Who picks the person: ${a.picks} Hiring onto your own staff: ${a.perm}`);
+    }
+    out.push("", stripLinks(p.aside), "", `### ${p.chooseUs.heading}`, ...p.chooseUs.points.map((x) => `- ${x}`));
+    for (const s of [p.proof, p.rules]) out.push("", `### ${s.heading}`, ...s.body.map(stripLinks));
+    for (const f of p.faqs) out.push("", `Q: ${f.q}`, `A: ${stripLinks(f.a)}`);
+    out.push("", `Sources: ${p.agencies.filter((a) => a.key !== "us").map((a) => `${a.name} (read ${a.readOn}): ${a.sources.map((x) => `<${x.url}>`).join(" ")}`).join("; ")}`);
+    if (p.notCompared) out.push("", p.notCompared);
   }
   out.push("");
   return out;

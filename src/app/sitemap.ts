@@ -3,7 +3,8 @@ import { posts } from "@/lib/posts";
 import { guides } from "@/lib/guides";
 import { caseStudies } from "@/lib/case-studies";
 import { servicePages } from "@/lib/service-pages";
-import { comparePages, COMPARE_BASE, COMPARE_UPDATED, COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
+import { comparePages, COMPARE_BASE, COMPARE_UPDATED, COMPARE_HUB_UPDATED, COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
+import { stateComparePages, STATE_COMPARE_UPDATED } from "@/lib/compare-state-pages";
 import { stateOf } from "@/components/tools/ToolLinks";
 import { RANKING_PATH, RANKING_PUBLISHED } from "@/lib/support-staff-ranking";
 import { BRIEFING_PATH, BRIEFING_UPDATED, ISSUES } from "@/lib/briefing";
@@ -79,8 +80,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/resources/2026-k12-staffing-report", updated: "2026-09-29" },
     { path: RANKING_PATH, updated: RANKING_PUBLISHED },
     // FocusedEDU vs ESS / Kelly Education / Edustaff / Swing Education, and the alternatives hub (src/lib/compare-pages.ts).
-    { path: COMPARE_BASE, updated: COMPARE_UPDATED },
+    { path: COMPARE_BASE, updated: COMPARE_HUB_UPDATED },
     ...comparePages.map((p) => ({ path: `${COMPARE_BASE}/${p.slug}`, updated: COMPARE_UPDATED })),
+    // Indiana and New Jersey substitute agencies compared (src/lib/compare-state-pages.ts).
+    ...stateComparePages.map((p) => ({ path: `${COMPARE_BASE}/${p.slug}`, updated: STATE_COMPARE_UPDATED })),
     { path: "/privacy", updated: "2026-10-13" },
     { path: "/terms", updated: "2026-10-15" },
     { path: "/cookies", updated: "2026-07-21" },
@@ -122,14 +125,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // limit), so none is older than that day.
   const TOOL_LINKS_DAY = "2026-11-28";
   // 2026-12-10: the national hubs and the state and metro pages in COMPARE_LINK_STATES gained the
-  // "Comparing staffing agencies?" block.
+  // "Comparing staffing agencies?" block; 2026-12-17 it gained the Indiana and New Jersey comparisons.
   const comparedOn = (p: (typeof servicePages)[number]) => {
     const st = stateOf(p.areaServed);
     return COMPARE_LINK_HUBS.includes(p.slug) || (st !== null && COMPARE_LINK_STATES.includes(st));
   };
   const services = servicePages.map((p) => ({
     url: `${BASE}/${p.slug}`,
-    lastModified: [p.updated, TOOL_LINKS_DAY, comparedOn(p) ? COMPARE_UPDATED : ""].sort().at(-1)!,
+    lastModified: [p.updated, TOOL_LINKS_DAY, comparedOn(p) ? COMPARE_HUB_UPDATED : ""].sort().at(-1)!,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));

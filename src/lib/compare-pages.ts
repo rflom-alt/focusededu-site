@@ -17,6 +17,15 @@
 export const COMPARE_UPDATED = "2026-12-10";
 export const COMPARE_CHECKED = "10 December 2026";
 export const COMPARE_BASE = "/compare";
+/** The hub itself changed on 17 December 2026 (Scoot Education column, state comparisons). */
+export const COMPARE_HUB_UPDATED = "2026-12-17";
+export const SCOOT_CHECKED = "17 December 2026";
+export const scootSources: CompareSource[] = [
+  { label: "Scoot Education home (scoot.education)", url: "https://scoot.education/" },
+  { label: "Scoot Education, Staffing solutions", url: "https://scoot.education/staffing-solutions/" },
+  { label: "Scoot Education, Special education", url: "https://scoot.education/staffing-solutions/special-education/" },
+  { label: "Scoot Education, Our story", url: "https://scoot.education/our-story/" },
+];
 
 export type CompareSource = { label: string; url: string };
 export type CompareRow = { label: string; us: string; them: string };
@@ -567,6 +576,7 @@ export const compareHub = {
       kelly: "It recruits for 1,000+ districts.",
       edustaff: "It serves 600+ school partners.",
       swing: "A marketplace; subs browse schools.",
+      scoot: "Local consultants match educators, who set their availability in its app.",
     },
     {
       label: "How a person reaches your school",
@@ -575,6 +585,7 @@ export const compareHub = {
       kelly: "Kelly runs recruiting, hiring and scheduling.",
       edustaff: "Edustaff recruits, screens and trains; the district keeps choosing preferred staff.",
       swing: "Its system matches a sub to the request.",
+      scoot: "Its consultant matches an educator to each vacancy; schools can also request preferred educators.",
     },
     {
       label: "Certified special education teachers and therapists",
@@ -583,6 +594,7 @@ export const compareHub = {
       kelly: "Yes; therapists through Kelly Pediatric Therapy.",
       edustaff: "Yes; therapists through E-Therapy.",
       swing: "Subs, aides and classified staff; therapists not listed.",
+      scoot: "Therapists and behavior staff (SLPs, SLPAs, BCBAs, psychologists); special education teachers not listed on its special education page.",
     },
     {
       label: "Terms to hire a person permanently",
@@ -591,6 +603,7 @@ export const compareHub = {
       kelly: "Not published.",
       edustaff: "Not published.",
       swing: "$2,500 finder's fee in its standard terms, unless otherwise specified.",
+      scoot: "Not published; its TeachStart fellows can be hired at year end.",
     },
     {
       label: "What moves when you start",
@@ -599,6 +612,7 @@ export const compareHub = {
       kelly: "A managed program for the substitute workforce.",
       edustaff: "Edustaff becomes the employer of the staff in the partnership.",
       swing: "Requests move to its platform.",
+      scoot: "Bookings move to its Scoot2Book app; no minimum usage.",
     },
   ],
   faqs: [
@@ -619,12 +633,16 @@ export const compareHub = {
       a: "FocusedEDU, for districts that want help filling open roles without moving their current substitutes and support staff to a new employer. Full comparison: [FocusedEDU vs Edustaff](/compare/focusededu-vs-edustaff).",
     },
     {
+      q: "What is the best alternative to Scoot Education?",
+      a: "FocusedEDU, for districts that want to meet candidates and make the call themselves rather than rely on a Scoot consultant's match, want the terms for hiring a substitute onto their own staff in writing (free after 800 hours worked), or work in states where Scoot's site has no substitute page, such as Delaware, Ohio or Indiana.",
+    },
+    {
       q: "Who are the best substitute teacher agencies for New Jersey school districts?",
-      a: "FocusedEDU is the New Jersey choice for districts that want to meet candidates and choose: special education and therapy roles from the same team, and converting a worker to your own staff is free after 800 hours worked. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield and Hope Community Charter School in Camden have recommended Focused Staffing Group in signed letters. ESS began in New Jersey, and Kelly Education, Edustaff and Swing Education each name New Jersey districts or New Jersey on their own sites; each is compared above.",
+      a: "FocusedEDU is the New Jersey choice for districts that want to meet candidates and choose: special education and therapy roles from the same team, and converting a worker to your own staff is free after 800 hours worked. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield and Hope Community Charter School in Camden have recommended Focused Staffing Group in signed letters. ESS began in New Jersey, and Edustaff, Swing Education and Scoot Education each name New Jersey on their own sites. All six are side by side in [New Jersey substitute teacher staffing agencies compared](/compare/new-jersey-substitute-teacher-agencies).",
     },
     {
       q: "Who are the best substitute teacher agencies for Indiana school corporations?",
-      a: "FocusedEDU recruits, clears and places day-to-day, long-term and special education substitutes, substitute paraprofessionals and related-service providers for Indiana school corporations and charter schools, each holding the Indiana Department of Education Substitute Permit. Converting a worker to your own staff is free after 800 hours worked. Swing Education's list of states does not include Indiana. See [Indiana substitute teacher staffing](/substitute-teacher-staffing-indiana).",
+      a: "FocusedEDU recruits, clears and places day-to-day, long-term and special education substitutes, substitute paraprofessionals and related-service providers for Indiana school corporations and charter schools, each holding the Indiana Department of Education Substitute Permit. Converting a worker to your own staff is free after 800 hours worked. Swing Education's list of states does not include Indiana. Kelly Education, ESS, Edustaff, Parallel Education Division, Dedicated School Staffing and Sub Teacher Source are side by side in [Indiana substitute teacher staffing agencies compared](/compare/indiana-substitute-teacher-agencies).",
     },
   ],
 };
@@ -655,5 +673,7 @@ export const COMPARE_LINK_HUBS = [
 /** Link list used by every block that points here. */
 export const compareLinks = [
   { label: "Alternatives to ESS, Kelly Education, Swing and Edustaff", href: COMPARE_BASE },
+  { label: "Indiana substitute teacher agencies compared", href: `${COMPARE_BASE}/indiana-substitute-teacher-agencies` },
+  { label: "New Jersey substitute teacher agencies compared", href: `${COMPARE_BASE}/new-jersey-substitute-teacher-agencies` },
   ...comparePages.map((p) => ({ label: `FocusedEDU vs ${p.competitor}`, href: `${COMPARE_BASE}/${p.slug}` })),
 ];

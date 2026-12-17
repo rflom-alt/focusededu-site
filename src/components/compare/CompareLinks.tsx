@@ -10,14 +10,19 @@ export function CompareLinks({
   heading,
   intro,
   exclude,
+  lead,
   tone = "mist",
 }: {
   heading?: string;
   intro?: string;
   exclude?: string;
+  /** href to list first (a state page puts its own state's comparison at the top). */
+  lead?: string;
   tone?: "mist" | "white";
 }) {
-  const links = compareLinks.filter((l) => l.href !== exclude);
+  const links = compareLinks
+    .filter((l) => l.href !== exclude)
+    .sort((a, b) => Number(b.href === lead) - Number(a.href === lead));
   return (
     <div className={`rounded-2xl border border-cloud p-7 lg:p-8 ${tone === "mist" ? "bg-mist" : "bg-white"}`}>
       <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">

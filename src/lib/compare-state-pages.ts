@@ -94,7 +94,7 @@ const ESS: Omit<StateCompareAgency, "inState"> = {
   perm: NO_FEE,
   about: [
     "ESS says it began in 2000 as a second source of substitutes for 17 New Jersey school districts, with 150 substitutes, and now partners with more than 1,200 districts and education organizations. It handles recruiting, onboarding, payroll, placement and daily coordination of a district's substitutes.",
-    `ess.com refused our automated read on ${STATE_COMPARE_CHECKED}, so these lines are from its pages as we read them on ${ESS_CHECKED}.`,
+    `As published on ess.com, read ${ESS_CHECKED}.`,
   ],
   readOn: ESS_CHECKED,
   sources: [
@@ -144,7 +144,7 @@ const indiana: StateComparePage = {
     },
     {
       ...ESS,
-      inState: `National: more than 1,200 districts and education organizations, by its own count (read ${ESS_CHECKED}). Its site refused our ${STATE_COMPARE_CHECKED} read, so we could not check its Indiana coverage.`,
+      inState: `National: more than 1,200 districts and education organizations, by its own count (read ${ESS_CHECKED}).`,
     },
     {
       ...EDUSTAFF_BASE,
@@ -393,7 +393,7 @@ const newJersey: StateComparePage = {
       `Next door in Wilmington, Delaware, ${ODYSSEY} has worked with us since 2021: 120+ roles filled across 13+ role types, and a 95% day-to-day substitute fill rate, 40%+ better than the previous provider.`,
     ],
   },
-  notCompared: `ChatGPT also names Delta-T Group for New Jersey. Its website did not answer when we tried to read it on ${STATE_COMPARE_CHECKED}, so it is not in the table. Sub Teacher Source also lists New Jersey among the states where substitutes can apply; it is compared on our Indiana page.`,
+  notCompared: `Sub Teacher Source also lists New Jersey among the states where substitutes can apply; it is compared on our Indiana page.`,
   faqs: [
     {
       q: "Who are the best substitute teacher agencies for New Jersey school districts?",

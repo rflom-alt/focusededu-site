@@ -643,6 +643,100 @@ export const subGuides: SubGuide[] = [
       { label: "KDE, Certification Guidance 2024 (PDF)", url: "https://education.ky.gov/districts/LegislativeGuidance/Documents/Certification%20Guidance%202024_508.pdf" },
     ],
   },
+
+  // ───────────────────────────── Arizona ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/chrome-1222/az-ade-*.txt (azed.gov, read 2026-12-22).
+  // The Emergency Substitute Certificate's validity period is deliberately left out: ADE's page states none.
+  {
+    slug: g("Arizona"),
+    state: "Arizona",
+    staffingSlug: s("Arizona"),
+    metaTitle: "How to Become a Substitute Teacher in Arizona (2026)",
+    metaDescription:
+      "Arizona's ADE substitute certificates: Substitute PreK-12 (bachelor's, 6 years) and Emergency (superintendent request), the IVP card, the $60 fee and 3-8 weeks.",
+    credential: "ADE Substitute, PreK-12 or Emergency Substitute Certificate",
+    minEducation: "Bachelor's degree (Substitute); high school diploma, GED or associate degree plus a superintendent's request (Emergency)",
+    answer:
+      "To become a substitute teacher in Arizona you need a certificate from the Arizona Department of Education (ADE) and a valid Arizona DPS IVP Fingerprint Clearance Card. With a bachelor's degree or higher you can apply for the Substitute, PreK-12 certificate, which is valid for 6 years and renewable. Without a bachelor's degree, a public school or charter superintendent who verifies an emergency employment situation can request an Emergency Substitute Certificate for you; it takes a high school diploma, GED or associate degree, and it is valid only in that district, for up to 120 days of substitute teaching in the same school each school year. Each certificate costs $60, and you apply online in ADE's My Certification Portal or by mail.",
+    glance: [
+      { label: "Who issues it", value: "Arizona Department of Education (ADE), Certification Unit" },
+      { label: "Certificates", value: "Substitute, PreK-12; Emergency Substitute Certificate (requested by a superintendent, that district only)" },
+      { label: "Education", value: "Substitute: official transcripts showing a bachelor's degree or higher. Emergency: high school diploma, GED or associate degree" },
+      { label: "Background check", value: "A valid Arizona DPS IVP Fingerprint Clearance Card (A.R.S. 15-506)" },
+      { label: "Fee", value: "$60 per certificate, non-refundable (Board rule R7-2-618(C))" },
+      { label: "Valid for", value: "Substitute, PreK-12: 6 years, renewable" },
+      { label: "Processing", value: "3 to 4 weeks from September to April; 4 to 8 weeks from May to August" },
+      { label: "Apply at", value: "[ADE My Certification Portal](https://mycert.azed.gov/launch), or by mail" },
+    ],
+    steps: [
+      { title: "Pick the certificate you qualify for", body: "With a bachelor's degree or higher, apply for the Substitute, PreK-12 certificate. Without one, you need a district or charter school that will request an Emergency Substitute Certificate for you: its superintendent signs a \"Request for Issuance of Emergency Substitute Certificate (ESC)\" verifying that an emergency employment situation exists, and you show a high school diploma, GED or associate degree." },
+      { title: "Get your IVP Fingerprint Clearance Card", body: "ADE: \"All teachers and individuals that work in the classroom are required to have an Identify Verified Print (IVP) fingerprint clearance card per Arizona Revised Statute 15-506.\" Apply through the Arizona Department of Public Safety (DPS) by creating an account and booking a fingerprint appointment, or call DPS at (602) 223-2279 to order an IVP fingerprint packet. Say the application is for teacher certification and include your SSN. The cleared card shows an \"IVP\" number at the bottom; a DPS card without one does not qualify." },
+      { title: "Have your documents sent the official way", body: "For the Substitute certificate, your college must send official transcripts itself: electronically to certification@azed.gov or through Parchment, or on paper in a sealed envelope to ADE Certification Unit, PO Box 6490, Phoenix, AZ 85005-6490. Transcripts you upload or email yourself are not accepted. A degree from outside the United States needs an evaluation from an ADE-approved foreign credential evaluation agency. For the Emergency certificate, ADE accepts photocopies of the signed ESC request, your IVP card and your high school diploma or GED; if you qualify with an associate degree, or with college credit for a re-issuance, your college must send an official transcript the same way." },
+      { title: "Apply and pay $60", body: "Apply online in the [My Certification Portal](https://mycert.azed.gov/launch), paying by Visa or Mastercard, or mail the application, payment and materials to ADE Certification, P.O. Box 6490, Phoenix, Arizona 85005-6490 with a check or money order. ADE calls online \"the quickest and easiest way to apply.\" The $60 fee is non-refundable." },
+      { title: "Watch for requests while ADE reviews it", body: "Allow 3 to 4 weeks from September to April and 4 to 8 weeks from May to August, and track the application in the portal. If ADE needs more, it writes by regular mail; if the documents are not received in time, the application is closed and you must restart it and pay the fees again. ADE's certification phone line is (602) 542-4367, 8:30am to 4:15pm." },
+    ],
+    sections: [
+      { heading: "Limits on the Emergency Substitute Certificate", body: "The Emergency Substitute Certificate \"authorizes the holder to substitute only in the district that verifies an emergency employment situation exists.\" Someone holding only that certificate \"shall not be assigned a contract teaching position and shall be limited to 120 days of substitute teaching in the same school each school year.\" To have it issued again, the superintendent submits a new request, and you show one of these: two semester hours of college coursework completed since the last issuance, at least 30 clock hours of in-service training verified by the district since the last issuance, or 30 or more semester hours of college credit in total." },
+    ],
+    faqs: [
+      { q: "Do I need a degree to substitute teach in Arizona?", a: "For the Substitute, PreK-12 certificate, yes: official transcripts showing a bachelor's degree or higher. The Emergency Substitute Certificate takes a high school diploma, GED or associate degree, but a superintendent has to request it, it is valid only in that district, and it is limited to 120 days of substitute teaching in the same school each school year." },
+      { q: "How much does an Arizona substitute certificate cost?", a: "ADE charges $60 for the Substitute, PreK-12 certificate and $60 for the Emergency Substitute Certificate. Certification fees are non-refundable. The IVP Fingerprint Clearance Card is applied for separately through DPS." },
+      { q: "How long does it take to get an Arizona substitute certificate?", a: "ADE asks you to allow 3 to 4 weeks of processing from September to April and 4 to 8 weeks from May to August. Getting your IVP card from DPS is a separate step, so start it first." },
+      { q: "How long is an Arizona substitute certificate valid?", a: "The Substitute, PreK-12 certificate is valid for 6 years and is renewable." },
+      agencyFaq("Arizona", "You still need your own ADE certificate and IVP Fingerprint Clearance Card; ADE says everyone who works in the classroom needs the IVP card."),
+    ],
+    sources: [
+      { label: "ADE, Substitute, PreK-12", url: "https://www.azed.gov/educator-certification/certificates/substitute-prek-12" },
+      { label: "ADE, Emergency Substitute Certificate", url: "https://www.azed.gov/educator-certification/certificates/emergency-substitute-certificate" },
+      { label: "ADE, Prepare and Submit an Application", url: "https://www.azed.gov/educator-certification/azedcert" },
+    ],
+  },
+
+  // ───────────────────────────── Minnesota ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/chrome-1222/mn-pelsb-*.txt (mn.gov/pelsb, read 2026-12-22).
+  // PELSB's substitute page lists no fee, so the guide states none.
+  {
+    slug: g("Minnesota"),
+    state: "Minnesota",
+    staffingSlug: s("Minnesota"),
+    metaTitle: "How to Become a Substitute Teacher in Minnesota (2026)",
+    metaDescription:
+      "Minnesota's four PELSB substitute licenses: short-call (bachelor's, 3 years), CTE, lifetime and emergency short-call, plus the FD-258 card and 30-day processing.",
+    credential: "PELSB Short-Call, CTE Short-Call, Lifetime or Emergency Short-Call Substitute License",
+    minEducation: "Bachelor's degree, or student teaching completed in a teacher preparation program (Short-Call); associate's plus district substitute training, or a diploma/GED plus a year as an ESP or para in the hiring district (Emergency)",
+    answer:
+      "To become a substitute teacher in Minnesota you need a substitute license from the Professional Educator Licensing and Standards Board (PELSB). The main route is the short-call substitute license, which takes a bachelor's degree, or enrollment in a teacher preparation program with student teaching completed, and is valid for three years. Minnesota also has a CTE short-call license for career and technical education classrooms, a lifetime substitute license for retired teachers, and an emergency short-call license you apply for jointly with a public school district or charter school. First-time applicants send an FD-258 fingerprint card with the application, and PELSB's 30-day processing time starts once the application, including the background check results, is complete.",
+    glance: [
+      { label: "Who issues it", value: "Professional Educator Licensing and Standards Board (PELSB)" },
+      { label: "Licenses", value: "Short-Call Substitute; CTE Short-Call Substitute (CTE classrooms only); Lifetime Substitute (retired educators); Emergency Short-Call Substitute (joint application with a district or charter school)" },
+      { label: "Education", value: "Short-call: bachelor's degree, or enrolled in a teacher preparation program with student teaching completed. CTE: AA degree, five years of work experience, or an approved certificate in a CTE area. Emergency: associate's degree plus district substitute training, or a high school diploma or GED plus one academic year as an ESP or paraprofessional in the hiring district" },
+      { label: "Background check", value: "FD-258 fingerprint card sent with your first application; PELSB forwards it to the Bureau of Criminal Apprehension (BCA)" },
+      { label: "Fee", value: "Not listed on PELSB's substitute teaching page; check the current application" },
+      { label: "Valid for", value: "Short-call, CTE short-call and emergency short-call: 3 years" },
+      { label: "Processing", value: "30 days, starting once PELSB has a complete application including background check results" },
+      { label: "Apply at", value: "[PELSB Online Licensing System](https://pub.education.mn.gov/CELApplication) (first-time short-call with a bachelor's); the online renewal system for renewals; paper applications for student teachers, CTE, lifetime and emergency" },
+    ],
+    steps: [
+      { title: "Pick the license you qualify for", body: "With a bachelor's degree, apply for the short-call substitute license. If you are in a teacher preparation program and have completed student teaching, you qualify for it too. The CTE short-call license is for people with an AA degree, five years of work experience, or an approved certificate in a CTE licensure area, and it covers CTE classrooms only. Retired educators receiving a teaching retirement annuity can apply for the lifetime substitute license. Without those, if you have an associate's degree, or a high school diploma or GED plus a year as an ESP or paraprofessional in the hiring district, a public school district or charter school can apply jointly with you for an emergency short-call license." },
+      { title: "Get fingerprinted on an FD-258 card", body: "PELSB no longer hands out fingerprint cards (since spring 2025), and you do not have to be fingerprinted in Minnesota, but the prints must be on an FD-258 card, the white card with a sky-blue outline. Include your full legal name, date of birth, signature and the date the prints were taken. Cards older than one calendar year, incomplete cards, and electronic or scanned prints are not accepted unless they are printed on a fingerprint card. PELSB cannot reuse earlier fingerprints, even ones your school district took. If you held a Minnesota educator license before, even an expired one, you do not need new fingerprints." },
+      { title: "Apply the way your license requires", body: "First-time applicants with a bachelor's degree apply in PELSB's [Online Licensing System](https://pub.education.mn.gov/CELApplication); people renewing a teaching or substitute license use the [online renewal system](https://pub.education.mn.gov/educatorsonline). Student teachers whose degree is not yet awarded but whose student-teaching grade is posted on their transcript, and CTE short-call applicants, use the paper Three-Year Short-Call Substitute application. The lifetime license has its own application, with a retirement and annuity verification from an authorized retirement official. The emergency short-call license is a joint paper application between you and the public school district or charter school. Send your fingerprint card to PELSB with your application materials." },
+      { title: "Wait for the background check", body: "PELSB sends your card to the Bureau of Criminal Apprehension and cannot issue a license until the results come back. The 30-day processing time begins once PELSB has a complete application, including those results. A flagged check goes to PELSB's Ethics Department, so PELSB urges applicants to be forthcoming and send supporting documents. About 5% of applications need a second card because the first was unreadable." },
+    ],
+    sections: [
+      { heading: "Minnesota's short-term and long-term limits", body: "PELSB: \"A short-term substitute can replace the same teacher-of-record or a vacancy for up to 20 consecutive days,\" which takes a short-call, lifetime, or Tier 1 to Tier 4 license. An emergency short-call substitute may serve in an assignment for no more than 10 consecutive school days. A long-term substitute, filling the same position for more than 20 consecutive days or replacing a teacher on a leave of absence, needs a Tier 1 to Tier 4 license or permission aligned to the assignment, or a lifetime substitute license." },
+    ],
+    faqs: [
+      { q: "Can you substitute teach in Minnesota without a bachelor's degree?", a: "Yes, in limited ways. The emergency short-call license takes an associate's degree plus the district's substitute training, or a high school diploma or GED plus at least one academic year as an Education Support Professional or paraprofessional in the hiring district; it is a joint application with the district, and each assignment is limited to 10 consecutive school days. The CTE short-call license accepts an AA degree, five years of work experience or an approved CTE certificate, for CTE classrooms only. Student teachers who have completed student teaching also qualify for the short-call license." },
+      { q: "How much does a Minnesota substitute license cost?", a: "PELSB's substitute teaching page does not list a fee. Check the current application, or ask PELSB, before you apply." },
+      { q: "How long does it take to get a Minnesota substitute license?", a: "PELSB's 30-day licensure processing time begins once it receives a complete application, including the results of the fingerprint background check, so send a complete, readable FD-258 card with your application." },
+      { q: "Do I need new fingerprints if my school district already fingerprinted me?", a: "Yes. PELSB cannot use earlier fingerprinting for licensure, including a district's, so first-time applicants send a new FD-258 card. If you previously held any Minnesota educator license, even an expired one, you do not need to be fingerprinted again." },
+      agencyFaq("Minnesota", "You still need your own PELSB substitute license; PELSB's limits on short-term (20 consecutive days) and emergency short-call (10 consecutive school days) assignments still apply."),
+    ],
+    sources: [
+      { label: "PELSB, Substitute Teaching", url: "https://mn.gov/pelsb/aspiring-educators/sub/" },
+      { label: "PELSB, Fingerprint Cards", url: "https://mn.gov/pelsb/aspiring-educators/fingerprint/index.jsp" },
+    ],
+  },
 ];
 
 export function getSubGuide(slug: string) {
@@ -659,12 +753,12 @@ export const subGuideHub = {
   slug: HUB_SLUG,
   metaTitle: "How to Become a Substitute Teacher: Requirements by State (2026)",
   metaDescription:
-    "How to become a substitute teacher in 13 states: license or not, minimum education, background checks and where to apply, each from the state's own pages.",
+    "How to become a substitute teacher in 15 states: license or not, minimum education, background checks and where to apply, each from the state's own pages.",
   h1: "How to Become a Substitute Teacher: Requirements by State",
   answer:
     "To become a substitute teacher you meet your state's minimum (in most states a high school diploma, some college credit or a bachelor's degree), pass a fingerprint background check, and either get a state substitute license or permit or, in states without one, meet the hiring district's own requirements. States fall into three groups: some license substitutes and let you apply yourself, some issue a permit only when a school employer requests it, and some leave substitute qualifications to each district.",
   groups: [
-    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa and Kentucky issue substitute licenses or certificates you apply for online; Oregon, Washington, Kansas and Kentucky also have an emergency or district-sponsored route for people without a bachelor's degree." },
+    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa, Kentucky, Arizona and Minnesota issue substitute licenses or certificates you apply for yourself; Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota also have an emergency or district-sponsored route for people without a bachelor's degree." },
     { heading: "States where the employer requests the permit", body: "In Indiana and Alabama the school that hires you starts or approves the substitute permit or license; you cannot get one on spec." },
     { heading: "States where districts set the rules", body: "Oklahoma, Arkansas, Florida, South Carolina, Maryland and Massachusetts (for under 90 consecutive days in one role) have no state substitute credential; the district decides, and state law sets the background checks." },
   ],

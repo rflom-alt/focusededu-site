@@ -624,7 +624,7 @@ ${cta(
     hero: "FocusedEDU places instructional paraprofessionals, personal care assistants, 1:1 aides, and classroom aides in Pennsylvania districts, charters, and Intermediate Units. Every para is screened against the 22 Pa. Code § 14.105 qualification standard, cleared under Acts 34, 151, and 114, paid weekly, and available temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A paraprofessional supporting a student during a lesson in a Pennsylvania classroom",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     areaServed: [{ type: "State", name: "Pennsylvania" }],
     parent: PARA_HUB,
     roles: [
@@ -689,6 +689,10 @@ ${cta(
 )}`,
     faqs: [
       {
+        q: "How do you become a paraprofessional in Pennsylvania?",
+        a: "Start with a high school diploma (Title I programs require one). To work as an instructional paraprofessional with students with disabilities, you also meet one of the Chapter 14 routes in 22 Pa. Code § 14.105: two years of postsecondary study, an associate degree or higher, or a passing state or local assessment. Get current Act 34, 151 and 114 clearances, apply to a district or an agency, and once working complete 20 hours of staff development each school year. Paraprofessionals who work with FocusedEDU are paid weekly, every Friday; see our [candidates page](/candidates).",
+      },
+      {
         q: "Can a Pennsylvania district hire paraprofessionals through an agency?",
         a: "Yes. PDE names staffing agencies as independent contractors in its background-check guidance: the agency documents each para's Chapter 14 or Title I qualification and the Act 34, 151 and 114 reports, and your school reviews the FBI report, decides fitness and keeps the copy. Our guide, [how Pennsylvania districts hire paraprofessionals through an agency](/resources/how-pennsylvania-districts-hire-paraprofessionals-through-an-agency), covers each step.",
       },
@@ -734,11 +738,11 @@ ${cta(
     h1: "Paraprofessional Staffing in New Jersey",
     metaTitle: "Paraprofessional Staffing Agency in New Jersey",
     metaDescription:
-      "Classroom aides, personal aides, and paraprofessionals for New Jersey schools — cleared through NJ criminal history review, matched to the IEP, paid weekly.",
+      "New Jersey paraprofessional requirements: county-approved aide job descriptions, Title I's college or assessment standard, and criminal history review.",
     hero: "FocusedEDU places classroom aides, teacher aides, personal aides, and paraprofessionals in New Jersey districts, charter schools, and renaissance schools. Every aide is cleared through New Jersey's criminal history review, screened for the IEP role they will fill, paid weekly, and available temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
     photo: "/photography/discovery-support.jpg",
     photoAlt: "A classroom aide supporting students during small-group work in a New Jersey school",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     areaServed: [{ type: "State", name: "New Jersey" }],
     parent: PARA_HUB,
     roles: [
@@ -850,7 +854,7 @@ ${cta(
     hero: "FocusedEDU places instructional paraeducators, service paraeducators, 1:1 aides, and RBTs in Delaware districts and charter schools, with our deepest record at Odyssey Public Charter School in Wilmington. Every candidate is matched to the right Delaware Paraeducator Permit, cleared through the SBI, the FBI, and the Child Protection Registry, and paid weekly.",
     photo: "/photography/impact-students.jpg",
     photoAlt: "A paraeducator working with students in a Delaware charter school classroom",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     areaServed: [
       { type: "State", name: "Delaware" },
       { type: "City", name: "Wilmington, DE" },
@@ -914,6 +918,10 @@ ${cta(
   "See also <a href=\"/paraprofessional-staffing-pennsylvania\">paraprofessional staffing in Pennsylvania</a> and <a href=\"/paraprofessional-staffing-maryland\">paraprofessional staffing in Maryland</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
+      {
+        q: "How do you become a paraprofessional in Delaware?",
+        a: "Get a Delaware Paraeducator Permit (14 DE Admin. Code 1517). For an instructional permit you need a high school diploma plus a ParaPro score of 459 or higher, or 60 semester hours of college, an associate degree, or an RBT or ABAT certificate; a service permit takes a high school diploma. You also clear the SBI, FBI and Child Protection Registry checks. Paraeducators who work with FocusedEDU are paid weekly, every Friday; see our [candidates page](/candidates).",
+      },
       {
         q: "Can a Delaware school hire paraprofessionals through an agency?",
         a: "Yes. 14 Del. C. §1313 lets a contractor work in a public school if the person meets the permit requirements and makes the vendor responsible for compliance; DDOE's 2026 Contractor Permit is written for people employed by an outside agency. Our guide, [how Delaware districts hire paraprofessionals through an agency](/resources/how-delaware-districts-hire-paraprofessionals-through-an-agency), covers each step.",
@@ -1173,11 +1181,11 @@ ${cta(
     h1: "Paraprofessional Staffing in New York",
     metaTitle: "Paraprofessional Staffing Agency in New York",
     metaDescription:
-      "Certified teaching assistants, teacher aides, and 1:1 aides for New York districts, BOCES, and charters — NYSED fingerprint-cleared and paid weekly.",
+      "Paraprofessional agency for New York and NYC schools: teaching assistants, teacher aides and 1:1 aides, NYSED fingerprint-cleared, paid weekly.",
     hero: "FocusedEDU places certified teaching assistants, teacher aides, 1:1 aides, and special class paraprofessionals in New York districts, BOCES, and charter schools. Every candidate is matched to the right NYSED role, fingerprint-cleared through NYSED, paid weekly, and available temp-to-perm (free to convert to your own staff after 800 hours worked), so your 12:1+1 and 8:1+1 rooms stay staffed.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A teaching assistant working with a small group in a New York special class",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     areaServed: [{ type: "State", name: "New York" }],
     parent: PARA_HUB,
     roles: [
@@ -1238,6 +1246,10 @@ ${cta(
   "See also <a href=\"/paraprofessional-staffing-new-jersey\">paraprofessional staffing in New Jersey</a> and <a href=\"/paraprofessional-staffing-pennsylvania\">paraprofessional staffing in Pennsylvania</a>, or go back to <a href=\"/paraprofessional-staffing\">paraprofessional staffing for K-12 schools</a>.",
 )}`,
     faqs: [
+      {
+        q: "Is there a paraprofessional agency for New York City schools?",
+        a: "Yes. FocusedEDU places teaching assistants, 1:1 aides, special class paraprofessionals and substitute paraprofessionals with charter schools and private special education schools in New York City, each matched to the NYSED certificate the seat requires and cleared before day one. See [paraprofessional staffing in New York City](/paraprofessional-staffing-new-york-city). Outside the city we staff districts, BOCES and charter schools across the state.",
+      },
       {
         q: "Can a New York district hire paraprofessionals through an agency?",
         a: "For aides, yes: NYSED's fingerprint chart covers employees of contract service providers placed in a school. Instructional work needs a Teaching Assistant certificate, and the regulation says boards of education appoint teaching assistants, so check TA positions with counsel. Our guide, [how New York districts hire paraprofessionals through an agency](/resources/how-new-york-districts-hire-paraprofessionals-through-an-agency), covers each step.",

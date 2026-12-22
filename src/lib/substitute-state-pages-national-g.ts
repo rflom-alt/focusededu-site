@@ -311,7 +311,7 @@ ${cta("Idaho")}`,
       "Montana license verified where a sub holds one, so your district can give licensed subs the preference ARM 10.55.716 requires",
       "High school diploma or GED passing score confirmed for nonlicensed substitutes",
       "At least three hours of board-approved substitute training documented for nonlicensed substitutes",
-      "Fingerprint-based state and federal background check completed before employment",
+      "Fingerprint-based state and federal background check results (or a reference check) in hand before employment, as ARM 10.55.716 requires",
       "Consecutive teaching days per position tracked against the 35-day limit",
       "Emergency authorization paperwork prepared if your board declares no licensed teacher is available (MCA 20-4-111)",
       "Reference checks with prior schools, including a morning-of reliability history",
@@ -321,7 +321,7 @@ ${cta("Idaho")}`,
     sections: [
       {
         heading: "What Montana schools need from a substitute partner",
-        body: "Montana lets districts use substitutes without a teaching license, with conditions attached. Licensed subs get preference, a nonlicensed sub needs a high school diploma or GED and at least three hours of training, and the district must run a fingerprint-based background check before the first day. The hard line is time: a substitute may carry a teacher's position for 35 consecutive teaching days, after which the district needs a licensed teacher under contract or an emergency authorization.\n\nThe daily need is the familiar one: coverage confirmed before first bell, long-term substitutes for leaves and vacancies, and special education substitutes and substitute paraprofessionals who keep IEP services running. From Billings and Missoula to Bozeman, Great Falls, Helena, and Kalispell, Montana districts recruit from small pools across long distances, which makes every cleared, trained sub worth keeping.",
+        body: "Montana lets districts use substitutes without a teaching license, with conditions attached. Licensed subs get preference, a nonlicensed sub needs a high school diploma or GED and at least three hours of training, and the district may not employ a nonlicensed sub until state and federal authorities report the fingerprint-based background check results or it has done a reference check. The hard line is time: a substitute may carry a teacher's position for 35 consecutive teaching days, after which the district needs a licensed teacher under contract or an emergency authorization.\n\nThe daily need is the familiar one: coverage confirmed before first bell, long-term substitutes for leaves and vacancies, and special education substitutes and substitute paraprofessionals who keep IEP services running. From Billings and Missoula to Bozeman, Great Falls, Helena, and Kalispell, Montana districts recruit from small pools across long distances, which makes every cleared, trained sub worth keeping.",
       },
       {
         heading: "How FocusedEDU staffs Montana substitute programs",

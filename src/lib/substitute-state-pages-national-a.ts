@@ -393,7 +393,7 @@ ${cta("Illinois")}`,
     faqs: [
       {
         q: "What license do you need to substitute teach in Illinois?",
-        a: "An ISBE Substitute Teaching License, which requires a bachelor's degree or 90 credit hours in an approved educator preparation program, or a Short-Term Substitute Teaching License, which requires an associate's degree or 60 credit hours. Licensed teachers with a PEL or ELS do not need a separate substitute license.",
+        a: "An ISBE Substitute Teaching License, which requires a bachelor's degree or 90 credit hours in an approved educator preparation program, or a Short-Term Substitute Teaching License, which requires an associate's degree or 60 credit hours. ISBE says a holder of a valid PEL, ELS or paraprofessional license who also has a bachelor's degree does not need a separate substitute license.",
       },
       {
         q: "How long can an Illinois substitute cover one teacher?",

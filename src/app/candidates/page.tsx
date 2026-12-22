@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/candidates" },
   title: "K-12 Education Jobs for Job Seekers",
   description:
-    "Educators — join your dream team. Work with vetted K-12 schools across the U.S., when and where you want. Flexible roles, premium perks, weekly pay.",
+    "Substitute teacher and K-12 school jobs: pick your shifts in a mobile app, get paid weekly, every Friday, and join FocusedEDU's talent network.",
 };
 
 const journey: Step[] = [
@@ -126,7 +126,7 @@ export default function CandidatesPage() {
       <FeatureGrid
         eyebrow="Professional perks"
         title="Exclusive offers from premium partners."
-        intro="Being part of the FocusedEDU network comes with real benefits beyond the placement."
+        intro="Being part of the FocusedEDU network comes with perks beyond the placement."
         items={perks}
         columns={3}
         ctaLabel="View open roles"

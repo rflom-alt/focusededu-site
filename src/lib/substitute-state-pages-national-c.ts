@@ -267,13 +267,13 @@ ${whereWeStaff(
   "That includes Milwaukee and its suburbs, including West Allis-West Milwaukee and Waukesha; Madison; Kenosha and Racine; Green Bay and the Fox Valley, including Appleton and Oshkosh; Eau Claire; Sheboygan; and Janesville. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Wisconsin", "Wisconsin substitutes need a DPI Three-Year Short-Term Substitute Permit — an associate degree or higher plus an approved substitute training program, or junior standing in an approved educator preparation program — or a Five-Year Long-Term Substitute License if you have completed a preparation program. DPI runs the background investigation as part of the application, and we walk you through ELO.")}
+${forSubs("Wisconsin", "Wisconsin substitutes need a DPI Three-Year Short-Term Substitute Permit — an associate degree or higher plus an approved substitute training program, or age 20 or older with junior standing in a Wisconsin educator preparation program and 15 hours of classroom observation — or a Five-Year Long-Term Substitute License if you have completed a preparation program. DPI runs the background investigation as part of the application, and we walk you through ELO.")}
 ${openings("Wisconsin", "Milwaukee, Appleton, and Middleton")}
 ${cta("Wisconsin")}`,
     faqs: [
       {
         q: "What do you need to substitute teach in Wisconsin?",
-        a: "A DPI Three-Year Short-Term Substitute Teacher Permit, which requires an associate degree or higher and completion of an approved substitute teacher training program (or junior standing in an approved educator preparation program), or a Five-Year Long-Term Substitute Teacher License for those who have completed a preparation program. DPI conducts a background investigation on every applicant.",
+        a: "A DPI Three-Year Short-Term Substitute Teacher Permit, which requires an associate degree or higher and completion of an approved substitute teacher training program (or age 20 or older, junior standing in a Wisconsin educator preparation program and at least 15 hours of classroom observation), or a Five-Year Long-Term Substitute Teacher License for those who have completed a preparation program. DPI conducts a background investigation on every applicant.",
       },
       {
         q: "How long can a short-term substitute stay in one Wisconsin assignment?",

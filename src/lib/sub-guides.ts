@@ -737,6 +737,776 @@ export const subGuides: SubGuide[] = [
       { label: "PELSB, Fingerprint Cards", url: "https://mn.gov/pelsb/aspiring-educators/fingerprint/index.jsp" },
     ],
   },
+
+  // ───────────────────────────── Michigan ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/michigan.md (michigan.gov/mde, legislature.mi.gov, read 2026-12-22).
+  // The permit belongs to the school, not the substitute; MDE states no processing time, so the guide states none.
+  {
+    slug: g("Michigan"),
+    state: "Michigan",
+    staffingSlug: s("Michigan"),
+    metaTitle: "How to Become a Substitute Teacher in Michigan (2026)",
+    metaDescription:
+      "Michigan's Daily Substitute Permit: 60 college credits or an associate degree, a $45 permit your school requests in MOECS, and a 90-day limit.",
+    credential: "Daily Substitute Permit (issued by MDE to the employing school, not to you)",
+    minEducation: "60 semester hours of college credit (grade C or better) or an associate degree; bachelor's degree for special education assignments",
+    answer:
+      "To become a substitute teacher in Michigan without a teaching certificate, you need at least 60 semester hours of college credit with grades of C or better, or an associate degree, and you need to be hired by a school. You do not apply for a substitute permit yourself: the Michigan Department of Education (MDE) issues the Daily Substitute Permit to the employing school or district; the school, or a third-party agency it contracts with, applies in MOECS, and the $45 fee is paid in MOECS as part of that application. The school also runs a Michigan State Police criminal history check and an FBI fingerprint check. On the permit you can stay in one assignment for up to 90 consecutive calendar days, and special education assignments require a bachelor's degree.",
+    glance: [
+      { label: "Who issues it", value: "Michigan Department of Education (MDE), to the employing school or district" },
+      { label: "Credential", value: "Daily Substitute Permit (held by the school, not portable between schools, no paper copy); Full-Year Basic Substitute Permit for full-year placements" },
+      { label: "Education", value: "At least 60 semester hours of college credit with grades of C or better, or an associate degree; a bachelor's degree for special education assignments" },
+      { label: "Background check", value: "Michigan State Police criminal history check and FBI fingerprint check, requested by the school" },
+      { label: "Fee", value: "$45 permit fee, charged once a year on the first permit request for a person; the school applies and pays in MOECS" },
+      { label: "Valid for", value: "That school year, to August 31; not renewable, so a new Daily Substitute Permit is needed each school year" },
+      { label: "Limit", value: "No more than 90 consecutive calendar days in one assignment, plus any extension the state approves" },
+      { label: "Apply at", value: "You apply to a school or agency; the school (or its contracted agency) applies in [MOECS](https://www.michigan.gov/mde/services/ed-serv/moecs)" },
+    ],
+    steps: [
+      { title: "Check that you meet the education minimum", body: "You need at least 60 semester hours of satisfactory credit (grade C or better), from one or more accredited two- or four-year colleges, or an associate degree. Under MCL 380.1233 the 60 hours do not need to come from the same school. For special education assignments, MDE requires at least a bachelor's degree." },
+      { title: "Order your official transcripts", body: "For a Daily Substitute Permit the school does not send documents to MDE; it keeps the proof on file for audit. Expect the school or agency to ask for your transcripts so it can verify your credits." },
+      { title: "Get hired by a school, district or substitute agency", body: "MDE: \"Educators themselves cannot apply for permits; only the employing school (or contracted third party agency) can apply for permits to employ non-certified/endorsed individuals.\" Michigan law lets a district or intermediate school district contract with an agency to furnish substitutes (MCL 380.1236a)." },
+      { title: "Complete the state police and FBI checks", body: "Before you start, the school requests a Michigan State Police criminal history check and an FBI criminal records check based on your fingerprints (MCL 380.1230 and 380.1230a). As a substitute applicant you can agree in writing to let districts share the results, so another district may use them instead of running new checks." },
+      { title: "The school applies for your permit in MOECS", body: "A school user applies in the [Michigan Online Educator Certification System](https://www.michigan.gov/mde/services/ed-serv/moecs) and pays the $45 fee. MDE: \"The permit is not valid until it reaches the approved status. This includes the payment process.\" You can confirm an issued permit on MDE's [public credential search](https://mdoe.state.mi.us/MOECS/PublicCredentialSearch.aspx)." },
+    ],
+    sections: [
+      { heading: "Michigan's 90-day limit and longer assignments", body: "A Daily Substitute Permit is for intermittent assignments while the regular teacher is temporarily absent, and it \"is valid for no more than 90 consecutive calendar days in the same assignment\" (Mich. Admin. Code R 390.1142). The school can ask the state for one 90-day extension if you have had a formal satisfactory observation and been assigned a mentor teacher, and the State Superintendent may grant one further emergency extension. Extensions are not available for special education assignments. For a full-year placement, a school can move you to a Full-Year Basic Substitute Permit, which needs the same 60 hours or associate degree, a major, minor, 20 credit hours or a passing test in core subjects, and a mentor; it can be renewed up to three times: the first renewal needs enrollment in a state-approved teacher preparation program, and later renewals need progress in it." },
+      { heading: "Teaching career and technical education", body: "Michigan law has a separate route for substituting in a career and technical education or industrial technology course: a high school diploma or equivalency, expertise in the field as judged by the board, any professional license the field requires, and at least two years of professional experience in the field in the last 10 years (MCL 380.1233(5)(b))." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Michigan?", a: "At least 60 semester hours of college credit with grades of C or better, or an associate degree; a Michigan State Police criminal history check and an FBI fingerprint check; and a Daily Substitute Permit that your school applies for. Special education assignments require a bachelor's degree." },
+      { q: "Do I need a degree to substitute teach in Michigan?", a: "Not a bachelor's degree for most assignments. You need an associate degree or at least 60 semester hours of college credit with grades of C or better. A bachelor's degree is required for special education assignments." },
+      { q: "Can I apply for a Michigan substitute permit myself?", a: "No. MDE issues the permit to the employing school or district, and only the school or its contracted third-party agency can apply. The permit is not portable between schools and there is no paper copy; it shows in MOECS and MDE's public credential search." },
+      { q: "How much does a Michigan substitute permit cost?", a: "The permit fee is $45, charged once a year for the first permit request for a person; further permits of the same type for that person in the same academic year carry no fee. The school applies and pays in MOECS." },
+      { q: "How long can I sub in one Michigan classroom?", a: "Up to 90 consecutive calendar days in the same assignment on a Daily Substitute Permit. The school can request a 90-day extension, and in some cases an emergency extension, but not for special education assignments." },
+      agencyFaq("Michigan", "Michigan law lets districts contract with an agency to furnish substitutes, and MDE allows a contracted third-party agency to apply for the Daily Substitute Permit; the agency must run the same State Police and FBI checks a district would (MCL 380.1236a)."),
+    ],
+    sources: [
+      { label: "MDE, Teacher Permits", url: "https://www.michigan.gov/mde/services/ed-serv/ed-cert/permits-placement/permits" },
+      { label: "MDE, Daily Substitute Permit as a Transition Plan", url: "https://www.michigan.gov/mde/services/ed-serv/ed-cert/permits-placement/permits/daily-permit-transition" },
+      { label: "MDE, Permit Renewals", url: "https://www.michigan.gov/mde/services/ed-serv/ed-cert/permits-placement/permits/renewals" },
+      { label: "MDE, Permits: How They Work", url: "https://www.michigan.gov/mde/services/ed-serv/ed-cert/permits-placement/permits/how-they-work" },
+      { label: "MDE, Certification and Permit Responsibilities", url: "https://www.michigan.gov/mde/services/ed-serv/resources/new-superintendent-resources/certification-and-permit-responsibilities" },
+      { label: "Teacher Certification Code, R 390.1141 and R 390.1142 (PDF)", url: "https://www.michigan.gov/mde/-/media/Project/Websites/mde/educator_services/rules/teacher_cert_code.pdf" },
+      { label: "MCL 380.1233", url: "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1233" },
+      { label: "MCL 380.1230", url: "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1230" },
+      { label: "MCL 380.1230a", url: "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1230a" },
+      { label: "MCL 380.1236a", url: "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1236a" },
+    ],
+  },
+
+
+  // ───────────────────────────── Texas ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/texas.md (tea.texas.gov, tcss.legis.texas.gov, read 2026-12-22).
+  // No fingerprint fee is stated for substitutes on TEA's pages, so the guide states none.
+  {
+    slug: g("Texas"),
+    state: "Texas",
+    staffingSlug: s("Texas"),
+    metaTitle: "How to Become a Substitute Teacher in Texas (2026)",
+    metaDescription:
+      "Texas has no state sub certificate: districts set the rules, every sub passes a TEA fingerprint check, and 30+ day vacancies need an emergency permit.",
+    credential: "No state substitute certificate; districts and charters set qualifications",
+    minEducation: "No state minimum for day-to-day subs; a bachelor's degree for an emergency permit",
+    answer:
+      "Texas has no state substitute teacher certificate. Each school district or open-enrollment charter school sets its own substitute requirements: under state rules, a district that employs an uncertified substitute \"must ensure the individual has the appropriate knowledge and skills to serve in the assignment.\" What the state does require is a national fingerprint-based criminal history check for every district and charter substitute, run through the Texas Education Agency (TEA) and IdentoGO and finished before your first day, plus a Do Not Hire Registry check by the school. If you are filling a vacant position for more than 30 consecutive instructional days, the district has to put you on an emergency permit, which takes a bachelor's degree (trade and industrial education assignments accept specified work experience instead).",
+    glance: [
+      { label: "Who sets the rules", value: "Each school district or charter school (19 TAC §231.1(e))" },
+      { label: "Credential", value: "None for substitutes at state level" },
+      { label: "Education", value: "No state minimum; districts set their own. Emergency permit: bachelor's degree and age 18 (specified work experience instead for trade and industrial education)" },
+      { label: "Background check", value: "National fingerprint check through TEA and IdentoGO (Tex. Educ. Code §22.0836), plus the school's Do Not Hire Registry check" },
+      { label: "Fees", value: "No state fee listed; your district may require you to pay the fingerprint fees (§22.0836(f))" },
+      { label: "Timing", value: "TEA: fingerprint results usually within 5 to 7 days of the appointment" },
+      { label: "Apply at", value: "A school district, charter school or a staffing agency it uses" },
+    ],
+    steps: [
+      { title: "Check the district's requirements", body: "Texas leaves substitute qualifications to each district and charter school, so degree, training and age requirements differ from one ISD to the next. 19 TAC §231.1(e): \"If a school district must employ a substitute teacher who is not certified, the district must ensure the individual has the appropriate knowledge and skills to serve in the assignment.\"" },
+      { title: "Apply to the district, a charter school or an agency", body: "Apply directly or through a staffing agency the school uses. TEA's rules cover agency substitutes by name: \"LEE FAST cannot be used for substitute teachers employed through staffing agencies; these individuals must be fingerprinted through TEA.\"" },
+      { title: "Get fingerprinted through IdentoGO", body: "The school uploads your information to TEA, which pre-enrolls you with IdentoGO; IdentoGO then emails you a link to schedule your fingerprint appointment. TEA says results usually arrive within 5 to 7 days of the appointment. Texas law lets the district require you to pay the fingerprint fees (Tex. Educ. Code §22.0836(f))." },
+      { title: "Clear the checks before your first day", body: "TEA: \"individuals who are required to be fingerprinted must complete the required fingerprint-based background check before beginning work.\" The school also checks TEA's Do Not Hire Registry; anyone marked \"Not Eligible for Hire\" there cannot be hired, and people on the DPS sex offender registry or convicted of a Title V felony against a minor cannot work in schools." },
+      { title: "Know when a long assignment needs a permit", body: "If you fill a vacant position as teacher of record, or for more than 30 consecutive instructional days, the district must apply for an emergency permit within 45 instructional days. You need a bachelor's degree or higher from an accredited institution and must be at least 18 (19 TAC §230.75)." },
+    ],
+    sections: [
+      { heading: "Long-term substitute assignments in Texas", body: "An emergency permit is valid for the rest of the school year, only in the district that requested it, and may not exceed one school year in the same assignment (19 TAC §230.73). The district does not need one when an uncertified substitute covers a certified teacher who will be out more than 30 consecutive instructional days for documented health reasons and plans to return (19 TAC §230.71(i)). Either way, a district that keeps an uncertified teacher in the same classroom for more than 30 consecutive instructional days must send written notice to each student's parent or guardian (Tex. Educ. Code §21.057)." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Texas?", a: "There is no state substitute certificate. Each district or charter school sets its own requirements, and state law requires a national fingerprint-based background check through TEA before you start, plus the school's Do Not Hire Registry check." },
+      { q: "Do I need a degree to be a substitute teacher in Texas?", a: "Not under state rules for day-to-day substitute work; the district decides, and many set their own minimum. You do need a bachelor's degree if a long assignment in a vacant position requires an emergency permit." },
+      { q: "Do I need a substitute teaching certificate in Texas?", a: "No. Texas does not issue one. Districts that hire uncertified substitutes must make sure they have the knowledge and skills for the assignment and keep a list of their substitutes on file (19 TAC §231.1(e))." },
+      { q: "How long does the Texas substitute background check take?", a: "TEA says fingerprint results usually reach it within 5 to 7 days of your IdentoGO appointment. You cannot start work until the check is complete." },
+      agencyFaq("Texas", "TEA's fingerprinting rules name substitutes employed through staffing agencies: they are fingerprinted through TEA."),
+    ],
+    sources: [
+      { label: "19 TAC Chapter 231, Subchapter A (§231.1)", url: "https://tea.texas.gov/laws-and-rules/sbec-rules-tac/sbec-tac-currently-effect/ch231a.pdf" },
+      { label: "TEA, Fingerprinting and Do Not Hire Registry Requirements", url: "https://tea.texas.gov/educators/investigations/fingerprinting/fingerprinting-and-do-not-hire-registry-requirements" },
+      { label: "TEA, Fingerprinting Process for School Districts and Charter Schools (PDF)", url: "https://tea.texas.gov/educators/investigations/fingerprinting/fp-process-guide.pdf" },
+      { label: "Tex. Educ. Code ch. 22 (§22.0836)", url: "https://tcss.legis.texas.gov/resources/ED/htm/ED.22.htm" },
+      { label: "Tex. Educ. Code ch. 21 (§21.057)", url: "https://tcss.legis.texas.gov/resources/ED/htm/ED.21.htm" },
+      { label: "19 TAC Chapter 230, Subchapter F, Permits", url: "https://tea.texas.gov/laws-and-rules/sbec-rules-tac/sbec-tac-currently-effect/ch230f.pdf" },
+      { label: "TEA, A Guide to Emergency Permits for Districts and Charter Schools (PDF)", url: "https://tea.texas.gov/educators/certification/emergency-permits-guide-0.pdf" },
+    ],
+  },
+
+
+  // ───────────────────────────── Delaware ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/delaware.md (delcode.delaware.gov and regulations.delaware.gov, read 2026-12-22; education.delaware.gov returned 403).
+  {
+    slug: g("Delaware"),
+    state: "Delaware",
+    staffingSlug: s("Delaware"),
+    metaTitle: "How to Become a Substitute Teacher in Delaware (2026)",
+    metaDescription:
+      "Delaware short-term subs need no permit, just SBI/FBI fingerprints and a Child Protection Registry check; 12+ weeks needs a Long-Term Substitute Permit.",
+    credential: "No permit for subs under 12 consecutive weeks in one school; Long-Term Substitute Permit for 12+ weeks",
+    minEducation: "No state minimum for short-term subs; high school diploma or equivalent for the Long-Term Substitute Permit",
+    answer:
+      "Delaware does not require a state license or permit for a substitute teacher serving less than 12 consecutive weeks in one school (14 Del. C. § 1204). School districts and charter schools hire substitutes and set their own qualifications. Every substitute still needs Delaware's criminal background check: fingerprints for a Delaware and national check by the State Bureau of Identification (SBI) and the FBI, plus a Child Protection Registry check by the Department of Services for Children, Youth and Their Families (DSCYF). Since August 1, 2026, a long-term substitute who works 12 or more consecutive weeks in one public school needs a Long-Term Substitute Permit from the Delaware Department of Education, unless they already hold a Delaware educator license or another license or permit under Title 24. The permit requires a high school diploma or equivalent, or an associate's degree or higher, and lasts five years.",
+    glance: [
+      { label: "Who sets the rules", value: "Districts and charter schools hire; Delaware Department of Education issues the Long-Term Substitute Permit (14 DE Admin. Code 1523)" },
+      { label: "Credential", value: "None for subs serving less than 12 consecutive weeks in one school; Long-Term Substitute Permit for 12+ consecutive weeks" },
+      { label: "Education", value: "No state minimum for short-term subs. Long-Term Substitute Permit: high school diploma or state-approved equivalent, or an associate's degree or higher" },
+      { label: "Background check", value: "SBI and FBI fingerprints, plus a DSCYF Child Protection Registry check (31 Del. C. § 309)" },
+      { label: "Who pays", value: "You pay the background check costs unless the school chooses to (14 DE Admin. Code 745); the rules set no dollar amount" },
+      { label: "Valid for", value: "Background check: 12 months, or longer if you stay continuously employed. Long-Term Substitute Permit: 5 years, renewable" },
+      { label: "Apply at", value: "A district, charter school or agency; fingerprints at a Delaware State Police troop or a school-arranged appointment" },
+    ],
+    steps: [
+      { title: "Apply to a district, charter school or agency", body: "Delaware districts and charter schools set their own substitute qualifications, so check each school's posting." },
+      { title: "Get fingerprinted for the SBI and FBI check", body: "Once a school tells you that you are a final candidate, go to SBI staff at a Delaware State Police troop that processes school background checks, or to an on-site appointment the school arranges. Some schools ask for the check earlier. The SBI gives you a Verification Form of Processing to show the school." },
+      { title: "Send the results and sign the release", body: "The original check goes to one public school, and the SBI sends you an original of the same information. You sign a Release for Criminal Background Check Information form so that school can confirm the check to other Delaware public schools you apply to." },
+      { title: "Clear the Child Protection Registry check", body: "DSCYF searches the Child Protection Registry as part of the same background check (31 Del. C. § 309)." },
+      { title: "For a long-term assignment, apply for the Long-Term Substitute Permit", body: "If you will work 12 or more consecutive weeks in one public school and hold no Delaware educator license, apply to the Delaware Department of Education with a completed application, disclosure of any criminal convictions, and official transcripts from your highest level of education. Transcripts must come electronically from your employer or your high school, or as sealed paper transcripts; copies are not accepted. If documents are missing 90 days after you apply, the Department may close the application." },
+    ],
+    sections: [
+      { heading: "How long a Delaware background check lasts", body: "A check is valid for 12 months (14 DE Admin. Code 745). A substitute who worked 45 days in the prior school year, in any combination of Delaware public schools, counts as continuously employed and does not need a new check. A check from another state can be accepted if it was run in the last 12 months, includes a federal check, is sent directly to a Delaware public school, and comes with a verification from your recent employer." },
+      { heading: "When the 12-week clock counts", body: "Under the Long-Term Substitute Permit rule, consecutive weeks means working, or expecting to work, every student day in a row, and they count only if you are employed full time by a district or charter school, or hired for a position expected to last at least 12 weeks. The permit lasts five years and can be renewed for additional five-year periods; holders must keep their contact details current in the Delaware Educator Data System (DEEDS)." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Delaware?", a: "For assignments under 12 consecutive weeks in one school, Delaware sets no license or degree requirement; you need the SBI and FBI fingerprint check and the Child Protection Registry check, and the district or charter school sets any other qualifications. For 12 or more consecutive weeks in one school, you also need a Long-Term Substitute Permit unless you hold a Delaware educator license." },
+      { q: "Do I need a degree to substitute teach in Delaware?", a: "Not under state rules. Districts and charter schools may ask for one. The Long-Term Substitute Permit needs a high school diploma or equivalent, or an associate's degree or higher." },
+      { q: "Does Delaware have a substitute teacher license?", a: "No license for short-term subs: Delaware law exempts a substitute serving less than 12 consecutive weeks in one school. Since August 1, 2026, long-term substitutes need the Long-Term Substitute Permit." },
+      { q: "Who pays for the Delaware background check?", a: "You do, unless the school chooses to pay. Delaware's rule says the costs are paid by the person seeking the position and lets public schools use non-state funds to cover them." },
+      agencyFaq("Delaware", "Delaware's background check rule covers contractors in public schools, and the state's Contractor Permit rule says substitutes who work for a contracting agency are not issued a Contractor Permit but may need a Long-Term Substitute Permit."),
+    ],
+    sources: [
+      { label: "14 Del. C. §§ 1202 and 1204", url: "https://delcode.delaware.gov/title14/c012/sc01/index.html" },
+      { label: "14 DE Admin. Code 1523, Long-Term Substitute Permit", url: "https://regulations.delaware.gov/AdminCode/title14/1523" },
+      { label: "14 DE Admin. Code 745, Criminal Background Check for Public School Related Employment", url: "https://regulations.delaware.gov/AdminCode/title14/745" },
+      { label: "14 DE Admin. Code 1526, Contractor Permit", url: "https://regulations.delaware.gov/AdminCode/title14/1526" },
+      { label: "31 Del. C. § 309, Background checks for child-serving entities", url: "https://delcode.delaware.gov/title31/c003/sc01/index.html" },
+    ],
+  },
+
+
+  // ───────────────────────────── Louisiana ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/louisiana.md (legis.la.gov, BESE Bulletins 741 and 746 via doa.la.gov, read 2026-12-22).
+  // BESE's bulletins set no education minimum for substitutes, so the guide names none; fees and timing are not stated anywhere official.
+  {
+    slug: g("Louisiana"),
+    state: "Louisiana",
+    staffingSlug: s("Louisiana"),
+    metaTitle: "How to Become a Substitute Teacher in Louisiana (2026)",
+    metaDescription:
+      "Louisiana has no state substitute certificate: school systems hire, and state law requires fingerprints, a DCFS registry check and a signed disclosure.",
+    credential: "No state substitute certificate; school systems hire",
+    minEducation: "No state minimum in BESE rules; set by the hiring school system",
+    answer:
+      "Louisiana has no state substitute teaching certificate. BESE's certification rules (Bulletin 746) list none, and the teaching authorization, a credential that only showed a cleared criminal background check, stopped being issued on June 14, 2023. You apply to a school system, such as a parish or city school board, a charter school or a nonpublic school, and it sets its own requirements. The state rules for substitutes are about screening: your fingerprints go to the Louisiana Bureau of Criminal Identification and Information before you start (unless you already hold a BESE or Department of Education teaching credential), you cannot be hired with a conviction for a crime listed in R.S. 15:587.1(C) or a listing on the DCFS state central registry on or after August 1, 2018, and you sign a disclosure statement about any past misconduct with students.",
+    glance: [
+      { label: "Who sets the rules", value: "The hiring school system, within La. R.S. 17:15 and BESE Bulletin 741" },
+      { label: "Credential", value: "None for substitutes at state level; teaching authorizations ended June 14, 2023" },
+      { label: "Education", value: "No state minimum in BESE rules; the school system sets its own" },
+      { label: "Background check", value: "Fingerprints to the Louisiana Bureau of Criminal Identification and Information before employment; R.S. 15:587.1(C) crimes and the DCFS state central registry bar hiring" },
+      { label: "Disclosure", value: "A signed DCFS and prior-employer disclosure and release statement before hire (Bulletin 741 §502)" },
+      { label: "Apply at", value: "A parish or city school system, charter school, nonpublic school, or a provider it contracts with" },
+    ],
+    steps: [
+      { title: "Apply to a school system", body: "Apply to the parish or city school system, charter school or nonpublic school where you want to sub, or to a provider it contracts with, and ask for its substitute requirements. BESE's certification bulletin has no substitute certificate, so education and training requirements come from the school system." },
+      { title: "Submit your fingerprints", body: "Each local school board's background-check regulation must include \"the procedure for the submission of a person's fingerprints in a form acceptable to the Louisiana Bureau of Criminal Identification and Information prior to employment of the person\" (R.S. 17:15). You also sign a statement letting that information be released. If you already hold a teaching credential or authorization from BESE or the Department of Education, R.S. 17:15 does not require a new criminal background check unless it was denied, suspended or revoked." },
+      { title: "Sign the disclosure and release statement", body: "Before hiring, the school system has you sign a statement allowing DCFS and your current or previous school employers to disclose any instances of sexual misconduct with students. Bulletin 741: \"An applicant who does not sign the disclosure and release statement cannot be hired.\"" },
+      { title: "Clear Louisiana's hiring bars", body: "A school may not knowingly hire a substitute teacher who has been convicted of, or pled nolo contendere to, a crime listed in R.S. 15:587.1(C), even if adjudication was withheld or a pardon or expungement was granted; who is recorded on the DCFS state central registry on or after August 1, 2018; who submitted fraudulent documentation for a Louisiana teaching certificate or authorization; or who facilitated cheating on a state assessment (R.S. 17:15)." },
+    ],
+    sections: [
+      { heading: "Your reporting duties as a Louisiana substitute", body: "Once you are working, you must report a final conviction or a plea of guilty or nolo contendere to any criminal offense other than a traffic offense, and any DCFS state central registry recordation on or after August 1, 2025, to your employer and the Department of Education within two business days. Bulletin 741 also requires school employees, substitute teachers included, to report an arrest for a crime listed in R.S. 15:587.1, any other sexual offense affecting minors, or a justified child abuse or neglect complaint on file in the central registry within 24 hours. A substitute teacher who fails to report a felony conviction or plea, or a registry recordation, faces a fine of up to $1,000, up to one year in prison, or both (R.S. 17:15)." },
+      { heading: "Resident teachers", body: "If you hold a resident teacher certificate, Bulletin 746 lets you serve as a substitute teacher in your residency school system, as long as it does not get in the way of your residency." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Louisiana?", a: "There is no state substitute certificate. The school system that hires you sets its own requirements, and state law requires fingerprints submitted to the Louisiana Bureau of Criminal Identification and Information before you start, a clean record against the R.S. 15:587.1(C) crimes and the DCFS state central registry, and a signed disclosure and release statement." },
+      { q: "Do I need a teaching certificate to substitute in Louisiana?", a: "No. Louisiana does not issue a substitute certificate, and the teaching authorization that once showed a cleared background check has not been issued since June 14, 2023." },
+      { q: "Do I need a college degree to substitute in Louisiana?", a: "BESE's rules set no education minimum for substitutes. Each school system decides, so check the requirements of the system you apply to." },
+      agencyFaq("Louisiana", "Louisiana law treats people a contractor provides to a school for student services as hired by the school system, so the same fingerprint and registry rules apply."),
+    ],
+    sources: [
+      { label: "La. R.S. 17:15, Criminal history review", url: "https://legis.la.gov/legis/Law.aspx?d=79855" },
+      { label: "LAC 28:CXV, Bulletin 741, Louisiana Handbook for School Administrators (§§501-502)", url: "https://www.doa.la.gov/media/d0vfr3jj/28v115.docx" },
+      { label: "LAC 28:CXXXI, Bulletin 746, Louisiana Standards for State Certification of School Personnel (§§535-536)", url: "https://www.doa.la.gov/media/ebbnvnr2/28v131.docx" },
+    ],
+  },
+
+
+  // ───────────────────────────── Washington, DC ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/washington-dc.md (dcps.dc.gov, joindcps.dc.gov, osse.dc.gov, code.dccouncil.gov, read 2026-12-22).
+  {
+    slug: "how-to-become-a-substitute-teacher-washington-dc",
+    state: "Washington, DC",
+    staffingSlug: "substitute-teacher-staffing-washington-dc",
+    metaTitle: "How to Become a Substitute Teacher in Washington, DC (2026)",
+    metaDescription:
+      "DC has no substitute license. DCPS asks for 60+ college credits and 1-2 years of classroom experience, plus a free background clearance. Every step here.",
+    credential: "No OSSE substitute license; DCPS and each charter school set requirements",
+    minEducation: "DCPS: 60+ college credit hours (in lieu of a degree) and 1-2 years of classroom experience; charters set their own",
+    answer:
+      "Washington, DC does not license substitute teachers. DC Public Schools (DCPS) states that the Office of the State Superintendent of Education (OSSE) stopped issuing substitute teacher licenses in March 2016, and OSSE's credentialing pages list no substitute credential. You qualify with the school system that hires you. DCPS asks substitute applicants for at least 60 college credit hours, in lieu of a conferred degree, and 1 to 2 years of experience working with students in a classroom, plus authorization to work in the U.S. Candidates DCPS selects complete a clearance with fingerprinting and a sex offender registry check, a TB risk assessment and a drug test; DCPS says the background check is free and the clearance lasts two years. Each public charter school sets its own requirements, and DC law requires every school system and its contracted providers to run background and employment history checks before anyone works with students.",
+    glance: [
+      { label: "Who sets the rules", value: "The hiring school system: DCPS or the public charter school (each charter is its own local education agency)" },
+      { label: "Credential", value: "None; OSSE stopped issuing substitute licenses in March 2016" },
+      { label: "Education (DCPS)", value: "60 or more college credit hours in lieu of a conferred degree, and 1-2 years of classroom experience with students (early childhood classroom for ECE subs)" },
+      { label: "Background check (DCPS)", value: "Fingerprinting and a sex offender registry check, plus a TB risk assessment and drug test" },
+      { label: "Fee", value: "DCPS: \"there is no cost associated with obtaining a background check\"" },
+      { label: "Valid for", value: "DCPS clearance: two years from the date on your clearance letter" },
+      { label: "Apply at", value: "[DCPS Substitute Teachers](https://dcps.dc.gov/page/dcps-substitute-teachers), or a charter school directly" },
+    ],
+    steps: [
+      { title: "Choose DCPS or a charter school", body: "DCPS hires substitutes into three positions: Substitute Teacher K-12 (any DCPS school, grades K-12), Substitute Teacher Early Childhood Education (pre-K 3 and pre-K 4 first), and School Building Substitute (full time at one school). Public charter schools hire on their own terms." },
+      { title: "Apply for a DCPS substitute position", body: "Apply through the position links on the [DCPS substitute teachers page](https://dcps.dc.gov/page/dcps-substitute-teachers). A current DCPS principal can also recommend you through Principal's Choice, which skips the interview stage. DCPS's page says the School Building Substitute application is closed for School Year 26-27, except through Principal's Choice." },
+      { title: "Record your interview and mock lesson", body: "DCPS candidates submit a one-way recorded interview on VidCruiter that includes teaching a mock lesson. DCPS reviews completed interviews within 3 weeks." },
+      { title: "Complete onboarding and clearance", body: "Once selected, submit the DCPS Prospective Employee Clearance Application (it includes a TB risk assessment), complete fingerprinting and the sex offender registry check, and take a drug test. Upload Form I-9 (Section 1), identity and work authorization documents, and a transcript showing at least 60 completed college credits; transcripts from outside the U.S. must be evaluated." },
+      { title: "Accept your offer and register for assignments", body: "After clearance, DCPS sends an offer letter. K-12 and early childhood subs then register in SmartFind Express to view and accept jobs; school building subs get their assignments from the school." },
+    ],
+    sections: [
+      { heading: "Staying active in the DCPS pool", body: "DCPS K-12 and early childhood substitutes must work 2 full-day or 4 half-day assignments a month to stay in the pool. Those who don't are separated and must reapply. Your DCPS clearance expires two years from the date on your clearance letter." },
+      { heading: "Charter schools and contractors", body: "Under D.C. Code § 38-951.03, a school system or its contracted service provider may not hire or contract anyone for a position with direct interaction with students until it has collected contact information for the applicant's current employer and any employers in the preceding 20 years where the work involved children, plus a character reference; run a criminal background check; checked with former employers from the past 7 years or the last 3 employers, whichever is longer; and reviewed the National Sex Offender Public Registry and the NASDTEC Clearinghouse." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Washington, DC?", a: "There is no DC substitute license. DCPS asks for at least 60 college credit hours in lieu of a degree, 1 to 2 years of classroom experience with students, U.S. work authorization, and a cleared background check. Charter schools set their own requirements." },
+      { q: "Do I need a degree to substitute teach in DC?", a: "Not for DCPS under its current substitute hiring page, which sets a minimum of 60 completed college credit hours in lieu of a conferred degree, along with 1 to 2 years of classroom experience. An older DCPS FAQ still says a bachelor's degree, so check the posting you apply to. Charter schools may ask for more." },
+      { q: "Do I need a license to substitute in DC?", a: "No. DCPS states that OSSE stopped issuing substitute teacher licenses in March 2016." },
+      { q: "How much does the DCPS background check cost?", a: "Nothing. DCPS says there is no cost for its background check, and the clearance is valid for two years." },
+      agencyFaq("Washington, DC", "DC law applies its hiring checks to a school's contracted service providers, and DCPS requires contractors to complete its clearance before working with students."),
+    ],
+    sources: [
+      { label: "DCPS, Substitute Teachers", url: "https://dcps.dc.gov/page/dcps-substitute-teachers" },
+      { label: "DCPS, Do I need a license to be a substitute teacher?", url: "https://joindcps.dc.gov/faq/do-i-need-license-be-substitute-teacher" },
+      { label: "DCPS, Fingerprinting, Background Check and ID Badge Requirements", url: "https://dcps.dc.gov/page/dcps-fingerprinting-background-check-and-id-badge-processes-and-requirements" },
+      { label: "D.C. Code § 38-951.03", url: "https://code.dccouncil.gov/us/dc/council/code/sections/38-951.03" },
+      { label: "OSSE, Educator Credentialing and Certification", url: "https://osse.dc.gov/ed-credentials" },
+    ],
+  },
+
+
+  // ───────────────────────────── Pennsylvania ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/pennsylvania.md (pa.gov PDE and DHS pages, read 2026-12-22; CSPG 13 modified September 2026).
+  {
+    slug: g("Pennsylvania"),
+    state: "Pennsylvania",
+    staffingSlug: s("Pennsylvania"),
+    metaTitle: "How to Become a Substitute Teacher in Pennsylvania (2026)",
+    metaDescription:
+      "Pennsylvania subs need a certificate, or a bachelor's degree and a school-requested Type 06 permit ($5), plus Act 34, 151 and 114 clearances. Steps here.",
+    credential: "PA or out-of-state teaching certificate, or a Type 06 Day-to-Day Substitute emergency permit requested by the school (Type 04 for long-term)",
+    minEducation: "Bachelor's degree (or foreign equivalency) for an emergency permit",
+    answer:
+      "To substitute in a Pennsylvania public school you need either a Pennsylvania or out-of-state teaching certificate, or a bachelor's degree. Without a certificate, the school that hires you requests an emergency permit from the Pennsylvania Department of Education (PDE): a Type 06 Day-to-Day Substitute permit ($5), or a Type 04 Long-Term Substitute permit ($100) when one assignment will run past 20 consecutive days. You start the request in PDE's TIMS system at the school's request, and the school picks the permit and decides who pays. Every substitute also needs three background clearances, each no more than five years old at hire: the Pennsylvania State Police criminal history (Act 34), the Department of Human Services child abuse clearance (Act 151) and an FBI fingerprint check (Act 114).",
+    glance: [
+      { label: "Who issues it", value: "PDE, at the request of the hiring school; the hiring district sets pay and assignments" },
+      { label: "Credential", value: "Certificate, or emergency permit: Type 06 Day-to-Day Substitute; Type 04 Long-Term Substitute for one assignment over 20 consecutive days" },
+      { label: "Education", value: "Bachelor's or higher degree (or foreign equivalency); U.S. citizenship or legal authorization to work in the U.S." },
+      { label: "Clearances", value: "Act 34 State Police (PATCH), Act 151 child abuse (DHS), Act 114 FBI fingerprints; no more than 5 years old at hire" },
+      { label: "Fees", value: "Type 06 permit $5, Type 04 permit $100 (the school decides who pays); State Police check $22, child abuse clearance $13, FBI fingerprints $27.95" },
+      { label: "Valid for", value: "Day-to-day permit: one school year (first day of the month issued through the last day of summer school); a district can request unlimited reissuances" },
+      { label: "Apply at", value: "A district or school first, then [TIMS](https://www.pa.gov/agencies/education/programs-and-services/educators/certification) at the school's request" },
+    ],
+    steps: [
+      { title: "Contact the district where you want to sub", body: "PDE: \"The hiring district completes the hiring process, including setting the compensation rate and designating assignments.\" Private schools hire substitutes too and may set different requirements." },
+      { title: "Get your three clearances", body: "Request the State Police criminal history online through [PATCH](https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/pennsylvania-access-to-criminal-history-patch) ($22; PDE says \"No Record\" certificates come back immediately about 80% of the time). Apply for the child abuse clearance online through DHS's CWIS portal ($13). For the FBI check, register at [IdentoGO](https://uenroll.identogo.com) with the right PDE service code (1KG6XN for school districts, 1KG6Q9 for charter schools, 1KG6S7 for intermediate units), pay $27.95 and give your UEID number to the school." },
+      { title: "Start the permit request in TIMS", body: "If you are not certified, create a Keystone Login, sign in to TIMS and initiate the emergency permit request, choosing the school you have been in contact with. Note your 7-digit PPID, which schools and PDE use for your account." },
+      { title: "The school chooses the permit and payment", body: "The school selects the permit type (Type 06 for day-to-day work) and the payment method, then submits it to PDE. Transcripts are not sent to PDE for a Type 06 permit unless PDE picks it for audit, but the school keeps your official bachelor's transcript on file." },
+      { title: "Sub within the permit's limits", body: "On a Type 06 permit you can cover one teacher for up to 20 days; past that, the school needs a Type 04 permit. PDE says the 20-day limit is not cumulative, and you can sub for more than one teacher during the year." },
+    ],
+    sections: [
+      { heading: "Long-term substitute assignments", body: "A school may request a Type 04 permit ($100) for a temporary position that will exceed 20 consecutive days when it does not expect to fill the position permanently, such as a medical or maternity leave. It can be reissued one time for the same person in the same subject area per school system. Permits are issued to the school system, not to you, so subbing in several districts can mean several permits. If you stay in the assignment more than 45 days, the school must include you in its induction program (22 Pa. Code 49.16)." },
+      { heading: "Other ways to substitute in Pennsylvania", body: "Certified teachers can sub on a day-to-day permit the school issues locally. Educators with an inactive Pennsylvania certificate can sub up to 180 days a school year in their certificate area(s) without a permit; outside it they need a Type 06 permit. Students enrolled in a Pennsylvania educator preparation program with at least 60 semester hours can sub up to 10 days for one teacher and 20 days a year (Act 86 of 2016). Under Act 20 of 2026, a school can request a Type 09 Classroom Monitor permit for someone at least 25 with 60 semester hours from a regionally accredited Pennsylvania college, or three years as a paraprofessional and a current paraprofessional job, plus clearances and classroom management training at an intermediate unit; monitors deliver planned assignments, cannot plan lessons or grade, and are limited to 20 days in one assignment a year." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Pennsylvania?", a: "A teaching certificate, or a bachelor's degree plus an emergency permit the school requests from PDE; U.S. citizenship or legal authorization to work; and Act 34, Act 151 and Act 114 clearances no more than five years old at hire." },
+      { q: "Do I need a degree to substitute teach in Pennsylvania?", a: "Yes, for a day-to-day emergency permit you need a bachelor's degree. The exceptions are narrow: education students with 60 semester hours (Act 86) and the Type 09 Classroom Monitor permit under Act 20 of 2026, which is a non-teaching role." },
+      { q: "How much does it cost to become a substitute in Pennsylvania?", a: "PDE lists $5 for a Type 06 day-to-day permit and $100 for a Type 04 long-term permit; the school decides who pays and may add its own fees. The clearances cost $22 (State Police), $13 (child abuse) and $27.95 (FBI fingerprints)." },
+      { q: "How long is a Pennsylvania substitute permit valid?", a: "A day-to-day emergency permit is valid for one school year, from the first day of the month it is issued through the last day of summer school, and the district can request unlimited reissuances." },
+      agencyFaq("Pennsylvania", "PDE says the school is responsible for requesting emergency permits for substitutes provided by private agencies or contractors, and PDE applies the Act 114 clearances to independent contractors."),
+    ],
+    sources: [
+      { label: "PDE, Substitute Teaching in Pennsylvania", url: "https://www.pa.gov/agencies/education/programs-and-services/educators/certification/substitute-teaching-in-pennsylvania" },
+      { label: "PDE, CSPG 13 Emergency Permits (modified September 2026)", url: "https://www.pa.gov/agencies/education/programs-and-services/educators/certification/certification-staffing/staffing-guidelines/cspg-13-emergency-permits" },
+      { label: "PDE, Submit an Emergency Permit (TIMS help)", url: "https://www.pa.gov/agencies/education/programs-and-services/educators/certification/help/tims-help/submit-an-emergency-permit" },
+      { label: "PDE, Federal Criminal History Record Information (Act 114)", url: "https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/background-checks" },
+      { label: "PDE, Pennsylvania Access to Criminal History (PATCH)", url: "https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/pennsylvania-access-to-criminal-history-patch" },
+      { label: "DHS, Child Abuse History Certification", url: "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/pa-child-abuse-history-clearance" },
+    ],
+  },
+
+
+  // ───────────────────────────── Illinois ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/illinois.md (isbe.net, ilga.gov, read 2026-12-22).
+  // ISBE states no processing time, so the guide states none. Short-term day limit follows ISBE's page (5 days, 15 under a disaster proclamation).
+  {
+    slug: g("Illinois"),
+    state: "Illinois",
+    staffingSlug: s("Illinois"),
+    metaTitle: "How to Become a Substitute Teacher in Illinois (2026)",
+    metaDescription:
+      "Illinois' ISBE substitute licenses: bachelor's ($50) or associate's/60 hours for Short-Term ($25), applied for in ELIS, then registered, plus fingerprints.",
+    credential: "ISBE Substitute Teaching License or Short-Term Substitute Teaching License",
+    minEducation: "Bachelor's degree, or enrollment in an Illinois approved educator preparation program with at least 90 semester hours completed (Substitute); associate degree or 60 semester hours (Short-Term)",
+    answer:
+      "To become a substitute teacher in Illinois you need a license from the Illinois State Board of Education (ISBE), which you apply for yourself in ELIS, the state's online licensure system. With a bachelor's degree, or enrollment in an Illinois approved educator preparation program with at least 90 semester hours completed, you can get the Substitute Teaching License ($50). With an associate degree or 60 semester hours, you can get the Short-Term Substitute Teaching License ($25), which limits you to five consecutive days per teacher and requires training from the hiring district. Both licenses are valid for five years, must be registered in ELIS before you can work, and the school runs a fingerprint-based Illinois State Police and FBI check when you are hired.",
+    glance: [
+      { label: "Who issues it", value: "Illinois State Board of Education (ISBE)" },
+      { label: "Licenses", value: "Substitute Teaching License; Short-Term Substitute Teaching License (applications accepted through June 30, 2028)" },
+      { label: "Education", value: "Substitute: bachelor's degree, or enrolled in an Illinois approved educator preparation program with 90 semester hours. Short-Term: associate degree or 60 semester hours (100-level or higher)" },
+      { label: "Background check", value: "Fingerprint-based Illinois State Police and FBI check, plus sex offender and violent offender database checks, through the school district or regional superintendent" },
+      { label: "Fees", value: "Application: $50 Substitute, $25 Short-Term. Registration: $10 per year for the Substitute license, free for the Short-Term license" },
+      { label: "Valid for", value: "5 years; the Substitute license renews with payment of registration fees" },
+      { label: "Day limits", value: "Substitute: 90 consecutive paid school days per licensed teacher in a school year. Short-Term: 5 consecutive paid school days per teacher (15 under a declared disaster)" },
+      { label: "Apply at", value: "[ISBE ELIS](https://apps.isbe.net/iwasnet/login.aspx)" },
+    ],
+    steps: [
+      { title: "Pick the license you qualify for", body: "With a bachelor's degree, apply for the Substitute Teaching License. If you are enrolled in an Illinois approved educator preparation program, have recently completed at least 90 semester hours in it, and have a Professional Educator License in pre-completion status in ELIS, you also qualify. With an associate degree or 60 semester hours of 100-level or higher coursework, apply for the Short-Term Substitute Teaching License. If you already hold a valid Professional Educator License, Educator License with Stipulations or paraprofessional license and a bachelor's degree, you can substitute without a separate substitute license." },
+      { title: "Create an ELIS account and apply", body: "Create an account in [ELIS](https://apps.isbe.net/iwasnet/login.aspx) and submit the substitute or short-term substitute application. The fee, $50 for the Substitute license or $25 for the Short-Term license, is charged by credit, debit or prepaid card when you finish." },
+      { title: "Send official transcripts", body: "A transcript is required for the Substitute license. Your college must send official transcripts directly to transcripts@isbe.net, to ISBE in Springfield, or to your Regional Office of Education or Intermediate Service Center. Transcripts you send yourself count only if they arrive in the college's sealed envelope." },
+      { title: "Register your license", body: "Once the license is issued, register it in ELIS. ISBE: \"The license is not valid for employment until these fees are paid.\" Registration is $10 per year for the Substitute license, paid for the license's whole term, and free for the Short-Term license; you register once and can add regions at no cost." },
+      { title: "Get hired and clear the background check", body: "When you apply to a district, you authorize a fingerprint-based criminal history check; the Illinois State Police and FBI send the results to the district, which also checks the Statewide Sex Offender Database and the Statewide Murderer and Violent Offender Against Youth Database (105 ILCS 5/10-21.9). If you want to sub in more than one district, a district may have you authorize the check through the regional superintendent. Districts may charge substitute applicants a fee up to the cost of the check." },
+      { title: "Short-Term license holders: complete district training", body: "ISBE: \"All districts utilizing short-term substitute teachers must provide the teachers with a training prior to employment.\" You complete the hiring district's training before your first assignment." },
+    ],
+    sections: [
+      { heading: "Illinois' day limits for substitutes", body: "On the Substitute Teaching License you cannot teach more than 90 consecutive paid school days for one licensed teacher in the same school year; a substitute who holds a Professional Educator License or Educator License with Stipulations can go to 120. On the Short-Term license the limit is five consecutive paid school days per teacher, or 15 when the state has a disaster proclamation, and a district may not hire a short-term substitute for an absence of six days or more except under a declared public health disaster. If there is no teacher under contract because of an emergency vacancy, a district can use a substitute for up to 30 calendar days per vacant position, with extensions from the regional office of education. Under 105 ILCS 5/21B-20 the Substitute license day limits do not apply in districts organized under Article 34 of the School Code (Chicago)." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Illinois?", a: "An ISBE substitute license, registered in ELIS, and a fingerprint-based state police and FBI check through the hiring district. The Substitute Teaching License needs a bachelor's degree (or 90 semester hours in an Illinois approved preparation program); the Short-Term Substitute Teaching License needs an associate degree or 60 semester hours plus district training." },
+      { q: "Do I need a degree to substitute teach in Illinois?", a: "You need at least an associate degree or 60 semester hours of college coursework for the Short-Term license. The full Substitute Teaching License needs a bachelor's degree, unless you are enrolled in an Illinois approved educator preparation program and have completed 90 semester hours." },
+      { q: "How much does an Illinois substitute license cost?", a: "The application fee is $50 for the Substitute Teaching License and $25 for the Short-Term Substitute Teaching License. Registration, required before the license is valid for employment, is $10 per year for the Substitute license and free for the Short-Term license. The hiring district may also charge you up to the cost of the fingerprint check." },
+      { q: "How long is an Illinois substitute license good for?", a: "Both licenses are valid for five years. The Substitute license renews with payment of registration fees. ISBE accepts Short-Term license applications through June 30, 2028." },
+      agencyFaq("Illinois", "You still need your own ISBE substitute license. Illinois lets districts that cannot find enough substitutes add recruiting firms under an ISBE program; substitutes from a firm meet the same state screening rules and are paid on the same wage scale as the district's own substitutes (105 ILCS 5/2-3.173)."),
+    ],
+    sources: [
+      { label: "ISBE, Substitute Licenses", url: "https://www.isbe.net/Pages/Short-Term-Sub-Teach.aspx" },
+      { label: "ISBE, Licensure Application Process", url: "https://www.isbe.net/Pages/Educator-Licensure-Application.aspx" },
+      { label: "ISBE, License Registration", url: "https://www.isbe.net/Pages/License-Registration.aspx" },
+      { label: "ISBE, Substitute and Paraprofessional License Application Checklist (PDF)", url: "https://www.isbe.net/Documents/Sub-Para-Checklist.pdf" },
+      { label: "105 ILCS 5/21B-20", url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K21B-20" },
+      { label: "105 ILCS 5/10-21.9", url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K10-21.9" },
+      { label: "105 ILCS 5/2-3.173", url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.173" },
+    ],
+  },
+
+
+  // ───────────────────────────── New Mexico ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/new-mexico.md (web.ped.nm.gov pages and the Superintendent Verification Form, read 2026-12-22).
+  // How long the license is valid is deliberately left out: NMPED's page states no term, and 6.63.10 NMAC on srca.nm.gov returned 403 on 2026-12-22.
+  {
+    slug: g("New Mexico"),
+    state: "New Mexico",
+    staffingSlug: s("New Mexico"),
+    metaTitle: "How to Become a Substitute Teacher in New Mexico (2026)",
+    metaDescription:
+      "New Mexico's NMPED Substitute License: diploma or GED, age 18 (21 for grades 9-12), a superintendent's verification, IdentoGO prints and a $50 fee.",
+    credential: "NMPED Substitute License (Pre K-12)",
+    minEducation: "High school diploma or equivalency; age 18 for K-8, 21 to include grades 9-12",
+    answer:
+      "To become a substitute teacher in New Mexico you need a Substitute License (Pre K-12) from the New Mexico Public Education Department (NMPED), unless you are a licensed teacher working in your own field. You need a high school diploma or equivalency and must be at least 18 to sub in grades K-8, or at least 21 to sub in grades K-12 including high school. A school superintendent or designee signs a verification form confirming that you meet one Group B item, such as NMPED's online Foundations in Substitute Teaching Practices course, or two Group A items, such as 60 semester hours of college credit or a substitute teacher workshop. You also register for a Teacher Licensure fingerprint background check with IdentoGO, then apply in NMPED's Online Licensure Portal and pay a $50 non-refundable fee.",
+    glance: [
+      { label: "Who issues it", value: "New Mexico Public Education Department (NMPED), Licensure Bureau" },
+      { label: "License", value: "Substitute License (Pre K-12), a support provider license that can advance from Level 1 to Level 2" },
+      { label: "Education and age", value: "High school diploma or equivalency; 18 for grades K-8, 21 for grades K-12 including 9-12" },
+      { label: "Qualifications", value: "Two Group A items (such as 60 college credit hours, a substitute workshop or classroom observation) or one Group B item (the Foundations in Substitute Teaching Practices course, or a current substitute or teaching license)" },
+      { label: "Background check", value: "IdentoGO registration for \"Teacher Licensure\" (service code 2BH23R); a school employment background is not accepted; valid 24 months" },
+      { label: "Fees", value: "$50 license fee, non-refundable; IdentoGO's fingerprint fee, which NMPED lists as $67 from October 1, 2026" },
+      { label: "Apply at", value: "[NMPED Online Licensure Portal](https://licensureapp.ped.state.nm.us/)" },
+    ],
+    steps: [
+      { title: "Check your age and education", body: "You need a high school diploma or high school equivalency. To sub in grades K-8 you must be at least 18; to sub in grades K-12, including high school, at least 21 (6.63.10.8 NMAC, as stated on NMPED's verification form)." },
+      { title: "Meet the qualification groups", body: "You need two items from Group A or one from Group B. Group A: on-the-job training as a volunteer assistant to a licensed teacher for at least 3 hours a day for 3 days within 12 months before you start; observing at least 3 hours of teaching at the grade level you will serve; a substitute teacher workshop run by, or acceptable to, the employing district; at least 3 hours of substitute teaching in the past three years in a school accredited or recognized by NMPED; relevant paid work in the past three years; at least 60 semester hours of college credit from a regionally accredited college or university; or completing, or being enrolled in, an approved educator preparation course or program. Group B: NMPED's [Foundations in Substitute Teaching Practices](https://nmped.catalog.instructure.com/courses/foundations-in-substitute-teaching-practices) online course, or a current substitute or standard teaching license from a recognized educator licensure agency." },
+      { title: "Get the superintendent's verification form", body: "The superintendent or designee of the district, charter school or private school signs NMPED's Superintendent Verification Form on official letterhead, confirming your age and education and the Group A or B items you meet. Upload documents that prove each item checked." },
+      { title: "Register for fingerprints with IdentoGO", body: "Register at [IdentoGO](https://nm.ue.state.identogo.com/ue) with service code 2BH23R, reason \"Teacher Licensure.\" NMPED: \"A SCHOOL EMPLOYMENT BACKGROUND REPORT WILL NOT BE ACCEPTED IN LIEU OF THE REQUIRED TEACHER LICENSURE BACKGROUND.\" You pay IdentoGO's fee when you register; NMPED lists it as $67 from October 1, 2026. A licensure background report is valid for 24 months." },
+      { title: "Apply and pay $50", body: "Submit the initial application in the [NMPED Online Licensure Portal](https://licensureapp.ped.state.nm.us/) with the verification form and supporting documents, and pay the $50 fee. NMPED fees are non-refundable, and an application and its fee are valid for one year from the date you submit. Applications missing documents are delayed, and NMPED's licensure staff reply by email, so check your spam folder." },
+    ],
+    sections: [
+      { heading: "Renewing a New Mexico substitute license", body: "A renewal also costs $50 and needs a superintendent's recommendation for support providers on district or charter letterhead. NMPED: \"The earliest you can renew same level license is January of expiring year.\" A substitute can advance to Level 2; there is no Level 3. If your Level 1 license has already expired, you apply for a new initial Level 1 license, and if your background check is 24 months old or more and you hold no other valid license, you complete a new Teacher Licensure background." },
+      { heading: "Licensed teachers", body: "If you are a licensed teacher, you do not need a substitute license unless you will teach outside your field." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in New Mexico?", a: "An NMPED Substitute License (Pre K-12): a high school diploma or equivalency, age 18 for grades K-8 or 21 to include grades 9-12, two Group A items or one Group B item verified by a school superintendent, a Teacher Licensure fingerprint check through IdentoGO, and a $50 application fee." },
+      { q: "Do I need a college degree to substitute in New Mexico?", a: "No. The minimum is a high school diploma or equivalency. College credit is one way to qualify: 60 semester hours counts as a Group A item, and NMPED's Foundations in Substitute Teaching Practices online course alone meets Group B." },
+      { q: "How much does a New Mexico substitute license cost?", a: "The license fee is $50 for an initial or renewal application, and it is non-refundable. The IdentoGO fingerprint fee is separate; NMPED lists it as $67 from October 1, 2026." },
+      { q: "Can I use my school district's background check?", a: "No. NMPED requires its own Teacher Licensure background through IdentoGO and does not accept a school employment background report in its place." },
+      agencyFaq("New Mexico", "You still need your own NMPED substitute license, and the initial application needs a verification form signed by a school superintendent or designee."),
+    ],
+    sources: [
+      { label: "NMPED, Substitute License (Pre K-12)", url: "https://web.ped.nm.gov/bureaus/licensure/licensure-requirements/substitute-license-pre-k-12/" },
+      { label: "NMPED, Superintendent Verification Form for initial Educational Assistant and Substitute licensure (PDF, revised 12/19/2025)", url: "https://web.ped.nm.gov/wp-content/uploads/2025/12/SVF-must-be-reproduced-on-official-letterhead.pdf" },
+      { label: "NMPED, Background submission", url: "https://web.ped.nm.gov/bureaus/licensure/background-submission/" },
+      { label: "NMPED, Licensure processing fees", url: "https://web.ped.nm.gov/bureaus/licensure/licensure-processing-fees/" },
+    ],
+  },
+
+
+  // ───────────────────────────── Montana ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/montana.md (rules.mt.gov, mca.legmt.gov, opi.mt.gov, read 2026-12-22).
+  // No fee or processing time for substitutes is stated on the official pages, so the guide states none.
+  {
+    slug: g("Montana"),
+    state: "Montana",
+    staffingSlug: s("Montana"),
+    metaTitle: "How to Become a Substitute Teacher in Montana (2026)",
+    metaDescription:
+      "Montana has no substitute license: nonlicensed subs need a diploma or GED, 3 hours of board-approved training and a fingerprint check. 35-day limit.",
+    credential: "No state substitute license; districts hire (licensed subs get preference)",
+    minEducation: "High school diploma or passing GED score (nonlicensed subs)",
+    answer:
+      "Montana has no state substitute teacher license. The Board of Public Education's rule, ARM 10.55.716, lets school districts use substitutes who \"need not hold a current license,\" though licensed substitutes get preference. If you are not licensed, you need a high school diploma or a passing score on the GED, at least three hours of training approved by the local school board, and a fingerprint-based background check: you take your fingerprints to a qualified law enforcement agency for the district. A substitute can cover a licensed teacher's position for up to 35 consecutive teaching days; after that, the district puts a licensed teacher under contract or seeks an emergency authorization.",
+    glance: [
+      { label: "Who sets the rules", value: "Each school district, within ARM 10.55.716" },
+      { label: "Credential", value: "None for substitutes at state level; licensed subs get preference" },
+      { label: "Education", value: "Nonlicensed subs: high school diploma or passing score on the GED" },
+      { label: "Training", value: "At least three hours, approved by the local board of trustees (nonlicensed subs)" },
+      { label: "Background check", value: "Fingerprint-based state and federal check; prints taken by a qualified law enforcement agency and submitted to the district" },
+      { label: "Day limit", value: "35 consecutive teaching days in an absent licensed teacher's position" },
+      { label: "Apply at", value: "A Montana school district (no state application)" },
+    ],
+    steps: [
+      { title: "Apply to a school district", body: "Montana districts hire substitutes directly; there is no state substitute application. If you hold a Montana teaching license, say so: \"preference shall be given to those substitutes who are properly licensed\" (ARM 10.55.716)." },
+      { title: "Show your diploma or GED", body: "A nonlicensed substitute \"must have received a high school diploma or have attained a passing score on the general education development assessment.\"" },
+      { title: "Get fingerprinted", body: "You present \"a complete set of fingerprints to a qualified law enforcement agency to be submitted to the school district.\" The district may not employ you until state and federal authorities report the results, or until it has done a reference check on you. Montana law also requires a district's student protection policy to clear anyone, whatever their employment status, through a fingerprint-based national check before unsupervised contact with students (MCA 20-3-323)." },
+      { title: "Complete at least three hours of training", body: "Every nonlicensed substitute completes \"a minimum of three hours of training, as approved by the local board of trustees.\" Ask your district which training it approves." },
+      { title: "Take assignments within the 35-day line", body: "You can cover an absent licensed teacher's position for up to 35 consecutive teaching days. Past that, a licensed substitute may be put under contract, or the district places a licensed teacher under contract." },
+    ],
+    sections: [
+      { heading: "After 35 days: contracts and emergency authorizations", body: "If a teacher's absence runs past 35 consecutive teaching days, \"the substitute may be placed under contract if licensed or the local board of trustees shall place a licensed teacher under contract.\" If the board declares in writing to the Superintendent of Public Instruction that no licensed teacher is available, the district pursues an emergency authorization of employment, which is valid for the school fiscal year named on it (MCA 20-4-111). OPI says 2026-27 emergency authorization applications open July 27, 2026; the district, not the substitute, requests it." },
+      { heading: "Convictions the district weighs", body: "A district reviews the fingerprint results under Montana law, and a conviction \"may be considered by the district as grounds for removal from the classroom if the conviction was for a sexual offense, theft, or any other crime meeting the criteria of Title 37, chapter 1, part 2, MCA\" (ARM 10.55.716)." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Montana?", a: "For a nonlicensed substitute: a high school diploma or passing GED score, at least three hours of training approved by the local school board, and a fingerprint-based background check through the district. Licensed substitutes get preference, and a substitute can cover one licensed teacher's position for up to 35 consecutive teaching days." },
+      { q: "Do I need a degree or a license to substitute in Montana?", a: "No. ARM 10.55.716 says substitutes \"need not hold a current license,\" and the state minimum for nonlicensed substitutes is a high school diploma or a passing GED score. Ask your district about its own requirements." },
+      { q: "Does Montana have a substitute teaching certificate?", a: "No. OPI's Educator Licensure page lists no substitute license; districts hire substitutes under the Board of Public Education's rule." },
+      agencyFaq("Montana", "Montana law requires every individual, regardless of employment status with the district, to have completed a fingerprint-based national check, or to have submitted their fingerprint information and had the results reviewed by the district, before unsupervised contact with students (MCA 20-3-323)."),
+    ],
+    sources: [
+      { label: "ARM 10.55.716 (substitute teachers)", url: "https://rules.mt.gov/policy-library-documents/application/pdf/8502ea3695b4fae3273e2830d8374e49c94dc6dedf06f5d27f6669d977a5d02b" },
+      { label: "MCA 20-3-323 (student protection policy)", url: "https://mca.legmt.gov/bills/mca/title_0200/chapter_0030/part_0030/section_0230/0200-0030-0030-0230.html" },
+      { label: "MCA 20-4-111 (emergency authorization of employment)", url: "https://mca.legmt.gov/bills/mca/title_0200/chapter_0040/part_0010/section_0110/0200-0040-0010-0110.html" },
+      { label: "OPI, Educator Licensure", url: "https://opi.mt.gov/Educator-Effectiveness/Educator-Licensure/" },
+    ],
+  },
+
+
+  // ───────────────────────────── Wisconsin ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/wisconsin.md (dpi.wi.gov, docs.legis.wisconsin.gov, read 2026-12-22).
+  // Fee: DPI's fee page sets $135 for every license application except a listed few; the short-term permit is not one of them.
+  {
+    slug: g("Wisconsin"),
+    state: "Wisconsin",
+    staffingSlug: s("Wisconsin"),
+    metaTitle: "How to Become a Substitute Teacher in Wisconsin (2026)",
+    metaDescription:
+      "Wisconsin's DPI Short-Term Substitute Permit: associate degree plus approved sub training, $135 in ELO, 6-8 weeks, 45-day limit. Every step from DPI.",
+    credential: "DPI Three-Year Short-Term Substitute Teacher Permit or Five-Year Substitute License",
+    minEducation: "Associate degree plus DPI-approved substitute training (Short-Term Permit), or junior status in a Wisconsin educator preparation program",
+    answer:
+      "To become a substitute teacher in Wisconsin you need a permit or license from the Department of Public Instruction (DPI), which you apply for yourself in Educator Licensing Online (ELO). Most new substitutes get the Three-Year Short-Term Substitute Teacher Permit: you need an associate degree or higher plus a DPI-approved substitute training program, or you can qualify at age 20 or older as a junior in a Wisconsin educator preparation program with 15 hours of classroom observation. The permit lets you sub in any subject and grade for up to 45 consecutive days in one assignment. DPI's application fee is $135, it runs a background check on every applicant, and reviews often take 6 to 8 weeks.",
+    glance: [
+      { label: "Who issues it", value: "Wisconsin Department of Public Instruction (DPI)" },
+      { label: "Credentials", value: "Three-Year Short-Term Substitute Teacher Permit (any subject and grade, short-term only); Five-Year Substitute License (completed an educator preparation program; long-term in your licensed subject and grade)" },
+      { label: "Education", value: "Permit: associate degree or higher plus approved substitute training; or age 20+, enrolled in a Wisconsin educator preparation program with junior status and 15 hours of classroom observation" },
+      { label: "Background check", value: "DPI background check with a 14-question Conduct and Competency questionnaire; Fieldprint fingerprints if you lived, worked or studied outside Wisconsin in the places DPI lists in the last 20 years" },
+      { label: "Fee", value: "$135 application processing fee ($190 for the Five-Year Substitute License as an out-of-state educator); not refunded if the license cannot be issued (Mastercard, Visa or Discover; no debit cards)" },
+      { label: "Processing", value: "Often 6 to 8 weeks from the time DPI receives the paid application" },
+      { label: "Valid for", value: "Permit: 3 years, renewable. Five-Year Substitute License: 5 years, renewable" },
+      { label: "Apply at", value: "[DPI Educator Licensing Online (ELO)](https://elo.wieducatorlicensing.org/datamart/widpiVoLogin.do)" },
+    ],
+    steps: [
+      { title: "Pick your route", body: "With an associate degree or higher, you take an approved substitute training program and apply for the Three-Year Short-Term Substitute Teacher Permit. DPI says a four-year college student may also request an associate degree from their institution. If you are at least 20 and enrolled in a Wisconsin educator preparation program, with junior status and 15 hours of classroom observation, you can apply instead with the PI-1975 verification form, partly completed by your program. If you have completed an educator preparation program, apply for the Five-Year Substitute License." },
+      { title: "Complete approved substitute training", body: "DPI lists approved trainings from the regional CESAs, WEAC, STEDI (an 85% score is required on its assessment), EDUStaff and Kelly Education, and lets school districts run their own training, verified on form PI-1633. The training covers school policies, age-appropriate teaching, classroom management, health and safety, starting a class, lesson plans, and working with children with disabilities. Keep the signed certificate of completion." },
+      { title: "Check whether you need fingerprints", body: "DPI requires fingerprints if, in the last 20 years after age 17, you worked, lived or attended classes in another U.S. state, a listed U.S. territory, Canada or Great Britain, or if your application address is in one of those places. Fingerprints go only through Fieldprint: book online (no walk-ins) using code FPWIDPITeach, and they are sent to DPI automatically." },
+      { title: "Apply in ELO", body: "Log in to [ELO](https://elo.wieducatorlicensing.org/datamart/widpiVoLogin.do), choose \"1-Teacher Category\", then \"S-Teacher - Short Term Substitute License [T910]\" and \"Teacher: Request Short-term Substitute License [1910]\". Upload official transcripts showing your degree and your training certificate (files of 2MB or less)." },
+      { title: "Answer the Conduct and Competency questions and pay", body: "Finish by completing DPI's 14-question Conduct and Competency questionnaire, which has no save feature and times out after 30 minutes of inactivity, and paying the $135 fee by credit or prepaid card. DPI then runs its background check and reviews the application; check progress under View Transaction Status in ELO." },
+    ],
+    sections: [
+      { heading: "Wisconsin's 45-day limit", body: "Under PI 34.109, \"A school district may employ an individual as a short-term substitute teacher for no more than 45 consecutive days in the same teaching assignment.\" DPI: \"The Three-Year Short-Term Substitute permit does not allow the license holder to be in a long-term substitute assignment.\" For longer leaves you need the Five-Year Substitute License in the subject and grade of the assignment, a full license, or a one-year License with Stipulations the employing district requests, which requires you to enroll in an approved educator preparation program." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Wisconsin?", a: "A DPI substitute permit or license. For the Three-Year Short-Term Substitute Teacher Permit, you need an associate degree or higher plus a DPI-approved substitute training program, or you must be at least 20, enrolled in a Wisconsin educator preparation program with junior status, and have 15 hours of classroom observation. You also pass DPI's background check." },
+      { q: "Do I need a degree to substitute teach in Wisconsin?", a: "You need at least an associate degree for the training route. Students who are 20 or older, enrolled in a Wisconsin educator preparation program and at junior status, with 15 hours of classroom observation, can get the permit before finishing a degree." },
+      { q: "How much does a Wisconsin substitute permit cost?", a: "DPI's application processing fee is $135, and it is not refunded if the license cannot be issued. If you need fingerprints, you also pay Fieldprint for the service when you book." },
+      { q: "How long does it take to get a Wisconsin substitute permit?", a: "DPI says its review often takes 6 to 8 weeks from the time it receives your paid application, and it posts current processing dates for substitute applications on its Check Application Status page." },
+      agencyFaq("Wisconsin", "You still need your own DPI permit or license, and the 45-consecutive-day limit on short-term assignments still applies."),
+    ],
+    sources: [
+      { label: "DPI, Applications for Substitute Licenses and Permits", url: "https://dpi.wi.gov/licensing/apply-educator-license/substitute" },
+      { label: "DPI, Three-Year Short-Term Substitute Teacher Permit", url: "https://dpi.wi.gov/licensing/apply-educator-license/sub-permit" },
+      { label: "DPI, Application directions: associate degree and training", url: "https://dpi.wi.gov/licensing/apply-educator-license/sub-permit/degree-training" },
+      { label: "DPI, Substitute Licenses and Permits FAQ", url: "https://dpi.wi.gov/licensing/apply-educator-license/substitute/faq" },
+      { label: "DPI, Five-Year Substitute License", url: "https://dpi.wi.gov/licensing/apply-educator-license/sub-license" },
+      { label: "DPI, License Application Fees", url: "https://dpi.wi.gov/licensing/apply-educator-license/fees" },
+      { label: "DPI, Check My License Application Status", url: "https://dpi.wi.gov/licensing/check-my-license-application-status" },
+      { label: "DPI, Background Check for Licensure", url: "https://dpi.wi.gov/licensing/background-check" },
+      { label: "DPI, Completing the Fingerprint Requirement", url: "https://dpi.wi.gov/licensing/background-check/fingerprint-requirement" },
+      { label: "DPI, Electronic Fingerprint Submission", url: "https://dpi.wi.gov/licensing/background-check/fingerprint-requirement/submission" },
+      { label: "Wis. Admin. Code PI 34.032", url: "https://docs.legis.wisconsin.gov/document/administrativecode/PI%2034.032" },
+      { label: "Wis. Admin. Code PI 34.033", url: "https://docs.legis.wisconsin.gov/document/administrativecode/PI%2034.033" },
+      { label: "Wis. Admin. Code PI 34.109", url: "https://docs.legis.wisconsin.gov/document/administrativecode/PI%2034.109" },
+    ],
+  },
+
+
+  // ───────────────────────────── New York ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/new-york.md (nysed.gov, read 2026-12-22).
+  {
+    slug: g("New York"),
+    state: "New York",
+    staffingSlug: s("New York"),
+    metaTitle: "How to Become a Substitute Teacher in New York (2026)",
+    metaDescription:
+      "New York issues no sub certificate: SAVE fingerprints ($107.50), the 40-day limit for uncertified subs, and NYC's own license. Each step, from NYSED.",
+    credential: "No NYSED substitute certificate; NYC DOE requires its own substitute teacher license",
+    minEducation: "No state minimum; districts may require a degree or teaching certificate",
+    answer:
+      "New York State does not issue a substitute teaching certificate. To substitute you apply to a school district, BOCES, charter school or agency, and clear a SAVE Law fingerprint background check through IdentoGO ($107.50). The state sets no minimum education, but districts may require a college degree or a teaching certificate. Your certification status decides how long you can work: certified teachers, and people taking at least six semester hours a year toward certification, can sub for any number of days, while everyone else is limited to 40 days in a school or BOCES in a school year unless the superintendent certifies an extension. New York City is different: NYC Department of Education substitutes need a NYCDOE substitute teacher license.",
+    glance: [
+      { label: "Who sets the rules", value: "NYSED Office of Teaching Initiatives (Commissioner's Regulation 80-5.4); districts may add requirements" },
+      { label: "Credential", value: "None from NYSED. NYC DOE requires a NYCDOE substitute teacher license" },
+      { label: "Education", value: "No state minimum; districts may require a college degree or a valid teaching certificate" },
+      { label: "Background check", value: "SAVE Law fingerprint check through IdentoGO, run by DCJS and the FBI; results go to TEACH" },
+      { label: "Fee", value: "$107.50 fingerprint fee ($75 DCJS, $15 FBI, $17.50 IDEMIA)" },
+      { label: "Day limit", value: "40 days per school or BOCES per school year if you are neither certified nor working toward certification; up to 90 or beyond with a superintendent's certification" },
+      { label: "Apply at", value: "A school district, BOCES, charter school or agency; fingerprints at [IdentoGO](https://uenroll.identogo.com/workflows/14ZGR7)" },
+    ],
+    steps: [
+      { title: "Check the district's local requirements", body: "NYSED: \"School districts may impose additional local requirements for individuals who are employed as substitute teachers. For example, they may require valid teacher certification, or a college degree, as a condition of employment.\" In New York City, NYC DOE substitutes need a NYCDOE substitute teacher license." },
+      { title: "Know which substitute category you are in", body: "Certified teachers can sub in any capacity for any number of days. So can people without a certificate who are taking college coursework toward certification at a rate of at least six semester hours a year. If you are neither, you can work no more than 40 days in a school or BOCES in a school year." },
+      { title: "Apply to a school, BOCES or agency", body: "There is no state substitute application. The school, BOCES or charter school where you will work requests your fingerprint clearance in TEACH, NYSED's online system." },
+      { title: "Get fingerprinted through IdentoGO", body: "Schedule with IdentoGO (IDEMIA) online or at 877-472-6915. NYSED lists service code 14ZGR7 for school employment clearance and 14ZGQT for certification; ask the school which one to use. The fee is $107.50. These links are not for NYC DOE employment, which has its own process." },
+      { title: "Wait for clearance in TEACH", body: "NYSED says that with no criminal history, clearance is generally automatic within 24 hours of the state receiving your fingerprint response. No letter is sent; the school sees your status in TEACH. If you were fingerprinted after July 1, 2001 and your prints were submitted to NYSED under the SAVE Law, you do not need to be fingerprinted again." },
+    ],
+    sections: [
+      { heading: "New York's 40-day and 90-day rules", body: "If you hold no certificate and are not working toward one, the limit is 40 days in a school or BOCES in a school year. You can work up to 90 days if the superintendent certifies that a good faith recruitment search found no appropriately certified teacher, and beyond 90 days if the superintendent also certifies that you are needed to work with a specific class or group of students until the end of the school year. Certified subs, and subs working toward certification, who work more than 40 days for one district or BOCES in a year must be in the area they are certified in or seeking certification in." },
+      { heading: "Substituting in New York City", body: "NYSED: \"The New York City Department of Education (NYCDOE) requires that substitute teachers employed by NYCDOE hold a NYCDOE substitute teacher license.\" NYC DOE also fingerprints through its own process, not the state IdentoGO links. If NYC DOE fingerprinted you after July 1, 1990, it can forward your results to NYSED with the OSPRA 104 form instead of a second set of prints." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in New York?", a: "NYSED issues no substitute certificate. You need SAVE Law fingerprint clearance and whatever your district requires, which can include a college degree or a teaching certificate. Your certification status sets your day limit: 40 days per school or BOCES per year if you are neither certified nor taking at least six semester hours a year toward certification." },
+      { q: "Do I need a degree to be a substitute teacher in New York?", a: "Not under state rules, which set no minimum education. NYSED says districts may require a college degree or a valid teaching certificate, so check each district's requirements." },
+      { q: "Do I need a substitute teaching license in New York?", a: "Not from New York State. NYSED does not issue substitute teaching certificates. New York City is the exception: NYC Department of Education substitutes need a NYCDOE substitute teacher license." },
+      { q: "How much does it cost?", a: "The SAVE fingerprint fee is $107.50: $75 to DCJS, $15 to the FBI and $17.50 to IDEMIA. NYSED notes that schools and contract service providers may pay it for you." },
+      { q: "How long does it take?", a: "NYSED says that with no criminal history, fingerprint clearance is generally automatic within 24 hours of the state receiving your fingerprint response. A criminal history or rejected prints takes longer." },
+      agencyFaq("New York", "NYSED's fingerprinting chart covers people that contract service providers place in a school, so you clear the same SAVE check, and the school's day limits still apply to your assignments."),
+    ],
+    sources: [
+      { label: "NYSED, Substitute Teaching", url: "https://www.nysed.gov/teaching-initiatives/substitute-teaching" },
+      { label: "NYSED, About OSPRA (SAVE Law)", url: "https://www.nysed.gov/educator-integrity/about-ospra" },
+      { label: "NYSED, Fingerprint Process", url: "https://www.nysed.gov/educator-integrity/fingerprint-process" },
+      { label: "NYSED, Who Must Be Fingerprinted Charts", url: "https://www.nysed.gov/educator-integrity/who-must-be-fingerprinted-charts" },
+      { label: "NYSED, Fingerprint FAQs", url: "https://www.nysed.gov/educator-integrity/fingerprint-frequently-asked-questions-faqs" },
+      { label: "NYSED, New York City Fingerprinting for School Employment", url: "https://www.nysed.gov/educator-integrity/new-york-city-fingerprinting-school-employment" },
+    ],
+  },
+
+
+  // ───────────────────────────── Virginia ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/virginia.md (law.lis.virginia.gov and townhall.virginia.gov, read 2026-12-22; doe.virginia.gov refused automated reads).
+  {
+    slug: g("Virginia"),
+    state: "Virginia",
+    staffingSlug: s("Virginia"),
+    metaTitle: "How to Become a Substitute Teacher in Virginia (2026)",
+    metaDescription:
+      "Virginia has no sub license: age 18, a high school diploma, fingerprints and a child abuse registry check, plus a degree past 90 days in a vacancy.",
+    credential: "No state license; each local school board sets qualifications",
+    minEducation: "High school diploma or approved equivalency exam, age 18",
+    answer:
+      "Virginia does not license substitute teachers. State law calls them temporarily employed teachers and sets a floor: you must be at least 18 and hold a high school diploma or have passed a high school equivalency exam approved by the Board of Education. Each local school board then sets its own qualifications, which can be higher, especially for long-term subs. To be hired you are fingerprinted through the Central Criminal Records Exchange and the FBI, and the school board searches the state's child abuse and neglect registry. If you fill a vacant teaching position for more than 90 teaching days, current law generally requires a bachelor's degree.",
+    glance: [
+      { label: "Who sets the rules", value: "Va. Code 22.1-302 sets the floor; each local school board sets its own qualifications" },
+      { label: "Credential", value: "None. A temporarily employed teacher is not required to be licensed by the Board" },
+      { label: "Education", value: "High school diploma or Board-approved high school equivalency exam; bachelor's degree generally required past 90 teaching days in a vacancy" },
+      { label: "Age", value: "18 or older" },
+      { label: "Background check", value: "Fingerprints through the Central Criminal Records Exchange to the FBI; Department of Social Services child abuse and neglect registry search" },
+      { label: "Fees", value: "Not set in the statutes; the school board may pay or ask you to pay for fingerprints and the registry search" },
+      { label: "Apply at", value: "A school division, or a contractor that places substitutes with one" },
+    ],
+    steps: [
+      { title: "Meet the state floor", body: "Va. Code 22.1-302: temporarily employed teachers \"shall be at least 18 years of age and shall hold a high school diploma or have passed a high school equivalency examination approved by the Board.\"" },
+      { title: "Check the division's own qualifications", body: "Local school boards \"shall (i) establish employment qualifications for temporarily employed teachers that may exceed these requirements\" and must seek to ensure that long-term substitutes exceed the baseline. Many divisions ask for more than the state minimum." },
+      { title: "Apply and answer the conviction and child abuse questions", body: "Every school board's application asks you to certify whether you have been convicted of certain crimes and, for jobs with direct student contact, that you have not been the subject of a founded case of child abuse and neglect (Va. Code 22.1-296.1)." },
+      { title: "Get fingerprinted", body: "Once offered the job, you submit fingerprints that go through the Central Criminal Records Exchange to the FBI, whether the job is full time or part time, permanent or temporary (Va. Code 22.1-296.2). The school board may pay all or part of the cost or ask you to." },
+      { title: "Consent to the child abuse registry search", body: "For jobs with direct student contact, you give written consent for a search of the Department of Social Services registry, plus each state you lived in during the past five years (Va. Code 22.1-296.4). The state answers the school board within 10 business days when there is no match." },
+    ],
+    sections: [
+      { heading: "Long-term subs and vacancies in Virginia", body: "Under the version of Va. Code 22.1-302 in effect until July 1, 2027, a substitute can fill a vacant teaching position for no longer than 180 teaching days in a school year unless the Superintendent of Public Instruction approves more case by case. If you fill a vacancy for more than 90 teaching days, you generally need a bachelor's degree (technical professional courses are an exception), and the school board must put a professional development plan with mentoring and coaching in place, plus a licensure timeline if you want to become licensed. The version taking effect July 1, 2027 sets the vacancy limit at 90 teaching days." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Virginia?", a: "Age 18 and a high school diploma or Board-approved equivalency exam, plus whatever your school division requires. You are fingerprinted through the Central Criminal Records Exchange and the FBI, and the division searches the child abuse and neglect registry." },
+      { q: "Do you need a license to substitute teach in Virginia?", a: "No. Va. Code 22.1-302 says a temporarily employed teacher is not required to be licensed by the Board of Education." },
+      { q: "Do I need a college degree to substitute in Virginia?", a: "Not for most substitute work: the state minimum is a high school diploma or equivalency. A bachelor's degree is generally required to fill a vacant teaching position for more than 90 teaching days, and divisions can set a higher bar for any substitute." },
+      { q: "How much does it cost to become a substitute in Virginia?", a: "The statutes set no fee. They let the school board pay for fingerprinting and the registry search or require you to pay all or part of it, so ask the division." },
+      agencyFaq("Virginia", "Virginia law has school boards that contract for services with direct student contact get the contractor's certification about each person's criminal record (Va. Code 22.1-296.1)."),
+    ],
+    sources: [
+      { label: "Va. Code 22.1-302, qualifications of temporarily employed teachers", url: "https://law.lis.virginia.gov/vacode/title22.1/chapter15/section22.1-302/" },
+      { label: "Va. Code 22.1-296.2, fingerprinting", url: "https://law.lis.virginia.gov/vacode/title22.1/chapter15/section22.1-296.2/" },
+      { label: "Va. Code 22.1-296.1, conviction and child abuse certifications", url: "https://law.lis.virginia.gov/vacode/title22.1/chapter15/section22.1-296.1/" },
+      { label: "Va. Code 22.1-296.4, child abuse and neglect registry search", url: "https://law.lis.virginia.gov/vacode/title22.1/chapter15/section22.1-296.4/" },
+      { label: "Va. Code 22.1-299, substitutes without a license", url: "https://law.lis.virginia.gov/vacode/title22.1/chapter15/section22.1-299/" },
+      { label: "Virginia Board of Education, Guidelines Pertaining to the Employment of Substitute Teachers", url: "https://www.townhall.virginia.gov/L/ViewGDoc.cfm?gdid=4890" },
+    ],
+  },
+
+
+  // ───────────────────────────── Utah ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/utah.md (le.utah.gov, schools.utah.gov, read 2026-12-22).
+  // USBE's substitute rule R277-508 is on its repealed list; no fee amount or processing time is stated, so the guide states none.
+  {
+    slug: g("Utah"),
+    state: "Utah",
+    staffingSlug: s("Utah"),
+    metaTitle: "How to Become a Substitute Teacher in Utah (2026)",
+    metaDescription:
+      "Utah has no state substitute license: districts hire licensed or non-licensed subs after an FBI and BCI fingerprint check. What changed in May 2026.",
+    credential: "No state substitute license; districts hire licensed or non-licensed subs",
+    minEducation: "No state minimum; districts set their own",
+    answer:
+      "Utah has no state substitute teacher license. Under Utah Code 53E-6-901, a substitute teacher can be a licensed or non-licensed person employed by a school district, and districts must prioritize licensed educators when they are available. What the state does require is a fingerprint-based background check by the FBI and Utah's Bureau of Criminal Identification before your first day, and you cannot substitute if you are ineligible to hold a Utah educator license or your license is suspended or revoked. Since May 6, 2026, a long-term substitute no longer needs a teaching license, and the old 20-day yearly limit on non-licensed substitutes is gone. Each district sets its own education and training requirements.",
+    glance: [
+      { label: "Who sets the rules", value: "Each school district, within Utah Code 53E-6-901" },
+      { label: "Credential", value: "None for substitutes at state level; licensed educators get priority" },
+      { label: "Education", value: "No state minimum; each district sets its own" },
+      { label: "Background check", value: "Fingerprint-based check by the FBI and Utah's Bureau of Criminal Identification before employment, plus ongoing monitoring unless the district exempts temporary workers (Utah Code 53G-11-402)" },
+      { label: "Fee", value: "A district or charter school may not make non-licensed staff, contract staff or volunteers pay the background check fee (Utah Code 53G-11-402)" },
+      { label: "Day limits", value: "None in state law since May 6, 2026; long-term substitutes no longer need a license" },
+      { label: "Apply at", value: "A school district or charter school (or a staffing service working for one)" },
+    ],
+    steps: [
+      { title: "Apply to a district or a staffing service", body: "There is no state substitute application. School districts hire substitutes directly, and Utah's background-check law also covers people a staffing service places at a school under a contract (Utah Code 53G-11-401 and 53G-11-402). Each district sets its own education, training and interview requirements." },
+      { title: "Consent to the fingerprint background check", body: "Before you can work, the district or charter school collects your identifying information and your consent for \"an initial fingerprint-based background check by the FBI and the bureau\" (Utah's Bureau of Criminal Identification), plus ongoing monitoring. A district may exempt temporary workers from ongoing monitoring by policy." },
+      { title: "Know who pays", body: "Utah law says a district or charter school may not make non-licensed staff, people working at the school under a contract, or volunteers pay the fee for the check (Utah Code 53G-11-402)." },
+      { title: "Check that nothing disqualifies you", body: "You may not serve as a substitute if you are ineligible to hold a Utah educator license, or if your license has been suspended or revoked and the restrictions in Utah Code 53E-6-604.5 apply to you (Utah Code 53E-6-901)." },
+      { title: "Start taking assignments", body: "Once you clear, you can take assignments. If you hold a Utah educator license, say so: districts must prioritize licensed educators when they are available." },
+    ],
+    sections: [
+      { heading: "What changed in 2026", body: "S.B. 52 (2026) took effect May 6, 2026. It \"removes the requirement for a teaching license for a long-term substitute\" and struck the old rule that a non-licensed substitute could fill a teacher's position for no more than 20 days a school year unless a licensed educator was unavailable. USBE's Educator Qualifications page now notes that long-term substitutes \"are not required to have a valid license.\" The State Board's former substitute rule, R277-508, is on USBE's list of repealed rules." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Utah?", a: "State law sets three: a fingerprint-based FBI and Utah Bureau of Criminal Identification background check before you start, eligibility to hold a Utah educator license (no disqualifying suspension or revocation), and districts must put licensed educators first when available. Everything else, including education and training, is set by the hiring district." },
+      { q: "Do I need a degree or a license to substitute in Utah?", a: "No state law requires either. Utah defines a substitute as a licensed or non-licensed individual, and since May 6, 2026 long-term substitutes do not need a license either. Your district may set its own education minimum." },
+      { q: "Who pays for the Utah background check?", a: "Utah Code 53G-11-402 says a district or charter school may not make non-licensed staff or people working at the school under a contract pay the background check fee." },
+      agencyFaq("Utah", "Utah's background-check law covers people a staffing service places at a school under a contract, and they clear the same FBI and Bureau of Criminal Identification check before they start."),
+    ],
+    sources: [
+      { label: "Utah Code 53E-6-901 (substitute teachers, effective 5/6/2026)", url: "https://le.utah.gov/xcode/Title53E/Chapter6/C53E-6-S901_2026050620260506.html" },
+      { label: "Utah S.B. 52 (2026), enrolled", url: "https://le.utah.gov/Session/2026/bills/enrolled/SB0052.pdf" },
+      { label: "Utah Code 53G-11-401 (definitions)", url: "https://le.utah.gov/xcode/Title53G/Chapter11/C53G-11-S401_2024050120240501.html" },
+      { label: "Utah Code 53G-11-402 (background checks)", url: "https://le.utah.gov/xcode/Title53G/Chapter11/C53G-11-S402_2024050120240501.html" },
+      { label: "USBE, Educator Qualifications", url: "https://schools.utah.gov/licensing/educatorqual" },
+      { label: "USBE, Repealed Education Rules", url: "https://schools.utah.gov/adminrules/administrativerules/repeals" },
+    ],
+  },
+
+
+  // ───────────────────────────── Connecticut ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/connecticut.md (portal.ct.gov/sde and cga.ct.gov, read 2026-12-22).
+  {
+    slug: g("Connecticut"),
+    state: "Connecticut",
+    staffingSlug: s("Connecticut"),
+    metaTitle: "How to Become a Substitute Teacher in Connecticut (2026)",
+    metaDescription:
+      "Connecticut subs need a bachelor's degree (a district can request a waiver), a DCF registry check and fingerprints; long-term subs need 12 credits.",
+    credential: "No certificate for daily subs; CSDE waiver or long-term substitute authorization requested by the district",
+    minEducation: "Bachelor's degree (waivable at a superintendent's request)",
+    answer:
+      "Connecticut does not require a teaching certificate to substitute, but state law requires a bachelor's degree. If you do not have one, the district that wants to hire you can ask the Connecticut State Department of Education (CSDE) for a waiver based on your experience with school-age children; it is good only in that district and expires June 30. You are hired by a district, which checks the Department of Children and Families child abuse and neglect registry before hiring you, runs state and national criminal history checks within 30 days, and puts you on its substitute list. A district can keep you in the same assignment for up to 60 school days; past that it needs a long-term substitute authorization, which requires a bachelor's degree and 12 credits in the subject.",
+    glance: [
+      { label: "Who sets the rules", value: "C.G.S. 10-145; CSDE Bureau of Educator Standards and Certification" },
+      { label: "Credential", value: "None for daily subs. District-requested no-degree waiver, or a long-term substitute authorization (Form ED 175) past 60 school days" },
+      { label: "Education", value: "Bachelor's degree, unless the Commissioner waives it at the superintendent's request. Long-term: bachelor's plus 12 semester hours in the subject" },
+      { label: "Background check", value: "DCF child abuse and neglect registry before hire; state and national criminal history checks within 30 days of employment" },
+      { label: "Valid for", value: "Waivers and long-term authorizations: one school year, expiring June 30" },
+      { label: "Apply at", value: "A Connecticut school district; the district submits any waiver or ED 175 to CSDE" },
+    ],
+    steps: [
+      { title: "Check that you meet the degree rule", body: "C.G.S. 10-145: no one may be employed as a substitute teacher unless they hold \"a bachelor's degree, provided the Commissioner of Education may waive such requirement for good cause upon the request of a superintendent of schools.\" CSDE adds: \"Teaching certificates are not required for subs.\"" },
+      { title: "Apply to a district", body: "Before offering you a job with direct student contact, the district asks you to list past school employers and any other employers where you had contact with children, and authorize it to contact them, and it reviews your employment history (C.G.S. 10-222c). It then places you on its list of employable substitutes; a district cannot hire a substitute who is not on that list." },
+      { title: "If you have no bachelor's degree, the district requests a waiver", body: "The district submits CSDE's [online application](https://sdect.co1.qualtrics.com/jfe/form/SV_6g3hHjOYGL7PgP4) describing your experience with school-age children and gets approval by email. CSDE: \"A substitute permit can only be issued for the district in which the applicant is working.\" Waivers last one school year, expire June 30, and need a new application each year." },
+      { title: "Clear the registry and criminal history checks", body: "You must clear a Department of Children and Families child abuse and neglect registry check before you are hired, and state and national criminal history checks within 30 days of starting (C.G.S. 10-221d). If the district asks, a regional educational service center arranges your fingerprinting." },
+      { title: "For a long-term assignment, the district files ED 175", body: "Past 60 school days in the same assignment, the district submits [Form ED 175](https://portal.ct.gov/-/media/SDE/Certification/Forms/ed_175.pdf) with your official transcripts showing a bachelor's degree and at least 12 semester hours in the subject, plus a letter on its search for a certified teacher. The authorization expires June 30." },
+    ],
+    sections: [
+      { heading: "Connecticut's 60-day line", body: "\"A local or regional board of education may employ a person as a substitute teacher in the same assignment without a substitute authorization issued by the Department of Education for a period not to exceed sixty school days\" (C.G.S. 10-145). CSDE treats any position lasting over 60 days in a school year as long-term. For occupational or trade subjects that do not require a bachelor's degree, Form ED 175 asks for verification of eight years of occupational experience instead." },
+      { heading: "Background checks that carry over", body: "State and national criminal history checks done within one year before you start with a new district count for that district. A district need not re-check a substitute it employs at least one day every school year, but each substitute must be checked at least once every five years (C.G.S. 10-221d)." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Connecticut?", a: "A bachelor's degree (a district can ask the Commissioner to waive it), a place on the hiring district's substitute list after an employment-history review, a DCF child abuse and neglect registry check before hire, and state and national criminal history checks within 30 days. No teaching certificate is required." },
+      { q: "Can you substitute teach in Connecticut without a degree?", a: "Yes, if the district that wants to hire you requests a waiver from CSDE, describing your experience with school-age children. The waiver is good only in that district and expires June 30 each year." },
+      { q: "Do I need a teaching certificate or license to sub in Connecticut?", a: "No. CSDE says teaching certificates are not required for subs. A district does need a CSDE long-term substitute authorization to keep you in the same assignment beyond 60 school days." },
+      { q: "What do long-term substitutes need in Connecticut?", a: "A bachelor's degree and 12 semester hours in the subject, filed by the district on Form ED 175 with official transcripts. The authorization lasts until June 30 of that school year." },
+      agencyFaq("Connecticut", "Connecticut's hiring-history law covers contracted positions too. If you come through an agency, the agency collects your employment history, contacts your past school employers, and forwards any finding of abuse, neglect or sexual misconduct to the district, which decides whether you may work with students (C.G.S. 10-222c(g))."),
+    ],
+    sources: [
+      { label: "CSDE, What are the requirements for hiring substitute teachers?", url: "https://portal.ct.gov/sdecertification/knowledge-base/articles/school-districts/what-are-the-requirements-for-hiring-substitute-teachers" },
+      { label: "CSDE, Form ED 175 (PDF)", url: "https://portal.ct.gov/-/media/SDE/Certification/Forms/ed_175.pdf" },
+      { label: "C.G.S. 10-145 (chapter 166)", url: "https://www.cga.ct.gov/current/pub/chap_166.htm" },
+      { label: "C.G.S. 10-221d and 10-222c (chapter 170)", url: "https://www.cga.ct.gov/current/pub/chap_170.htm" },
+    ],
+  },
+
+
+  // ───────────────────────────── Idaho ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/idaho.md (sde.idaho.gov, legislature.idaho.gov, adminrules.idaho.gov, read 2026-12-22).
+  // Idaho SDE states no processing time for the background check, so the guide states none.
+  {
+    slug: g("Idaho"),
+    state: "Idaho",
+    staffingSlug: s("Idaho"),
+    metaTitle: "How to Become a Substitute Teacher in Idaho (2026)",
+    metaDescription:
+      "Idaho has no substitute license: districts hire, and you need the SDE fingerprint check ($37) within 5 days of starting. It carries statewide for 5 years.",
+    credential: "No state substitute license; districts hire, statewide substitute list",
+    minEducation: "No state minimum; districts set their own",
+    answer:
+      "Idaho has no state substitute teacher license. School districts hire substitutes and set their own qualifications. What the state requires is a background investigation check through the Idaho Department of Education: a fingerprint check against Idaho State Police records, the FBI and the statewide sex offender registry. You submit an Idaho Department of Education fingerprint card no later than five days after your first day of work or unsupervised contact with students, whichever comes first, and you pay the $37 fee. Once one district signs you onto the statewide substitute list, you can substitute in any Idaho district for five years from the fingerprint processing date.",
+    glance: [
+      { label: "Who sets the rules", value: "Each school district; the Idaho Department of Education runs the background check" },
+      { label: "Credential", value: "None for substitutes at state level; a statewide substitute list" },
+      { label: "Education", value: "No state minimum; each district sets its own" },
+      { label: "Background check", value: "Fingerprints checked by the Idaho State Police Bureau of Criminal Identification, the FBI and the statewide sex offender registry" },
+      { label: "Fee", value: "$37.00 for employment (Idaho Department of Education, from October 1, 2026); non-refundable" },
+      { label: "Deadline", value: "No later than 5 days after your first day of work or unsupervised contact with students" },
+      { label: "Valid for", value: "5 years on the statewide substitute list, from the fingerprint card processing date" },
+      { label: "Apply at", value: "A school district; fingerprint cards from the [Idaho Department of Education](https://www.sde.idaho.gov/about-us/departments/educator-certification/background-investigation-check/)" },
+    ],
+    steps: [
+      { title: "Apply to a district", body: "There is no state substitute application. Districts hire substitutes and set their own education and training requirements." },
+      { title: "Get an Idaho fingerprint card", body: "You must use an Idaho Department of Education fingerprint card. Email fingerprintrequest@sde.idaho.gov with your mailing address (packets are mailed within five business days), or pick one up at 650 W. State St, Second Floor, Monday to Friday, 8am to 5pm. Districts and universities with a scanner tied to the department can also take digital prints." },
+      { title: "Have your prints rolled", body: "Take the packet to any police department or sheriff's office, in or outside Idaho, or another facility with trained fingerprinting staff. Have them complete Section II and sign and date the Fingerprint Card Verification Form." },
+      { title: "Submit the card, forms and fee on time", body: "Send the fingerprint card, the Identification Verification Form and the Background Investigation Check (BIC) Form with the $37 fee, by check or money order payable to the Idaho Department of Education (credit and debit cards, or exact cash, accepted for walk-in packets only). Idaho Code 33-512 requires it no later than five days after your first day of work or unsupervised contact with students, and says the person checked pays the cost." },
+      { title: "Get on the statewide substitute list", body: "\"Only one district needs to sign the form to add you to the list, which allows you to be a substitute teacher in any Idaho district.\" You stay on it for five years from the fingerprint card processing date." },
+    ],
+    sections: [
+      { heading: "Who counts as a substitute, and what bars you", body: "For background checks, Idaho counts anyone \"paid a substitute teacher wage for one (1) day or more during a school year\" as a substitute teacher. Anyone convicted of a felony listed in Idaho Code 33-1208(2) \"shall not be hired.\" If a card is rejected, a law enforcement agency must take a new one, and both cards must reach the department within 30 calendar days or a new fee applies (IDAPA 08.02.02.075)." },
+      { heading: "Moving between districts", body: "A substitute checked within the previous five years does not need another check because a different district asks. If that district still wants a new one within the five years, Idaho Code 33-512 says the district pays for it or reimburses you. To stay on the statewide list, you are re-checked every five years." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Idaho?", a: "The state requirement is a fingerprint-based background investigation check through the Idaho Department of Education, submitted no later than five days after you start. Education, training and interviews are set by the hiring district." },
+      { q: "Do I need a degree to substitute in Idaho?", a: "Idaho Code and the State Board's uniformity rules (IDAPA 08.02.02) set no degree or education minimum for substitutes; each district sets its own." },
+      { q: "How much does the Idaho substitute background check cost?", a: "The Idaho Department of Education lists $37.00 for employment checks from October 1, 2026 (submissions postmarked after September 20, 2026). Payment is non-refundable, and under Idaho Code 33-512 the person checked pays." },
+      { q: "How long is an Idaho substitute background check good for?", a: "Five years on the statewide substitute list, from the fingerprint card processing date. After that, you submit a new card to stay on the list." },
+      agencyFaq("Idaho", "Idaho's background-check rule covers contractors with unsupervised contact with students, and the Idaho Department of Education keeps a statewide contractor list on the same five-year cycle."),
+    ],
+    sources: [
+      { label: "Idaho Department of Education, Background Investigation Check", url: "https://www.sde.idaho.gov/about-us/departments/educator-certification/background-investigation-check/" },
+      { label: "Idaho Code 33-130 (criminal history checks)", url: "https://legislature.idaho.gov/statutesrules/idstat/title33/t33ch1/sect33-130/" },
+      { label: "Idaho Code 33-512 (governance of schools)", url: "https://legislature.idaho.gov/statutesrules/idstat/title33/t33ch5/sect33-512/" },
+      { label: "IDAPA 08.02.02, Rules Governing Uniformity (Section 075)", url: "https://adminrules.idaho.gov/rules/current/08/080202.pdf" },
+    ],
+  },
+
 ];
 
 export function getSubGuide(slug: string) {
@@ -753,13 +1523,13 @@ export const subGuideHub = {
   slug: HUB_SLUG,
   metaTitle: "How to Become a Substitute Teacher: Requirements by State (2026)",
   metaDescription:
-    "How to become a substitute teacher in 15 states: license or not, minimum education, background checks and where to apply, each from the state's own pages.",
+    "How to become a substitute teacher in 29 states and DC: license or not, minimum education, background checks and where to apply, from official pages.",
   h1: "How to Become a Substitute Teacher: Requirements by State",
   answer:
     "To become a substitute teacher you meet your state's minimum (in most states a high school diploma, some college credit or a bachelor's degree), pass a fingerprint background check, and either get a state substitute license or permit or, in states without one, meet the hiring district's own requirements. States fall into three groups: some license substitutes and let you apply yourself, some issue a permit only when a school employer requests it, and some leave substitute qualifications to each district.",
   groups: [
-    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa, Kentucky, Arizona and Minnesota issue substitute licenses or certificates you apply for yourself; Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota also have an emergency or district-sponsored route for people without a bachelor's degree." },
-    { heading: "States where the employer requests the permit", body: "In Indiana and Alabama the school that hires you starts or approves the substitute permit or license; you cannot get one on spec." },
-    { heading: "States where districts set the rules", body: "Oklahoma, Arkansas, Florida, South Carolina, Maryland and Massachusetts (for under 90 consecutive days in one role) have no state substitute credential; the district decides, and state law sets the background checks." },
+    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa, Kentucky, Arizona, Minnesota, Illinois, Wisconsin and New Mexico issue substitute licenses, permits or certificates you apply for yourself (in New Mexico a superintendent also signs a verification form); Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota also have an emergency or district-sponsored route for people without a bachelor's degree." },
+    { heading: "States where the employer requests the permit", body: "In Indiana, Alabama, Michigan, Pennsylvania and Connecticut the school that hires you starts, requests or approves the substitute permit, license or waiver; you cannot get one on spec." },
+    { heading: "States where districts set the rules", body: "Oklahoma, Arkansas, Florida, South Carolina, Maryland, Massachusetts (for under 90 consecutive days in one role), Texas, Louisiana, New York, Virginia, Utah, Montana, Idaho, Delaware (for under 12 consecutive weeks in one school) and Washington, DC have no state substitute credential for day-to-day work; the district or school decides, and state law sets the background checks." },
   ],
 };

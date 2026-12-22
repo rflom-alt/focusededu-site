@@ -162,7 +162,7 @@ ${whereWeStaff(
   "That includes NOLA Public Schools and its charter networks; Jefferson Parish Schools in Metairie and Kenner; St. Tammany Parish on the Northshore; the East Baton Rouge Parish School System; Caddo Parish around Shreveport; the Lafayette Parish School System; Calcasieu Parish around Lake Charles; and Ouachita Parish around Monroe. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The test of a substitute program is how many classrooms have a qualified adult in them by first bell. At Odyssey Public Charter School in Wilmington, Delaware, an existing FocusedEDU client since 2021, our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Louisiana", "Every Louisiana substitute is fingerprinted before employment and screened against the criminal history and DCFS registry bars in R.S. 17:15, and each school system sets its own substitute qualifications, so we match you to the systems where you already qualify.")}
+${forSubs("Louisiana", "Louisiana substitutes without a BESE or Department of Education teaching credential are fingerprinted before employment; every substitute is screened against the criminal history and DCFS registry bars in R.S. 17:15; and each school system sets its own substitute qualifications, so we match you to the systems where you already qualify.")}
 ${cta("Louisiana")}`,
     faqs: [
       {

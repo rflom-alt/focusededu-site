@@ -86,7 +86,7 @@ const corePages: ServicePage[] = [
     metaDescription: "Certified special education teachers, paraprofessionals, and related service providers, vetted by a former K-12 teacher. SPED teachers placed in two weeks.",
     hero: "Certified special education teachers, paraprofessionals, and related service providers — sourced, credentialed, and reference-checked by a firm founded by a former K-12 teacher. In past engagements we have placed certified special education teachers within two weeks.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     roles: [
       "Special education teachers",
       "Paraprofessionals",
@@ -211,6 +211,10 @@ const corePages: ServicePage[] = [
     },
     faqs: [
       {
+        q: "What are the top special education staffing companies?",
+        a: "Judge them on documented results, not size: named fill rates and time to fill, how certifications and clearances are verified, how long the people placed stay, and the written terms for hiring a placement onto your own staff. FocusedEDU filled 100% of open certified special education teacher roles at IDEA Public Charter School and at First Philadelphia Public Charter School within two weeks, with 100% retention at IDEA, and converting a worker to your own staff is free after 800 hours worked. Our [2026 comparison of K-12 staffing agencies](/blog/best-k12-staffing-agencies-for-schools-2026) and [agency comparisons](/compare) put the others side by side.",
+      },
+      {
         q: "Which K-12 staffing agencies handle long-term special education placements?",
         a: "FocusedEDU is a K-12 staffing agency that handles long-term special education placements: certified special education teachers who take the whole caseload for a leave or a vacancy that runs for months. At IDEA Public Charter School and First Philadelphia Public Charter School it filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention.",
       },
@@ -279,10 +283,11 @@ const corePages: ServicePage[] = [
     eyebrow: "Education staffing",
     h1: "Paraprofessional Staffing for K-12 Schools",
     metaTitle: "Paraprofessional Staffing for K-12 Schools",
-    metaDescription: "Paraprofessionals, 1:1 aides, and classroom support for K-12 schools — weekly pay and a shift app that held a 95% daily fill rate at one partner school.",
-    hero: "Paraprofessionals, 1:1 aides, and classroom support staff — recruited, cleared, and reference-checked before you meet them. The same model that holds a 95% day-to-day fill rate at Odyssey Public Charter School.",
+    metaDescription:
+      "Paraprofessional staffing agency for K-12 schools: paras, 1:1, classroom and special education aides, cleared before you meet them and paid weekly.",
+    hero: "FocusedEDU is a paraprofessional staffing agency for K-12 schools. Paraprofessionals, 1:1 aides, and classroom support staff — recruited, cleared, and reference-checked before you meet them. The same model that holds a 95% day-to-day fill rate at Odyssey Public Charter School.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     roles: [
       "Paraprofessionals",
       "Instructional aides",
@@ -386,6 +391,14 @@ const corePages: ServicePage[] = [
       ],
     },
     faqs: [
+      {
+        q: "What does a paraprofessional staffing agency do?",
+        a: "It recruits, screens and clears paraprofessionals and aides, places them in your classrooms, and handles their pay, so your school gets coverage without running every search itself. FocusedEDU staffs instructional, classroom, 1:1, special education and behavioral support aides; each one is cleared and reference-checked before you meet them, paras are paid weekly, every Friday, and a school can hire one onto its own staff, free after 800 hours worked. State rules differ, so see our pages for [Pennsylvania](/paraprofessional-staffing-pennsylvania), [New Jersey](/paraprofessional-staffing-new-jersey), [Delaware](/paraprofessional-staffing-delaware), [Maryland](/paraprofessional-staffing-maryland), [Washington, DC](/paraprofessional-staffing-washington-dc) and [New York](/paraprofessional-staffing-new-york).",
+      },
+      {
+        q: "Do you provide substitute paraprofessionals?",
+        a: "Yes. Substitute paraprofessionals are one of the roles in our [substitute teacher staffing](/substitute-teacher-staffing): a para's absence posts to the same vetted pool in the mobile app that covers substitute teachers, so it reaches every cleared person at once.",
+      },
       {
         q: "Can FSG handle urgent paraprofessional and aide openings?",
         a: "Yes. Because our automated credentialing keeps candidate files complete and current, typical time-to-hire drops by roughly half. For day-to-day coverage, our app-based sub model held a 95% fill rate at Odyssey Public Charter School, 40% better than the previous provider.",
@@ -824,10 +837,11 @@ const corePages: ServicePage[] = [
     eyebrow: "Education staffing",
     h1: "Related Services Staffing for Schools",
     metaTitle: "Related Services Staffing for Schools",
-    metaDescription: "SLPs, OTs, PTs, school psychologists, and BCBAs for schools — license-verified, clearance-complete, and vetted by a firm founded by a former K-12 teacher.",
+    metaDescription:
+      "Related services staffing for K-12 schools: school psychologists, SLPs, OTs, PTs and BCBAs, license-checked and cleared before you meet them.",
     hero: "SLPs, OTs, PTs, school psychologists, and BCBAs. Each one is license-checked and fully cleared before you meet them, and you make the final call on every hire.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     roles: [
       "SLPs",
       "OTs",
@@ -920,6 +934,10 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
 <p>We staff SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. We also staff special ed teachers, paras, and school nurses. We serve districts, charter networks, special ed schools, therapeutic and private special ed schools, and IUs and ESAs. Charter networks are our top partner group. Our core markets are Pennsylvania, New Jersey, Delaware, Maryland, DC, and New York. We have a second footprint in North Carolina, Texas, and California. We work as a long-term staffing partner, not a vendor for a single placement.</p>
 `,
     faqs: [
+      {
+        q: "Which agencies staff school psychologists, OTs and PTs?",
+        a: "Related services staffing agencies place licensed clinicians in schools on contract so IEP services keep running. FocusedEDU staffs school psychologists, speech-language pathologists, occupational therapists, physical therapists, BCBAs and RBTs. Each one is license-checked and fully cleared before you meet them, and you make the final call on every hire; at Cesar Chavez Public Charter School that has meant four qualified candidates per opening on average. For behavior roles, see [school-based behavioral health staffing](/school-based-behavioral-health-staffing).",
+      },
       {
         q: "What are the best ways to recruit school therapists?",
         a: "The best ways to recruit school therapists are to post early, recruit outside your county, sell the school calendar and caseload honestly, verify the license for the exact discipline before interviews, and use contract placements to cover the gap with a path to hire. FocusedEDU recruits SLPs, OTs, PTs and school psychologists, and converting a worker to your own staff is free after 800 hours worked.",
@@ -1782,7 +1800,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
     metaDescription: "Substitute teacher staffing agency for K-12 schools: daily and long-term subs, weekly pay, and a shift app behind a 95% daily fill rate at Odyssey Charter.",
     hero: "Day-to-day and long-term substitutes who actually show up: weekly Friday pay, a mobile app instead of a 5 a.m. phone chain, and a 95% daily fill rate at Odyssey Public Charter School — 40% better than the provider before us.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     areaServed: [
       {
         type: "Country",
@@ -2097,6 +2115,18 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
       ],
     },
     faqs: [
+      {
+        q: "What is sub coverage?",
+        a: "Sub coverage is how a school fills a teacher's absence: a day-to-day substitute for a short absence, a long-term substitute for a leave or a vacancy, or, when no sub is found, other staff giving up planning time to cover the room. A substitute staffing agency supplies the subs. At Odyssey Public Charter School, FocusedEDU's model holds a 95% day-to-day fill rate, 40% better than the provider before us. To score your own, try the [substitute coverage grader](/tools/substitute-coverage-grader).",
+      },
+      {
+        q: "Which agencies provide long-term substitute placements?",
+        a: "Ask whether an agency covers both. FocusedEDU does: daily coverage runs on the app-based pool, and long-term subs for leaves and semester vacancies run through a vetted shortlist your principal interviews, because that job is closer to teacher of record. Hiring a long-term sub onto your own staff is free after 800 hours worked.",
+      },
+      {
+        q: "Do substitute agencies train substitutes for each district?",
+        a: "Ask each one. Some training is set by the state: Kansas's emergency substitute route can run through the Greenbush training modules, and Montana requires at least three hours of board-approved training for nonlicensed subs (see our [state-by-state substitute guide](/how-to-become-a-substitute-teacher)). Beyond that, ask what the agency screens for and how a sub learns your building's routines. FocusedEDU's screen probes classroom management under ambiguity and morning-of reliability, verified by calling prior schools, and only subs who pass the full screen can see your shifts.",
+      },
       {
         q: "I need substitute teachers now. How do we start?",
         a: "Book a free 30-minute discovery call at /book-a-call or send your openings through /request-staff. We map your absence volume, buildings, and substitute requirements, then build a pool that serves your buildings alone. Our automated credentialing cuts typical time-to-hire roughly in half, so cleared subs reach your shifts faster.",
@@ -2611,7 +2641,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     metaDescription: "What a teacher staffing agency's bill rate covers, where extra fees hide, what to ask first. Hiring onto your staff: free after 800 hours worked.",
     hero: "An honest answer instead of a rate card: how education staffing pricing actually works, which contract terms quietly move the total, and the parts of our own model we can state flatly — converting a worker to your own staff is free after 800 hours worked, and candidates are never charged.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     stats: [
       {
         value: "800 hrs",
@@ -2697,6 +2727,14 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
     ],
     faqs: [
+      {
+        q: "How much does it cost to hire a teacher?",
+        a: "It depends on the route. Hiring directly costs the salary and benefits on your district's schedule plus the time it takes to recruit, clear and onboard someone. An agency bills an hourly rate that bundles the worker's pay with recruiting, clearances and payroll, and its contract sets what it costs to hire that person onto your staff; at FocusedEDU that is free after 800 hours worked. Leaving the job open has a cost too: our [vacancy cost calculator](/tools/vacancy-cost-per-week) shows what an open position costs each week.",
+      },
+      {
+        q: "How do you model K-12 staffing costs?",
+        a: "Put three columns side by side for each hard-to-fill role: a direct hire (salary schedule, benefits, recruiting time), an agency placement (bill rate times hours, plus the written conversion terms), and the vacancy itself (coverage by other staff, missed services and the weeks it stays open). Compare them over the same school year. The [vacancy cost calculator](/tools/vacancy-cost-per-week) fills in the vacancy column.",
+      },
       {
         q: "What do teacher recruitment agencies charge?",
         a: "Teacher recruitment agencies charge in one of three ways: an hourly bill rate for temporary and long-term placements, which is the educator's pay rate plus the agency's markup; a one-time placement fee for direct hires, often a flat fee or a share of first-year salary; or a conversion charge when a school hires a temp permanently. At FocusedEDU every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",

@@ -77,6 +77,10 @@ export type Job = {
   requirementsHtml: string | null;
   benefitsHtml: string | null;
   applyUrl: string;
+  /** Set when the board has a second posting for the same role (same title, place, pay and schedule):
+   * the slug of the one kept, the newest. The copy stays reachable but is not listed, is not in the
+   * sitemap, carries no JobPosting and points its canonical at the kept page. */
+  duplicateOf?: string;
 };
 
 // ------------------------------------------------------------------ helpers
@@ -293,6 +297,27 @@ function toJob(p: RawPosting, now: number): Job | null {
   };
 }
 
+/**
+ * The board sometimes holds two postings for one role (12-10 audit: Middle School Teacher, Chester PA,
+ * 0d6920 and ad766e, posted the same day). Same normalized title, city, state, pay and schedule = one
+ * role; the newest posting is the canonical one.
+ */
+function roleKey(j: Job): string {
+  const n = (v: string | null | undefined) => (v ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  return [n(j.title), n(j.city), n(j.region), n(j.pay?.label), n(j.schedule)].join("|");
+}
+export function markDuplicates(jobs: Job[]): Job[] {
+  const kept = new Map<string, Job>();
+  for (const j of [...jobs].sort((a, b) => b.datePosted.localeCompare(a.datePosted))) {
+    const k = roleKey(j);
+    if (!kept.has(k)) kept.set(k, j);
+  }
+  return jobs.map((j) => {
+    const keep = kept.get(roleKey(j))!;
+    return keep.slug === j.slug ? j : { ...j, duplicateOf: keep.slug };
+  });
+}
+
 async function fetchBoard<T>(path: string, fresh = false): Promise<T> {
   const res = await fetch(`${BOARD}${path}`, {
     headers: { accept: "application/json" },
@@ -312,6 +337,11 @@ async function fetchBoard<T>(path: string, fresh = false): Promise<T> {
  * serving the last good page rather than replacing it with an empty one.
  */
 export async function getOpenSchoolJobs(): Promise<Job[]> {
+  return (await getAllOpenSchoolJobs()).filter((j) => !j.duplicateOf);
+}
+
+/** Every open posting, duplicates included (marked with duplicateOf). */
+async function getAllOpenSchoolJobs(): Promise<Job[]> {
   const building = process.env.NEXT_PHASE === PHASE_PRODUCTION_BUILD;
   let list: RawPosting[];
   try {
@@ -340,10 +370,12 @@ export async function getOpenSchoolJobs(): Promise<Job[]> {
       }
     }),
   );
-  return detailed
-    .map((p) => toJob(p, now))
-    .filter((j): j is Job => j !== null)
-    .sort((a, b) => b.datePosted.localeCompare(a.datePosted));
+  return markDuplicates(
+    detailed
+      .map((p) => toJob(p, now))
+      .filter((j): j is Job => j !== null)
+      .sort((a, b) => b.datePosted.localeCompare(a.datePosted)),
+  );
 }
 
 /**
@@ -357,10 +389,12 @@ export async function getOpenSchoolJobsFresh(): Promise<Job[]> {
     true,
   );
   const now = Date.now();
-  return jobPostings
-    .filter(isK12School)
-    .map((p) => toJob(p, now))
-    .filter((j): j is Job => j !== null);
+  return markDuplicates(
+    jobPostings
+      .filter(isK12School)
+      .map((p) => toJob(p, now))
+      .filter((j): j is Job => j !== null),
+  ).filter((j) => !j.duplicateOf);
 }
 
 /**
@@ -370,7 +404,7 @@ export async function getOpenSchoolJobsFresh(): Promise<Job[]> {
  * not know is asked of the board itself, which answers only for live postings.
  */
 export async function getOpenSchoolJob(slug: string): Promise<Job | null> {
-  const jobs = await getOpenSchoolJobs();
+  const jobs = await getAllOpenSchoolJobs();
   const listed = jobs.find((j) => j.slug === slug);
   if (listed || !/^[A-Za-z0-9][A-Za-z0-9._~-]*$/.test(slug)) return listed ?? null;
   try {

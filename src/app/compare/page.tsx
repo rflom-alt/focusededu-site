@@ -8,8 +8,11 @@ import {
   COMPARE_BASE,
   COMPARE_CHECKED,
   COMPARE_HUB_UPDATED,
+  FIT_CHECKED,
   SCOOT_CHECKED,
   scootSources,
+  soliantSources,
+  sunbeltSources,
 } from "@/lib/compare-pages";
 import { stateComparePages } from "@/lib/compare-state-pages";
 import { PageHero } from "@/components/ui/PageHero";
@@ -71,7 +74,10 @@ export default function CompareHubPage() {
         ...stateComparePages.map((p) => ({ name: p.h1, url: `${url}/${p.slug}` })),
       ].map((it, i) => ({ "@type": "ListItem", position: i + 1, ...it })),
     },
-    citation: [...comparePages.flatMap((p) => p.sources.map((s) => s.url)), ...scootSources.map((s) => s.url)],
+    citation: [
+      ...comparePages.flatMap((p) => p.sources.map((s) => s.url)),
+      ...[...scootSources, ...soliantSources, ...sunbeltSources].map((s) => s.url),
+    ],
   };
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -99,7 +105,33 @@ export default function CompareHubPage() {
 
       <section className="bg-white py-16 lg:py-24">
         <div className="container-x mx-auto max-w-6xl">
-          <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">Six agencies, five questions</h2>
+          <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">Who each one fits</h2>
+          <p className="mt-3 max-w-3xl text-slate-ink">
+            One line per agency, from each agency&apos;s own website on the date shown. The sources are listed at the end of this page.
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-cloud">
+            <table className="w-full min-w-[720px] border-collapse text-sm">
+              <caption className="sr-only">Who FocusedEDU, ESS, Kelly Education, Edustaff, Swing Education, Scoot Education, Soliant and Sunbelt Staffing each fit</caption>
+              <thead>
+                <tr className="bg-mist">
+                  <th scope="col" className="w-[18%] p-3 text-left font-semibold text-navy-950">Agency</th>
+                  <th scope="col" className="border-l border-cloud p-3 text-left font-semibold text-navy-950">Best fit for</th>
+                  <th scope="col" className="w-[16%] border-l border-cloud p-3 text-left font-semibold text-navy-950">Read on</th>
+                </tr>
+              </thead>
+              <tbody>
+                {compareHub.fit.map((f) => (
+                  <tr key={f.agency} className="border-t border-cloud align-top">
+                    <th scope="row" className={`p-3 text-left font-medium text-navy-900 ${f.agency === "FocusedEDU" ? "bg-teal-500/[0.04]" : ""}`}>{f.agency}</th>
+                    <td className={`border-l border-cloud p-3 leading-relaxed ${f.agency === "FocusedEDU" ? "bg-teal-500/[0.04] text-navy-950" : "text-slate-ink"}`}>{f.fits}</td>
+                    <td className="border-l border-cloud p-3 leading-relaxed text-slate-ink">{f.read}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h2 className="mt-16 text-2xl font-semibold text-navy-950 sm:text-3xl">Six agencies, five questions</h2>
           <p className="mt-3 max-w-3xl text-slate-ink">
             {`Each agency's column comes from its own website, read on ${COMPARE_CHECKED} (Scoot Education on ${SCOOT_CHECKED}); the pages are listed on each head-to-head below and, for Scoot, under the table. FocusedEDU's column comes from our case studies and signed client letters.`}
           </p>
@@ -212,6 +244,35 @@ export default function CompareHubPage() {
               )}
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="bg-mist py-12">
+        <div className="container-x mx-auto max-w-3xl text-sm leading-relaxed text-slate-ink">
+          <h2 className="text-xl font-semibold text-navy-950">Sources, with the date each was read</h2>
+          <p className="mt-2">
+            Every fact about another agency on this page comes from that agency&apos;s own website. Their figures are their own claims. See something out of date? Email hello@focused-staffing.com and we will correct it.
+          </p>
+          <ul className="mt-4 space-y-2">
+            {[
+              ...comparePages.map((p) => ({ name: p.competitor, date: COMPARE_CHECKED, sources: p.sources })),
+              { name: "Scoot Education", date: SCOOT_CHECKED, sources: scootSources },
+              { name: "Soliant", date: FIT_CHECKED, sources: soliantSources },
+              { name: "Sunbelt Staffing", date: FIT_CHECKED, sources: sunbeltSources },
+            ].map((g) => (
+              <li key={g.name}>
+                <span className="font-medium text-navy-950">{`${g.name}, read ${g.date}: `}</span>
+                {g.sources.map((s, i) => (
+                  <span key={s.url}>
+                    {i > 0 && " · "}
+                    <a href={s.url} rel="nofollow noopener" target="_blank" className="text-teal-700 underline underline-offset-2">
+                      {s.label}
+                    </a>
+                  </span>
+                ))}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

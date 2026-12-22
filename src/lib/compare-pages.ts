@@ -17,8 +17,21 @@
 export const COMPARE_UPDATED = "2026-12-10";
 export const COMPARE_CHECKED = "10 December 2026";
 export const COMPARE_BASE = "/compare";
-/** The hub itself changed on 17 December 2026 (Scoot Education column, state comparisons). */
-export const COMPARE_HUB_UPDATED = "2026-12-17";
+/** The hub itself changed on 17 December 2026 (Scoot Education column, state comparisons) and on 22 December
+ * 2026 (answer-first opening, "who each one fits" table, Soliant and Sunbelt rows, dated source list). */
+export const COMPARE_HUB_UPDATED = "2026-12-22";
+/** Soliant and Sunbelt Staffing, read with curl on 22 December 2026 for the hub's fit table only. */
+export const FIT_CHECKED = "22 December 2026";
+export const soliantSources: CompareSource[] = [
+  { label: "Soliant, home page", url: "https://www.soliant.com/" },
+  { label: "Soliant, about", url: "https://www.soliant.com/about/" },
+  { label: "Soliant, hire school staff", url: "https://www.soliant.com/staffing-services/hire-school-staff/" },
+];
+export const sunbeltSources: CompareSource[] = [
+  { label: "Sunbelt Staffing, school jobs", url: "https://www.sunbeltstaffing.com/school-jobs/" },
+  { label: "Sunbelt Staffing, employers", url: "https://www.sunbeltstaffing.com/employers/" },
+  { label: "Sunbelt Staffing, about", url: "https://www.sunbeltstaffing.com/about/" },
+];
 export const SCOOT_CHECKED = "17 December 2026";
 export const scootSources: CompareSource[] = [
   { label: "Scoot Education home (scoot.education)", url: "https://scoot.education/" },
@@ -567,7 +580,50 @@ export const compareHub = {
     "The alternative to ESS, Kelly Education, Swing Education and Edustaff for school districts: you choose the person, special education from the same team, start with open roles. Sourced comparison.",
   h1: "Alternatives to ESS, Kelly Education, Swing and Edustaff for school districts",
   answer:
-    "ESS and Swing Education say outright that their subs work across many districts, and Kelly Education and Edustaff recruit for hundreds of districts at once. FocusedEDU is the alternative for districts that want to meet people and choose. It recruits for the roles you send, clears every person before you meet them, fills special education teachers, paras and therapists from the same team as your subs, and converting a worker to your own staff is free after 800 hours worked.",
+    "FocusedEDU is the alternative to ESS for districts that want to meet their substitutes and choose them: it recruits for the roles you send, clears every person before you meet them, fills special education teachers, paras and therapists from the same team as your subs, and converting a worker to your own staff is free after 800 hours worked. ESS and Swing Education say outright that their subs work across many districts, and Kelly Education and Edustaff recruit for hundreds of districts at once.",
+  /** "Who each one fits": one line per agency, from the same pages as the table (Soliant and Sunbelt: FIT_CHECKED). */
+  fit: [
+    {
+      agency: "FocusedEDU",
+      fits: "Districts and charter schools that want to meet candidates and choose, start with only the roles that are open, and get subs, special education teachers, paras and therapists from one team. Converting a worker to your own staff is free after 800 hours worked.",
+      read: "Our case studies and signed letters",
+    },
+    {
+      agency: "ESS",
+      fits: "Districts that want to hand over their whole substitute program, with ESS running recruiting, placement and daily coordination, and clinical staff through ESS Clinical.",
+      read: "10 December 2026",
+    },
+    {
+      agency: "Kelly Education",
+      fits: "Districts that want a managed program for the substitute workforce from a company that recruits for 1,000+ districts, with therapists through Kelly Pediatric Therapy.",
+      read: "10 December 2026",
+    },
+    {
+      agency: "Edustaff",
+      fits: "Districts that want an outside employer for their substitutes and support staff while they keep choosing preferred staff, with therapists through E-Therapy.",
+      read: "10 December 2026",
+    },
+    {
+      agency: "Swing Education",
+      fits: "Schools in its states that want a substitute marketplace where subs browse schools and its system matches a sub to each request.",
+      read: "10 December 2026",
+    },
+    {
+      agency: "Scoot Education",
+      fits: "Schools that want a consultant to match an educator to each vacancy through its Scoot2Book app, with no minimum usage, and therapists and behavior staff.",
+      read: SCOOT_CHECKED,
+    },
+    {
+      agency: "Soliant",
+      fits: "Districts filling specialized roles such as special education teachers, paraprofessionals, therapists and teachers of the visually impaired, including remote and travel staff, from a company connecting education and healthcare professionals with opportunities since 1992. It says it provides credentialed candidates ready to interview and handles payroll and onboarding.",
+      read: FIT_CHECKED,
+    },
+    {
+      agency: "Sunbelt Staffing",
+      fits: "Districts that want one national vendor for school therapists, school psychologists and behavior specialists as well as nurses and allied health, in permanent, contract or substitute roles, from a company with more than three decades in staffing.",
+      read: FIT_CHECKED,
+    },
+  ],
   rows: [
     {
       label: "Where the people come from",
@@ -635,6 +691,10 @@ export const compareHub = {
     {
       q: "What is the best alternative to Scoot Education?",
       a: "FocusedEDU, for districts that want to meet candidates and make the call themselves rather than rely on a Scoot consultant's match, want the terms for hiring a substitute onto their own staff in writing (free after 800 hours worked), or work in states where Scoot's site has no substitute page, such as Delaware, Ohio or Indiana.",
+    },
+    {
+      q: "How does FocusedEDU compare with Soliant and Sunbelt Staffing?",
+      a: "Soliant and Sunbelt Staffing are national education and healthcare staffing companies: Soliant fills specialized school roles such as special education teachers, paraprofessionals and therapists, including remote and travel staff, and Sunbelt staffs school therapists, psychologists and behavior specialists alongside nurses and allied health. FocusedEDU is a K-12 staffing agency that starts with the roles you send: you meet the candidates and choose, subs come from the same team as special education teachers, paras and therapists, and converting a worker to your own staff is free after 800 hours worked.",
     },
     {
       q: "Who are the best substitute teacher agencies for New Jersey school districts?",

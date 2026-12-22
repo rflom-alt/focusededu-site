@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: `${job.title} Job in ${job.city}, ${job.region}`,
     description: description.length > 160 ? description.slice(0, 157).trimEnd() + "…" : description,
-    alternates: { canonical: `/jobs/${slug}` },
+    alternates: { canonical: `/jobs/${job.duplicateOf ?? slug}` },
   };
 }
 
@@ -115,7 +115,8 @@ export default async function JobPage({ params }: Params) {
 
   return (
     <>
-      <JsonLd data={jobPostingSchema(job, pageUrl)} />
+      {/* A second board posting for the same role carries no JobPosting; the kept page does. */}
+      {!job.duplicateOf && <JsonLd data={jobPostingSchema(job, pageUrl)} />}
       <JsonLd data={breadcrumbSchema} />
       <JsonLd data={faqSchema} />
 

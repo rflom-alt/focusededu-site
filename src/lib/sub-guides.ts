@@ -1507,6 +1507,59 @@ export const subGuides: SubGuide[] = [
     ],
   },
 
+  // ───────────────────────────── Colorado ─────────────────────────────
+  // Source texts: reports/seo-geo-continuous-1210/sources/chrome-1222b/co-cde-*.txt (ed.cde.state.co.us pages read in Chrome 2026-12-22;
+  // the old www.cde.state.co.us host refused connections that day). The vendors' own fingerprint fees are not stated on CDE's pages, so none is given.
+  {
+    slug: g("Colorado"),
+    state: "Colorado",
+    staffingSlug: s("Colorado"),
+    metaTitle: "How to Become a Substitute Teacher in Colorado (2026)",
+    metaDescription:
+      "Colorado's CDE substitute authorization: 1-year (diploma plus work with children), 3-year (bachelor's) or 5-year (teacher license), CBI prints, $60 or $90.",
+    credential: "CDE substitute authorization (1-year, 3-year or 5-year)",
+    minEducation: "High school diploma or equivalent plus successful experience working with children (1-year)",
+    answer:
+      "To become a substitute teacher in Colorado you need a substitute authorization from the Colorado Department of Education (CDE). There are three: a 1-year authorization for people with a high school diploma or its equivalent and successful experience working with children, a 3-year authorization for people with a bachelor's or higher degree from a regionally accredited college or university, and a 5-year authorization for people who hold or held a full teacher license from Colorado or another state. You create an account in COOL (Colorado Online Licensing), submit fingerprints to the Colorado Bureau of Investigation (CBI) through a CBI-approved vendor, then apply in COOL within 30 days of CDE receiving your background check and pay $60 for a 1-year or $90 for a 3- or 5-year authorization. Any of the three lets you substitute in K-12 classrooms in a Colorado public school district, BOCES, charter school or CDE-approved facility school.",
+    glance: [
+      { label: "Who issues it", value: "Colorado Department of Education (CDE), Educator Licensing" },
+      { label: "Authorizations", value: "1-year, 3-year and 5-year; issued without a content or endorsement area and valid for K-12 classrooms" },
+      { label: "Education", value: "1-year: high school diploma or equivalent and successful experience working with children; 3-year: bachelor's or higher degree; 5-year: an active or expired full teacher license from Colorado or another state" },
+      { label: "Background check", value: "Fingerprints for CDE licensure, taken by a CBI-approved vendor (IdentoGO or American Bioidentity/Colorado Fingerprinting) and checked by CBI and the FBI" },
+      { label: "Fees", value: "$60 for a 1-year authorization; $90 for a 3- or 5-year authorization; non-refundable. The fingerprint vendor's fee is separate" },
+      { label: "Valid for", value: "1, 3 or 5 years from the date of issue" },
+      { label: "Processing", value: "CDE evaluates a complete application within 45 business days; fingerprint results take one day to two weeks from a vendor, about six weeks, sometimes longer, for a mailed card" },
+      { label: "Apply at", value: "[COOL, Colorado Online Licensing](https://cool.randasolutions.com/)" },
+    ],
+    steps: [
+      { title: "Pick your authorization", body: "Go by what you already have. A high school diploma or its equivalent and successful experience working with children qualifies you for the 1-year authorization. A bachelor's or higher degree from a regionally accredited college or university qualifies you for the 3-year (a degree earned outside the U.S. needs a course-by-course evaluation from a NACES member organization). An active or expired teacher license from Colorado or another state qualifies you for the 5-year; CDE counts \"Full, post-preparation teacher licenses only,\" not special services, principal, administrator, alternative, temporary, provisional, substitute or emergency credentials." },
+      { title: "Create your COOL account", body: "Set up one lifetime account in [COOL](https://cool.randasolutions.com/) under your complete legal name and date of birth, with a personal email you check often (CDE advises against a college or school district address). You need the account before you are fingerprinted, so CDE has somewhere to record your results. You need a Social Security Number or ITIN to open it; fingerprints for licensure are submitted under your SSN, and CDE has separate steps if you have only an ITIN." },
+      { title: "Get fingerprinted for CDE licensure", body: "Book with a CBI-approved vendor from [CDE's vendor page](https://ed.cde.state.co.us/cdeprof/licensingactvendor): IdentoGO (service code 25YFZK, Colorado and nationwide locations, payment at the appointment) or American Bioidentity/Colorado Fingerprinting (code 1134ETPI, Colorado only, payment at registration and no refunds). Prints taken for a school district, another employer or any other agency do not transfer, and CDE says never to mail fingerprint cards to CDE or CBI." },
+      { title: "Gather your documents", body: "Have electronic copies (PDF or JPEG; CDE does not accept HEIC) of a valid government-issued ID; for the 3-year, an official transcript showing your conferred degree (unofficial transcripts are never accepted); for the 5-year from out of state, a copy of your active or expired teacher license; your full work experience; and documentation for any self-disclosure about criminal history, disciplinary actions or licensure or employment issues." },
+      { title: "Apply in COOL and pay", body: "Submit the substitute authorization application in COOL within 30 days of CDE receiving your background check; you can apply as soon as your fingerprint appointment is done. Pay $60 for a 1-year or $90 for a 3- or 5-year authorization. The fee is non-refundable and covers the evaluation; if you qualify, the authorization is issued at no additional fee and appears in your COOL account. An application started but not submitted is withdrawn after 14 days." },
+    ],
+    sections: [
+      { heading: "If CDE says your application is incomplete", body: "An application without fingerprint results is incomplete and is not reviewed until they arrive. CDE notifies you by email and in COOL; you have 60 days from that first notice to fix what is missing, or CDE treats the application as withdrawn, with no appeal or refund." },
+      { heading: "When you need new fingerprints", body: "In most cases, your fingerprint results stay valid while you hold a CDE-issued credential. You submit a new set if you do not apply within 30 days of CDE receiving your results, if your credentials lapse and you hold no other valid CDE credential, if you move out of Colorado for more than a year, or if you are convicted of a felony or misdemeanor (other than a misdemeanor traffic offense or infraction) after the credential is issued." },
+      { heading: "Renewing and training", body: "The same checklist covers renewals: if you held a substitute authorization before, find it under the \"expired\" tab of the credentials link in your COOL profile. CDE also runs a free Substitute Boot Camp, a self-paced Moodle course of about two hours on lesson plans, classroom management, student relationships, school procedures and responding to emergencies." },
+    ],
+    faqs: [
+      { q: "What are the substitute teacher requirements in Colorado?", a: "A CDE substitute authorization. The 1-year takes a high school diploma or equivalent and successful experience working with children; the 3-year takes a bachelor's or higher degree; the 5-year takes an active or expired full teacher license from Colorado or another state. Every applicant submits fingerprints to CBI for CDE licensure and applies in COOL." },
+      { q: "Do I need a college degree to substitute in Colorado?", a: "No. The 1-year substitute authorization requires a high school diploma or its equivalent and successful experience working with children. A bachelor's degree qualifies you for the 3-year authorization instead." },
+      { q: "How much does a Colorado substitute authorization cost?", a: "$60 for a 1-year authorization and $90 for a 3- or 5-year authorization. The fee is non-refundable; the fingerprinting vendor charges its own fee separately." },
+      { q: "How long does it take to get a Colorado substitute authorization?", a: "CDE evaluates a complete application within 45 business days of receiving it. Fingerprint results from a CBI-approved vendor usually take one day to two weeks; a mailed fingerprint card can take about six weeks, sometimes longer." },
+      { q: "Can I use my school district's fingerprints for CDE?", a: "No. CDE says prints taken for any other reason or agency, including a school district or another employer, are not transferable. You submit fingerprints specifically for CDE licensure through a CBI-approved vendor." },
+      agencyFaq("Colorado", "You still need your own CDE substitute authorization, applied for in COOL."),
+    ],
+    sources: [
+      { label: "CDE, Substitute Teacher Authorizations (application checklist)", url: "https://ed.cde.state.co.us/cdeprof/checklist-substituteauths" },
+      { label: "CDE, Become a Substitute / Guest Teacher", url: "https://ed.cde.state.co.us/cdeprof/become-a-substitute-guest-teacher" },
+      { label: "CDE, Fingerprint Requirements", url: "https://ed.cde.state.co.us/cdeprof/fingerprints" },
+      { label: "CDE, Fingerprinting for CDE Licensure: Approved Vendor Selection", url: "https://ed.cde.state.co.us/cdeprof/licensingactvendor" },
+      { label: "CDE, The Application & Evaluation Process", url: "https://ed.cde.state.co.us/cdeprof/appevalprocess" },
+    ],
+  },
+
 ];
 
 export function getSubGuide(slug: string) {
@@ -1523,12 +1576,12 @@ export const subGuideHub = {
   slug: HUB_SLUG,
   metaTitle: "How to Become a Substitute Teacher: Requirements by State (2026)",
   metaDescription:
-    "How to become a substitute teacher in 29 states and DC: license or not, minimum education, background checks and where to apply, from official pages.",
+    "How to become a substitute teacher in 30 states and DC: license or not, minimum education, background checks and where to apply, from official pages.",
   h1: "How to Become a Substitute Teacher: Requirements by State",
   answer:
     "To become a substitute teacher you meet your state's minimum (in most states a high school diploma, some college credit or a bachelor's degree), pass a fingerprint background check, and either get a state substitute license or permit or, in states without one, meet the hiring district's own requirements. States fall into three groups: some license substitutes and let you apply yourself, some issue a permit only when a school employer requests it, and some leave substitute qualifications to each district.",
   groups: [
-    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa, Kentucky, Arizona, Minnesota, Illinois, Wisconsin and New Mexico issue substitute licenses, permits or certificates you apply for yourself (in New Mexico a superintendent also signs a verification form); Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota also have an emergency or district-sponsored route for people without a bachelor's degree." },
+    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa, Kentucky, Arizona, Minnesota, Illinois, Wisconsin, Colorado and New Mexico issue substitute licenses, permits or certificates you apply for yourself (in New Mexico a superintendent also signs a verification form); Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota also have an emergency or district-sponsored route for people without a bachelor's degree." },
     { heading: "States where the employer requests the permit", body: "In Indiana, Alabama, Michigan, Pennsylvania and Connecticut the school that hires you starts, requests or approves the substitute permit, license or waiver; you cannot get one on spec." },
     { heading: "States where districts set the rules", body: "Oklahoma, Arkansas, Florida, South Carolina, Maryland, Massachusetts (for under 90 consecutive days in one role), Texas, Louisiana, New York, Virginia, Utah, Montana, Idaho, Delaware (for under 12 consecutive weeks in one school) and Washington, DC have no state substitute credential for day-to-day work; the district or school decides, and state law sets the background checks." },
   ],

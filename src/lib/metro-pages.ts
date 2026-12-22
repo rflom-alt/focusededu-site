@@ -66,7 +66,8 @@ const SRC = {
   nc332: "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-332.html",
   nc3321: "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-332.1.html",
   ncCharter: "https://www.dpi.nc.gov/students-families/alternative-choices/charter-schools",
-  coSub: "https://www.cde.state.co.us/node/2416",
+  coSub: "https://ed.cde.state.co.us/cdeprof/become-a-substitute-guest-teacher",
+  coSubChecklist: "https://ed.cde.state.co.us/cdeprof/checklist-substituteauths",
 };
 
 // ─────────────────────────── shared building blocks ───────────────────────────
@@ -548,7 +549,7 @@ const RULES: Record<string, Rules> = {
     para: `Colorado paraprofessionals who give instructional support in Title I programs must meet the federal standard: a high school diploma or its equivalent, and then two years of study at a college, an associate's or higher degree, or a formal state or local academic assessment in reading, writing and mathematics. People whose duties are only non-instructional, such as "providing personal care services," fall outside it ${S.titleI}. Federal special education rules allow "paraprofessionals and assistants who are appropriately trained and supervised" to assist in providing special education and related services ${S.idea}. Your district or charter HR office confirms which assessment it accepts, and we screen to it. Our other Colorado roles are on ${FULL.co}.`,
     paraShort:
       "Instructional paraprofessionals in Title I programs must meet the federal standard in 34 CFR 200.58: a high school diploma or its equivalent, plus two years of college, an associate's or higher degree, or a formal academic assessment. Your district or charter HR office confirms anything it adds.",
-    clear: `Every Colorado substitute authorization requires "a current fingerprint-based criminal history report/background check on file with CDE" ${src("CDE, Become a Substitute / Guest Teacher", SRC.coSub)}. We confirm the authorization and the check for every substitute and track the end date. For paraprofessionals and aides, we complete the background check your Denver-area district or charter school requires before a first day.`,
+    clear: `Every Colorado substitute authorization applicant must "Submit fingerprints to the Colorado Bureau of Investigation (CBI)" and "Ensure you have a current background check on file" ${src("CDE, Substitute Teacher Authorizations checklist", SRC.coSubChecklist)}. We confirm the authorization and the check for every substitute and track the end date. For paraprofessionals and aides, we complete the background check your Denver-area district or charter school requires before a first day.`,
   },
 };
 

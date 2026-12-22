@@ -68,7 +68,7 @@ scrubbed/pinned signature** + smooth inertia. A staffing site must read premium 
 **Recommended stack (matches `CLAUDE.md` default):**
 - **Lenis** — site-wide smooth inertia scroll. Single biggest "feel" upgrade; gives the Apple weight without per-section work.
 - **Framer Motion** — in-view reveals (opacity + small translateY), staggers, hover micro-interactions. The Phenom-style calm reveals (~0.7–1s, ease-out).
-- **GSAP + ScrollTrigger** — reserved for **one** signature scene (candidate: a pinned hero, or a scrubbed "one client per region" / community moment). Pin + scrub. Omit if we want maximum restraint.
+- **GSAP + ScrollTrigger** — reserved for **one** signature scene (candidate: a pinned hero, or a scrubbed community moment; the old "one client per region" line was retired 2026-12-10 and must not come back). Pin + scrub. Omit if we want maximum restraint.
 - **CSS keyframes** — logo-wall marquee (Phenom `BrandsTape` pattern).
 - **`prefers-reduced-motion`** respected everywhere (disable scrub/marquee/translate; keep static).
 

@@ -421,7 +421,7 @@ ${cta("Minnesota")}`,
     hero: "FocusedEDU is a substitute teacher staffing agency for South Carolina school districts and charter schools. We recruit, screen, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each cleared through a SLED criminal record search and a National Sex Offender Registry check and verified against the hiring district's own substitute requirements before a first assignment.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher supporting students in a South Carolina school",
-    updated: NATIONAL_WAVE2_UPDATED,
+    updated: "2026-12-22",
     areaServed: [{ type: "State", name: "South Carolina" }],
     parent: HUB,
     roles: NATIONAL_ROLES,
@@ -447,20 +447,20 @@ ${cta("Minnesota")}`,
       },
     ],
     richHtml: `<h2 id="sc-substitute-requirements">South Carolina substitute teacher requirements and clearances</h2>
-<p class="answer-lead">South Carolina law requires every person a school district hires to serve in any capacity in a public school to undergo a name-based criminal record search through the State Law Enforcement Division, under a district policy that must bar hiring anyone convicted of a violent crime, and a National Sex Offender Registry check. SLED waives its fee when the search is run on a substitute teacher for a school district. Retired South Carolina educators can hold a lifetime Retired Educator certificate for substituting.</p>
+<p class="answer-lead">South Carolina law requires every person a school district hires to serve in any capacity in a public school to undergo a name-based criminal record search through the State Law Enforcement Division, under a district policy that must bar hiring anyone convicted of a violent crime, and a National Sex Offender Registry check. SLED waives its fee when the search is run on a substitute teacher for a school district. Retired South Carolina educators can hold the Retired Educator certificate, which the Educator Assistance Act of 2025 made a lifetime credential for returning to work with a school district full- or part-time, substituting included.</p>
 <h3>SLED criminal record searches</h3>
 <p>The screening statute reads: "An individual hired by a local school district board of trustees to serve in any capacity in a public school in this State shall undergo a name-based South Carolina criminal record search conducted by the local school district using records maintained by the State Law Enforcement Division," and each district's screening policy "must include, at a minimum, a prohibition of hiring individuals convicted of violent crimes as defined in Section 16-1-60" ${cite("S.C. Code § 59-19-117", SC_59_19)}. The record-search statute makes substitutes cheaper to screen: "The fee allowed in subsection (A) is waived if the criminal record search is conducted on a substitute teacher on behalf of a school district" ${cite("S.C. Code § 23-3-115", "https://www.scstatehouse.gov/code/t23c003.php")}. FocusedEDU completes the search on every substitute and screens the result against the violent-crime bar before a candidate is presented.</p>
 <h3>National Sex Offender Registry checks</h3>
 <p>The same statute adds a registry check for every school employee: "Each school district of this State shall perform a National Sex Offender Registry check on all district employees hired to serve in any capacity in a public school," and the district policy "must include, at a minimum, a prohibition of hiring individuals required to register as sex offenders pursuant to Section 23-3-430" ${cite("S.C. Code § 59-19-117", SC_59_19)}. We run the registry check alongside the SLED search, so both results are in the file your HR office keeps.</p>
 <h3>The Retired Educator certificate</h3>
-<p>For experienced subs, the Department of Education notes that "In 2018, the South Carolina General Assembly authorized the Retired Educator certificate to allow retired South Carolina educators to maintain certification for the purpose of substituting without having to meet renewal requirements," and that "The Educator Assistance Act of 2025 amends the Retired Educator certificate to become a lifetime credential" ${cite("SCDE, Retired Educator Certificate", "https://ed.sc.gov/educators/certification/retired-educator-certificate/")}. Retired teachers are among the most reliable long-term substitutes we recruit, and we verify the certificate for every one.</p>
+<p>For experienced subs, the Department of Education notes that "In 2018, the South Carolina General Assembly authorized the Retired Educator certificate to allow retired South Carolina educators to maintain certification for the purpose of substituting without having to meet renewal requirements," and that "The Educator Assistance Act of 2025 amends the Retired Educator certificate to become a lifetime credential, allowing a retired South Carolina educator to maintain certification for the purpose of returning to employment with a school district on a full- or part-time basis." The certificate "is initially issued for a period of five school years and may be maintained every five years" by a request to the Department ${cite("SCDE, Retired Educator Certificate", "https://ed.sc.gov/educators/certification/retired-educator-certificate/")}. Retired teachers are among the most reliable long-term substitutes we recruit, and we verify the certificate for every one.</p>
 ${whereWeStaff(
   "South Carolina",
   "We staff substitute programs for school districts and charter schools across South Carolina, from the Upstate to the Midlands and the coast.",
   "That includes Greenville County Schools, the state's largest district; Spartanburg County; Columbia's Richland One, Richland Two, Lexington-Richland 5, and Lexington One; Charleston County, Berkeley County, and Dorchester District 2; Horry County Schools around Myrtle Beach; Rock Hill and Fort Mill; and Aiken County. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("Judge a substitute partner on how many absences it actually covers. Our reference point is an existing client, Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has covered 95% of day-to-day absences since 2021, a 40%+ improvement over the school's previous provider.")}
-${forSubs("South Carolina", "Every South Carolina substitute clears a SLED criminal record search and a National Sex Offender Registry check, and each district sets its own substitute qualifications, so we match you to the districts where you already qualify. Retired South Carolina educators can substitute on the lifetime Retired Educator certificate.")}
+${forSubs("South Carolina", "Every South Carolina substitute clears a SLED criminal record search and a National Sex Offender Registry check, and each district sets its own substitute qualifications, so we match you to the districts where you already qualify. Retired South Carolina educators can hold the lifetime Retired Educator certificate, which covers returning to work with a district full- or part-time, substituting included.")}
 ${cta("South Carolina")}`,
     faqs: [
       {
@@ -473,7 +473,7 @@ ${cta("South Carolina")}`,
       },
       {
         q: "Can retired South Carolina teachers keep substituting?",
-        a: "Yes. The Retired Educator certificate, authorized in 2018, lets retired South Carolina educators maintain certification for substituting without meeting renewal requirements, and the Educator Assistance Act of 2025 made it a lifetime credential.",
+        a: "Yes. The Retired Educator certificate was authorized in 2018 so retired South Carolina educators could keep certification for substituting without meeting renewal requirements. The Educator Assistance Act of 2025 made it a lifetime credential for returning to work with a school district full- or part-time, substituting included. It is issued for five school years at a time and kept by a request to the Department every five years.",
       },
       fillRateFaq("South Carolina"),
       {

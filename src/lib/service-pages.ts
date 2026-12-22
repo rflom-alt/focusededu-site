@@ -1620,7 +1620,7 @@ Every placement is temp-to-perm. Try the person in your building, then hire them
     metaDescription: "Substitute teachers, special education staff, and paraprofessionals for Maryland schools — certification-verified, cleared, founded by a former teacher.",
     hero: "Special education teachers, paras, and clinicians for Maryland schools. Each one is certificate-checked and fully cleared before you meet them.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     areaServed: [
       {
         type: "State",
@@ -1663,7 +1663,7 @@ Every placement is temp-to-perm. Try the person in your building, then hire them
     sections: [
       {
         heading: "What staffing Maryland special education actually involves",
-        body: `Maryland guards who can work in a school. State fingerprint checks and child safety screening must clear before day one. Special ed teachers need a Maryland State Department of Education certificate in special ed for the right grade band. Related-services clinicians need an MD license or certificate in their field. That means SLPs, OTs, PTs, and school psychologists. Subs and paras must meet the state's standards and pass the same background check. It is a file of many papers per person. Districts that build it after the seat opens lose a semester.
+        body: `Maryland guards who can work in a school. The school applies for a national and State criminal history records check on or before day one, alongside child safety screening. Special ed teachers need a Maryland State Department of Education certificate in special ed for the right grade band. Related-services clinicians need an MD license or certificate in their field. That means SLPs, OTs, PTs, and school psychologists. Subs and paras must meet the state's standards and pass the same background check. It is a file of many papers per person. Districts that build it after the seat opens lose a semester.
 
 Geography splits the MD talent pool in two. The Baltimore metro and the Washington suburbs sit inside two large job markets. So schools compete for certified special ed teachers with nearby districts, and with every other employer that wants the same college grads. The Eastern Shore and Western Maryland recruit from thin rural pools. There, one person who quits can leave no local replacement at all.
 

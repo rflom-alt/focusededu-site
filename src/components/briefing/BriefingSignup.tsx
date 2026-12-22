@@ -142,7 +142,7 @@ export function BriefingSignup({ place, dark = false }: { place: string; dark?: 
         <ArrowRight className="size-5" strokeWidth={2} aria-hidden />
       </button>
       <p className={`mt-3 text-sm ${dark ? "text-white/75" : "text-slate-ink"}`}>
-        One email each Tuesday. Your name goes to our team, and you can stop it any time by replying &ldquo;stop&rdquo;.
+        One email each Tuesday. Your name goes to our team, and every issue has an unsubscribe link that stops it at once.
       </p>
     </form>
   );

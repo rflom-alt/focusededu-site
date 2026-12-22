@@ -38,7 +38,7 @@ const journey: Step[] = [
   {
     n: "04",
     title: "Get paid",
-    body: "We provide compensation via direct deposit, Cash App, or check up to two times per week.",
+    body: "We pay weekly, every Friday, by direct deposit, Cash App, or check.",
   },
 ];
 

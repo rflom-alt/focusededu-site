@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "@/components/AppLink";
 import { edu } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
@@ -58,6 +59,13 @@ export default function BookACallPage() {
             </p>
             <p className="mt-6 text-slate-ink">
               No documents to prepare. Share what you know about the opening.
+            </p>
+            <p className="mt-6 text-slate-ink">
+              Want to start small?{" "}
+              <Link href="/pilot" className="font-semibold text-teal-700 underline underline-offset-2">
+                Begin with one role for thirty working days
+              </Link>
+              .
             </p>
           </div>
           <div id="book" className="min-w-0 scroll-mt-28">

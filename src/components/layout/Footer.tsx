@@ -136,6 +136,11 @@ export function Footer({
                 Contact
               </Link>
             </li>
+            <li>
+              <Link href="/pilot" className="transition-colors hover:text-white">
+                Start with a thirty-day pilot
+              </Link>
+            </li>
           </ul>
         </nav>
 

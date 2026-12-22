@@ -82,6 +82,7 @@ Share your role, location, schedule, and required qualifications. Our team recru
 - Home: ${SITE}/
 - Staffing request: ${SITE}/request-staff
 - Book a 30-minute discovery call: ${SITE}/book-a-call
+- The thirty-day pilot (one role, or one building's substitute coverage, one-page letter, standard hourly rate, review call on day 25, ends by itself on day 30): ${SITE}/pilot
 - Services: ${SITE}/services
 - ${platform.name}: ${SITE}/platform
 - Resources: ${SITE}/resources

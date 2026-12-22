@@ -110,21 +110,21 @@ export default function CompareHubPage() {
             One line per agency, from each agency&apos;s own website on the date shown. The sources are listed at the end of this page.
           </p>
           <div className="mt-6 overflow-x-auto rounded-2xl border border-cloud">
-            <table className="w-full min-w-[720px] border-collapse text-sm">
+            <table className="w-full border-collapse text-sm sm:min-w-[720px]">
               <caption className="sr-only">Who FocusedEDU, ESS, Kelly Education, Edustaff, Swing Education, Scoot Education, Soliant and Sunbelt Staffing each fit</caption>
               <thead>
                 <tr className="bg-mist">
-                  <th scope="col" className="w-[18%] p-3 text-left font-semibold text-navy-950">Agency</th>
+                  <th scope="col" className="w-[30%] p-3 text-left font-semibold text-navy-950 sm:w-[18%]">Agency</th>
                   <th scope="col" className="border-l border-cloud p-3 text-left font-semibold text-navy-950">Best fit for</th>
-                  <th scope="col" className="w-[16%] border-l border-cloud p-3 text-left font-semibold text-navy-950">Read on</th>
+                  <th scope="col" className="hidden w-[16%] border-l border-cloud p-3 text-left font-semibold text-navy-950 sm:table-cell">Read on</th>
                 </tr>
               </thead>
               <tbody>
                 {compareHub.fit.map((f) => (
                   <tr key={f.agency} className="border-t border-cloud align-top">
                     <th scope="row" className={`p-3 text-left font-medium text-navy-900 ${f.agency === "FocusedEDU" ? "bg-teal-500/[0.04]" : ""}`}>{f.agency}</th>
-                    <td className={`border-l border-cloud p-3 leading-relaxed ${f.agency === "FocusedEDU" ? "bg-teal-500/[0.04] text-navy-950" : "text-slate-ink"}`}>{f.fits}</td>
-                    <td className="border-l border-cloud p-3 leading-relaxed text-slate-ink">{f.read}</td>
+                    <td className={`border-l border-cloud p-3 leading-relaxed ${f.agency === "FocusedEDU" ? "bg-teal-500/[0.04] text-navy-950" : "text-slate-ink"}`}>{f.fits}<span className="mt-2 block text-xs text-slate-ink sm:hidden">Read on {f.read}</span></td>
+                    <td className="hidden border-l border-cloud p-3 leading-relaxed text-slate-ink sm:table-cell">{f.read}</td>
                   </tr>
                 ))}
               </tbody>

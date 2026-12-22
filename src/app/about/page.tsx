@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about" },
   title: { absolute: "About FocusedEDU — K-12 Staffing Built by Educators" },
   description:
-    "K-12 education staffing experts who give each partner undivided focus. Trusted by schools and educators.",
+    "Founded 12 years ago by a former K-12 teacher, FocusedEDU staffs subs, special ed teachers, paras and therapists for schools. Read our signed letters.",
 };
 
 const values: Feature[] = [

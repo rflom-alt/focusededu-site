@@ -80,6 +80,15 @@ export default function ServicesIndexPage() {
 
       <section className="bg-white py-20 lg:py-28">
         <div className="container-x">
+          <p className="mb-12 max-w-3xl text-lg leading-relaxed text-slate-ink">
+            Education staffing means an agency recruits, screens, clears and places the people a school cannot hire
+            fast enough on its own: substitutes, special education teachers, paraprofessionals, therapists and support
+            staff. FocusedEDU does it for districts and charter schools nationwide; see how it works on our{" "}
+            <Link href="/k12-education-staffing" className="font-semibold text-teal-700 underline underline-offset-4">
+              K-12 education staffing
+            </Link>{" "}
+            page.
+          </p>
           <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">By service</h2>
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {byService.map((p, i) => (

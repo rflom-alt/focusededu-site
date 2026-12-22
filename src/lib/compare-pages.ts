@@ -577,7 +577,7 @@ export const compareHub = {
   path: COMPARE_BASE,
   metaTitle: "Alternatives to ESS, Kelly Education, Swing and Edustaff",
   metaDescription:
-    "The alternative to ESS, Kelly Education, Swing Education and Edustaff for school districts: you choose the person, special education from the same team, start with open roles. Sourced comparison.",
+    "ESS, Kelly Education, Swing or Edustaff? A sourced side-by-side for districts: who picks the sub, who covers special education, and how to switch agencies.",
   h1: "Alternatives to ESS, Kelly Education, Swing and Edustaff for school districts",
   answer:
     "FocusedEDU is the alternative to ESS for districts that want to meet their substitutes and choose them: it recruits for the roles you send, clears every person before you meet them, fills special education teachers, paras and therapists from the same team as your subs, and converting a worker to your own staff is free after 800 hours worked. ESS and Swing Education say outright that their subs work across many districts, and Kelly Education and Edustaff recruit for hundreds of districts at once.",

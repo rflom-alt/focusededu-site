@@ -425,7 +425,7 @@ const corePages: ServicePage[] = [
         slug: "substitute-teacher-staffing",
       },
       {
-        label: "K-12 Staffing Agency",
+        label: "K-12 Education Staffing",
         slug: "k12-education-staffing",
       },
       {
@@ -575,7 +575,7 @@ const corePages: ServicePage[] = [
         slug: "delaware-education-staffing",
       },
       {
-        label: "K-12 Staffing Agency",
+        label: "K-12 Education Staffing",
         slug: "k12-education-staffing",
       },
     ],
@@ -583,12 +583,12 @@ const corePages: ServicePage[] = [
   {
     slug: "k12-education-staffing",
     eyebrow: "Education staffing",
-    h1: "K-12 Staffing Agency for Schools and Districts",
-    metaTitle: "K-12 Staffing Agency for Schools & Districts",
-    metaDescription: "K-12 staffing for the whole building — 13+ role types at a single school, from bus drivers to certified teachers. Founded by a former teacher, 12 years in.",
-    hero: "One partner for the whole building: at a single school we have staffed 13+ distinct role types, from bus drivers to certified teachers, and filled 120+ roles along the way.",
+    h1: "K-12 Education Staffing for Schools and Districts",
+    metaTitle: "K-12 Education Staffing Agency for Schools & Districts",
+    metaDescription: "K-12 education staffing for districts and charters nationwide: subs, special ed, paras, therapists. 13+ role types at one school. Founded by a former teacher.",
+    hero: "K-12 education staffing for school districts and charter schools nationwide, from one partner for the whole building: at a single school we have staffed 13+ distinct role types, from bus drivers to certified teachers, and filled 120+ roles along the way.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-22",
     roles: [
       "Teachers",
       "Special education teachers",
@@ -651,6 +651,10 @@ const corePages: ServicePage[] = [
       role: "Superintendent, The Barack Obama Green Public Schools",
     },
     sections: [
+      {
+        heading: "What is K-12 education staffing?",
+        body: "K-12 education staffing is a school or district using an outside agency to recruit, screen, clear and place the people a building needs but cannot hire fast enough on its own: day-to-day and long-term substitute teachers, special education teachers, paraprofessionals and 1:1 aides, related-service providers such as SLPs, OTs and school psychologists, and support staff. The agency does the sourcing, background checks and credential verification; the school interviews and chooses. People FocusedEDU places work as independent contractors, and converting a worker to your own staff is free after 800 hours worked.\n\nFocusedEDU provides K-12 education staffing nationwide. Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York are our home markets, and our [substitute teacher staffing by state](/substitute-teacher-staffing) pages cover the rules in every other state. Every role and region we staff is listed on [education staffing services](/services).",
+      },
       {
         heading: "What the roles in a K-12 building actually cover",
         body: "Walk a school building and the org chart gets concrete fast. Teachers carry the instruction — general education by grade or subject, special education organized around IEP caseloads in self-contained rooms, resource rooms, and co-taught classrooms. Paraprofessionals make the ratios work: 1:1 assignments written into IEPs, classroom support, personal-care duties, and the cafeteria, recess, and dismissal coverage that keeps the building safe. Substitutes split into day-to-day coverage, where the job is executing another teacher's plans for a room of strangers, and long-term assignments, where the sub effectively becomes the teacher of record for weeks. The special education team, from IEP case managers to 1:1 aides, is covered in depth on our [special education staffing for school districts](/special-education-staffing) page, and daily coverage on [substitute teacher staffing](/substitute-teacher-staffing).\n\nAround the classrooms sit the licensed specialists — SLPs, OTs, PTs, school psychologists, behavioral staff — carrying evaluation and therapy caseloads across buildings, plus the operational roles no one budgets enough attention for: front office, food service, custodial, bus drivers. A single mid-size school runs on a dozen distinct job descriptions, and a vacancy in any one of them lands on the same principal's desk.\n\nWhat separates a strong hire from a body in a seat differs by role — data fidelity for a para, classroom management under ambiguity for a sub, caseload discipline for a clinician — but the common thread is reliability. In a school, the person who shows up every day and does the job as designed is worth two who interview brilliantly.",
@@ -951,7 +955,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
         slug: "school-based-behavioral-health-staffing",
       },
       {
-        label: "K-12 Staffing Agency",
+        label: "K-12 Education Staffing",
         slug: "k12-education-staffing",
       },
       {
@@ -1350,7 +1354,7 @@ That system is why our usual time to hire runs about half the norm. In past work
         heading: "A real shortlist, and temp-to-perm",
         body: `Districts in southeastern PA compete for the same certified teachers and licensed clinicians. We recruit against your specific openings, screen and clear every candidate, and set up interviews; you meet the candidates and make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.
 
-Every placement is temp-to-perm. Try a teacher or clinician in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. For daily coverage, our subs are paid weekly on Fridays and manage shifts in a mobile app. That model holds a 95% day-to-day fill rate at Odyssey Public Charter School, just across the Delaware line (case study at /case-studies). We also run school-supply and backpack drives for our partner schools each year. Districts outside PA can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+Every placement is temp-to-perm. Try a teacher or clinician in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. For daily coverage, our subs are paid weekly on Fridays and manage shifts in a mobile app. That model holds a 95% day-to-day fill rate at Odyssey Public Charter School, just across the Delaware line (case study at /case-studies). We also run school-supply and backpack drives for our partner schools each year. Districts outside PA can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 education staffing](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>PA superintendents, special ed directors, and charter leaders face the same problem from different chairs. A certified special ed teacher or a related-service provider leaves mid-year. An IEP clock is already running. And the usual route to a hire takes longer than the seat can wait: post, wait, screen, clear, hope. FocusedEDU is a K-12 staffing partner for PA districts, Intermediate Units, and charter networks. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top partner group. This page covers what drives the shortage here and what the state requires before anyone steps into a classroom. It also covers how Intermediate Units fit in, and which charter operators are growing in the state today.</p>
@@ -1534,7 +1538,7 @@ That is how we cut the usual time to hire about in half. In past work, we have p
         heading: "Candidates recruited for your openings",
         body: `We recruit the teachers, paras, and clinicians for your specific openings, clear every one before you meet them, and set up the interviews; you make the call. Automated credentialing tracks every clearance and permit, which cuts hiring time roughly in half. We have run engagements where 100% of open roles were filled with 100% candidate retention.
 
-Every placement is temp-to-perm. Try the person in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. Daily subs are paid weekly on Fridays, by direct deposit or Cash App. They manage shifts in a mobile app. That keeps the pool showing up in January, not just September. Districts outside NJ can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+Every placement is temp-to-perm. Try the person in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. Daily subs are paid weekly on Fridays, by direct deposit or Cash App. They manage shifts in a mobile app. That keeps the pool showing up in January, not just September. Districts outside NJ can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 education staffing](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>NJ districts and charter schools need to fill skilled roles where the rules are strict. But the pool of new teachers has been shrinking for years. FocusedEDU is a K-12 staffing partner for NJ districts, county offices, and charter networks. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top partner group. Below is what the state's own data says about the shortage. It covers what NJ requires before anyone can work in a school, and how the county offices fit in. It also names the charter operators growing in NJ today.</p>
@@ -1697,7 +1701,7 @@ That file is done before you meet the candidate. So the usual time to hire drops
         heading: "A shortlist you choose from, and temp-to-perm",
         body: `In special ed, certified people are the scarcest thing in the building. We recruit the special ed teachers and clinicians for your specific openings, clear every one before you meet them, and set up interviews; you make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.
 
-Every placement is temp-to-perm. Try a teacher on a real caseload, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. For daily coverage, our subs are paid weekly on Fridays, by direct deposit or Cash App. They manage shifts in a mobile app. That model holds a 95% daily fill rate at our flagship partner school. Our client list is public, with Christina School District and Charlotte-Mecklenburg Schools on it, so you can check references. Districts outside Maryland can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+Every placement is temp-to-perm. Try a teacher on a real caseload, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. For daily coverage, our subs are paid weekly on Fridays, by direct deposit or Cash App. They manage shifts in a mobile app. That model holds a 95% daily fill rate at our flagship partner school. Our client list is public, with Christina School District and Charlotte-Mecklenburg Schools on it, so you can check references. Districts outside Maryland can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 education staffing](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>Maryland has 24 local school systems, plus charter schools. The teacher shortage is getting better on paper. But it has not closed where it matters most. FocusedEDU is a K-12 staffing partner for MD local education agencies and charter schools. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top priority. Here is what the state's own data shows, and what MD requires before anyone works in a school. We also cover how the LEAs are set up, and which charter operators are active today.</p>
@@ -1867,7 +1871,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
       },
       {
         heading: "Subs who answer, and subs you can keep",
-        body: "Substitute pools feel shallow when the people in them have no reason to pick up on a flu-season morning. Ours are paid weekly and pick up shifts in a mobile app, which is how Odyssey Public Charter School holds a 95% day-to-day substitute fill rate, 40% better than the previous provider.\n\nEvery placement is also temp-to-perm. A long-term sub who proves out over a semester can join your own staff; converting a worker to your own staff is free after 800 hours worked — which matters, because a leave coverage is the best teaching interview a school ever gets. We have staffed K-12 schools this way for 12 years from Wayne, Pennsylvania, under a screening standard set by a founder who taught in the classroom himself. For long-term special education roles that need a certified teacher rather than a substitute, see [special education staffing for school districts](/special-education-staffing); for every other open role, see our [K-12 staffing agency](/k12-education-staffing) page.",
+        body: "Substitute pools feel shallow when the people in them have no reason to pick up on a flu-season morning. Ours are paid weekly and pick up shifts in a mobile app, which is how Odyssey Public Charter School holds a 95% day-to-day substitute fill rate, 40% better than the previous provider.\n\nEvery placement is also temp-to-perm. A long-term sub who proves out over a semester can join your own staff; converting a worker to your own staff is free after 800 hours worked — which matters, because a leave coverage is the best teaching interview a school ever gets. We have staffed K-12 schools this way for 12 years from Wayne, Pennsylvania, under a screening standard set by a founder who taught in the classroom himself. For long-term special education roles that need a certified teacher rather than a substitute, see [special education staffing for school districts](/special-education-staffing); for every other open role, see our [K-12 education staffing](/k12-education-staffing) page.",
       },
       {
         heading: "How FocusedEDU compares with other substitute staffing agencies",
@@ -2128,7 +2132,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
         slug: "paraprofessional-staffing",
       },
       {
-        label: "K-12 Staffing Agency",
+        label: "K-12 Education Staffing",
         slug: "k12-education-staffing",
       },
       {
@@ -2243,7 +2247,7 @@ That system is what makes us fast. Our usual time to hire runs about half the no
         heading: "Candidates you choose, and subs who show up",
         body: `We recruit the teachers, paras, and clinicians for your specific openings, clear every one before you meet them, and set up interviews; you make the call. Automated credentialing tracks every clearance and permit, so each file is complete before day one.
 
-Daily coverage runs on the model proven at Odyssey. Subs are paid weekly on Fridays, by direct deposit or Cash App. They pick up and swap shifts in a mobile app, not a phone chain at dawn. Every placement is temp-to-perm. Try a person in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. We also run school-supply and backpack drives for partner schools. We serve the communities we work in, not just their open jobs. Districts outside Delaware can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+Daily coverage runs on the model proven at Odyssey. Subs are paid weekly on Fridays, by direct deposit or Cash App. They pick up and swap shifts in a mobile app, not a phone chain at dawn. Every placement is temp-to-perm. Try a person in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. We also run school-supply and backpack drives for partner schools. We serve the communities we work in, not just their open jobs. Districts outside Delaware can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 education staffing](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>Delaware is a small state, but each district carries a heavy compliance load. It has 19 traditional public school districts and 23 charter schools with their own charters. They all try to staff from the same small pool of certified special ed teachers, SLPs, OTs, PTs, and school psychologists. FocusedEDU is a K-12 staffing partner for DE districts and charter schools. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top priority. Below is what the state's own watchdogs say about special ed staffing, and what DE requires before anyone works in a school. We also cover how districts and charters are set up, and which charter schools are building programs today.</p>
@@ -2357,7 +2361,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "Special education and paraprofessional staffing in New York",
-        body: `NY staffs special ed to the Part 200 continuum, where every class ratio is a staffing formula. For Students with Disabilities certification, and the limits for special class, integrated co-teaching, and resource room, see [special education staffing in New York](/special-education-staffing-new-york). For teaching assistants and teacher aides, see [paraprofessional staffing in New York](/paraprofessional-staffing-new-york). That page covers the certificate path that took effect October 1, 2025. Districts outside NY can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.`,
+        body: `NY staffs special ed to the Part 200 continuum, where every class ratio is a staffing formula. For Students with Disabilities certification, and the limits for special class, integrated co-teaching, and resource room, see [special education staffing in New York](/special-education-staffing-new-york). For teaching assistants and teacher aides, see [paraprofessional staffing in New York](/paraprofessional-staffing-new-york). That page covers the certificate path that took effect October 1, 2025. Districts outside NY can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 education staffing](/k12-education-staffing) page.`,
       },
     ],
     richHtml: `<p>New York is a core market for us. The state has 697 school districts and 37 BOCES. It also has a dense charter sector that is growing fast, mostly in New York City. The same certified specialists are short everywhere at once. We are a K-12 staffing partner for NY districts, BOCES, and charter networks. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top priority. Here is what the state's own data shows and what NY requires before anyone works in a school. We also cover how BOCES fits in, and which charter networks are active today.</p>
@@ -2543,7 +2547,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "A real shortlist in a city full of competitors",
-        body: "In a charter-dense city, every school is recruiting from the same small pool of certified SPED teachers. We recruit against your specific openings, screen and clear every candidate, and set up interviews; you meet the candidates and make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.\n\nEvery placement is temp-to-perm — evaluate a teacher or para in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. Daily coverage runs on our substitute model: weekly Friday pay by direct deposit or Cash App and a mobile app for picking up and swapping shifts, the same model that holds a 95% daily fill rate at Odyssey Public Charter School, 30 minutes down I-95 (case study at /case-studies). We also run school-supply and backpack drives for partner schools each year. Schools outside the Philadelphia area can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.",
+        body: "In a charter-dense city, every school is recruiting from the same small pool of certified SPED teachers. We recruit against your specific openings, screen and clear every candidate, and set up interviews; you meet the candidates and make the call. At Cesar Chavez Public Charter School we present four qualified candidates per opening on average.\n\nEvery placement is temp-to-perm — evaluate a teacher or para in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. Daily coverage runs on our substitute model: weekly Friday pay by direct deposit or Cash App and a mobile app for picking up and swapping shifts, the same model that holds a 95% daily fill rate at Odyssey Public Charter School, 30 minutes down I-95 (case study at /case-studies). We also run school-supply and backpack drives for partner schools each year. Schools outside the Philadelphia area can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 education staffing](/k12-education-staffing) page.",
       },
     ],
     faqs: [
@@ -2604,7 +2608,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
     eyebrow: "Education staffing",
     h1: "How Much Does a Teacher Staffing Agency Cost?",
     metaTitle: "How Much Does a Teacher Staffing Agency Cost?",
-    metaDescription: "How education staffing pricing works — what a bill rate covers, where fees hide, and what FSG attests: temp-to-perm free after 800 hours worked, free discovery call.",
+    metaDescription: "What a teacher staffing agency's bill rate covers, where extra fees hide, what to ask first. Hiring onto your staff: free after 800 hours worked.",
     hero: "An honest answer instead of a rate card: how education staffing pricing actually works, which contract terms quietly move the total, and the parts of our own model we can state flatly — converting a worker to your own staff is free after 800 hours worked, and candidates are never charged.",
     photo: "/photography/about-classroom.jpg",
     updated: "2026-12-10",
@@ -2732,7 +2736,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         slug: "education-staffing-rfp-experience",
       },
       {
-        label: "K-12 Staffing Agency",
+        label: "K-12 Education Staffing",
         slug: "k12-education-staffing",
       },
       {
@@ -2844,7 +2848,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "Clearances completed before the interview",
-        body: "Our automated credentialing system completes the District's background check, fingerprinting, and registry screening up front, verifies the OSSE credential for the specific role, confirms DC Health licensure for clinicians, and tracks every document — TB tests and vaccination records included — flagging anything approaching expiration. Files stay audit-ready for the life of the placement, which matters to charter boards and LEA compliance officers alike.\n\nThat system is the mechanism behind the speed: typical time-to-hire runs roughly half the norm because candidates reach your interview with complete files. At IDEA, that meant two weeks from request to filled. Schools outside DC can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 staffing agency](/k12-education-staffing) page.",
+        body: "Our automated credentialing system completes the District's background check, fingerprinting, and registry screening up front, verifies the OSSE credential for the specific role, confirms DC Health licensure for clinicians, and tracks every document — TB tests and vaccination records included — flagging anything approaching expiration. Files stay audit-ready for the life of the placement, which matters to charter boards and LEA compliance officers alike.\n\nThat system is the mechanism behind the speed: typical time-to-hire runs roughly half the norm because candidates reach your interview with complete files. At IDEA, that meant two weeks from request to filled. Schools outside DC can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 education staffing](/k12-education-staffing) page.",
       },
       {
         heading: "DC schools by the numbers, and nearby metros",
@@ -3009,7 +3013,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "Clearances completed before the interview",
-        body: "Our automated credentialing system completes Colorado's fingerprint-based background check up front, verifies CDE licensure for the specific role, confirms discipline licensure for clinicians, and tracks every document — TB tests and vaccination records included — flagging anything approaching expiration. Files stay audit-ready for the life of the placement, which matters to charter boards and district compliance offices alike.\n\nThat system is the mechanism behind the speed: typical time-to-hire runs roughly half the norm because candidates reach your interview with complete files, and in past engagements we have placed certified special education teachers within two weeks. For the national picture, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) page.",
+        body: "Our automated credentialing system completes Colorado's fingerprint-based background check up front, verifies CDE licensure for the specific role, confirms discipline licensure for clinicians, and tracks every document — TB tests and vaccination records included — flagging anything approaching expiration. Files stay audit-ready for the life of the placement, which matters to charter boards and district compliance offices alike.\n\nThat system is the mechanism behind the speed: typical time-to-hire runs roughly half the norm because candidates reach your interview with complete files, and in past engagements we have placed certified special education teachers within two weeks. For the national picture, see [special education staffing for school districts](/special-education-staffing) and our [K-12 education staffing](/k12-education-staffing) page.",
       },
     ],
     faqs: [
@@ -3048,7 +3052,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         slug: "education-staffing-agency-cost",
       },
       {
-        label: "K-12 Staffing Agency",
+        label: "K-12 Education Staffing",
         slug: "k12-education-staffing",
       },
     ],
@@ -3152,7 +3156,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "What our clients put in writing",
-        body: "We would rather show you letters than adjectives. Eight school leaders — superintendents, HR directors, principals, and CEOs — have written references for us, and we publish them in full, with names and schools attached, at /references.\n\nThe outcomes behind them are documented too: 120+ roles across 13+ role types at Odyssey Public Charter School in Delaware with a 95% day-to-day substitute fill rate; 100% of certified special education roles filled with 100% retention at IDEA Public Charter School in Washington, DC; four qualified candidates per opening at Cesar Chavez Public Charter School. Those case studies are at /case-studies. For the national picture, see [special education staffing for school districts](/special-education-staffing) and our [K-12 staffing agency](/k12-education-staffing) page.",
+        body: "We would rather show you letters than adjectives. Eight school leaders — superintendents, HR directors, principals, and CEOs — have written references for us, and we publish them in full, with names and schools attached, at /references.\n\nThe outcomes behind them are documented too: 120+ roles across 13+ role types at Odyssey Public Charter School in Delaware with a 95% day-to-day substitute fill rate; 100% of certified special education roles filled with 100% retention at IDEA Public Charter School in Washington, DC; four qualified candidates per opening at Cesar Chavez Public Charter School. Those case studies are at /case-studies. For the national picture, see [special education staffing for school districts](/special-education-staffing) and our [K-12 education staffing](/k12-education-staffing) page.",
       },
     ],
     faqs: [

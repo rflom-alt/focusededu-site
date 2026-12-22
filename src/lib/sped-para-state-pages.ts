@@ -846,7 +846,7 @@ ${cta(
     h1: "Paraprofessional Staffing in Delaware",
     metaTitle: "Paraprofessional Staffing Agency in Delaware",
     metaDescription:
-      "Instructional and service paraeducators, 1:1 aides, and RBTs for Delaware schools — permit-matched, SBI/FBI-cleared, proven at Odyssey Charter in Wilmington.",
+      "Delaware paraeducator permits explained, and how we place instructional paras, 1:1 aides and RBTs, SBI/FBI-cleared, in Delaware schools. Proven at Odyssey.",
     hero: "FocusedEDU places instructional paraeducators, service paraeducators, 1:1 aides, and RBTs in Delaware districts and charter schools, with our deepest record at Odyssey Public Charter School in Wilmington. Every candidate is matched to the right Delaware Paraeducator Permit, cleared through the SBI, the FBI, and the Child Protection Registry, and paid weekly.",
     photo: "/photography/impact-students.jpg",
     photoAlt: "A paraeducator working with students in a Delaware charter school classroom",

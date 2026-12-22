@@ -157,8 +157,9 @@ export function LocationLinks() {
             href="/k12-education-staffing"
             className="font-semibold text-teal-700 underline underline-offset-4"
           >
-            K-12 staffing agency
+            K-12 education staffing
           </Link>{" "}
+          agency
           for schools nationwide, including{" "}
           <Link
             href="/special-education-staffing"

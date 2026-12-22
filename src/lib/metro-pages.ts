@@ -27,7 +27,7 @@ import { ODYSSEY_STATS } from "./substitute-state-pages";
 export const METROS_UPDATED = "2026-12-10";
 const METRO_SUFFIX = "education-staffing";
 
-const K12_HUB = { label: "K-12 Staffing Agency", slug: "k12-education-staffing" };
+const K12_HUB = { label: "K-12 Education Staffing", slug: "k12-education-staffing" };
 const src = (label: string, url: string) => `(source: [${label}](${url}))`;
 /** NCES district page. Its school count is the 2025-26 directory's; its student count is from 2024-25. */
 const ncesSrc = (name: string, id: string) => `(source: [NCES, ${name}](${nces(id)}); schools 2025-26, students 2024-25)`;
@@ -809,7 +809,7 @@ function buildMetro(m: Metro): ServicePage {
       },
       {
         heading: `Next step for ${m.city} schools`,
-        body: `Tell us the roles, the buildings and the start dates. [Send a staffing request](/request-staff) or [book a discovery call](/book-a-call). For the full ${st.name} rules, see ${linkList(st.pages)}.${nearby} Every metro we staff is listed on our [K-12 staffing agency](/k12-education-staffing) page.`,
+        body: `Tell us the roles, the buildings and the start dates. [Send a staffing request](/request-staff) or [book a discovery call](/book-a-call). For the full ${st.name} rules, see ${linkList(st.pages)}.${nearby} Every metro we staff is listed on our [K-12 education staffing](/k12-education-staffing) page.`,
       },
     ],
     faqs: [

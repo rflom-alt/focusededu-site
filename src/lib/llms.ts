@@ -5,6 +5,7 @@
  * article index regenerates from posts-data.json on every build — publishing a
  * post updates them with no extra step.
  */
+import { subGuides, subGuideHub, HUB_SLUG } from "@/lib/sub-guides";
 import { posts } from "./posts";
 import { getOpenSchoolJobsFresh, type Job } from "@/app/jobs/jobs-feed";
 import { guides } from "@/lib/guides";
@@ -293,6 +294,10 @@ export async function buildLlmsTxt(): Promise<string> {
       (c) =>
         `- [${c.school} — ${c.location}](${SITE}/case-studies/${c.slug}): ${statLine(c.stats)}. Partner since ${c.partnerSince}.`,
     ),
+    "",
+    "## For substitutes: how to become a substitute teacher, by state",
+    `- [How to become a substitute teacher: requirements by state](${SITE}/${HUB_SLUG}): ${subGuideHub.answer}`,
+    ...subGuides.map((g) => `- [How to become a substitute teacher in ${g.state}](${SITE}/${g.slug}): ${g.metaDescription}`),
     "",
     ...(guides.length
       ? [

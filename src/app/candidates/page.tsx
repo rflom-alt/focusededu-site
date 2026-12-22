@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { edu } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
+import Link from "@/components/AppLink";
 import { ScrubHighlight } from "@/components/motion/ScrubHighlight";
 import { Steps } from "@/components/sections/Steps";
 import { FeatureGrid, type Feature } from "@/components/sections/FeatureGrid";
@@ -140,6 +141,20 @@ export default function CandidatesPage() {
         ctaSecondaryLabel="Submit your résumé"
         ctaSecondaryHref={edu.submitResume}
       />
+
+      <section className="bg-mist py-14">
+        <div className="container-x max-w-3xl">
+          <h2 className="text-2xl font-semibold text-navy-950 sm:text-3xl">New to substitute teaching?</h2>
+          <p className="mt-3 text-lg leading-relaxed text-slate-ink">
+            Each state sets its own rules. Our guide to{" "}
+            <Link href="/how-to-become-a-substitute-teacher" className="font-semibold text-teal-700 underline underline-offset-4">
+              how to become a substitute teacher
+            </Link>{" "}
+            lists the license, minimum education, background checks and where to apply, state by state, from each
+            state&apos;s own pages.
+          </p>
+        </div>
+      </section>
 
       <FAQ title="Questions, answered." items={faqs} />
 

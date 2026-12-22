@@ -62,7 +62,7 @@ export const fillRateFaq = (state: string, kind = "district") => ({
 
 export const SPED_HUB = { label: "Special Education Staffing", slug: "special-education-staffing" };
 export const PARA_HUB = { label: "Paraprofessional Staffing", slug: "paraprofessional-staffing" };
-export const K12_HUB = { label: "K-12 Staffing Agency", slug: "k12-education-staffing" };
+export const K12_HUB = { label: "K-12 Education Staffing", slug: "k12-education-staffing" };
 export const RELATED_HUB = { label: "Related Services Staffing", slug: "related-services-staffing" };
 export const sibling = (state: string) => ({
   label: `Substitute Teacher Staffing in ${state}`,
@@ -167,7 +167,7 @@ ${cta("Tennessee")}`,
     h1: "Substitute Teacher Staffing in Indiana",
     metaTitle: "Substitute Teacher Staffing in Indiana",
     metaDescription:
-      "Indiana subs need an IDOE Substitute Permit: high school diploma, age 18, and background checks. FocusedEDU staffs Indiana school corporations and charters.",
+      "Indiana's Substitute Permit in plain terms: diploma, age 18, background checks. How FocusedEDU fills Indiana sub openings, plus a guide for subs.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Indiana school corporations, charter schools, and nonpublic schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding the Indiana Department of Education Substitute Permit and cleared through an expanded criminal history check and the Indiana child protection index.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in an Indiana classroom",
@@ -195,7 +195,7 @@ ${cta("Tennessee")}`,
       },
       {
         heading: "How FocusedEDU staffs Indiana substitute programs",
-        body: "IDOE's own instructions name substitute agencies as an employer that can start the permit process, so we hire, sponsor, and file for every Indiana substitute ourselves, then verify each one against your corporation's posted standard. Our credentialing system tracks the three-year permit, the expanded criminal history check, and the child protection index check, and it records where each permit is valid. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "IDOE's own instructions name substitute agencies as an employer that can start the permit process, so we hire, sponsor, and file for every Indiana substitute ourselves, then verify each one against your corporation's posted standard. Our credentialing system tracks the three-year permit, the expanded criminal history check, and the child protection index check, and it records where each permit is valid. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 education staffing](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="in-substitute-requirements">Indiana substitute teacher requirements and clearances</h2>
@@ -335,7 +335,7 @@ ${cta("Missouri")}`,
     h1: "Substitute Teacher Staffing in Minnesota",
     metaTitle: "Substitute Teacher Staffing in Minnesota",
     metaDescription:
-      "Minnesota subs need a short-call substitute license (bachelor's degree) and a fingerprint background study. FocusedEDU staffs Minnesota districts.",
+      "Minnesota's short-call substitute license, the 20-day limit and the fingerprint study, in plain terms. How FocusedEDU staffs Minnesota districts with subs.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Minnesota school districts and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding a PELSB short-call substitute license or teaching license and fingerprinted for the state and national background study, with every assignment tracked against the 20-consecutive-day short-call limit.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher working with students in a Minnesota classroom",
@@ -363,7 +363,7 @@ ${cta("Missouri")}`,
       },
       {
         heading: "How FocusedEDU staffs Minnesota substitute programs",
-        body: "Every Minnesota substitute we place holds a PELSB short-call license or a teaching license, backed by the fingerprint background study PELSB runs at first licensure. Our credentialing system counts consecutive school days per assignment, flags day 15 so your office has time to plan a long-term substitute, and records which subs have a license application pending that lets them stay. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 staffing agency](/k12-education-staffing) overview.",
+        body: "Every Minnesota substitute we place holds a PELSB short-call license or a teaching license, backed by the fingerprint background study PELSB runs at first licensure. Our credentialing system counts consecutive school days per assignment, flags day 15 so your office has time to plan a long-term substitute, and records which subs have a license application pending that lets them stay. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 education staffing](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="mn-substitute-requirements">Minnesota substitute teacher requirements and clearances</h2>
@@ -417,7 +417,7 @@ ${cta("Minnesota")}`,
     h1: "Substitute Teacher Staffing in South Carolina",
     metaTitle: "Substitute Teacher Staffing in South Carolina",
     metaDescription:
-      "South Carolina subs clear a SLED record search and sex offender registry check; districts set the rest. FocusedEDU staffs South Carolina districts.",
+      "No state license: South Carolina districts set sub rules, plus a SLED search and sex offender check. How FocusedEDU staffs SC subs, and a guide for subs.",
     hero: "FocusedEDU is a substitute teacher staffing agency for South Carolina school districts and charter schools. We recruit, screen, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each cleared through a SLED criminal record search and a National Sex Offender Registry check and verified against the hiring district's own substitute requirements before a first assignment.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher supporting students in a South Carolina school",

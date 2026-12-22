@@ -17,17 +17,33 @@ import { CompareLinks } from "@/components/compare/CompareLinks";
 import { stateCompareFor } from "@/lib/compare-state-pages";
 import { COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
 import { RANKING, RANKING_PATH, rankingRowFor } from "@/lib/support-staff-ranking";
+import { getSubGuide, subGuideForState, subGuides, subGuideHub, HUB_SLUG } from "@/lib/sub-guides";
+import { SubGuideView, SubGuideHubView } from "@/components/guides/SubGuidePage";
 
 type Params = { params: Promise<{ service: string }> };
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return servicePages.map((p) => ({ service: p.slug }));
+  return [
+    ...servicePages.map((p) => ({ service: p.slug })),
+    // Candidate-facing "how to become a substitute teacher" guides (src/lib/sub-guides.ts) share this top-level route.
+    { service: HUB_SLUG },
+    ...subGuides.map((g) => ({ service: g.slug })),
+  ];
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { service } = await params;
+  const guide = service === HUB_SLUG ? subGuideHub : getSubGuide(service);
+  if (guide) {
+    return {
+      title: { absolute: `${guide.metaTitle} | FocusedEDU` },
+      description: guide.metaDescription,
+      alternates: { canonical: `/${service}` },
+      openGraph: { title: guide.metaTitle, description: guide.metaDescription, type: "article", images: ["/photography/classroom-lesson.jpg"] },
+    };
+  }
   const page = getServicePage(service);
   if (!page) return { title: "Staffing Services" };
   return {
@@ -46,8 +62,15 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 
 export default async function ServicePageRoute({ params }: Params) {
   const { service } = await params;
+  if (service === HUB_SLUG) return <SubGuideHubView />;
+  const subGuide = getSubGuide(service);
+  if (subGuide) return <SubGuideView guide={subGuide} />;
   const page = getServicePage(service);
   if (!page) notFound();
+  // State substitute pages point would-be substitutes to the candidate guide for their state.
+  const candidateGuide = page.slug.startsWith("substitute-teacher-staffing-")
+    ? subGuideForState(stateOf(page.areaServed))
+    : undefined;
 
   // Metro pages show the board's live postings for their area. The feed is cached for six hours, so only
   // these pages are re-rendered on that clock; every other service page stays static.
@@ -294,6 +317,26 @@ export default async function ServicePageRoute({ params }: Params) {
                   .
                 </p>
               </div>
+            </Reveal>
+          )}
+
+          {candidateGuide && (
+            <Reveal>
+              <Link
+                href={`/${candidateGuide.slug}`}
+                className="group mt-14 block rounded-2xl border border-teal-500/30 bg-teal-500/[0.05] p-7 transition hover:border-teal-500/60"
+              >
+                <span className="block text-xl font-semibold text-navy-950 sm:text-2xl">
+                  {`Want to become a substitute in ${candidateGuide.state}?`}
+                </span>
+                <span className="mt-2 block leading-relaxed text-slate-ink">
+                  {`Our step-by-step guide covers ${candidateGuide.state}'s requirements, background checks and where to apply, from the state's own pages.`}
+                </span>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700">
+                  {`How to become a substitute teacher in ${candidateGuide.state}`}
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                </span>
+              </Link>
             </Reveal>
           )}
 

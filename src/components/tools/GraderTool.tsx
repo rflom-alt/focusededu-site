@@ -6,6 +6,7 @@ import { ArrowRight, Printer } from "lucide-react";
 import { NumberField, fmt, toNum } from "@/components/tools/Fields";
 import { ToolAsk } from "@/components/tools/ToolAsk";
 import { track, trackOnce } from "@/lib/watch";
+import { countResult } from "@/components/seo/PageCount";
 import { BANDS, DAYS_PER_LISTED_SUB_MONTH, EXAMPLE, grade, type GraderInput, type Letter } from "@/lib/tools/grader";
 
 const TOOL = "Substitute coverage grader";
@@ -41,7 +42,10 @@ export function GraderTool() {
   };
   const letter = g?.letter ?? "";
   useEffect(() => {
-    if (letter) trackOnce("tool_result", { tool: ID, grade: letter });
+    if (!letter) return;
+    trackOnce("tool_result", { tool: ID, grade: letter });
+    // Our own count of grades reached (no grade, no numbers: only that one was reached).
+    countResult("grade_reached");
   }, [letter]);
 
   const example = () => {

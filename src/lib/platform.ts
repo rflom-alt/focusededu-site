@@ -321,7 +321,7 @@ const fsgGo: PlatformProduct = {
   stats: [
     { value: "1", label: "Email to approve the week's hours" },
     { value: "0", label: "Passwords for your approvers" },
-    { value: "100%", label: "Of billed days carry a name and a time" },
+    { value: "100%", label: "Of timesheet days on the record name the client's approver or say NOT APPROVED" },
   ],
   problem: {
     title: "Paying for hours nobody at the school confirmed.",
@@ -369,7 +369,7 @@ const fsgGo: PlatformProduct = {
   },
   highlights: [
     "One email on Monday, one link, no password",
-    "A name and a time on every approved day",
+    "Every approved day names who approved it",
     "Substitute requests by building, on a calendar of who is coming",
   ],
   inside: {
@@ -446,7 +446,7 @@ const fsgGo: PlatformProduct = {
       {
         icon: "FileText",
         title: "Approval record",
-        body: "Sends a timesheet and approval record with each invoice, listing every day, who approved it, and when. The invoice does not go out without it.",
+        body: "Sends a timesheet and approval record with each invoice, listing every day, who approved it, and when.",
       },
       {
         icon: "DollarSign",
@@ -461,7 +461,7 @@ const fsgGo: PlatformProduct = {
     ],
   },
   proof: {
-    title: "Every billed day carries a name and a time.",
+    title: "Every timesheet day names its approver or says NOT APPROVED.",
     body: "This is the record that goes with an invoice. Beside each day: “Approved by Priya Shah through the review link emailed to Demo Charter School, 11/16/2026 2:14 PM.”",
     visual: {
       kind: "record",
@@ -542,7 +542,7 @@ const fsgGo: PlatformProduct = {
     points: [
       "One emailed link approves a week of hours: no password, works on a phone",
       "Substitute requests by building, on a calendar that shows who is coming",
-      "Every invoice carries its approval record: a name and a time beside each day",
+      "Every invoice carries its approval record: who approved each day, or NOT APPROVED",
       "Nothing to buy, install or learn: it comes with every FocusedEDU engagement",
     ],
   },

@@ -422,6 +422,22 @@ export async function getOpenSchoolJob(slug: string): Promise<Job | null> {
   }
 }
 
+/** Openings by state: the state with the most first, then by name; newest first inside each. */
+export function groupByState(jobs: Job[]): { id: string; name: string; jobs: Job[] }[] {
+  const groups = new Map<string, Job[]>();
+  for (const j of jobs) {
+    const name = j.regionName || "other locations";
+    groups.set(name, [...(groups.get(name) ?? []), j]);
+  }
+  return [...groups]
+    .map(([name, list]) => ({
+      id: `jobs-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
+      name,
+      jobs: list,
+    }))
+    .sort((a, b) => b.jobs.length - a.jobs.length || a.name.localeCompare(b.name));
+}
+
 export function formatDate(iso: string): string {
   return new Date(iso).toLocaleDateString("en-US", {
     month: "short",

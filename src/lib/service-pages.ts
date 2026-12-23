@@ -1084,7 +1084,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     metaDescription: "BCBAs, RBTs, and behavior technicians for schools — certification-verified, fully cleared, and vetted by a firm founded by a former K-12 teacher.",
     hero: "BCBAs, RBTs, and behavior technicians for schools — certification-verified and fully cleared before you meet them, with your team making the final call on every hire.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-23",
     roles: [
       "BCBAs",
       "RBTs",
@@ -1142,6 +1142,10 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       "Skills screening matched to the behavioral assignment",
     ],
     sections: [
+      {
+        heading: "What is school-based behavioral health staffing?",
+        body: "School-based behavioral health staffing is how a school brings in the people who carry out behavior support: BCBAs who assess and write the plan, RBTs and behavior technicians who run it with the student, and the paraprofessionals who hold it together in class. FocusedEDU places all of them in districts and charter schools, checked and cleared before you meet them.\n\nFill the seats in order. A plan needs a BCBA before it needs a technician, because RBTs practice [under the direction and close supervision](https://www.bacb.com/rbt/) of a supervisor. If your open seat is a school psychologist, counselor or social worker, see [staffing school mental health roles](/blog/staffing-the-student-mental-health-crisis-counselors-psychologists-and-social-workers). For a side-by-side of what to ask each company, see [BCBA staffing for schools](/blog/bcba-staffing-for-schools-a-strategic-guide-for-2026).",
+      },
       {
         heading: "What BCBAs and RBTs actually do in a school",
         body: "An RBT — Registered Behavior Technician — is the hands-on implementer. They work 1:1 or in small groups running the behavior intervention plan a BCBA wrote: delivering reinforcement procedures as designed, prompting and fading support, managing transitions, de-escalating, and collecting the behavior data — frequency, duration, antecedent-behavior-consequence records — that tells the team whether the plan is working. In a school, that work happens in classrooms, hallways, and cafeterias, wherever the student's day goes.\n\nA BCBA — Board Certified Behavior Analyst — is the clinician above that work. They conduct functional behavior assessments to identify why a behavior occurs, write and revise the behavior intervention plans, analyze the data the RBTs collect, and supervise the RBTs themselves — ongoing supervision is a BACB requirement of the RBT credential, not a nicety. In districts, BCBAs also consult with teachers and sit on IEP teams, translating behavioral data into decisions about placement and support.\n\nThe line between a strong behavioral hire and a body in the seat is fidelity. A plan run as written produces data you can trust; an RBT who improvises procedures corrupts both the intervention and the evidence about it. The strong candidate is procedurally exact, records honestly even when the numbers look bad, and stays level through an escalation with thirty students watching.",
@@ -1210,6 +1214,94 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
         label: "Allied Health & Related Services Hub",
         slug: "allied-health-hub",
         href: "https://www.focused-staffing.com/allied-health-staffing",
+      },
+    ],
+  },
+  {
+    slug: "school-nurse-staffing",
+    eyebrow: "Education staffing",
+    h1: "School Nurse Staffing for Districts and Charter Schools",
+    metaTitle: "School Nurse Staffing for K-12 Schools",
+    metaDescription:
+      "School nurse staffing for districts and charter schools: RNs and LPNs, license-checked and cleared, plus the paraprofessionals who work beside them.",
+    hero: "FocusedEDU staffs school nurses, RNs and LPNs, for districts and charter schools, along with the paraprofessionals who work beside them. Each person is license-checked and cleared before you meet them, and you make the final call.",
+    photo: "/photography/about-classroom.jpg",
+    updated: "2026-12-23",
+    roles: ["School nurses (RN)", "School nurses (LPN)", "Paraprofessionals", "One-on-one aides", "Related services clinicians"],
+    stats: [
+      { value: "½", label: "Automated credentialing cuts the usual time to hire about in half." },
+      { value: "120+", label: "Roles filled at one partner school, Odyssey Public Charter School in Wilmington, DE." },
+      { value: "800 hrs", label: "After 800 hours worked, converting a worker to your own staff is free." },
+      { value: "12 yrs", label: "Staffing K-12 schools, founded by a former classroom teacher." },
+    ],
+    steps: [
+      { n: "01", title: "Free 30-minute discovery call", body: "Tell us which buildings need a nurse, the hours, and the students whose care plans depend on one. We note the license and state certificate the seat needs. No obligation." },
+      { n: "02", title: "We source, screen, and credential", body: "We recruit for your opening and interview each nurse. We check the license, complete the clearances and call references." },
+      { n: "03", title: "You choose from a vetted shortlist", body: "Your team meets the candidates and makes the final call." },
+      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. A nurse you want to keep can join your own staff, free after 800 hours worked." },
+    ],
+    verify: [
+      "Nursing license checked for the state and the level of the role: RN or LPN.",
+      "State school nurse certificate, where the role requires one.",
+      "Full criminal background check.",
+      "State-required clearances. In PA, that is Acts 34, 151, and 114, or the DE, NJ, or MD match.",
+      "TB test and vaccine records.",
+      "Reference checks.",
+    ],
+    sections: [
+      {
+        heading: "One staffing partner for paraprofessionals and school nurses",
+        body: "FocusedEDU places both, so one team can cover a student's day. A nurse handles the care that needs a license. A paraprofessional handles the classroom support around it. When both seats come from one partner, you have one call to make when either person is out.\n\nThis matters most for a student with a one-on-one aide and a health plan. Tell us about both seats at once and we recruit for them together. For the aide side, see [paraprofessional staffing for schools](/paraprofessional-staffing).",
+      },
+      {
+        heading: "When do schools bring in a contract nurse?",
+        body: "A contract nurse fits four needs: a nurse is on leave, a nurse resigned mid-year, a student's IEP or health plan calls for nursing during the school day, or one nurse covers more buildings than the day allows.\n\nName the need first, because it decides the license. Daily one-on-one care for a student may call for a different license than running the health office. Your state's nursing rules and the student's plan settle that, and we recruit to the answer.",
+      },
+      {
+        heading: "What does the law ask of a school nurse?",
+        body: "Under federal special education rules, school nurse services are \"services provided by a qualified school nurse.\" School health services may be provided by a qualified school nurse or another qualified person ([34 CFR 300.34(c)(13)](https://www.ecfr.gov/current/title-34/section-300.34)). So if a student's IEP lists school nurse services, a nurse has to deliver them. States then add their own rules. Pennsylvania's and New Jersey's are below.",
+      },
+    ],
+    richHtml: `<h2 id="school-nurse-rules-in-pennsylvania-and-new-jersey">School nurse rules in Pennsylvania and New Jersey</h2>
+<div class="table-scroll"><table><thead><tr><th>Question</th><th>Pennsylvania</th><th>New Jersey</th></tr></thead><tbody>
+<tr><td>Who must have a school nurse?</td><td>Every child of school age must be provided with school nurse services, and districts employ one or more school nurses <span class="cite">(<a href="https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1949/0/0014.014.000..HTM">Public School Code, sections 1402(a.1) and 1410(a)</a>)</span></td><td>Each district board of education must employ a certified school nurse to provide nursing services while school is in session <span class="cite">(<a href="https://www.nj.gov/education/code/current/title6a/chap16.pdf">N.J.A.C. 6A:16-2.3(b)</a>)</span></td></tr>
+<tr><td>What credential does that nurse hold?</td><td>A registered nurse license and Department of Education certification as a school nurse <span class="cite">(section 1401(8); <a href="https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/028/chapter23/s23.54.html&amp;d=reduce">28 Pa. Code 23.54</a>)</span></td><td>A registered professional nurse license and an educational services certificate with a school nurse endorsement <span class="cite">(N.J.A.C. 6A:16-1.3)</span></td></tr>
+<tr><td>How many students per nurse?</td><td>No more than 1,500 pupils under the care of each school nurse <span class="cite">(section 1402(a.1))</span></td><td>N.J.A.C. 6A:16-2.3 sets the role and gives no student number</td></tr>
+<tr><td>Who can add to or stand in for that nurse?</td><td>Ask the Department of Health's Division of School Health before you plan coverage around a nurse without the certificate</td><td>A noncertified nurse may supplement the certified school nurse, under that nurse's supervision and in the same building or complex <span class="cite">(N.J.A.C. 6A:16-2.3(c))</span>. An RN with the state's substitute credential may serve up to 60 instructional days in the same position in one district in a school year <span class="cite">(<a href="https://www.nj.gov/education/code/current/title6a/chap9b.pdf">N.J.A.C. 6A:9B-7.5(a)</a>)</span></td></tr>
+</tbody></table></div>
+<p>Plan the seat around the rule. In both states the certified school nurse is the district's own post, and other nurses work around it. Contract nurses help with one-on-one care, extra health office hours and leave cover where the state allows it. When you find the nurse you want to keep, temp-to-perm brings them onto your own staff.</p>
+<p>Rules read on December 23, 2026. If your school is in another state, start with its department of education and board of nursing.</p>
+`,
+    faqs: [
+      {
+        q: "Which education staffing partner covers both paraprofessionals and school nurses?",
+        a: "FocusedEDU does. We place school nurses (RN and LPN), paraprofessionals and one-on-one aides in districts and charter schools, along with special education teachers and related services clinicians. Each person is checked and cleared before you meet them, and you make the final call.",
+      },
+      {
+        q: "Can a district use a contract nurse as its school nurse?",
+        a: "It depends on the state. Pennsylvania and New Jersey both describe the certified school nurse as someone the district employs. New Jersey lets a noncertified nurse supplement that person under supervision, and lets an RN with a substitute credential fill in for up to 60 instructional days in the same position. Check your state's rule before you plan the seat.",
+      },
+      {
+        q: "How many students can one school nurse cover in Pennsylvania?",
+        a: "No more than 1,500. Section 1402(a.1) of the Public School Code says the number of pupils under the care of each school nurse shall not exceed 1,500. The school administrator also weighs the number of schools, the distance between them and the special health needs of the area (28 Pa. Code 23.53).",
+      },
+      {
+        q: "Can a paraprofessional do what a school nurse does?",
+        a: "Not when an IEP lists school nurse services: federal rules say those are provided by a qualified school nurse (34 CFR 300.34(c)(13)). Other school health services may be provided by a nurse or another qualified person. Your state's nursing rules decide which tasks a nurse may hand to trained staff.",
+      },
+      {
+        q: "Can we hire a contract nurse onto our own staff?",
+        a: "Yes. Every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked. If the post requires a state school nurse certificate, start that paperwork early.",
+      },
+    ],
+    related: [
+      { label: "Paraprofessional Staffing", slug: "paraprofessional-staffing" },
+      { label: "Related Services Staffing", slug: "related-services-staffing" },
+      { label: "Special Education Staffing", slug: "special-education-staffing" },
+      {
+        label: "Best School Nurse Staffing Agencies",
+        slug: "school-nurse-agencies",
+        href: "https://www.focused-staffing.com/blog/best-school-nurse-staffing-agencies",
       },
     ],
   },

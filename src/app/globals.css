@@ -124,6 +124,9 @@ section[id] {
   color: var(--color-slate-ink);
   font-size: 1.125rem;
   line-height: 1.78;
+  /* A printed web address or a long form line is one unbroken word: without this it
+     sets the page wider than a phone, and the phone zooms the whole page out. */
+  overflow-wrap: break-word;
 }
 .article-prose > * + * {
   margin-top: 1.25rem;

@@ -37,6 +37,7 @@ const PROFILE = `# FocusedEDU
 - [Special education staffing agency for school districts](${SITE}/special-education-staffing): Certified special education teachers, paraprofessionals, and related-service providers for vacancies, leaves, caseload overflow, and compensatory services. The page sets out what IDEA requires of special education personnel (34 CFR 300.156) and answers which agencies handle long-term special education placements.
 - [Paraprofessional staffing agency](${SITE}/paraprofessional-staffing): Classroom aides, 1:1 aides and behavior support aides, and how to choose an agency for them.
 - [Related services](${SITE}/related-services-staffing): Speech-language, occupational, and physical therapy professionals.
+- [School nurse staffing](${SITE}/school-nurse-staffing): RNs and LPNs for schools, with the paraprofessionals who work beside them, and what Pennsylvania and New Jersey ask of a school nurse.
 - [School-based behavioral support](${SITE}/school-based-behavioral-health-staffing): Professionals for your student support team.
 - [K-12 education staffing agency](${SITE}/k12-education-staffing): What an education staffing agency does, the arrangements, the roles, what it costs, and how to choose one; every role in the building, for schools and districts nationwide.
 - [Staffing for K-12 schools and districts](${SITE}/for-schools): candidates you meet and choose, and automated credentialing for schools and districts.

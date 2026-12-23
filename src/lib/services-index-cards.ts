@@ -23,6 +23,8 @@ export const servicesIndexCards: Record<string, string> = {
     "SLPs, OTs, PTs, school psychologists, and BCBAs. License-checked and fully cleared before you meet them. Interviewed by people who know classrooms.",
   "school-based-behavioral-health-staffing":
     "BCBAs, RBTs, and behavior techs for schools. Certificate-checked and fully cleared before you meet them. Interviewed by people who know classrooms.",
+  "school-nurse-staffing":
+    "RNs and LPNs for districts and charter schools, plus the paras who work beside them. License-checked and cleared before you meet them.",
   "education-staffing-rfp-experience":
     "Scoring staffing vendors? Score us on the record. We filled 120+ roles at Odyssey Public Charter School after the agencies under contract could not. Named districts serve as references.",
   "substitute-teacher-staffing":

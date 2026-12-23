@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { FAQ, type QA } from "@/components/sections/FAQ";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { JOB_BOARD_URL, formatDate, getOpenSchoolJobs, type Job } from "./jobs-feed";
+import { JOB_BOARD_URL, formatDate, getOpenSchoolJobs, groupByState, type Job } from "./jobs-feed";
 
 // Re-read the job board every 6 hours so filled or expired roles drop off and
 // new ones appear without a deploy.
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/jobs" },
   title: "K-12 School Jobs Hiring Now",
   description:
-    "Current K-12 school jobs with FocusedEDU Staffing Group: teaching, special education, paraprofessional, and support roles. See pay and schedule, then apply.",
+    "K-12 school jobs by state with FocusedEDU Staffing Group: teaching, special education, paraprofessional and support roles. See pay and schedule, then apply.",
 };
 
 const INTRO =
@@ -52,11 +52,11 @@ const faqs: QA[] = [
 function JobCard({ job }: { job: Job }) {
   return (
     <article className="flex flex-col rounded-2xl border border-cloud bg-white p-6 shadow-[0_20px_50px_-40px_rgba(6,10,31,0.45)] sm:p-7">
-      <h3 className="text-xl font-semibold leading-snug text-navy-950">
+      <h4 className="text-xl font-semibold leading-snug text-navy-950">
         <Link href={`/jobs/${job.slug}`} className="transition hover:text-teal-700">
           {job.title}
         </Link>
-      </h3>
+      </h4>
       <ul className="mt-4 grid gap-2 text-sm text-slate-ink sm:grid-cols-2">
         <li className="flex items-center gap-2">
           <MapPin className="size-4 shrink-0 text-teal-600" aria-hidden />
@@ -100,7 +100,9 @@ function JobCard({ job }: { job: Job }) {
 }
 
 export default async function JobsPage() {
-  const jobs = await getOpenSchoolJobs();
+  const states = groupByState(await getOpenSchoolJobs());
+  // Listed state by state, so the markup below counts them in the order they are shown.
+  const jobs = states.flatMap((s) => s.jobs);
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -175,13 +177,35 @@ export default async function JobsPage() {
             </p>
           </div>
 
-          {jobs.length > 0 && (
-            <div className="mt-10 grid gap-6 lg:grid-cols-2">
-              {jobs.map((job) => (
-                <JobCard key={job.slug} job={job} />
-              ))}
-            </div>
+          {states.length > 1 && (
+            <nav aria-label="School jobs by state" className="mt-8">
+              <ul className="flex flex-wrap gap-3">
+                {states.map((s) => (
+                  <li key={s.id}>
+                    <a
+                      href={`#${s.id}`}
+                      className="inline-flex rounded-full border border-cloud bg-white px-4 py-2 text-sm font-semibold text-navy-900 transition hover:border-teal-500 hover:text-teal-700"
+                    >
+                      {s.name} ({s.jobs.length})
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           )}
+
+          {states.map((s) => (
+            <div key={s.id} id={s.id} className="mt-12 scroll-mt-28">
+              <h3 className="font-display text-2xl font-semibold text-navy-950">
+                School jobs in {s.name}
+              </h3>
+              <div className="mt-6 grid gap-6 lg:grid-cols-2">
+                {s.jobs.map((job) => (
+                  <JobCard key={job.slug} job={job} />
+                ))}
+              </div>
+            </div>
+          ))}
 
           <p className="mt-10 max-w-3xl text-sm leading-relaxed text-slate-ink">
             Looking for behavioral health, residential, or clinic roles? Focused Staffing Group

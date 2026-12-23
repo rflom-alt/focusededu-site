@@ -75,7 +75,7 @@ ${cta("Georgia")}`,
     faqs: [
       {
         q: "Do you need a license to substitute teach in Georgia?",
-        a: "No. Georgia has no state substitute license. Each local unit of administration maintains its own substitute list, with priority to the most qualified candidates as determined by the Professional Standards Commission, and every substitute needs an FBI fingerprint check recorded on a GaPSC Clearance Certificate requested by the employing district.",
+        a: "No. Georgia has no state substitute license. Each local unit of administration maintains its own substitute list, with priority to the most qualified candidates as determined by the Professional Standards Commission, and every substitute needs an FBI fingerprint check. In charter schools, charter systems and strategic waiver systems it is recorded on a GaPSC Clearance Certificate requested by the employing district.",
       },
       {
         q: "How long can a Georgia substitute stay in one classroom?",

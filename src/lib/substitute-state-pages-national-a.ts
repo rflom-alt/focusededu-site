@@ -510,7 +510,7 @@ ${cta("Ohio")}`,
       },
       {
         q: "What background checks do Ohio substitutes need?",
-        a: "A BCI criminal records check for any applicant to any school position under R.C. 3319.39, including FBI information unless the applicant has lived in Ohio for the preceding five years. Current checks must be on file with the State Board for the license application.",
+        a: "A BCI criminal records check for any applicant to any school position under R.C. 3319.39, including FBI information unless the applicant has lived in Ohio for the preceding five years. A first substitute license needs both the BCI and the FBI check on file with the State Board.",
       },
       {
         q: "What fill rate can an Ohio district expect?",

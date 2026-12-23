@@ -3,7 +3,7 @@ import { posts } from "@/lib/posts";
 import { guides } from "@/lib/guides";
 import { caseStudies } from "@/lib/case-studies";
 import { servicePages } from "@/lib/service-pages";
-import { subGuides, HUB_SLUG, CHECKED as SUB_GUIDES_CHECKED } from "@/lib/sub-guides";
+import { subGuides, HUB_SLUG, HUB_CHECKED, checkedOn } from "@/lib/sub-guides";
 import { comparePages, COMPARE_BASE, COMPARE_UPDATED, COMPARE_HUB_UPDATED, COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
 import { stateComparePages, STATE_COMPARE_UPDATED } from "@/lib/compare-state-pages";
 import { stateOf } from "@/components/tools/ToolLinks";
@@ -58,8 +58,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/for-schools", updated: "2026-11-23" },
     { path: "/candidates", updated: "2026-12-22" },
     // Candidate guides: how to become a substitute teacher, by state (src/lib/sub-guides.ts).
-    { path: `/${HUB_SLUG}`, updated: SUB_GUIDES_CHECKED },
-    ...subGuides.map((g) => ({ path: `/${g.slug}`, updated: SUB_GUIDES_CHECKED })),
+    { path: `/${HUB_SLUG}`, updated: HUB_CHECKED.iso },
+    ...subGuides.map((g) => ({ path: `/${g.slug}`, updated: checkedOn(g).iso })),
     { path: "/about", updated: "2026-10-29" },
     { path: "/about/robert-flom", updated: "2026-09-07" },
     { path: "/our-impact", updated: "2026-10-18" },

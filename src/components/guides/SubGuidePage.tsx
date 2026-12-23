@@ -8,9 +8,9 @@ import { linkifyPaths } from "@/components/seo/LinkifyPaths";
 import { edu } from "@/lib/content";
 import type { Job } from "@/app/jobs/jobs-feed";
 import {
-  CHECKED,
-  CHECKED_LABEL,
+  HUB_CHECKED,
   HUB_SLUG,
+  checkedOn,
   subGuideHub,
   subGuides,
   type SubGuide,
@@ -120,12 +120,12 @@ function WorkWithUs({ state, campaign, jobs = [] }: { state?: string; campaign: 
   );
 }
 
-function Sources({ sources }: { sources: { label: string; url: string }[] }) {
+function Sources({ sources, readOn }: { sources: { label: string; url: string }[]; readOn: string }) {
   return (
     <div className="mt-14 border-t border-cloud pt-8">
       <h2 className="text-xl font-semibold text-navy-950">Sources</h2>
       <p className="mt-2 text-sm text-slate-ink">
-        {`Every requirement above comes from these official pages, read on ${CHECKED_LABEL}. States change their rules; confirm with the agency or the hiring district before you apply.`}
+        {`Every requirement above comes from these official pages, read on ${readOn}. States change their rules; confirm with the agency or the hiring district before you apply.`}
       </p>
       <ul className="mt-4 space-y-2 text-sm">
         {sources.map((s, i) => (
@@ -142,6 +142,7 @@ function Sources({ sources }: { sources: { label: string; url: string }[] }) {
 
 export function SubGuideView({ guide, stateJobs = [] }: { guide: SubGuide; stateJobs?: Job[] }) {
   const url = `${SITE}/${guide.slug}`;
+  const checked = checkedOn(guide);
   const title = `How to Become a Substitute Teacher in ${guide.state}`;
   const howTo = {
     "@context": "https://schema.org",
@@ -163,7 +164,7 @@ export function SubGuideView({ guide, stateJobs = [] }: { guide: SubGuide; state
     headline: title,
     description: guide.metaDescription,
     url,
-    dateModified: CHECKED,
+    dateModified: checked.iso,
     author: { "@type": "Organization", name: "FocusedEDU Staffing Group", url: SITE },
     publisher: { "@id": `${SITE}/#organization` },
     about: { "@type": "Place", name: guide.state },
@@ -186,7 +187,7 @@ export function SubGuideView({ guide, stateJobs = [] }: { guide: SubGuide; state
       <PageHero
         eyebrow={`For substitutes · ${guide.state}`}
         title={title}
-        subtitle={`Requirements, background checks and the application steps, from ${guide.state}'s own education agency and rules. Last checked ${CHECKED_LABEL}.`}
+        subtitle={`Requirements, background checks and the application steps, from ${guide.state}'s own education agency and rules. Last checked ${checked.label}.`}
         photo={PHOTO}
         photoAlt={`A substitute teacher leading a class in ${guide.state}`}
       >
@@ -255,7 +256,7 @@ export function SubGuideView({ guide, stateJobs = [] }: { guide: SubGuide; state
             .
           </p>
 
-          <Sources sources={guide.sources} />
+          <Sources sources={guide.sources} readOn={checked.label} />
         </div>
       </section>
 
@@ -297,7 +298,7 @@ export function SubGuideHubView() {
     },
     {
       q: "Can you be a substitute teacher without a degree?",
-      a: "In many states, yes. Indiana, Alabama, Arkansas and Florida set a high school diploma as the state minimum; Kansas and Kentucky have emergency routes for people without a degree; and Oregon's District Substitute license has no degree minimum. Districts can set a higher bar.",
+      a: "In many states, yes. Indiana, Alabama, Arkansas, Florida, Georgia, Maine, Vermont and Hawaii set a high school diploma as the state minimum (Georgia and Hawaii add training); Missouri and North Dakota accept a diploma plus a 20-hour course; Kansas and Kentucky have emergency routes for people without a degree; and Oregon's District Substitute license has no degree minimum. Districts can set a higher bar.",
     },
     {
       q: "Can you substitute through an agency?",
@@ -316,7 +317,7 @@ export function SubGuideHubView() {
       <PageHero
         eyebrow="For substitutes"
         title={subGuideHub.h1}
-        subtitle={`State-by-state requirements, from each state's own education agency and rules. Last checked ${CHECKED_LABEL}.`}
+        subtitle={`State-by-state requirements, from each state's own education agency and rules. Latest check ${HUB_CHECKED.label}.`}
         photo={PHOTO}
         photoAlt="A substitute teacher at the front of a classroom"
       >

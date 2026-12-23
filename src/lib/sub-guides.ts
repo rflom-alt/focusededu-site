@@ -7,7 +7,8 @@
  *
  * Rules for this file:
  * - Every requirement comes from the state's own education agency page, rule or statute, read on
- *   CHECKED (notes: reports/seo-geo-continuous-1210/sources/edu-subguides-1222/<state>.md). Fees and
+ *   CHECKED, or on the guide's own `checked` date (notes: reports/seo-geo-continuous-1210/sources/,
+ *   edu-subguides-1222/<state>.md and edu-1223b.md). Fees and
  *   processing times appear only where the official page states them. If a source stops loading,
  *   remove the detail rather than re-sourcing it from a third party.
  * - People FocusedEDU places work as independent contractors: never "employee", benefits, overtime or PTO.
@@ -16,6 +17,12 @@
  */
 export const CHECKED = "2026-12-22";
 export const CHECKED_LABEL = "December 22, 2026";
+/** Guides added on a later day carry their own check date in `checked`; the rest were read on CHECKED. */
+export type CheckedOn = { iso: string; label: string };
+const DEC_23: CheckedOn = { iso: "2026-12-23", label: "December 23, 2026" };
+export const checkedOn = (guide: SubGuide): CheckedOn => guide.checked ?? { iso: CHECKED, label: CHECKED_LABEL };
+/** The hub changes whenever a guide is added, so it carries the newest date. */
+export const HUB_CHECKED: CheckedOn = DEC_23;
 export const HUB_SLUG = "how-to-become-a-substitute-teacher";
 
 export type SubGuide = {
@@ -23,6 +30,8 @@ export type SubGuide = {
   state: string;
   /** The agency-facing state page this guide pairs with. */
   staffingSlug: string;
+  /** When this guide's sources were read, if later than CHECKED. */
+  checked?: CheckedOn;
   metaTitle: string;
   metaDescription: string;
   /** One-line summary for the hub table. */
@@ -1560,6 +1569,806 @@ export const subGuides: SubGuide[] = [
     ],
   },
 
+  // ───────────────────────────── New Jersey ─────────────────────────────
+  {
+    slug: g("New Jersey"),
+    state: "New Jersey",
+    staffingSlug: s("New Jersey"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in New Jersey (2026)",
+    metaDescription:
+      "New Jersey substitutes need 30 college credits, a sponsor, a criminal history check and a $125 credential valid five years. Steps, fees and day limits.",
+    credential: "Substitute credential (instructional, career and technical, school nurse, interpreter)",
+    minEducation: "30 semester-hour college credits (instructional); two years' work experience for career and technical",
+    answer:
+      "To become a substitute teacher in New Jersey you need 30 semester-hour credits from an accredited college, a sponsor, an approved criminal history record check and a substitute credential from the state, which costs $125 and lasts five years. The sponsor can be a school district, a teacher preparation program, or a vendor organization you will serve. The state does not ask most people who already hold a New Jersey teaching certificate (CE, CEAS or standard) for the substitute credential.",
+    glance: [
+      { label: "Who issues it", value: "New Jersey Department of Education; the executive county superintendent reviews the application" },
+      { label: "Credential", value: "Substitute credential, usable in multiple counties" },
+      { label: "Education", value: "30 semester-hour credits at an accredited college or university. Career and technical: two years of full-time work experience in the field instead" },
+      { label: "Background check", value: "State criminal history record check, approved within five months of your application with \"Substitute Teacher\" as the job position" },
+      { label: "Fees", value: "$125 application; $68.98 fingerprinting for new applicants, plus a $10 state fee and a card convenience fee" },
+      { label: "Valid for", value: "Five years; you can reapply up to six months before it expires" },
+      { label: "Day limit", value: "20 instructional days in the same classroom per school year, up to 40 with an extension" },
+      { label: "Apply at", value: "[NJEdCert, from the state's substitute page](https://www.nj.gov/education/certification/substitutes/)" },
+    ],
+    steps: [
+      { title: "Check your credits", body: "For the instructional credential you need 30 semester-hour credits from an accredited college or university, shown on an official transcript. For the career and technical credential you need two years of full-time work experience in the career cluster, shown by an employer's verification or an occupational license." },
+      { title: "Get a sponsor", body: "The sponsor must be a teacher preparation program, a school district, or a \"vendor organization that the candidate will serve.\" With no sponsor yet, you may choose a district where you intend to look for substitute work." },
+      { title: "Complete the criminal history record check", body: "Apply and pay through the state's [Office of Student Protection](https://www.nj.gov/education/crimhist/), then get fingerprinted. List \"Substitute Teacher\" as the job position: the state accepts the approval only if it says that and is dated within five months of your credential application." },
+      { title: "Apply in NJEdCert", body: "Submit the application, official transcripts and signed oath of allegiance, and pay the $125 fee. The executive county superintendent reviews and approves it." },
+      { title: "Pick up work and watch the day count", body: "One credential covers multiple counties. Keep track of days in any one classroom, because the limit is per classroom per school year." },
+    ],
+    sections: [
+      { heading: "How long can a substitute stay in one New Jersey classroom?", body: "With a substitute credential, 20 instructional days in the same classroom in one school year. A district can ask for up to 20 more, so the most is 40. A substitute with a standard certificate in the subject of that classroom starts at 60 days and can be extended to one academic year; a certificate in a different subject is held to the same 20 and 40 days. The state lists every case on its [service limits page](https://www.nj.gov/education/certification/substitutes/service_limits.shtml)." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in New Jersey with 30 credits and no degree?", a: "Yes. The state minimum for the instructional substitute credential is 30 semester-hour credits from an accredited college or university. A degree is not required. A district can ask for more." },
+      { q: "How much does a New Jersey substitute credential cost?", a: "The credential application is $125. New applicants also pay $68.98 for fingerprinting, a $10 state administrative fee and a card convenience fee for the criminal history record check." },
+      { q: "Do I need a new background check to renew?", a: "The state says a new criminal history record check is not required to renew the substitute credential, as long as the credential has not expired." },
+      agencyFaq("New Jersey", "The state lets a vendor organization you will serve act as your sponsor, alongside districts and teacher preparation programs."),
+    ],
+    sources: [
+      { label: "New Jersey Department of Education: Substitutes", url: "https://www.nj.gov/education/certification/substitutes/" },
+      { label: "New Jersey Department of Education: Service limits for substitutes", url: "https://www.nj.gov/education/certification/substitutes/service_limits.shtml" },
+      { label: "N.J.A.C. 6A:9B, State Board of Examiners and Certification", url: "https://nj.gov/education/code/current/title6a/chap9b.pdf" },
+      { label: "Office of Student Protection: Criminal history record check FAQ", url: "https://www.nj.gov/education/crimhist/faq/" },
+    ],
+  },
+  // ───────────────────────────── Ohio ─────────────────────────────
+  {
+    slug: g("Ohio"),
+    state: "Ohio",
+    staffingSlug: s("Ohio"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Ohio (2026)",
+    metaDescription:
+      "Ohio substitute license rules: bachelor's or non-degree route, why a school must take you on before you apply, BCI and FBI checks, $25 or $125 fee, limits.",
+    credential: "1-Year or 5-Year Substitute License, or 1-Year Temporary Non-Bachelor's license",
+    minEducation: "Bachelor's degree; no degree for the temporary license if you meet the school's own requirements",
+    answer:
+      "To become a substitute teacher in Ohio you need a substitute license from the State Board of Education, and a school, district or educational service center has to take you on before you apply. With a bachelor's degree in any subject you can get a one-year ($25) or five-year ($125) license. Without one, a school or district can request a one-year temporary license if you meet its own education requirements. First-time applicants need both BCI and FBI background checks.",
+    glance: [
+      { label: "Who issues it", value: "State Board of Education of Ohio" },
+      { label: "Licenses", value: "Standard 1-Year or 5-Year Multi-Age (P-12) Substitute; 1-Year Temporary Non-Bachelor's Substitute" },
+      { label: "Education", value: "Standard: bachelor's degree or higher. Temporary: the school or district's own requirements" },
+      { label: "Background check", value: "Ohio BCI and FBI, no more than one year old when the first license is issued" },
+      { label: "Fees", value: "$25 for a one-year license (standard or temporary), $125 for five years" },
+      { label: "Valid for", value: "One or five years" },
+      { label: "Apply at", value: "[State Board of Education substitute licenses](https://sboe.ohio.gov/educator-licensure/apply-for-a-new-license/substitute-licenses)" },
+    ],
+    steps: [
+      { title: "Work out which license fits", body: "A bachelor's degree or higher from an accredited college qualifies you for the standard license, and your degree sets the teaching field: Education Degree-Unlimited, a subject area, or General Substitute. Without a degree, ask the school or district what it requires for the temporary license." },
+      { title: "Get taken on by a school first", body: "The state's checklist says not to apply online until you have completed the hiring process at an Ohio school, district or educational service center, \"or your application will be declined.\" Ask for its IRN, the ID number you enter on the application." },
+      { title: "Complete BCI and FBI background checks", body: "Go to a [Webcheck](https://sboe.ohio.gov/wps/portal/gov/sboe/educator-licensure/information-and-resources/background-checks) location. The board says it typically receives clear results within a few days, but a record can take several weeks. An application waits at most 60 days for results before it is declined with a $25 processing fee." },
+      { title: "Send official transcripts", body: "For the standard license, upload or mail official transcripts showing your degree." },
+      { title: "Apply in CORE", body: "Sign in to your OHID account, open Educator Licensure and Records (CORE) and submit the substitute license application. The school's e-signer then has to approve it." },
+    ],
+    sections: [
+      { heading: "How long can an Ohio substitute stay in one class?", body: "It depends on your degree. With a degree in education you can teach any subject for unlimited days. With a degree in the subject you are covering, unlimited days in that subject and one semester in others with the local board's approval. With any other degree, or with the temporary non-bachelor's license, one semester in an assigned class with local board approval. For standard license holders the board can approve further semesters." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in Ohio without a bachelor's degree?", a: "Yes, with the 1-Year Temporary Non-Bachelor's Substitute Teaching License. It is issued only at the request of an Ohio school or district, and you have to meet that school's own education requirements." },
+      { q: "Can I get an Ohio substitute license before I have a school?", a: "No. The state tells applicants to finish the hiring process with a school, district or educational service center first, because its e-signer has to approve the application." },
+      { q: "How often are background checks renewed?", a: "License holders submit an FBI check every five years. A new BCI check is also needed if you have lived outside Ohio since the last one or let your license expire." },
+      agencyFaq("Ohio", "The license itself still has to be approved by an Ohio school, district or educational service center, so a school has to be in place before you apply."),
+    ],
+    sources: [
+      { label: "State Board of Education of Ohio: Substitute licenses", url: "https://sboe.ohio.gov/educator-licensure/apply-for-a-new-license/substitute-licenses" },
+      { label: "Substitute License application checklist", url: "https://sboe.ohio.gov/static/Educator-Licensure/Application-Checklists/Substitute-License-Checklist.pdf" },
+      { label: "Temporary Non-Bachelor's Substitute License checklist", url: "https://sboe.ohio.gov/static/Educator-Licensure/Application-Checklists/Temporary-Sub-License-Checklist.pdf" },
+      { label: "Licensure fees", url: "https://sboe.ohio.gov/educator-licensure/information-and-resources/licensure-fees" },
+      { label: "Background checks", url: "https://sboe.ohio.gov/wps/portal/gov/sboe/educator-licensure/information-and-resources/background-checks" },
+      { label: "Ohio Revised Code 3319.226, educator licenses for substitute teaching", url: "https://codes.ohio.gov/ohio-revised-code/section-3319.226" },
+    ],
+  },
+  // ───────────────────────────── Georgia ─────────────────────────────
+  {
+    slug: g("Georgia"),
+    state: "Georgia",
+    staffingSlug: s("Georgia"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Georgia (2026)",
+    metaDescription:
+      "Georgia has no substitute license. You need a diploma or GED, four hours of district training and an FBI fingerprint check. Limits: 10 and 46 days.",
+    credential: "None; district substitute list (Clearance Certificate where the school requires it)",
+    minEducation: "High school diploma or GED, plus four hours of training",
+    answer:
+      "Georgia does not license substitute teachers. You need at least a high school diploma or GED, four hours of substitute training from the district you will work in, and an FBI fingerprint check, and the district then adds you to its substitute list. If a diploma or GED is your highest qualification, you can work no more than 10 consecutive days in any one classroom.",
+    glance: [
+      { label: "Who decides", value: "Each local school system or charter school, under Georgia Professional Standards Commission (GaPSC) Rule 505-2-.20" },
+      { label: "Credential", value: "No substitute license. Charter schools, charter systems and strategic waiver systems use a GaPSC Clearance Certificate" },
+      { label: "Education", value: "High school diploma or GED" },
+      { label: "Training", value: "At least four hours of initial substitute training from the school system. Waived if you hold or held a Georgia professional teaching or paraprofessional certificate" },
+      { label: "Background check", value: "FBI fingerprint check" },
+      { label: "Day limits", value: "10 consecutive days in one classroom with only a diploma or GED. Absences of 46 or more consecutive days go to a certified in-field teacher" },
+      { label: "Apply at", value: "The school system you want to work in" },
+    ],
+    steps: [
+      { title: "Choose a school system and apply to its substitute list", body: "Each system keeps its own list. The state rule ranks applicants by qualification: a Georgia teaching certificate first, then a bachelor's degree or higher, then years of college, then a high school diploma, then a GED." },
+      { title: "Complete the substitute training", body: "Everyone needs \"at least four (4) hours of initial substitute teacher training\" given by the school system, unless you hold a valid or expired Georgia professional teaching or paraprofessional certificate." },
+      { title: "Get fingerprinted", body: "Georgia requires an FBI fingerprint check to work in its public schools. The school system tells you where to go." },
+      { title: "Get a Clearance Certificate if your school needs one", body: "In charter schools, charter systems and strategic waiver systems, the school system asks GaPSC for your [Clearance Certificate](https://www.gapsc.com/Rules/Current/Certification/505-2-.42.pdf). You do not request it yourself. It has no academic requirements and lasts five years. If the school has waived certification for the job, you also have to pass the state's ethics assessment for teachers." },
+    ],
+    sections: [
+      { heading: "Georgia's two day limits", body: "The first is about you: a substitute with only a high school diploma or GED \"shall not work in any one classroom more than ten (10) consecutive days.\" The second is about the job: a teacher absence or vacancy that lasts 46 or more consecutive days in a school year has to be filled by a certified in-field teacher, except where state or federal law requires a longer period." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in Georgia with a GED?", a: "Yes. A high school diploma or GED is the state minimum, along with four hours of training. You can work up to 10 consecutive days in any one classroom, and a school system can set a higher bar." },
+      { q: "Does Georgia have a substitute teacher certificate?", a: "No. GaPSC sets minimum rules and each school system keeps its own approved list. Some systems also request a GaPSC Clearance Certificate, which shows you passed the fingerprint and criminal background check." },
+      { q: "Does a Clearance Certificate move with me?", a: "Yes. If you move to a different school system, you do not need a new one until it expires, though the new system can still ask for fingerprints." },
+      agencyFaq("Georgia", "The diploma or GED minimum, the four hours of training and the fingerprint check still apply."),
+    ],
+    sources: [
+      { label: "GaPSC Rule 505-2-.20, Substitute Teaching", url: "https://www.gapsc.com/Rules/Current/Certification/505-2-.20.pdf" },
+      { label: "GaPSC Rule 505-2-.42, Clearance Certificate", url: "https://www.gapsc.com/Rules/Current/Certification/505-2-.42.pdf" },
+      { label: "GaPSC Rule 505-2-.24, special requirements (FBI fingerprint check)", url: "https://www.gapsc.com/Rules/Current/Certification/505-2-.24.pdf" },
+    ],
+  },
+  // ───────────────────────────── North Carolina ─────────────────────────────
+  {
+    slug: g("North Carolina"),
+    state: "North Carolina",
+    staffingSlug: s("North Carolina"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in North Carolina (2026)",
+    metaDescription:
+      "North Carolina needs no state license to substitute teach. Each district sets its own requirements. How background checks and the state pay floor work.",
+    credential: "None; each district sets its own requirements",
+    minEducation: "Set by each district",
+    answer:
+      "You do not need a state license to substitute teach in North Carolina. The Department of Public Instruction tells applicants to contact each school district where they want to work, because the district sets the requirements, including education and whether you need a criminal history check. If the district requires that check, state law says it cannot make you pay for it.",
+    glance: [
+      { label: "Who decides", value: "Each local school district (LEA)" },
+      { label: "Credential", value: "None. A teaching license is not required" },
+      { label: "Education", value: "Set by the district" },
+      { label: "Background check", value: "Each local board has a policy on who is checked. The law covers substitute teachers and independent contractors" },
+      { label: "Pay floor for district-paid subs", value: "Licensed: at least 65% of the starting teacher daily rate. Unlicensed: at least 50%" },
+      { label: "Apply at", value: "The district where you want to work" },
+    ],
+    steps: [
+      { title: "Pick your districts", body: "The state's advice is direct: \"Contact each LEA in which you would like to teach to learn about the requirements for substitutes.\" Rules in one county may not match the next." },
+      { title: "Ask what the district requires", body: "Ask about minimum education, any substitute training and whether a North Carolina teaching license puts you on a higher pay rate." },
+      { title: "Complete the criminal history check", body: "Each local board adopts a policy on whether applicants are checked. The State Bureau of Investigation provides the state and national record. A board may take you on conditionally while it waits for the result." },
+      { title: "Ask how days are offered", body: "Once the district clears you, find out how it books substitutes and which schools need the most cover." },
+    ],
+    sections: [
+      { heading: "What North Carolina districts pay substitutes", body: "The state salary manual sets a floor for substitutes a district pays itself. A substitute with a current North Carolina license earns at least 65% of the daily rate for a starting teacher (the A-00 rate, on a 22-day month). Without a license it is at least 50%. An unlicensed substitute can never be paid more than a licensed one. These rates apply to district-paid substitutes, not to work through an agency." },
+    ],
+    faqs: [
+      { q: "Do you need a degree to substitute teach in North Carolina?", a: "The state does not require a teaching license, and it sends applicants to each district for the requirements. Ask the district whether it wants a diploma, college credit or a degree." },
+      { q: "Who pays for the background check?", a: "The district, if its local board requires one. State law says a local board \"shall not require an applicant to pay for the criminal history check.\"" },
+      { q: "Do licensed teachers earn more as substitutes?", a: "Usually. The floor for district-paid substitutes is 65% of the starting teacher daily rate with a current North Carolina license and 50% without, though a district may pay both the same." },
+      agencyFaq("North Carolina", "The state's criminal history law covers independent contractors who do school work with significant access to students, so expect a check under the district's policy."),
+    ],
+    sources: [
+      { label: "NC Department of Public Instruction: Licensure forms and FAQs", url: "https://www.dpi.nc.gov/educators/educators-licensure/forms-and-faqs" },
+      { label: "NC DPI State Salary Manual 2025-26, section 6.3, Substitute Teachers", url: "https://www.dpi.nc.gov/documents/fbs/resources/salary-manual-2026pdf/download" },
+      { label: "N.C. Gen. Stat. 115C-332, School personnel criminal history checks", url: "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_115C/GS_115C-332.html" },
+    ],
+  },
+  // ───────────────────────────── Tennessee ─────────────────────────────
+  {
+    slug: g("Tennessee"),
+    state: "Tennessee",
+    staffingSlug: s("Tennessee"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Tennessee (2026)",
+    metaDescription:
+      "Tennessee has no substitute license for short assignments. How the 30-day rule works, when you need a teaching license, and the TBI and FBI check.",
+    credential: "None for up to 30 consecutive days for a teacher on leave; a teaching license after that",
+    minEducation: "Set by each district for short assignments",
+    answer:
+      "You do not need a teaching license to substitute in Tennessee for up to 30 consecutive days for a teacher on leave. The limit was 20 days until July 1, 2025. You do need to pass a fingerprint check by the Tennessee Bureau of Investigation (TBI) and the FBI, and the district sets any education requirement for short assignments. Past the limit, the substitute has to be a licensed teacher with the right endorsement or a retired teacher who held it.",
+    glance: [
+      { label: "Who decides", value: "Each local school district or charter school" },
+      { label: "Credential", value: "None for short assignments" },
+      { label: "Education", value: "Set by the district" },
+      { label: "Background check", value: "Fingerprints checked by TBI and the FBI before you start" },
+      { label: "Day limit", value: "30 consecutive days for a teacher on leave without a license or permit" },
+      { label: "After the limit", value: "Licensed teacher with the right endorsement, or a retired teacher who held it" },
+      { label: "Apply at", value: "The district where you want to work" },
+    ],
+    steps: [
+      { title: "Ask the district for its requirements", body: "Tennessee issues no substitute license, so the district's own policy tells you the education, training and paperwork it wants." },
+      { title: "Get fingerprinted", body: "State law has school boards and charter schools require fingerprints and a TBI and FBI criminal history check before anyone starts in a job close to children, and at least every five years after. You also agree to release investigative records." },
+      { title: "Finish the district's onboarding", body: "Complete any training or orientation the district asks for, and get set up in its absence system." },
+      { title: "Track long assignments", body: "Count consecutive days when you cover for a teacher on leave. After 30, you need a license with the right endorsement to stay, unless you are a retired teacher who held it." },
+    ],
+    sections: [
+      { heading: "The 30-day rule changed in 2025", body: "[Public Chapter 296 of 2025](https://publications.tnsosfiles.com/acts/114/pub/pc0296.pdf) changed the number in state law from 20 days to 30, effective July 1, 2025. The State Board of Education describes it as the most consecutive days a substitute can cover for a regular teacher on leave \"without having to possess a teaching license or permit.\" Older pages still say 20." },
+    ],
+    faqs: [
+      { q: "Do you need a degree to substitute teach in Tennessee?", a: "We found no state degree requirement for assignments inside the 30-day limit. Districts set their own, so check with the one you want to work for." },
+      { q: "How long can a substitute teach in Tennessee without a license?", a: "Up to 30 consecutive days for a regular teacher on leave. It was 20 days before July 1, 2025." },
+      { q: "Can retired teachers take long assignments?", a: "Yes. After the 30-day period, state board rules allow a retired teacher who held the right endorsement to serve as the substitute." },
+      agencyFaq("Tennessee", "State law requires fingerprints and a TBI and FBI check for anyone working with students under a contract with a school, before the first contact with children."),
+    ],
+    sources: [
+      { label: "Tennessee Public Chapter 296 (2025), 20 to 30 days", url: "https://publications.tnsosfiles.com/acts/114/pub/pc0296.pdf" },
+      { label: "State Board of Education, August 15, 2025: Leave for Teachers rule, summary", url: "https://www.tn.gov/content/dam/tn/stateboardofeducation/documents/2025-sbe-meetings/august-15%2c-2025-sbe-meeting/8-15-25%20V%20A%20Leave%20for%20Teachers%20Rule%200520-01-02-.04%20Cover.pdf" },
+      { label: "State Board of Education, August 15, 2025: Leave for Teachers Rule 0520-01-02-.04, text", url: "https://www.tn.gov/content/dam/tn/stateboardofeducation/documents/2025-sbe-meetings/august-15%2c-2025-sbe-meeting/8-15-25%20V%20A%20Leave%20for%20Teachers%20Rule%200520-01-02-.04%20Clean.pdf" },
+      { label: "Tennessee Public Chapter 1006 (2018), background checks", url: "https://publications.tnsosfiles.com/acts/110/pub/pc1006.pdf" },
+      { label: "Tennessee Public Chapter 587 (2007), background checks for contractors", url: "https://publications.tnsosfiles.com/acts/105/pub/pc0587.pdf" },
+    ],
+  },
+  // ───────────────────────────── Missouri ─────────────────────────────
+  {
+    slug: g("Missouri"),
+    state: "Missouri",
+    staffingSlug: s("Missouri"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Missouri (2026)",
+    metaDescription:
+      "Missouri substitutes need 36 college hours, or a diploma plus 20 hours of online training, fingerprints and a $50 certificate valid four years. Steps here.",
+    credential: "Content Substitute or Career Technical Substitute certificate",
+    minEducation: "36 semester hours, or a high school diploma or equivalent plus 20 hours of approved training",
+    answer:
+      "To become a substitute teacher in Missouri you need a substitute certificate from the Department of Elementary and Secondary Education (DESE). You qualify with 36 college semester hours, or with a high school diploma or equivalent plus a 20-hour online training. You also need a fingerprint clearance and pay a $50 fee. The certificate lasts four years, but it lapses at the end of any calendar year in which you substitute for less than five days or 40 hours.",
+    glance: [
+      { label: "Who issues it", value: "Missouri Department of Elementary and Secondary Education (DESE)" },
+      { label: "Certificates", value: "Content Substitute (K-12 classrooms); Career Technical Substitute (career centers and vocational programs)" },
+      { label: "Education", value: "36 semester hours from a regionally accredited college, or a high school diploma, GED or HiSET plus 20 clock hours of approved training" },
+      { label: "Background check", value: "Fingerprints through the State Highway Patrol's MACHS site, checked by the Highway Patrol and FBI" },
+      { label: "Fee", value: "$50 processing fee, for new certificates and renewals; fingerprinting is separate" },
+      { label: "Valid for", value: "Four years, if you substitute at least five days or 40 hours each calendar year" },
+      { label: "Apply at", value: "[DESE substitute certification](https://dese.mo.gov/educator-quality/certification/substitute-teachers)" },
+    ],
+    steps: [
+      { title: "Choose your route", body: "With 36 or more college semester hours, use transcripts. Without them, complete the 20 hours of approved online training, offered by Frontline Education, Kelly Education and several Missouri colleges, and use your diploma, GED or HiSET." },
+      { title: "Apply online and pay $50", body: "Create a profile in DESE's certification system, open Applications, choose \"Substitute\" and pay by card or e-check." },
+      { title: "Mail your documents", body: "Send original transcripts from every college you attended, or your training certificate and proof of high school completion, to Educator Certification, PO Box 480, Jefferson City, MO 65102-0480. DESE does not accept faxed, scanned or emailed copies, though it takes electronic transcripts directly from the National Student Clearinghouse." },
+      { title: "Get fingerprinted", body: "Register first on the Highway Patrol's MACHS site with a four-digit registration code. If your last DESE clearance is more than 12 months old, you need a new one. DESE cannot issue the certificate until the clearance is in." },
+      { title: "Sign on with districts and keep it active", body: "Work at least five days or 40 hours each calendar year, or the certificate expires that December." },
+    ],
+    sections: [
+      { heading: "Special cases in Missouri", body: "If you hold a valid Missouri teaching certificate, you do not need a substitute certificate. If you are under 20, a substitute certificate does not let you teach grades 9 through 12. A superintendent can sponsor someone with technical or business expertise or military experience who has neither the college hours nor the training, if the school board votes to approve. For the full text see [section 168.036](https://revisor.mo.gov/main/OneSection.aspx?section=168.036)." },
+      { heading: "Retired Missouri teachers", body: "Until June 30, 2030, state law lets retired teachers substitute part-time or temporarily without losing their retirement allowance. For people drawing a pension under sections 169.010 to 169.141, that includes work done through a third party or as an independent contractor. Regular full-time work stops the allowance for that month, so check with your retirement system first." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in Missouri with only a high school diploma?", a: "Yes, if you also complete the 20 hours of state-approved online substitute training. A GED or HiSET counts in place of the diploma." },
+      { q: "How long is a Missouri substitute certificate good for?", a: "Four years. It expires early, at the end of any calendar year in which you do not substitute for at least five days or 40 hours." },
+      { q: "What does it cost?", a: "DESE charges a $50 processing fee for a new certificate and again for a renewal. Fingerprinting is paid separately." },
+      agencyFaq("Missouri", "You still need a substitute or teaching certificate and a fingerprint clearance."),
+    ],
+    sources: [
+      { label: "DESE: Substitute teachers", url: "https://dese.mo.gov/educator-quality/certification/substitute-teachers" },
+      { label: "DESE: Substitute certificate checklist", url: "https://dese.mo.gov/educator-quality/certification/checklist-substitute-teachers" },
+      { label: "DESE: Fingerprinting and background check", url: "https://dese.mo.gov/educator-quality/certification/fingerprinting-background-check" },
+      { label: "Missouri Revised Statutes 168.036, substitute teacher certificates", url: "https://revisor.mo.gov/main/OneSection.aspx?section=168.036" },
+    ],
+  },
+  // ───────────────────────────── Nevada ─────────────────────────────
+  {
+    slug: g("Nevada"),
+    state: "Nevada",
+    staffingSlug: s("Nevada"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Nevada (2026)",
+    metaDescription:
+      "Nevada substitutes need 60 college credits or an associate's degree, a $210 state license and fingerprints. Plus the rural emergency route and day limits.",
+    credential: "Special license with a substitute endorsement; Emergency Substitute License (rural)",
+    minEducation: "60 semester hours or an associate's degree; high school diploma for the rural emergency license",
+    answer:
+      "To become a substitute teacher in Nevada you need a substitute license from the Nevada Department of Education (NDE). It takes 60 semester hours of college credit or an associate's degree or higher, a fingerprint background check and a $210 application, with no test. With only a high school diploma you can get a one-year emergency substitute license, but it is good only in smaller districts and certain rural schools.",
+    glance: [
+      { label: "Who issues it", value: "Nevada Department of Education (NDE)" },
+      { label: "Licenses", value: "Substitute license (all subjects, pre-K to 12); Emergency Substitute License (rural only)" },
+      { label: "Education", value: "60 semester hours, or an associate's degree or higher. Emergency: high school diploma or equivalent" },
+      { label: "Background check", value: "Fingerprints for the Nevada criminal history repository and the FBI" },
+      { label: "Fees", value: "$210 new application, $180 renewal, not refundable" },
+      { label: "Day limit", value: "Unlimited when covering a licensed teacher under contract; 60 days in a job with no licensed teacher hired, with one 30-day extension" },
+      { label: "Apply at", value: "[NDE's OPAL portal, from its substitute page](https://doe.nv.gov/educator-licensure/substitute-teaching-license)" },
+    ],
+    steps: [
+      { title: "Count your credits", body: "You need 60 semester hours from an accredited college, or an associate's degree or higher. NDE does not count \"testing credits\" toward the 60." },
+      { title: "Apply in OPAL", body: "Create an account in NDE's OPAL system, upload your documents and pay $210. There is no test, and Nevada does not transfer substitute licenses from other states." },
+      { title: "Submit fingerprints", body: "After you apply and pay, NDE emails you a link to its approved Livescan vendors. If none is near you, send a fingerprint card. NDE will not issue the license until the check is complete." },
+      { title: "Join the districts you want", body: "Once licensed, apply to the substitute pool of each district or charter school where you want to work." },
+    ],
+    sections: [
+      { heading: "The emergency license, and where it works", body: "The Emergency Substitute License needs only a high school diploma or equivalent and lasts one year. It is for districts with fewer than 9,000 students, charter schools inside them, and the rural Clark and Washoe County schools NDE lists. You cannot teach in one classroom for more than 5 days in any 20-day period. NDE asks you to confirm you are eligible to work there before you apply." },
+      { heading: "How many days can a Nevada substitute work?", body: "There is no limit when you cover for a licensed teacher who is under contract. In a position where no licensed teacher has been hired, a district can use the same substitute for 60 days, and the state can grant one 30-day extension in an exceptional case." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in Las Vegas with a high school diploma?", a: "Not in most Clark County schools. The emergency license that accepts a diploma covers only the rural Clark County schools NDE lists. Elsewhere in the county you need 60 college credits or an associate's degree." },
+      { q: "Is there a test for a Nevada substitute license?", a: "No. NDE says there is no required testing for substitute licenses." },
+      { q: "What do I need to renew?", a: "A renewal application in OPAL, the $180 fee and a background check. Substitutes do not need professional development hours to renew." },
+      agencyFaq("Nevada", "You still need an NDE license, and state law has contractors share certain employment history with the school before you work around students."),
+    ],
+    sources: [
+      { label: "Nevada Department of Education: Substitute teaching license", url: "https://doe.nv.gov/educator-licensure/substitute-teaching-license" },
+      { label: "Nevada Department of Education: License requirements and fees", url: "https://doe.nv.gov/educator-licensure/general-license-requirements-and-fees" },
+      { label: "Nevada Department of Education: Fingerprinting and background information", url: "https://doe.nv.gov/educator-licensure/fingerprinting-and-background-information" },
+      { label: "Nevada Administrative Code 391.0896 and 391.0897", url: "https://www.leg.state.nv.us/NAC/NAC-391.html" },
+      { label: "Nevada Revised Statutes chapter 391 (391.033, 391.905)", url: "https://www.leg.state.nv.us/NRS/NRS-391.html" },
+    ],
+  },
+  // ───────────────────────────── Nebraska ─────────────────────────────
+  {
+    slug: g("Nebraska"),
+    state: "Nebraska",
+    staffingSlug: s("Nebraska"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Nebraska (2026)",
+    metaDescription:
+      "Nebraska's Local Substitute Permit needs 48 college credits and lasts five years, up to 90 days per school system a year. Steps, fingerprints and timing.",
+    credential: "Local, State or Paraprofessional Substitute Permit",
+    minEducation: "48 semester hours (Local); completed teacher preparation program (State)",
+    answer:
+      "To become a substitute teacher in Nebraska without a teaching certificate, most people apply for a Local Substitute Permit from the Nebraska Department of Education. You need at least 48 semester hours of college credit. The permit lasts five years, works in every Nebraska school system, and lets you substitute up to 90 full-time days per school system each school year. If you finished a teacher preparation program, the State Substitute Permit has no day limit.",
+    glance: [
+      { label: "Who issues it", value: "Nebraska Department of Education (NDE)" },
+      { label: "Permits", value: "Local Substitute, State Substitute, and Paraprofessional Substitute (only in the school system that asks for it)" },
+      { label: "Education", value: "Local: 48 semester hours. State: a full educator preparation program" },
+      { label: "Background check", value: "Fingerprints for an FBI check, with an added fee, if this is your first Nebraska certificate or permit and you have not lived in Nebraska for the past five years" },
+      { label: "Valid for", value: "Five years; the Local permit expires September 30 of the fifth year" },
+      { label: "Processing", value: "4 to 6 weeks, depending on what your application needs" },
+      { label: "Day limit", value: "Local: 90 full-time days per school system per school year. State: none" },
+      { label: "Apply at", value: "[NDE's TEACH system, from its substitute page](https://www.education.ne.gov/tcert/substitute-teacher/)" },
+    ],
+    steps: [
+      { title: "Pick your permit", body: "NDE puts it simply: if you went to school to become a teacher and completed that program, you qualify for the State Substitute Permit. If not, apply for the Local Substitute Permit. If a school system has hired you as a paraprofessional, it can request the Paraprofessional permit." },
+      { title: "Apply and pay in TEACH", body: "Register in NDE's TEACH system, then submit the application and fee." },
+      { title: "Have your college send transcripts", body: "For the Local permit, transcripts must show at least 48 semester hours and come directly from the college or university." },
+      { title: "Get fingerprinted if you need to", body: "This applies to first-time applicants who have not lived in Nebraska for the five years before applying. Attending an out-of-state college in that time also triggers it, even with a Nebraska address. The Nebraska State Patrol takes prints by appointment. State law allows a conditional permit, good for up to one year, while results are pending." },
+      { title: "Contact school systems", body: "Once you have the permit, reach out to the districts near you. Many take substitute applications online." },
+    ],
+    sections: [
+      { heading: "What happens after 90 days?", body: "A school system that needs you longer can ask the state for more days. For 2026-27, NDE has an online form for these requests, and one request can cover all of a system's Local permit holders. The limit is per school system, so days in one system do not count against another." },
+      { heading: "Renewing a Nebraska substitute permit", body: "For a Local permit, you submit a new application and fee. For a State permit, you also need to have substituted at least 50 days in the past five years; if you have not, NDE can move you to a Local permit. NDE starts processing renewals in January of the year the permit expires." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in Nebraska without a degree?", a: "Yes, with a Local Substitute Permit, which needs 48 semester hours of college credit and not a finished degree." },
+      { q: "Is a Local Substitute Permit good in only one district?", a: "No. Despite the name, NDE says it is valid for all school systems in Nebraska. Only the Paraprofessional Substitute Permit is tied to one system." },
+      { q: "Do I need a permit if I am already a certified teacher?", a: "No. A current regular Nebraska teaching certificate covers substitute work." },
+      agencyFaq("Nebraska", "You still need a Nebraska substitute permit or teaching certificate."),
+    ],
+    sources: [
+      { label: "Nebraska Department of Education: Substitute teacher", url: "https://www.education.ne.gov/tcert/substitute-teacher/" },
+      { label: "Nebraska Department of Education: Local Substitute Permit", url: "https://www.education.ne.gov/tcert/substitute-teacher/local-substitute-permit/" },
+      { label: "Nebraska Department of Education: Local substitute additional days, 2026-2027", url: "https://www.education.ne.gov/bulletin/local-substitute-additional-days-2026-2027/" },
+      { label: "Nebraska Department of Education: Certification FAQs", url: "https://www.education.ne.gov/tcert/faqs-frequently-asked-questions/" },
+      { label: "Nebraska Department of Education: Fingerprinting", url: "https://www.education.ne.gov/tcert/fingerprinting/" },
+      { label: "Nebraska Revised Statute 79-814.02, conditional permit", url: "https://nebraskalegislature.gov/laws/statutes.php?statute=79-814.02" },
+    ],
+  },
+  // ───────────────────────────── Hawaii ─────────────────────────────
+  {
+    slug: g("Hawaii"),
+    state: "Hawaii",
+    staffingSlug: s("Hawaii"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Hawaii (2026)",
+    metaDescription:
+      "Hawaii public school substitutes need a diploma, a substitute training certificate, fingerprints and a TB test. July-March window and 2026 daily rates.",
+    credential: "Substitute teacher certification from an approved training program, valid five years",
+    minEducation: "High school diploma; bachelor's degree preferred",
+    answer:
+      "To substitute teach in Hawaii's public schools you apply to the Hawaii State Department of Education (HIDOE), which takes applications from July 1 to March 15 each school year. You need at least a high school diploma, a substitute teacher certification from an approved training program, fingerprint and background clearance, and a TB test clearance. Applicants with a bachelor's degree and teacher training come first, and graduates of a State-Approved Teacher Education Program can skip the certification.",
+    glance: [
+      { label: "Who decides", value: "Hawaii State Department of Education (HIDOE). Charter schools hire separately" },
+      { label: "Credential", value: "Substitute teacher certification from one of four listed programs" },
+      { label: "Education", value: "High school diploma or equivalent at minimum. Priority goes to a bachelor's degree with teacher training, then any bachelor's degree" },
+      { label: "Background check", value: "Fingerprinting and background check at the school's district office, cleared before you start" },
+      { label: "Health", value: "TB clearance dated within one year of your application" },
+      { label: "Certification valid for", value: "Five years" },
+      { label: "Apply at", value: "[HIDOE substitute teachers](https://hawaiipublicschools.org/jobs/substitute-teachers/), July 1 to March 15" },
+    ],
+    steps: [
+      { title: "Get certified as a substitute", body: "HIDOE accepts four programs: its own Community School for Adults, Substitute Teaching Division Subskills, The Master Teacher's online training, and the University of Hawaii at Manoa College of Education. With a bachelor's degree but no teacher training, you need a passing score of 80% or higher." },
+      { title: "Gather transcripts and TB clearance", body: "Submit official transcripts with your application and a TB clearance dated within one year of it. Foreign credentials have to be evaluated first." },
+      { title: "Apply online between July 1 and March 15", body: "Applications still incomplete by April 15 are withdrawn automatically. Watch your email, because HIDOE sends everything there." },
+      { title: "Hear from schools", body: "Priority schools review applications and may contact you for an interview or more information." },
+      { title: "Clear fingerprints before your first day", body: "After a hiring decision, complete fingerprinting and background checks at the school's district office. You cannot begin until clearance is granted." },
+    ],
+    sections: [
+      { heading: "What HIDOE pays substitutes", body: "HIDOE's daily rates, effective July 1, 2026, are $200.80 for Class III (Hawaii-licensed teachers and graduates of a State-Approved Teacher Education Program), $185.79 for Class II (bachelor's degree) and $170.75 for Class I (no bachelor's degree). These are the department's rates for substitutes it hires itself." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in Hawaii without a degree?", a: "Yes. The minimum is a high school diploma or equivalent plus an approved substitute certification program. HIDOE gives priority to applicants with a bachelor's degree." },
+      { q: "When can I apply?", a: "HIDOE accepts substitute applications from July 1 to March 15 each school year." },
+      { q: "How long does the certification last?", a: "Five years. You have to renew it to keep substituting." },
+      { q: "Can I substitute in Hawaii through an agency like FocusedEDU?", a: "Yes, where a school uses one. HIDOE hires its own substitutes through the application above, and charter schools make their own hiring decisions. FocusedEDU places substitutes with partner schools as independent contractors, pays weekly every Friday by direct deposit, Cash App or check, and lets you pick shifts in a mobile app. [Join our talent network](https://apply.focused-staffing.com/talent-network) or [see open jobs](/jobs)." },
+    ],
+    sources: [
+      { label: "Hawaii State Department of Education: Substitute teachers", url: "https://hawaiipublicschools.org/jobs/substitute-teachers/" },
+      { label: "Hawaii Revised Statutes 302A-601.5, criminal history record checks", url: "https://data.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-0601_0005.htm" },
+      { label: "Hawaii Revised Statutes 302D-33, charter school criminal history record checks", url: "https://data.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302D/HRS_0302D-0033.htm" },
+    ],
+  },
+  // ───────────────────────────── North Dakota ─────────────────────────────
+  {
+    slug: g("North Dakota"),
+    state: "North Dakota",
+    staffingSlug: s("North Dakota"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in North Dakota (2026)",
+    metaDescription:
+      "North Dakota's substitute license needs 48 college credits, or a diploma plus 20 hours of online training. Fees, fingerprints, steps and the 30-day limit.",
+    credential: "Interim substitute license",
+    minEducation: "48 semester hours, or a high school diploma or GED plus approved online training",
+    answer:
+      "To become a substitute teacher in North Dakota you need an interim substitute license from the Education Standards and Practices Board (ESPB). You qualify with 48 semester hours of college credit, or with a high school diploma or GED plus an online training course of about 20 hours. The license costs $95, plus a one-time $30 application fee and $44.50 for fingerprinting. It lasts two years and covers grades K-12 in every North Dakota school.",
+    glance: [
+      { label: "Who issues it", value: "Education Standards and Practices Board (ESPB)" },
+      { label: "License", value: "Interim substitute license, K-12, all North Dakota schools" },
+      { label: "Education", value: "48 semester hours of college coursework, or a high school diploma or GED plus the Frontline substitute training" },
+      { label: "Background check", value: "Fingerprints processed by ESPB through the state BCI and FBI" },
+      { label: "Fees", value: "$95 license, $30 one-time application fee (non-refundable), $44.50 fingerprinting. Training route: $99 more for the course" },
+      { label: "Valid for", value: "Two years, expiring on your birthday" },
+      { label: "Day limit", value: "30 consecutive days in the same classroom if you do not have a bachelor's degree" },
+      { label: "Apply at", value: "[ESPB substitute license](https://www.nd.gov/espb/licensure/substitute-license-requirements-and-application)" },
+    ],
+    steps: [
+      { title: "Choose your route", body: "With 48 or more semester hours, order an official transcript. With fewer, register for the Frontline substitute training, choose North Dakota, and finish it. It costs $99 and takes about 20 hours." },
+      { title: "Complete the fingerprint packet", body: "Print ESPB's fingerprinting forms and instructions, get your prints taken, and return the packet to ESPB in Bismarck. The board does not use fingerprint reports from other agencies. Results take three weeks on average." },
+      { title: "Apply through ND Teach", body: "Submit the online application and pay. On the training route, include your completion certificate and a copy of your diploma or GED, or a transcript showing any college credit." },
+      { title: "Contact schools", body: "Your license works in any North Dakota school, so apply to the substitute list of each district you can reach." },
+    ],
+    sections: [
+      { heading: "The 30-day limit", body: "Under [state rules](https://ndlegis.gov/information/acdata/pdf/67.1-02-04.pdf), a substitute with an interim license and no bachelor's degree cannot spend more than 30 consecutive days in the same classroom. The rule applies whether you qualified with college credits or with the training course." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in North Dakota with a high school diploma?", a: "Yes. With a diploma or GED you can qualify by completing the state-approved Frontline training, which costs $99 and takes about 20 hours." },
+      { q: "How much does a North Dakota substitute license cost?", a: "ESPB lists $95 for the two-year license, a one-time $30 application fee and $44.50 for fingerprinting. The training route adds $99." },
+      { q: "How long does the background check take?", a: "ESPB says results take three weeks on average to come back from the state and FBI." },
+      agencyFaq("North Dakota", "You still need an ESPB substitute license or a regular teaching license."),
+    ],
+    sources: [
+      { label: "ESPB: Substitute license requirements and application", url: "https://www.nd.gov/espb/licensure/substitute-license-requirements-and-application" },
+      { label: "ESPB: Licensing fees", url: "https://www.nd.gov/espb/licensure/license-information/licensing-fees" },
+      { label: "ESPB: Background checks", url: "https://www.nd.gov/espb/licensure/background-checks" },
+      { label: "N.D. Admin. Code 67.1-02-04-02, interim licenses for substitute teachers", url: "https://ndlegis.gov/information/acdata/pdf/67.1-02-04.pdf" },
+    ],
+  },
+  // ───────────────────────────── Wyoming ─────────────────────────────
+  {
+    slug: g("Wyoming"),
+    state: "Wyoming",
+    staffingSlug: s("Wyoming"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Wyoming (2026)",
+    metaDescription:
+      "Wyoming's substitute permit needs 60 college credits, or a diploma plus district training and observation. Exams, fingerprints, fees and renewal.",
+    credential: "Classroom Substitute Permit",
+    minEducation: "60 semester hours or an associate's degree, or a high school diploma plus training and observation",
+    answer:
+      "To become a substitute teacher in Wyoming you need a Classroom Substitute Permit from the Professional Teaching Standards Board (PTSB). You qualify with 60 semester hours or an associate's degree, or with a high school diploma or GED plus 24 hours of school district training and 30 hours of classroom observation. You also show knowledge of the US and Wyoming constitutions and submit fingerprints. The permit costs $85, plus a $50 fingerprint fee, and lasts five years.",
+    glance: [
+      { label: "Who issues it", value: "Wyoming Professional Teaching Standards Board (PTSB)" },
+      { label: "Permit", value: "Classroom Substitute Permit; Lifetime Substitute Permit for retired licensed educators" },
+      { label: "Education", value: "60 semester hours or an associate's degree. Alternative: high school diploma or GED, 24 hours of district in-service training and 30 hours of observation" },
+      { label: "Also required", value: "US and Wyoming Constitution coursework or exams" },
+      { label: "Background check", value: "Fingerprint cards sent to PTSB and processed by the state DCI" },
+      { label: "Fees", value: "$85 permit, new or renewal; $50 fingerprint processing on a first permit" },
+      { label: "Valid for", value: "Five years, renewable" },
+      { label: "Apply at", value: "[PTSB substitute teaching](https://wyomingptsb.com/licensure/substitute-teaching/)" },
+    ],
+    steps: [
+      { title: "Pick the college or alternative path", body: "On the college path, ask your school to send transcripts to PTSB electronically. On the alternative path, contact a school district to arrange 24 hours of in-service training and 30 hours of observation: 10 each at elementary, junior high or middle, and high school." },
+      { title: "Meet the constitution requirement", body: "You can use college coursework on the US and Wyoming constitutions, or take PTSB's two 20-question multiple-choice exams online as part of the application." },
+      { title: "Get fingerprinted for PTSB", body: "Request a fingerprint packet from PTSB and ask your local school district where to have prints taken. PTSB does not accept a district's letter in place of its own cards." },
+      { title: "Apply online", body: "Submit the Classroom Substitute Permit application through PTSB's portal with every document. PTSB warns that incomplete applications are delayed and may be cancelled." },
+    ],
+    sections: [
+      { heading: "Renewing, and the lifetime permit", body: "To renew, earn two semester hours of college credit or 28 hours of other PTSB-approved professional development before the permit expires. Licensed educators who had a current, valid license when they retired can apply for a [Lifetime Substitute Permit](https://wyomingptsb.com/licensure/lifetime-substitute-permit/) instead. It costs $110 and never has to be renewed." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in Wyoming without college credit?", a: "Yes. With a high school diploma or GED you can qualify through 24 hours of school district in-service training and 30 hours of classroom observation, plus the constitution requirement." },
+      { q: "How much does a Wyoming substitute permit cost?", a: "PTSB's fee schedule lists $85 for the five-year permit and $50 to process fingerprints on a first permit." },
+      { q: "Is there a test?", a: "Only on the US and Wyoming constitutions, and only if you have not covered them in college coursework. There are two online exams with 20 questions each." },
+      agencyFaq("Wyoming", "You still need a PTSB substitute permit or a teaching license."),
+    ],
+    sources: [
+      { label: "Wyoming PTSB: Substitute teaching", url: "https://wyomingptsb.com/licensure/substitute-teaching/" },
+      { label: "Wyoming PTSB: Lifetime Substitute Permit", url: "https://wyomingptsb.com/licensure/lifetime-substitute-permit/" },
+      { label: "Wyoming PTSB: US and Wyoming Constitution", url: "https://wyomingptsb.com/licensure/us-and-wyoming-constitution/" },
+      { label: "Wyoming PTSB: Fingerprinting and background checks", url: "https://wyomingptsb.com/frequently-asked-questions/fingerprinting-and-background-checks/" },
+      { label: "Wyoming PTSB rules, chapters 2 and 6 (fees and permits)", url: "https://wyoleg.gov/AgencyRules/ARR25-073.pdf" },
+    ],
+  },
+  // ───────────────────────────── West Virginia ─────────────────────────────
+  {
+    slug: g("West Virginia"),
+    state: "West Virginia",
+    staffingSlug: s("West Virginia"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in West Virginia (2026)",
+    metaDescription:
+      "West Virginia's three substitute permits: education, 18 hours of training, $35 fee and the 10 and 30-day limits. Why you start with the county office.",
+    credential: "Short-Term, Restricted Short-Term or Long-Term Substitute Permit",
+    minEducation: "Bachelor's degree with a 2.0 GPA; associate's degree or 60 credits in counties with a shortage waiver",
+    answer:
+      "To become a substitute teacher in West Virginia, start with a county school system: you need its offer and its superintendent's recommendation before the West Virginia Department of Education issues a substitute permit. The usual one is the Short-Term Permit, which needs a bachelor's degree, a 2.0 GPA and 18 hours of substitute training, costs $35 and lasts three years. In counties with a substitute shortage waiver, an associate's degree or 60 semester hours is enough for a one-year restricted permit.",
+    glance: [
+      { label: "Who issues it", value: "West Virginia Department of Education, on the county superintendent's recommendation" },
+      { label: "Permits", value: "Short-Term, Restricted Short-Term (shortage counties only), Long-Term" },
+      { label: "Education", value: "Short-Term and Long-Term: bachelor's degree, 2.0 GPA. Restricted: associate's degree, or 60 semester or 90 quarter hours, 2.0 GPA" },
+      { label: "Minimum age", value: "18 for Short-Term, 21 for Restricted" },
+      { label: "Background check", value: "Fingerprints for a first license, checked by the State Police and the FBI. You pay the cost" },
+      { label: "Fee", value: "$35 for the Short-Term or Restricted permit" },
+      { label: "Valid for", value: "Short-Term and Long-Term: three years. Restricted: one year, July 1 to June 30" },
+      { label: "Day limits", value: "Restricted: 10 consecutive days in the same classroom. Short-Term: 30. Long-Term: more than 30, in the permit's subject and grades" },
+      { label: "Apply at", value: "[WVDE substitute permits](https://wvde.us/certifications/substitute-teacher-permit)" },
+    ],
+    steps: [
+      { title: "Contact the county school system", body: "The state's form is for people with \"an offer of employment in a West Virginia public school system.\" Ask the county's human resources office about openings, and whether it has a substitute shortage waiver on file if you do not have a bachelor's degree." },
+      { title: "Complete the substitute training", body: "Finish 18 clock hours through the county or the state's WVLearns platform. For the Short-Term permit, a recent state-approved clinical experience or certain expired teaching certificates count instead." },
+      { title: "Have the county review your transcript", body: "The county has to review your official college transcript before you apply." },
+      { title: "Apply and pay online", body: "Submit the form in the state's Certification Portal and pay the $35 fee." },
+      { title: "Get fingerprinted when told to", body: "First-time applicants are fingerprinted. The Office of Certification emails you a service code to book the appointment." },
+    ],
+    sections: [
+      { heading: "Long-term substitutes", body: "To stay in one classroom for more than 30 consecutive days you need a Long-Term Permit, which is tied to a subject and grade levels. On top of the bachelor's degree and 2.0 GPA, it takes at least 12 semester hours with a grade of C or higher in that subject. Elementary applicants need a mix that includes at least one college-level math course." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in West Virginia without a bachelor's degree?", a: "Only in a county with a substitute shortage waiver. There, an associate's degree or 60 semester hours with a 2.0 GPA qualifies you for a Restricted Short-Term Permit if you are at least 21." },
+      { q: "How many days can I work?", a: "The limit is on consecutive days in the same classroom: 10 with the restricted permit and 30 with the short-term permit. You can work all year as long as you stay under it." },
+      { q: "Can I get the permit before a county takes me on?", a: "No. The state requires you to be on board with a West Virginia public school system and recommended by the county superintendent." },
+      agencyFaq("West Virginia", "The permit still depends on a county school system taking you on and its superintendent's recommendation, so the county has to be in place first."),
+    ],
+    sources: [
+      { label: "WVDE: Substitute teacher permits", url: "https://wvde.us/certifications/substitute-teacher-permit" },
+      { label: "WVDE Form 2S: Short-Term Substitute Permit", url: "https://wvde.us/certifications/applications/form-2s" },
+      { label: "WVDE Form 2A: Restricted Short-Term Substitute Permit", url: "https://wvde.us/certifications/applications/form-2a" },
+      { label: "WVDE: Certification application process", url: "https://wvde.us/certifications/certification-application-process" },
+      { label: "W. Va. Code 18A-3-10, criminal history check of applicants for licensure", url: "https://code.wvlegislature.gov/18A-3-10/" },
+    ],
+  },
+  // ───────────────────────────── Rhode Island ─────────────────────────────
+  {
+    slug: g("Rhode Island"),
+    state: "Rhode Island",
+    staffingSlug: s("Rhode Island"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Rhode Island (2026)",
+    metaDescription:
+      "Rhode Island day-to-day substitutes need a degree or two years of college and a fingerprint check, but no state permit. The 45-day rule and how to apply.",
+    credential: "None for under 45 days in the same assignment; a Rhode Island certificate for longer",
+    minEducation: "Bachelor's or associate's degree, or two years of college toward a four-year degree",
+    answer:
+      "To be a day-to-day substitute teacher in Rhode Island you need a bachelor's degree, an associate's degree, or at least two years of college toward a four-year degree, plus a state and national fingerprint check. State rules do not require a certificate for fewer than 45 days in the same assignment, so you apply to the school district. For more than 45 consecutive days in one assignment, you need a Rhode Island teaching certificate that fits it.",
+    glance: [
+      { label: "Who decides", value: "Each school district, within the state's certification rules" },
+      { label: "Credential", value: "None for day-to-day work; a Rhode Island certificate for long-term assignments" },
+      { label: "Education", value: "Bachelor's degree, associate's degree, or two years of college on track to a four-year degree" },
+      { label: "Background check", value: "National and state criminal check with fingerprints" },
+      { label: "Who pays for the check", value: "You do" },
+      { label: "Day limit", value: "Fewer than 45 days in the same assignment without a certificate" },
+      { label: "Apply at", value: "The school district where you want to work" },
+    ],
+    steps: [
+      { title: "Check your college credentials", body: "Have a transcript ready that shows a degree from a regionally accredited college, or two years completed toward a four-year degree. To cover for a school nurse teacher, you need a registered nurse license." },
+      { title: "Apply to districts", body: "The state's certification rule sets the education minimum for day-to-day substitutes and names no separate permit, so you go straight to the districts where you want to work." },
+      { title: "Get your fingerprint check", body: "Once you have a conditional offer, apply for the national and state check through the attorney general's bureau of criminal identification, the state police or your local police. It has to be started before you begin or within one week." },
+      { title: "Watch the 45-day line", body: "If an assignment is going to run past 45 consecutive days, the substitute has to hold the right Rhode Island certificate." },
+    ],
+    sections: [
+      { heading: "Do you need a new check at every district?", body: "Not always. The law asks for a check from people who have not worked for a Rhode Island public school department or private school in the past 12 months. It also covers people hired by an outside company that contracts with a school and who may have direct contact with students." },
+    ],
+    faqs: [
+      { q: "Can I substitute teach in Rhode Island without a bachelor's degree?", a: "Yes. An associate's degree, or two years of college on track to a four-year degree, meets the state minimum for day-to-day work." },
+      { q: "Do I need a teaching certificate?", a: "Not for fewer than 45 days in the same assignment. For more than 45 consecutive days, you need the Rhode Island certificate for that assignment." },
+      { q: "Who pays for the background check?", a: "The applicant. State law makes you responsible for the cost of the national and state criminal records check." },
+      agencyFaq("Rhode Island", "The state's fingerprint rule also covers people a contractor sends into schools."),
+    ],
+    sources: [
+      { label: "200-RICR-20-20-1, section 1.12, Substitute Teachers", url: "https://rules.sos.ri.gov/regulations/Part/200-20-20-1" },
+      { label: "R.I. Gen. Laws 16-2-18.1, Criminal records review", url: "https://webserver.rilegislature.gov/Statutes/TITLE16/16-2/16-2-18.1.htm" },
+    ],
+  },
+  // ───────────────────────────── Maine ─────────────────────────────
+  {
+    slug: g("Maine"),
+    state: "Maine",
+    staffingSlug: s("Maine"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Maine (2026)",
+    metaDescription:
+      "Maine substitutes need a high school diploma and a state fingerprint clearance (CHRC). How to get cleared, the six-week rule and who sets the rest.",
+    credential: "State clearance (CHRC); a teaching certificate for more than six weeks",
+    minEducation: "High school diploma",
+    answer:
+      "To substitute teach in Maine for less than six weeks at a time you need at least a high school diploma and a state clearance based on a fingerprint background check, known as a CHRC. The local school unit sets any further requirements. For more than six consecutive weeks, the substitute needs a Maine teaching certificate or endorsement.",
+    glance: [
+      { label: "Who decides", value: "The local school administrative unit (SAU); the Maine Department of Education issues the clearance" },
+      { label: "Credential", value: "Clearance after a criminal history record check (CHRC)" },
+      { label: "Education", value: "High school diploma at minimum" },
+      { label: "Minimum age", value: "18 for a clearance" },
+      { label: "Background check", value: "Fingerprints for the CHRC. Substitutes are fingerprinted every five years" },
+      { label: "Valid for", value: "Clearance: five years" },
+      { label: "Assignment limit", value: "Under six weeks without certification" },
+      { label: "Apply at", value: "[Maine DOE fingerprinting and background checks](https://www.maine.gov/doe/cert/fingerprinting), then the school unit" },
+    ],
+    steps: [
+      { title: "Create a MEIS account", body: "MEIS is the Maine Department of Education's online system. The department says to use a browser other than Firefox." },
+      { title: "Submit the CHRC application", body: "Choose the \"CHRC - non teaching approval\" application." },
+      { title: "Book your fingerprint appointment", body: "Register through the link on the department's fingerprinting page. You can check your status there afterward." },
+      { title: "Apply to school units", body: "Each SAU sets its own standards for short-term substitutes on top of the diploma, so ask about training, references and its substitute list." },
+    ],
+    sections: [
+      { heading: "Assignments longer than six weeks", body: "Maine's [certification rule](https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/Legislative%20-%20Corrected%20Ch%20115%20Part%20I%20-%2012.7.2026.pdf) says a certified teacher can substitute with no time limit when the certificate has an endorsement for the grade and subject. A school unit that has trouble finding someone who qualifies can ask the Commissioner for a waiver." },
+    ],
+    faqs: [
+      { q: "Do you need a degree to substitute teach in Maine?", a: "Not under state rules for assignments shorter than six weeks. The minimum is a high school diploma, and the local school unit can ask for more." },
+      { q: "How often do substitutes get fingerprinted?", a: "Every five years. The state applies that to substitutes even if they have worked continuously." },
+      { q: "Does the clearance work in more than one school?", a: "Yes. State rules say one clearance lets you work in any appropriate position that needs one." },
+      agencyFaq("Maine", "The state's fingerprint rule also covers anyone contracted through a school unit."),
+    ],
+    sources: [
+      { label: "Maine DOE: Fingerprinting and background checks", url: "https://www.maine.gov/doe/cert/fingerprinting" },
+      { label: "Maine DOE rule chapter 115, part I (credentialing of education personnel)", url: "https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/Legislative%20-%20Corrected%20Ch%20115%20Part%20I%20-%2012.7.2026.pdf" },
+      { label: "Maine DOE: Certification requirements and current rules", url: "https://www.maine.gov/doe/cert/requirements" },
+    ],
+  },
+  // ───────────────────────────── Vermont ─────────────────────────────
+  {
+    slug: g("Vermont"),
+    state: "Vermont",
+    staffingSlug: s("Vermont"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Vermont (2026)",
+    metaDescription:
+      "Vermont substitutes need at least a high school diploma and a fingerprint check, and local boards set the rest. The 30-day rule for unlicensed subs.",
+    credential: "None for up to 30 student days in the same assignment",
+    minEducation: "High school graduate",
+    answer:
+      "To substitute teach in Vermont you need to be a high school graduate, meet the local school board's own policy, and pass a fingerprint criminal record check. You do not need a license for up to 30 student days in the same assignment. To keep an unlicensed substitute longer, the superintendent has to apply for a provisional or emergency license for that person.",
+    glance: [
+      { label: "Who decides", value: "Each local school board, by policy" },
+      { label: "Credential", value: "None for up to 30 student days in the same assignment" },
+      { label: "Education", value: "High school graduate at minimum" },
+      { label: "Background check", value: "Fingerprint record check requested by the superintendent through the Vermont Crime Information Center" },
+      { label: "Day limit", value: "30 student days in the same assignment, unlicensed. Licensed educators outside their field: 30, plus one 30-day extension" },
+      { label: "Apply at", value: "The school district or supervisory union" },
+    ],
+    steps: [
+      { title: "Ask for the local substitute policy", body: "Every Vermont school board has to adopt a policy on who can substitute. It must require at least high school graduation, and it can ask for more." },
+      { title: "Apply to the district", body: "Apply to each district or supervisory union where you want to work, with proof that you graduated." },
+      { title: "Complete the record check", body: "The superintendent requests it and your fingerprints go with the request. Board policy decides who pays the fee." },
+      { title: "Keep an eye on long assignments", body: "After 30 student days in the same assignment, the superintendent has to get you a provisional or emergency license for you to continue." },
+    ],
+    sections: [
+      { heading: "If you already hold a Vermont license", body: "Licensed educators can substitute outside their endorsement field for 30 student days in the same assignment. The superintendent can apply for one extension of another 30 days. Beyond 60 days, the superintendent has to apply for a provisional license." },
+    ],
+    faqs: [
+      { q: "Do you need a degree to substitute teach in Vermont?", a: "Not under state rules. The statewide minimum is graduating from high school. A local school board can require more." },
+      { q: "How long can an unlicensed substitute stay in one job?", a: "Up to 30 student days in the same assignment. After that the superintendent has to apply for a provisional or emergency license." },
+      { q: "Can I request my own background check?", a: "No. The superintendent requests it from the Vermont Crime Information Center. A contractor's request also goes through the superintendent." },
+      agencyFaq("Vermont", "State law has the superintendent request a fingerprint record check for people working under a contract with a district, too."),
+    ],
+    sources: [
+      { label: "Vermont Agency of Education: Rules Governing the Licensing of Educators, sections 5380 to 5382", url: "https://education.vermont.gov/sites/aoe/files/documents/Rules%20Governing%20the%20Licensing%20of%20Educators.pdf" },
+      { label: "16 V.S.A. 255, criminal record checks", url: "https://legislature.vermont.gov/statutes/section/16/005/00255" },
+    ],
+  },
+  // ───────────────────────────── New Hampshire ─────────────────────────────
+  {
+    slug: g("New Hampshire"),
+    state: "New Hampshire",
+    staffingSlug: s("New Hampshire"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in New Hampshire (2026)",
+    metaDescription:
+      "New Hampshire lets you substitute without a state credential for up to 20 consecutive days in one position. Background checks and what comes after day 20.",
+    credential: "None for up to 20 consecutive days in the same position",
+    minEducation: "Set by each district; bachelor's degree for the one-year certificate of eligibility",
+    answer:
+      "You can substitute teach in New Hampshire without a state educator credential for up to 20 consecutive days in the same position. You apply to the school district, which sets its own education requirement and has to complete a criminal history records check before a final offer. After 20 days in one position you need an educator credential or a one-year certificate of eligibility from the local school board.",
+    glance: [
+      { label: "Who decides", value: "Each school district, school administrative unit (SAU) or chartered public school" },
+      { label: "Credential", value: "None for up to 20 consecutive days in the same position" },
+      { label: "Education", value: "Set by the district" },
+      { label: "Background check", value: "Criminal history records check through the State Police and FBI, completed before a final offer" },
+      { label: "After 20 days", value: "State educator credential, or a one-year certificate of eligibility (bachelor's degree)" },
+      { label: "Apply at", value: "The district or SAU where you want to work" },
+    ],
+    steps: [
+      { title: "Contact the district or SAU", body: "Ask what education and training it wants from substitutes. We found no statewide education minimum for assignments of 20 days or less." },
+      { title: "Apply and get a conditional offer", body: "The superintendent can make you a conditional offer while the background check is under way." },
+      { title: "Complete the criminal history records check", body: "You sign a release and the State Police check state and FBI records. The district cannot make a final offer until it is done, and it may ask you to pay the cost. A check done for one SAU generally covers other districts in the same SAU, unless the superintendent or a district's policy asks for another." },
+      { title: "Plan ahead for longer assignments", body: "If a job will run past 20 consecutive days, talk to the district early about a credential or certificate of eligibility." },
+    ],
+    sections: [
+      { heading: "The one-year certificate of eligibility", body: "A local school board, working with the superintendent, can offer this to someone without an educator credential. You need a bachelor's degree, relevant experience and education for the position, and a criminal history records check. It lasts one year, the board can extend it for a second year in a row, and you can be offered it only once." },
+    ],
+    faqs: [
+      { q: "Do you need a certificate to substitute teach in New Hampshire?", a: "Not for up to 20 consecutive days in the same position. After that you need a state educator credential or a one-year certificate of eligibility." },
+      { q: "Do you need a degree?", a: "The state rules we read set no minimum for short assignments, so ask the district. The one-year certificate of eligibility needs a bachelor's degree, except for career and technical specialty courses." },
+      { q: "Can I start before my background check is finished?", a: "The district can make a conditional offer, but it cannot make a final offer until the check is complete. Ask the district for a start date." },
+      agencyFaq("New Hampshire", "State law applies the criminal history records check to contractors who work directly with students, as well as to substitutes a district hires itself."),
+    ],
+    sources: [
+      { label: "N.H. Admin. Rules Ed 503.01, Requirement for Employment", url: "https://www.gc.nh.gov/rules/state_agencies/ed500.html" },
+      { label: "RSA 189:39-b, One-Year Certificate of Eligibility", url: "https://www.gc.nh.gov/rsa/html/XV/189/189-39-b.htm" },
+      { label: "RSA 189:13-a, criminal history records check", url: "https://www.gc.nh.gov/rsa/html/XV/189/189-13-a.htm" },
+    ],
+  },
+  // ───────────────────────────── South Dakota ─────────────────────────────
+  {
+    slug: g("South Dakota"),
+    state: "South Dakota",
+    staffingSlug: s("South Dakota"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in South Dakota (2026)",
+    metaDescription:
+      "South Dakota has no substitute certificate, so you apply to the district. The state and FBI fingerprint check, and the 45-day rule for long-term subs.",
+    credential: "None; districts set requirements",
+    minEducation: "Set by each district",
+    answer:
+      "South Dakota does not have a separate substitute teaching certificate in the state rules we read, so you apply to the school district and meet its requirements. Everyone over 18 hired by an accredited school goes through a fingerprint check by the state Division of Criminal Investigation (DCI) and the FBI. You can start temporarily while results are pending. A substitute filling a vacant teaching job is limited to 45 school days.",
+    glance: [
+      { label: "Who decides", value: "Each school district" },
+      { label: "Credential", value: "None for substitutes" },
+      { label: "Education", value: "Set by the district" },
+      { label: "Background check", value: "Fingerprint checks by DCI and the FBI; one check can cover more than one school within five years" },
+      { label: "Long-term limit", value: "45 cumulative school days in a vacant position. Longer for some teacher leaves" },
+      { label: "Apply at", value: "The school district where you want to work" },
+    ],
+    steps: [
+      { title: "Ask the district what it requires", body: "Education, training and pay are local decisions. Ask whether the district wants a diploma, college credit or a degree." },
+      { title: "Apply and get fingerprinted", body: "The school sends your fingerprint cards to DCI before you start. If the state check is clear, DCI passes them to the FBI. The school may pay the fees, but does not have to." },
+      { title: "Start while results are pending", body: "State law lets you begin on a temporary basis. The school can end the arrangement without notice if the report shows a disqualifying record." },
+      { title: "Reuse your check at a second school", body: "If you join another accredited school within five years of the check, you or the school can ask the first school in writing to transfer the results." },
+    ],
+    sections: [
+      { heading: "How long can a South Dakota substitute fill in?", body: "The state defines a long-term substitute as someone acting as teacher of record for no more than 45 cumulative school days in a vacant position while the district looks for a teacher. It can run longer when the teacher is on leave under the Family and Medical Leave Act, or when the teacher is on temporary leave and the substitute has a valid or inactive teaching certificate." },
+    ],
+    faqs: [
+      { q: "Do you need a teaching certificate to substitute in South Dakota?", a: "State rules require a certificate for a teacher of record but leave out long-term substitutes within the state's definition. The district sets what it wants from day-to-day substitutes." },
+      { q: "Do you need a degree?", a: "We found no statewide education minimum for substitutes. Check with the district." },
+      { q: "What can disqualify me?", a: "An accredited school cannot use anyone, hired directly or by contract, who has been convicted of a crime of violence, a sex offense or trafficking in narcotics." },
+      agencyFaq("South Dakota", "The state's conviction rules cover people who work in a school by contract as well as those hired directly."),
+    ],
+    sources: [
+      { label: "SDCL 13-10-12, criminal background investigation", url: "https://sdlegislature.gov/api/Statutes/13-10-12.html" },
+      { label: "SDCL 13-10-12.1, one investigation for several schools", url: "https://sdlegislature.gov/api/Statutes/13-10-12.1.html" },
+      { label: "SDCL 13-10-13, criminal convictions", url: "https://sdlegislature.gov/api/Statutes/13-10-13.html" },
+      { label: "ARSD 24:28:06:01, certificate for teaching assignment required", url: "https://sdlegislature.gov/api/Rules/24:28:06:01.html" },
+      { label: "South Dakota Department of Education: Long-term substitute", url: "https://doe.sd.gov/oatq/waiver-LongTermSub.aspx" },
+    ],
+  },
+  // ───────────────────────────── Mississippi ─────────────────────────────
+  {
+    slug: g("Mississippi"),
+    state: "Mississippi",
+    staffingSlug: s("Mississippi"),
+    checked: DEC_23,
+    metaTitle: "How to Become a Substitute Teacher in Mississippi (2026)",
+    metaDescription:
+      "Mississippi districts can use substitutes without a teaching license. What the state requires: fingerprints, a registry check and a $50 fee cap.",
+    credential: "None; a superintendent can use substitutes without a teaching license",
+    minEducation: "Set by each district",
+    answer:
+      "You do not need a teaching license to substitute in Mississippi. State law lets a superintendent use substitutes for licensed teachers whether or not they hold the license, so you apply to the school district and meet its requirements. You do need a fingerprint criminal records check and a child abuse registry check, and the most you can be charged for them is $50.",
+    glance: [
+      { label: "Who decides", value: "Each school district" },
+      { label: "Credential", value: "None required by state law" },
+      { label: "Education", value: "Set by the district" },
+      { label: "Background check", value: "State fingerprint check, then the FBI, plus a child abuse registry check" },
+      { label: "Fee", value: "No more than $50, paid by the applicant unless the district or staffing firm chooses to pay" },
+      { label: "Apply at", value: "The school district, or a firm that supplies its substitutes" },
+    ],
+    steps: [
+      { title: "Find out who runs the substitute pool", body: "Some districts keep their own list and others contract with a private firm. Ask the district office which applies and what education it wants." },
+      { title: "Apply", body: "Have proof of your education ready. We found no statewide minimum on the state pages we read, so the district's own rule is the one that counts." },
+      { title: "Get fingerprinted", body: "Prints are checked at the state level first and then sent to the FBI. The district or firm also gets a child abuse registry check." },
+      { title: "Start taking assignments", body: "Once the checks are on file and the district clears you, you can begin." },
+    ],
+    sections: [
+      { heading: "What shows up on the check matters", body: "State law lists convictions that disqualify an applicant, including felony drug possession or sale, murder, manslaughter, armed robbery, rape and sexual battery. The government agency that runs the check decides whether you have a disqualifying conviction. The law is section 37-9-17, in the Mississippi Department of Education's [guide to school statutes](https://www.mdek12.org/sites/default/files/quick-reference-guide-to-school-related-statutes-june_2024.pdf)." },
+    ],
+    faqs: [
+      { q: "Do you need a degree to substitute teach in Mississippi?", a: "We found no statewide degree requirement on the state pages we read. State law does not require a teaching license, and each district sets its own standard." },
+      { q: "How much is the background check?", a: "The applicant pays a fee that cannot be more than $50. The district, or the private firm that supplies its substitutes, may choose to pay it for you." },
+      { q: "Which checks are required?", a: "A criminal records check with fingerprints, at the state level and then the FBI, and a current child abuse registry check." },
+      agencyFaq("Mississippi", "State law names private firms that provide substitute teachers under contract with a district, and requires them to complete the same background and registry checks."),
+    ],
+    sources: [
+      { label: "Mississippi Department of Education: Quick reference guide to school-related statutes (sections 37-9-14 and 37-9-17)", url: "https://www.mdek12.org/sites/default/files/quick-reference-guide-to-school-related-statutes-june_2024.pdf" },
+    ],
+  },
 ];
 
 export function getSubGuide(slug: string) {
@@ -1576,13 +2385,13 @@ export const subGuideHub = {
   slug: HUB_SLUG,
   metaTitle: "How to Become a Substitute Teacher: Requirements by State (2026)",
   metaDescription:
-    "How to become a substitute teacher in 30 states and DC: license or not, minimum education, background checks and where to apply, from official pages.",
+    "How to become a substitute teacher in 48 states and DC: license or not, minimum education, background checks and where to apply, from official pages.",
   h1: "How to Become a Substitute Teacher: Requirements by State",
   answer:
     "To become a substitute teacher you meet your state's minimum (in most states a high school diploma, some college credit or a bachelor's degree), pass a fingerprint background check, and either get a state substitute license or permit or, in states without one, meet the hiring district's own requirements. States fall into three groups: some license substitutes and let you apply yourself, some issue a permit only when a school employer requests it, and some leave substitute qualifications to each district.",
   groups: [
-    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa, Kentucky, Arizona, Minnesota, Illinois, Wisconsin, Colorado and New Mexico issue substitute licenses, permits or certificates you apply for yourself (in New Mexico a superintendent also signs a verification form); Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota also have an emergency or district-sponsored route for people without a bachelor's degree." },
-    { heading: "States where the employer requests the permit", body: "In Indiana, Alabama, Michigan, Pennsylvania and Connecticut the school that hires you starts, requests or approves the substitute permit, license or waiver; you cannot get one on spec." },
-    { heading: "States where districts set the rules", body: "Oklahoma, Arkansas, Florida, South Carolina, Maryland, Massachusetts (for under 90 consecutive days in one role), Texas, Louisiana, New York, Virginia, Utah, Montana, Idaho, Delaware (for under 12 consecutive weeks in one school) and Washington, DC have no state substitute credential for day-to-day work; the district or school decides, and state law sets the background checks." },
+    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa, Kentucky, Arizona, Minnesota, Illinois, Wisconsin, Colorado, New Mexico, New Jersey, Missouri, Nevada, Nebraska, North Dakota and Wyoming issue substitute licenses, permits or certificates you apply for yourself (in New Mexico a superintendent also signs a verification form, and in New Jersey you name a sponsor). New Jersey, Missouri, Nevada, Nebraska, North Dakota and Wyoming do not require a bachelor's degree; Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota have an emergency or district-sponsored route for people without one." },
+    { heading: "States where the employer requests the permit", body: "In Indiana, Alabama, Michigan, Pennsylvania, Connecticut, Ohio and West Virginia the school that hires you starts, requests, recommends or approves the substitute permit, license or waiver; you cannot get one on spec." },
+    { heading: "States where districts set the rules", body: "Oklahoma, Arkansas, Florida, South Carolina, Maryland, Massachusetts (for under 90 consecutive days in one role), Texas, Louisiana, New York, Virginia, Utah, Montana, Idaho, Delaware (for under 12 consecutive weeks in one school), Georgia, North Carolina, Tennessee, Mississippi, South Dakota, New Hampshire, Vermont, Rhode Island and Washington, DC have no state substitute credential for day-to-day work; the district or school decides within any state minimum, and state law covers background checks. Maine adds a state fingerprint clearance, and Hawaii's state department of education hires substitutes itself and asks for a training certificate." },
   ],
 };

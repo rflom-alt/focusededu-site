@@ -70,7 +70,7 @@ export type Job = {
   remote: boolean;
   employmentLabel: string;
   schemaEmploymentType: string;
-  pay: { min: number | null; max: number | null; unit: string; label: string } | null;
+  pay: { min: number | null; max: number | null; unit: string; label: string; only?: "min" | "max" } | null;
   datePosted: string; // ISO
   validThrough: string; // ISO
   descriptionHtml: string;
@@ -265,8 +265,12 @@ function toJob(p: RawPosting, now: number): Job | null {
   if (unit && (min || max)) {
     const lo = min ?? max!;
     const hi = max ?? min!;
-    const label = lo === hi ? `${money(lo)}/${unit.suffix}` : `${money(lo)}–${money(hi)}/${unit.suffix}`;
-    pay = { min: lo, max: hi, unit: unit.unit, label };
+    // One end only: "from" or "up to", never an exact figure.
+    const only = min && !max ? ("min" as const) : max && !min ? ("max" as const) : undefined;
+    const label = only
+      ? `${only === "min" ? "from" : "up to"} ${money(lo)}/${unit.suffix}`
+      : lo === hi ? `${money(lo)}/${unit.suffix}` : `${money(lo)}–${money(hi)}/${unit.suffix}`;
+    pay = { min: lo, max: hi, unit: unit.unit, label, only };
   }
   const locationType = (p.locationType ?? "onsite").toLowerCase();
 
@@ -490,7 +494,9 @@ export function jobPostingSchema(job: Job, pageUrl: string) {
             currency: "USD",
             value: {
               "@type": "QuantitativeValue",
-              ...(job.pay.min === job.pay.max
+              ...(job.pay.only
+                ? { [job.pay.only === "min" ? "minValue" : "maxValue"]: job.pay.min }
+                : job.pay.min === job.pay.max
                 ? { value: job.pay.min }
                 : { minValue: job.pay.min, maxValue: job.pay.max }),
               unitText: job.pay.unit,

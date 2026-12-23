@@ -261,7 +261,7 @@ ${cta("Iowa")}`,
     faqs: [
       {
         q: "What is the difference between an Iowa substitute authorization and a substitute license?",
-        a: "The substitute authorization requires an associate degree or 60 undergraduate semester hours plus a 15-clock-hour workshop and allows no more than 10 consecutive days in a 30-day period in one assignment. The substitute license is for people eligible to hold an Iowa teaching license and allows up to 90 days in one assignment per school year. Both are valid for five years, and neither can be used to fill an open position.",
+        a: "The substitute authorization requires an associate degree or 60 undergraduate semester hours, a 15-clock-hour workshop and mandatory reporter training, and allows no more than 10 consecutive days in a 30-day period in one assignment. The substitute license is for people eligible to hold an Iowa teaching license and allows up to 90 days in one assignment per school year. Both are valid for five years, and neither can be used to fill an open position.",
       },
       {
         q: "Can an Iowa substitute authorization holder stay past 10 days?",

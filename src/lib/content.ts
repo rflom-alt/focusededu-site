@@ -209,7 +209,7 @@ export const edu: SiteContent = {
       name: "Breakthrough Public Schools",
       file: "/clients/Breakthrough-Public-School.png",
     },
-    { name: "First PA", file: "/clients/First-PA.png" },
+    { name: "First Philadelphia Preparatory Charter School", file: "/clients/First-PA.png" },
     { name: "TRECA", file: "/clients/Treca.png" },
     {
       name: "Bridgeton Public Schools",

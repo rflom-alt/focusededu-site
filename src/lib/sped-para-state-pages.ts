@@ -121,7 +121,7 @@ const PARA_STEPS = [
 ];
 
 const FIRST_PHILLY_STATS = [
-  { value: "100%", label: "Open special education teacher roles filled at First Philadelphia Public Charter School" },
+  { value: "100%", label: "Open special education teacher roles filled at First Philadelphia Preparatory Charter School" },
   { value: "2 wks", label: "From request to filled, for each of those special education roles" },
   { value: "100%", label: "Retention of the educators we placed there, partner since 2021" },
   { value: "½", label: "Automated credentialing cuts typical time-to-hire roughly in half" },
@@ -151,7 +151,7 @@ const DC_PARA_STATS = [
 /** First Philadelphia proof, phrased for each page so no two pages repeat it verbatim. */
 const firstPhillyProof = (lead: string, close: string) => `<h2 id="proof-first-philadelphia">Proof: every special education teacher we placed at First Philadelphia stayed</h2>
 <p class="answer-lead">${lead}</p>
-<p>First Philadelphia came to FocusedEDU for its most difficult roles — certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides, the positions where a vacancy lands directly on the students who can least afford it. We built a customized recruiting plan and pipeline, presented multiple qualified candidates per position so the school could choose the right fit, and owned advertising, interviewing, credentialing, and screening end to end. ${close} Read the full <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Public Charter School case study</a>.</p>`;
+<p>First Philadelphia came to FocusedEDU for its most difficult roles — certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides, the positions where a vacancy lands directly on the students who can least afford it. We built a customized recruiting plan and pipeline, presented multiple qualified candidates per position so the school could choose the right fit, and owned advertising, interviewing, credentialing, and screening end to end. ${close} Read the full <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Preparatory Charter School case study</a>.</p>`;
 
 /** Odyssey proof for the paraprofessional pages. */
 const odysseyParaProof = (lead: string, close: string) => `<h2 id="proof-odyssey">Proof: a 95% day-to-day fill rate on the model our paras work under</h2>
@@ -240,7 +240,7 @@ export const spedParaStatePages: ServicePage[] = [
 <p class="answer-lead">Under the same section, Pennsylvania instructional paraprofessionals need two years of postsecondary study, an associate degree or higher, or a passing result on a state or local assessment, plus 20 hours of staff development every school year. Personal care assistants provide one-to-one support and log the same 20 hours of assignment-related training annually.</p>
 <p>The regulation is specific about the work: an instructional paraprofessional supports "one-on-one or group review of material taught by certificated staff, classroom management and implementation of positive behavior support plans," while a personal care assistant may support more than one student, "but not at the same time" ${cite("22 Pa. Code § 14.105(a)", SRC.paCh14)}. We staff both roles alongside the teachers they work for; the full requirements, including the Title I standard, are on our <a href="/paraprofessional-staffing-pennsylvania">Pennsylvania paraprofessional staffing</a> page.</p>
 ${firstPhillyProof(
-  "At First Philadelphia Public Charter School, a FocusedEDU partner since 2021, we filled 100% of open special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed — giving students with IEPs unbroken support from the same teachers all year.",
+  "At First Philadelphia Preparatory Charter School, a FocusedEDU partner since 2021, we filled 100% of open special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed — giving students with IEPs unbroken support from the same teachers all year.",
   "Pennsylvania special education clients also include Chester Community Charter School and Delta School in Philadelphia, whose CEO's words appear on this page.",
 )}
 <h2 id="for-candidates">For special education teachers looking for work in Pennsylvania</h2>
@@ -266,7 +266,7 @@ ${cta(
       },
       {
         q: "How fast can FocusedEDU fill a special education teacher opening in Pennsylvania?",
-        a: "Fast, and the record is concrete: at First Philadelphia Public Charter School we filled every open special education teacher role within two weeks of the request, and our automated credentialing cuts typical time-to-hire roughly in half.",
+        a: "Fast, and the record is concrete: at First Philadelphia Preparatory Charter School we filled every open special education teacher role within two weeks of the request, and our automated credentialing cuts typical time-to-hire roughly in half.",
       },
       {
         q: "What does it cost to hire a FocusedEDU special education teacher permanently?",
@@ -350,7 +350,7 @@ ${cta(
 <p class="answer-lead">A New Jersey classroom aide works under the direction of a principal, special education teacher, general education teacher, or other appropriately certified staff member, and the job description for each special education classroom aide must be approved by the Department of Education through the county office of education.</p>
 <p>When an IEP team determines a student needs it, a teacher aide may provide supplementary support such as "prompting, cueing and redirecting student participation" and "implementation of teacher-designed follow-up and practice activities" ${cite("N.J.A.C. 6A:14-4.1(e) and 4.5(b)", SRC.nj14)}. The full aide rules, including the twice-yearly Statement of Assurance and the Title I standard, are on our <a href="/paraprofessional-staffing-new-jersey">New Jersey paraprofessional staffing</a> page.</p>
 ${firstPhillyProof(
-  "Across the Delaware River from Camden, at First Philadelphia Public Charter School, FocusedEDU filled 100% of open special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed. The partnership has held since 2021.",
+  "Across the Delaware River from Camden, at First Philadelphia Preparatory Charter School, FocusedEDU filled 100% of open special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed. The partnership has held since 2021.",
   "The same recruiting engine serves our New Jersey partners, from Bridgeton in Cumberland County to Plainfield in Union County.",
 )}
 <h2 id="for-candidates">For special education teachers looking for work in New Jersey</h2>
@@ -380,7 +380,7 @@ ${cta(
       },
       {
         q: "How fast can FocusedEDU fill a special education teacher opening in New Jersey?",
-        a: "Our automated credentialing cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks — at First Philadelphia Public Charter School, every open special education teacher role was filled within two weeks of the request.",
+        a: "Our automated credentialing cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks — at First Philadelphia Preparatory Charter School, every open special education teacher role was filled within two weeks of the request.",
       },
     ],
     related: [
@@ -528,7 +528,7 @@ ${cta(
     ],
     stats: [
       { value: "100%", label: "Certified special education teacher roles filled at IDEA Public Charter School" },
-      { value: "100%", label: "Open special education teacher roles filled at First Philadelphia Public Charter School" },
+      { value: "100%", label: "Open special education teacher roles filled at First Philadelphia Preparatory Charter School" },
       { value: "2 wks", label: "From request to filled at both schools" },
       { value: "½", label: "Automated credentialing cuts typical time-to-hire roughly in half" },
     ],
@@ -567,8 +567,8 @@ ${cta(
 <p>The ICT rule is explicit about staffing: "School personnel assigned to each class shall minimally include a special education teacher and a general education teacher," and supplementary school personnel "may not serve as the special education teacher." Resource room instructional groups may not exceed five students per teacher, and a resource room teacher's total caseload may not exceed 20 students, or 25 in grades 7-12 or period-based multi-level middle schools, with variances of up to 50 percent allowed in New York City. Consultant teachers may carry no more than 20 students with disabilities, each receiving at least two hours of service a week ${cite("8 NYCRR 200.6", SRC.ny2006)}.</p>
 <p>Supplementary school personnel means "a teacher aide or a teaching assistant" ${cite("8 NYCRR 200.1", SRC.ny2001)}, so every 12:1+1, 8:1+1, and 6:1+1 room depends on a paraprofessional as much as on its teacher. We staff both; the teaching assistant certificate changes that took effect in October 2025 are covered on our <a href="/paraprofessional-staffing-new-york">New York paraprofessional staffing</a> page.</p>
 <h2 id="proof-idea">Proof: 100% of special education teacher roles filled, each within two weeks</h2>
-<p class="answer-lead">At IDEA Public Charter School in Washington, DC, a FocusedEDU partner since 2022, we filled 100% of open certified special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed. At First Philadelphia Public Charter School we posted the same results.</p>
-<p>IDEA was fighting an uphill reputation in its local talent market, and the agencies already under contract could not move the needle. We built a recruiting campaign around the real experiences of the contractors we had placed and let satisfied educators tell the story — and every certified special education role filled. Read the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a> and the <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Public Charter School case study</a>. The same pipeline method — recruited against your openings, credentialed before the interview — is what we bring to New York districts, BOCES, and charter networks.</p>
+<p class="answer-lead">At IDEA Public Charter School in Washington, DC, a FocusedEDU partner since 2022, we filled 100% of open certified special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed. At First Philadelphia Preparatory Charter School we posted the same results.</p>
+<p>IDEA was fighting an uphill reputation in its local talent market, and the agencies already under contract could not move the needle. We built a recruiting campaign around the real experiences of the contractors we had placed and let satisfied educators tell the story — and every certified special education role filled. Read the <a href="/case-studies/idea-public-charter-school">IDEA Public Charter School case study</a> and the <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Preparatory Charter School case study</a>. The same pipeline method — recruited against your openings, credentialed before the interview — is what we bring to New York districts, BOCES, and charter networks.</p>
 <h2 id="for-candidates">For special education teachers looking for work in New York</h2>
 <p class="answer-lead">Certified special educators who work with FocusedEDU in New York are presented to partner schools that interview them from a short, vetted list, with certificate verification and fingerprint paperwork handled by our credentialing team. Every placement is temp-to-perm, so a strong fit can become a permanent position; converting a worker to a school's own staff is free after 800 hours worked.</p>
 <p>You will need a NYSED Students with Disabilities certificate (and subject certification for a grades 7-12 special class), plus fingerprint clearance — NYSED requires it for applicants to public schools, charter schools, and BOCES, and for "employees of contract service providers who are placed within the school" ${cite("NYSED, Who Must Be Fingerprinted", SRC.nyPrints)}. Browse current openings and apply on our <a href="/candidates">candidates page</a>.</p>
@@ -677,7 +677,7 @@ ${cta(
 <p>We screen against the assignment, not the title family: a behavior-support 1:1 in an emotional support classroom and a personal care assistant in a life skills room are different jobs, and the wrong match surfaces in week two at the student's expense. Tell us what the IEP calls for and we recruit to it.</p>
 ${odysseyParaProof(
   "At Odyssey Public Charter School, a FocusedEDU partner since 2021, the weekly-pay, shift-app model our paraprofessionals work under sustains a 95% day-to-day fill rate — a 40%+ improvement over the school's previous provider — across a partnership that includes one-on-one aides and paraprofessionals.",
-  "In Pennsylvania, <a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has partnered with us since 2021 for paraprofessionals, one-on-one aides, and certified special education teachers.",
+  "In Pennsylvania, <a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Preparatory Charter School</a> has partnered with us since 2021 for paraprofessionals, one-on-one aides, and certified special education teachers.",
 )}
 <h2 id="for-candidates">For paraprofessionals looking for work in Pennsylvania</h2>
 <p class="answer-lead">Paraprofessionals who work with FocusedEDU in Pennsylvania are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and schools can hire you onto their own staff, free after 800 hours worked.</p>
@@ -793,7 +793,7 @@ ${cta(
 <p>The office runs separate application paths for new, archive, and transfer applicants, including substitutes continuously employed by a school or vendor since their approval ${cite("NJDOE, Criminal History Review", SRC.njCrim)}. Our credentialing system tracks each aide's approval and keeps the file audit-ready for your HR office and your county Statement of Assurance.</p>
 ${odysseyParaProof(
   "At Odyssey Public Charter School, a FocusedEDU partner since 2021, the weekly-pay, shift-app model our aides work under sustains a 95% day-to-day fill rate — a 40%+ improvement over the school's previous provider — in a partnership that includes one-on-one aides and paraprofessionals.",
-  "Just across the river, <a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has partnered with us since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
+  "Just across the river, <a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Preparatory Charter School</a> has partnered with us since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
 )}
 <h2 id="for-candidates">For aides and paraprofessionals looking for work in New Jersey</h2>
 <p class="answer-lead">Aides who work with FocusedEDU in New Jersey are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you onto its own staff, free after 800 hours worked.</p>
@@ -1235,7 +1235,7 @@ ${cta(
 <p>NYSED's chart notes that "As of July 1, 2007, all applicants must undergo a fingerprint supported criminal history background check" for certificates, licenses, or permits, and lists "Employees of contract service providers who are placed within the school" among the employment situations that require fingerprinting ${cite("NYSED, Who Must Be Fingerprinted", SRC.nyPrints)}. Our credentialing system tracks each paraprofessional's clearance before you meet them.</p>
 ${odysseyParaProof(
   "At Odyssey Public Charter School, a FocusedEDU partner since 2021, the weekly-pay, shift-app model our paraprofessionals work under sustains a 95% day-to-day fill rate — a 40%+ improvement over the school's previous provider — in a partnership that includes one-on-one aides and paraprofessionals.",
-  "<a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has relied on the same pipeline since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
+  "<a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Preparatory Charter School</a> has relied on the same pipeline since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
 )}
 <h2 id="for-candidates">For teaching assistants and aides looking for work in New York</h2>
 <p class="answer-lead">Paraprofessionals who work with FocusedEDU in New York are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. One application puts you in front of the partner schools we staff, and a school can hire you onto its own staff, free after 800 hours worked.</p>
@@ -1373,7 +1373,7 @@ ${cta(
 <p>The regulation's base cap for a special class is 15 students. Classes for students with severe multiple disabilities are capped at 12 with "one staff person to three students" in addition to the teacher, and that additional staff "may be teachers, supplementary school personnel and/or related service providers" ${cite("8 NYCRR 200.6", SRC.ny2006)}. Supplementary school personnel means "a teacher aide or a teaching assistant" ${cite("8 NYCRR 200.1", SRC.ny2001)}. When we staff a special class, we ask for the program the IEP names, so the paraprofessional we send matches the room.</p>
 ${odysseyParaProof(
   "At Odyssey Public Charter School, a FocusedEDU partner since 2021, the weekly-pay, shift-app model our paraprofessionals work under sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider, in a partnership that includes one-on-one aides and paraprofessionals.",
-  "<a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Public Charter School</a> has relied on the same pipeline since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
+  "<a href=\"/case-studies/first-philadelphia-public-charter-school\">First Philadelphia Preparatory Charter School</a> has relied on the same pipeline since 2021 for paraprofessionals and one-on-one aides alongside its special education teachers.",
 )}
 <h2 id="for-candidates">For teaching assistants and aides looking for work in New York City</h2>
 <p class="answer-lead">Paraprofessionals who work with FocusedEDU are paid weekly, every Friday, by direct deposit or Cash App, and choose shifts in a mobile app. A school can hire you onto its own staff, free after 800 hours worked.</p>

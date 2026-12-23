@@ -122,8 +122,8 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "first-philadelphia-public-charter-school",
-    school: "First Philadelphia Public Charter School",
-    metaTitle: "First Philadelphia Charter — Case Study",
+    school: "First Philadelphia Preparatory Charter School",
+    metaTitle: "First Philadelphia Preparatory — Case Study",
     location: "Philadelphia, PA",
     partnerSince: "2021",
     services:

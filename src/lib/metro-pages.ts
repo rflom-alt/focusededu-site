@@ -354,7 +354,7 @@ const NJ_CHARTER = `Charter schools sit beside the districts. In New Jersey a ch
 const NJ_RECORD =
   "New Jersey schools are part of our track record. Bridgeton Public Schools, The Barack Obama Green Charter Schools in Plainfield, and Hope Community Charter School in Camden have each put their recommendation in writing (see /references).";
 const PA_RECORD =
-  "We are a Pennsylvania firm, headquartered at 175 Strafford Avenue in Wayne. Our PA clients include Chester Community Charter, Chambersburg Area SD, and First PA.";
+  "We are a Pennsylvania firm, headquartered at 175 Strafford Avenue in Wayne. Our PA clients include Chester Community Charter, Chambersburg Area SD, and First Philadelphia Preparatory Charter School.";
 const PA_CHARTER = `Charter schools sit beside the districts, and NCES lists them as districts of their own. The Pennsylvania Department of Education counts 174 charter schools statewide ${src("PDE, Schools", SRC.paSchools)}.`;
 
 // ─────────────────────── state rules, told once per metro ───────────────────────

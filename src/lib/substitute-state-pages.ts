@@ -134,7 +134,7 @@ export const substituteStatePages: ServicePage[] = [
 <p>PDE is explicit that substitutes are covered. Its background-check guidance lists "administrators, teachers, substitutes, custodians, cafeteria workers and office employees" among the prospective school employees who must provide a Federal Criminal History Record, a PA State Police report, and a child abuse report that "cannot be more than five (5) years old at the time of hire," and it extends the requirement to independent contractors and their employees ${cite("PDE, Background Checks", "https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/background-checks")}. The state police report is obtained through PATCH ${cite("PDE, Pennsylvania Access to Criminal History", "https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/pennsylvania-access-to-criminal-history-patch")}, and the child abuse clearance is issued by the Department of Human Services ${cite("PA DHS, Child Abuse History Clearance", "https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/pa-child-abuse-history-clearance")}.</p>
 <p>Our credentialing system tracks all three reports for every substitute, flags each one before it ages past the five-year line, and keeps the file audit-ready for your HR office.</p>
 ${odysseyProof("The clearest measure of a substitute partner is day-to-day fill rate. At Odyssey Public Charter School, a 1,000+ student K-8 school that partnered with FocusedEDU in 2021, our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate — a 40%+ improvement over the school's previous provider.")}
-<p>Closer to home, <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Public Charter School</a> has partnered with us since 2021 for certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides: 100% of open special education teacher roles filled, each within two weeks of the request, with 100% retention of the educators we placed.</p>
+<p>Closer to home, <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia Preparatory Charter School</a> has partnered with us since 2021 for certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides: 100% of open special education teacher roles filled, each within two weeks of the request, with 100% retention of the educators we placed.</p>
 ${forSubs("Pennsylvania", "You will need a Pennsylvania certificate or the education to qualify for a school-requested emergency permit (a bachelor's degree for most permits), plus current Act 34, 151, and 114 clearances — we tell you exactly which documents to gather and in what order.")}
 ${cta("Pennsylvania")}`,
     faqs: [
@@ -191,7 +191,7 @@ ${cta("Pennsylvania")}`,
     parent: HUB,
     roles: SUB_ROLES,
     stats: [
-      { value: "100%", label: "SPED-teacher roles filled at First Philadelphia Public Charter School" },
+      { value: "100%", label: "SPED-teacher roles filled at First Philadelphia Preparatory Charter School" },
       { value: "100%", label: "Retention of the educators we placed there" },
       { value: "2 wks", label: "From request to filled at First Philadelphia" },
       { value: "95%", label: "Day-to-day substitute fill rate at our flagship partner school" },
@@ -229,8 +229,8 @@ ${cta("Pennsylvania")}`,
 <h2 id="philadelphia-charters">Staffing Philadelphia's charter networks</h2>
 <p class="answer-lead">Philadelphia's charter sector includes large multi-campus operators such as Mastery Charter Schools, KIPP Philadelphia, MaST Community Charter School, and Universal Companies. Each campus carries its own coverage and compliance load, which is why charter networks are FocusedEDU's highest-priority partner segment.</p>
 <p>Mastery operates 11 elementary and 7 secondary schools across the city with a dedicated specialized-services program ${cite("Mastery Charter Schools", "https://masterycharter.org")}; Universal Companies manages five charter schools serving roughly 4,300 students ${cite("Universal Companies", "https://www.universalcompanies.org/education/")}. A substitute model that works for one building often breaks across five, because the pool is spread thin and every campus is calling at the same hour. We build the pool campus by campus and report fill rates per building, so a network office can see exactly where coverage is slipping.</p>
-<h2 id="proof-first-philadelphia">Proof: First Philadelphia Public Charter School</h2>
-<p class="answer-lead">First Philadelphia Public Charter School has partnered with FocusedEDU since 2021 for certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides. We filled 100% of its open special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed.</p>
+<h2 id="proof-first-philadelphia">Proof: First Philadelphia Preparatory Charter School</h2>
+<p class="answer-lead">First Philadelphia Preparatory Charter School has partnered with FocusedEDU since 2021 for certified special education teachers, paraprofessionals, substitute teachers, and one-on-one aides. We filled 100% of its open special education teacher roles, each within two weeks of the request, and retained 100% of the educators we placed.</p>
 <p>Working directly with the school's leadership, we built a customized recruiting plan and pipeline, consistently presenting multiple qualified candidates per position so the school could choose the right fit, and we owned advertising, interviewing, credentialing, and screening end to end. Read the <a href="/case-studies/first-philadelphia-public-charter-school">First Philadelphia case study</a>, and see the day-to-day substitute model at scale in the <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School case study</a>, where our substitutes hold a 95% fill rate — 40%+ better than the previous provider.</p>
 ${forSubs("Philadelphia", "Philadelphia substitutes need a Pennsylvania certificate or the qualifications for a school-requested emergency permit, and current Act 34, 151, and 114 clearances. We work across the city and the surrounding counties, so you can tell us which neighborhoods and grade bands you want.")}
 ${cta("Philadelphia")}`,
@@ -241,7 +241,7 @@ ${cta("Philadelphia")}`,
       },
       {
         q: "Do you staff Philadelphia charter schools?",
-        a: "Yes. Charter networks are our highest-priority partner segment. First Philadelphia Public Charter School has partnered with us since 2021, with 100% of open special education teacher roles filled within two weeks and 100% retention.",
+        a: "Yes. Charter networks are our highest-priority partner segment. First Philadelphia Preparatory Charter School has partnered with us since 2021, with 100% of open special education teacher roles filled within two weeks and 100% retention.",
       },
       {
         q: "How fast can you get substitutes into our building?",

@@ -12,7 +12,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { linkifyPaths } from "@/components/seo/LinkifyPaths";
 import { ToolLinks, stateOf } from "@/components/tools/ToolLinks";
-import { getOpenSchoolJobs } from "@/app/jobs/jobs-feed";
+import { getOpenSchoolJobs, stateCode } from "@/app/jobs/jobs-feed";
 import { CompareLinks } from "@/components/compare/CompareLinks";
 import { stateCompareFor } from "@/lib/compare-state-pages";
 import { COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
@@ -64,7 +64,12 @@ export default async function ServicePageRoute({ params }: Params) {
   const { service } = await params;
   if (service === HUB_SLUG) return <SubGuideHubView />;
   const subGuide = getSubGuide(service);
-  if (subGuide) return <SubGuideView guide={subGuide} />;
+  if (subGuide) {
+    // The guide lists the board's live school jobs in its own state (same six-hour feed as /jobs and the metro pages).
+    const code = stateCode(subGuide.state);
+    const stateJobs = code ? (await getOpenSchoolJobs()).filter((j) => j.region === code) : [];
+    return <SubGuideView guide={subGuide} stateJobs={stateJobs} />;
+  }
   const page = getServicePage(service);
   if (!page) notFound();
   // State substitute pages point would-be substitutes to the candidate guide for their state.

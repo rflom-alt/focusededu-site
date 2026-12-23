@@ -6,6 +6,7 @@ import { FAQ } from "@/components/sections/FAQ";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { linkifyPaths } from "@/components/seo/LinkifyPaths";
 import { edu } from "@/lib/content";
+import type { Job } from "@/app/jobs/jobs-feed";
 import {
   CHECKED,
   CHECKED_LABEL,
@@ -44,8 +45,18 @@ function crumbs(items: [string, string][]) {
   };
 }
 
+/**
+ * The talent-network form, tagged with the guide that sent the reader. The form keeps utm_* with the
+ * sign-up (VerifAI pages/talent-network.tsx), so recruiters can see which guide a candidate came from.
+ */
+const joinHref = (campaign: string) =>
+  `${edu.submitResume}?utm_source=focusedu-staffing.com&utm_medium=substitute-guide&utm_campaign=${campaign}`;
+
+/** How many of a state's openings the guide lists before pointing to /jobs. */
+const JOBS_SHOWN = 6;
+
 /** The candidate call to action, shared by every guide. */
-function WorkWithUs({ state }: { state?: string }) {
+function WorkWithUs({ state, campaign, jobs = [] }: { state?: string; campaign: string; jobs?: Job[] }) {
   return (
     <div className="mt-14 rounded-2xl border border-teal-500/30 bg-teal-500/[0.05] p-7 lg:p-8">
       <h2 id="substitute-with-focusededu" className="scroll-mt-24 text-2xl font-semibold text-navy-950 sm:text-3xl">
@@ -57,11 +68,44 @@ function WorkWithUs({ state }: { state?: string }) {
         each clearance and credential step for the state you work in. Long-term subs who prove out in a building can
         be hired onto the school&apos;s own staff.
       </p>
+      {state && jobs.length > 0 && (
+        <div className="mt-7">
+          <h3 className="text-lg font-semibold text-navy-950">{`School jobs open in ${state} now`}</h3>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {jobs.slice(0, JOBS_SHOWN).map((j) => (
+              <li key={j.slug}>
+                <Link
+                  href={`/jobs/${j.slug}`}
+                  className="group flex h-full items-center justify-between gap-3 rounded-xl border border-cloud bg-white px-5 py-4 text-navy-950 transition hover:border-teal-500/40"
+                >
+                  <span>
+                    <span className="block font-medium">{j.title}</span>
+                    <span className="mt-0.5 block text-sm text-slate-ink">
+                      {[j.city && `${j.city}, ${j.region}`, j.pay?.label].filter(Boolean).join(" · ")}
+                    </span>
+                  </span>
+                  <ArrowRight className="size-4 shrink-0 text-teal-600" aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
+          {jobs.length > JOBS_SHOWN && (
+            <p className="mt-4 text-sm text-slate-ink">
+              {`${jobs.length} school jobs are open in ${state}. `}
+              <Link href="/jobs" className="font-medium text-teal-700 underline underline-offset-2">
+                See them all
+              </Link>
+              .
+            </p>
+          )}
+        </div>
+      )}
       <div className="mt-6 flex flex-wrap gap-3">
-        <Button href={edu.submitResume} variant="primary" size="lg">
+        <Button href={joinHref(campaign)} variant="primary" size="lg">
           Join our talent network
         </Button>
-        <Button href="/jobs" variant="ghost" size="lg" className="border border-cloud">
+        {/* outline, not ghost: ghost is white text, made for dark bands, and vanished on this light card. */}
+        <Button href="/jobs" variant="outline" size="lg" className="bg-white">
           See open school jobs
         </Button>
       </div>
@@ -96,7 +140,7 @@ function Sources({ sources }: { sources: { label: string; url: string }[] }) {
   );
 }
 
-export function SubGuideView({ guide }: { guide: SubGuide }) {
+export function SubGuideView({ guide, stateJobs = [] }: { guide: SubGuide; stateJobs?: Job[] }) {
   const url = `${SITE}/${guide.slug}`;
   const title = `How to Become a Substitute Teacher in ${guide.state}`;
   const howTo = {
@@ -146,7 +190,7 @@ export function SubGuideView({ guide }: { guide: SubGuide }) {
         photo={PHOTO}
         photoAlt={`A substitute teacher leading a class in ${guide.state}`}
       >
-        <Button href={edu.submitResume} variant="primary" size="lg">
+        <Button href={joinHref(guide.slug)} variant="primary" size="lg">
           Apply to substitute
         </Button>
         <Button href="/jobs" variant="ghost" size="lg" className="border border-white/25 hover:bg-white/5">
@@ -201,7 +245,7 @@ export function SubGuideView({ guide }: { guide: SubGuide }) {
             </div>
           ))}
 
-          <WorkWithUs state={guide.state} />
+          <WorkWithUs state={guide.state} campaign={guide.slug} jobs={stateJobs} />
 
           <p className="mt-10 text-slate-ink">
             Run a school in {guide.state}? See{" "}
@@ -276,7 +320,7 @@ export function SubGuideHubView() {
         photo={PHOTO}
         photoAlt="A substitute teacher at the front of a classroom"
       >
-        <Button href={edu.submitResume} variant="primary" size="lg">
+        <Button href={joinHref(HUB_SLUG)} variant="primary" size="lg">
           Apply to substitute
         </Button>
         <Button href="/jobs" variant="ghost" size="lg" className="border border-white/25 hover:bg-white/5">
@@ -324,7 +368,7 @@ export function SubGuideHubView() {
             </table>
           </div>
 
-          <WorkWithUs />
+          <WorkWithUs campaign={HUB_SLUG} />
 
           <p className="mt-10 text-slate-ink">
             Hiring substitutes for a school? See{" "}

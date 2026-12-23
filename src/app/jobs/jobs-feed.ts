@@ -120,7 +120,7 @@ function editDistanceAtMostOne(a: string, b: string): boolean {
  * "Distict of Columbia") still matches: recruiters type the state by hand.
  * Same rule as the Focused Behavioral site's jobs feed.
  */
-function stateCode(value: string): string | null {
+export function stateCode(value: string): string | null {
   const v = value.trim().replace(/\./g, "").replace(/\s+/g, " ");
   if (!v) return null;
   if (STATES[v.toUpperCase()]) return v.toUpperCase();

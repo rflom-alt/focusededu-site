@@ -96,6 +96,7 @@ Share your role, location, schedule, and required qualifications. Our team recru
 ${ISSUES.map((i) => `- The Tuesday Brief, issue ${i.number} (${i.date}): ${i.title}. ${i.summary} Sources: ${i.items.flatMap((it) => it.sources.map((x) => x.name)).join("; ")}. ${SITE}/briefing/${i.slug}`).join("\n")}
 - About: ${SITE}/about
 - For professionals: ${SITE}/candidates
+- FSG Go for contractors placed by FocusedEDU (sign in, confirm a week, see pay; runs in the phone's browser): https://www.focused-staffing.com/candidates/fsg-go
 - School reference letters: ${SITE}/references
 - School partnership case studies: ${SITE}/case-studies
 

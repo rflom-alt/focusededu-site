@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/candidates" },
   title: "K-12 Education Jobs for Job Seekers",
   description:
-    "Substitute teacher and K-12 school jobs: pick your shifts in a mobile app, get paid weekly, every Friday, and join FocusedEDU's talent network.",
+    "Substitute teacher and K-12 school jobs: pick your shifts on your phone in FSG Go, get paid weekly, every Friday, and join FocusedEDU's talent network.",
 };
 
 const journey: Step[] = [
@@ -32,8 +32,8 @@ const journey: Step[] = [
   },
   {
     n: "03",
-    title: "Download the app",
-    body: "Select the shifts you want — where you want, when you want — and swap shifts, all from our mobile app.",
+    title: "Open FSG Go on your phone",
+    body: "Request the open shifts you want, mark the days you are not available and confirm your week. It runs in your phone's browser, with nothing to download.",
   },
   {
     n: "04",
@@ -152,6 +152,13 @@ export default function CandidatesPage() {
             </Link>{" "}
             lists the license, minimum education, background checks and where to apply, state by state, from each
             state&apos;s own pages.
+          </p>
+          <h2 className="mt-10 text-2xl font-semibold text-navy-950 sm:text-3xl">Already placed with us?</h2>
+          <p className="mt-3 text-lg leading-relaxed text-slate-ink">
+            <a href="https://www.focused-staffing.com/candidates/fsg-go" className="font-semibold text-teal-700 underline underline-offset-4">
+              FSG Go for contractors
+            </a>{" "}
+            has the sign-in link and shows how to confirm your week and see your pay.
           </p>
         </div>
       </section>

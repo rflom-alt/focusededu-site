@@ -313,7 +313,7 @@ const fsgGo: PlatformProduct = {
   question: "How do schools approve agency timesheets and check the invoice?",
   metaTitle: "FSG Go: School Timesheets, Subs and Invoices",
   metaDescription:
-    "FSG Go is FocusedEDU's proprietary platform for substitute requests, timesheet approval, and invoicing. Approvers confirm hours from one emailed link and every invoice carries its approval record.",
+    "FSG Go is Focused Staffing Group's platform for substitute requests, timesheet approval and invoicing. It comes with every FocusedEDU engagement.",
   tagline: "Know what you are paying for.",
   lede: "FSG Go is our automated platform for scheduling, time, and invoicing. It takes substitute requests by building, sends each approver the week in one email, and attaches the approval record to every invoice.",
   summary:

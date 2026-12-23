@@ -56,7 +56,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const STATIC_ROUTES: { path: string; updated: string }[] = [
     { path: "", updated: "2026-12-22" },
     { path: "/for-schools", updated: "2026-11-23" },
-    { path: "/candidates", updated: "2026-12-22" },
+    { path: "/candidates", updated: "2026-12-23" },
     // Candidate guides: how to become a substitute teacher, by state (src/lib/sub-guides.ts).
     { path: `/${HUB_SLUG}`, updated: HUB_CHECKED.iso },
     ...subGuides.map((g) => ({ path: `/${g.slug}`, updated: checkedOn(g).iso })),
@@ -76,7 +76,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/platform", updated: "2026-12-10" },
     { path: "/platform/fsg-match", updated: "2026-11-13" },
     { path: "/platform/verifai", updated: "2026-12-10" },
-    { path: "/platform/fsg-go", updated: "2026-12-10" },
+    { path: "/platform/fsg-go", updated: "2026-12-23" },
     { path: "/book-a-call", updated: "2026-12-22" },
     { path: "/request-staff", updated: "2026-12-22" },
     { path: "/pilot", updated: "2026-12-22" },

@@ -1320,7 +1320,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
       },
       {
         q: "Who is the employer of record for contracted school staffing?",
-        a: "Typically the staffing firm: it carries payroll, employment taxes, and workers' compensation for placed staff, while the school directs the day-to-day work. That split is standard, but it should be explicit in the contract — RFPs that leave employer-of-record ambiguous invite disputes over liability and benefits later.",
+        a: "It depends on the agency's model. Some agencies employ the people they place and run payroll for them; others, FocusedEDU among them, place independent contractors. Ask every vendor which model it uses, who pays the worker, and which insurance it carries, and have the answers written into the contract. RFPs that leave this open invite disputes over liability later.",
       },
       {
         q: "What documentation should an RFP require from staffing vendors?",
@@ -2794,7 +2794,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "How education staffing pricing actually works",
-        body: "Most education staffing runs on an hourly bill rate: the school pays the agency an hourly figure for each hour a placed educator works. That rate is not the educator's wage — it is the wage plus everything it costs to employ them legally and well. Inside a typical bill rate sit the educator's pay; employer payroll taxes; workers' compensation and liability insurance, since the agency is usually the employer of record; the cost of screening, clearances, and credentialing; and the agency's operating margin. When a school compares a bill rate to a teacher's hourly salary and concludes the agency is expensive, it is usually comparing the full cost of employment to a number that excludes most of it.\n\nLong-term and permanent-track placements are sometimes priced differently — a flat placement fee, or a rate structured against the role's salary rather than hours worked — and direct-hire searches in education typically work that way. Both models are legitimate; what matters is that the structure is stated plainly, in writing, before the engagement starts.\n\nWe are not going to publish a rate card on this page, and you should be suspicious of any agency that does: real rates depend on the role, the certification it requires, the region's market, and the length of the assignment. What we will do is quote your actual roles, at real numbers, on a free 30-minute discovery call.",
+        body: "Most education staffing runs on an hourly bill rate: the school pays the agency an hourly figure for each hour a placed educator works. That rate is not the educator's wage — it is that pay plus everything the agency does to put them in your building. Inside a typical bill rate sit the educator's pay; the agency's insurance; the cost of recruiting, screening, clearances, and credentialing; and the agency's operating margin. Agencies that employ the people they place also carry payroll taxes in the rate, so ask each one which model it uses. When a school compares a bill rate to a teacher's hourly salary and concludes the agency is expensive, it is usually comparing the full cost of filling a role to a number that excludes most of it.\n\nLong-term and permanent-track placements are sometimes priced differently — a flat placement fee, or a rate structured against the role's salary rather than hours worked — and direct-hire searches in education typically work that way. Both models are legitimate; what matters is that the structure is stated plainly, in writing, before the engagement starts.\n\nWe are not going to publish a rate card on this page, and you should be suspicious of any agency that does: real rates depend on the role, the certification it requires, the region's market, and the length of the assignment. What we will do is quote your actual roles, at real numbers, on a free 30-minute discovery call.",
       },
       {
         heading: "What moves the rate up or down",
@@ -2844,7 +2844,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         q: "What does an education staffing bill rate actually include?",
-        a: "Typically the educator's wage, employer payroll taxes, workers' compensation and liability insurance (the agency is usually the employer of record), the cost of screening and clearances, and the agency's margin. Comparing a bill rate to a salary figure alone understates what direct employment actually costs a district.",
+        a: "Typically the educator's pay, the agency's insurance, the cost of recruiting, screening and clearances, and the agency's margin. Agencies that employ the people they place also carry payroll taxes in the rate. Comparing a bill rate to a salary figure alone understates what direct employment actually costs a district.",
       },
       {
         q: "Why won't you publish your rates on this page?",

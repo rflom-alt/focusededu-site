@@ -276,7 +276,7 @@ ${cta(
     related: [
       SPED_HUB,
       { label: "Paraprofessional Staffing in Pennsylvania", slug: "paraprofessional-staffing-pennsylvania" },
-      { label: "Pennsylvania Substitute, Special Ed & K-12 Staffing", slug: "pennsylvania-education-staffing" },
+      { label: "Pennsylvania K-12 Education Staffing", slug: "pennsylvania-education-staffing" },
       { label: "Substitute Teacher Staffing in Pennsylvania", slug: "substitute-teacher-staffing-pennsylvania" },
       { label: "Special Education Staffing in New Jersey", slug: "special-education-staffing-new-jersey" },
       { label: "Special Education Staffing in New York", slug: "special-education-staffing-new-york" },
@@ -724,7 +724,7 @@ ${cta(
     related: [
       PARA_HUB,
       { label: "Special Education Staffing in Pennsylvania", slug: "special-education-staffing-pennsylvania" },
-      { label: "Pennsylvania Substitute, Special Ed & K-12 Staffing", slug: "pennsylvania-education-staffing" },
+      { label: "Pennsylvania K-12 Education Staffing", slug: "pennsylvania-education-staffing" },
       { label: "Substitute Teacher Staffing in Pennsylvania", slug: "substitute-teacher-staffing-pennsylvania" },
       { label: "Paraprofessional Staffing in New Jersey", slug: "paraprofessional-staffing-new-jersey" },
       { label: "Paraprofessional Staffing in Delaware", slug: "paraprofessional-staffing-delaware" },

@@ -1345,7 +1345,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
         slug: "special-education-staffing",
       },
       {
-        label: "Pennsylvania Education Staffing",
+        label: "Pennsylvania K-12 Education Staffing",
         slug: "pennsylvania-education-staffing",
       },
     ],
@@ -1354,12 +1354,12 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     slug: "pennsylvania-education-staffing",
     parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · Pennsylvania",
-    h1: "Pennsylvania Substitute, Special Education & K-12 Staffing",
+    h1: "Pennsylvania K-12 Education Staffing Agency",
     metaTitle: "Pennsylvania Substitute, Special Ed & K-12 Staffing Agency",
-    metaDescription: "Substitute teachers, special education staff, and paras for Pennsylvania schools, Act 34/151/114-cleared from our Wayne, PA HQ. Founded by a former teacher.",
-    hero: "We are based in Wayne, PA, a short drive from districts across the Philly region and beyond. We track every candidate's Act 34, 151, and 114 clearances before you meet them.",
+    metaDescription: "K-12 staffing agency based in Wayne, PA: special education teachers, paras, substitutes, SLPs and school psychologists. Act 34, 151 and 114 files ready.",
+    hero: "FocusedEDU is a K-12 education staffing agency based in Wayne, Pennsylvania. We recruit, screen and clear special education teachers, paraprofessionals, substitutes and therapists for districts, charter schools and Intermediate Units. You meet the candidates and make the call.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-12-10",
+    updated: "2026-12-23",
     areaServed: [
       {
         type: "State",
@@ -1386,14 +1386,15 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     ],
     steps: [
       { n: "01", title: "Free 30-minute discovery call", body: "We map your openings, your buildings, and the PA certificates each role needs. We are based in Wayne, so a visit in person is a drive, not a flight." },
-      { n: "02", title: "We source, screen, and credential", body: "We recruit PA candidates for your roles and interview each one. We complete Act 34, 151, and 114 clearances, check certificates, and get TB tests and references." },
+      { n: "02", title: "We source, screen, and credential", body: "We recruit PA candidates for your roles and interview each one. We collect Act 34, 151, and 114 reports, check certificates, and get TB tests and references." },
       { n: "03", title: "You choose from a vetted shortlist", body: "Your leaders interview fully cleared candidates. You make the final call on every hire." },
       { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Any temp can join your own staff, free after 800 hours worked." },
     ],
     verify: [
       "Act 34 Pennsylvania criminal history clearance.",
       "Act 151 Pennsylvania child abuse clearance.",
-      "Act 114 FBI fingerprint-based background check.",
+      "Act 114 FBI fingerprint-based background check, with the ID number your school needs to open the official report.",
+      "Act 168 employment history review.",
       "PA certification checked for teaching and licensed roles.",
       "TB test and vaccine records.",
       "Reference checks with past schools and supervisors.",
@@ -1407,16 +1408,32 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     },
     sections: [
       {
-        heading: "What staffing a Pennsylvania school actually involves",
-        body: `Pennsylvania starts with three clearances. No school worker can start without them. Act 34 is the state criminal history check. Act 151 is the child abuse clearance. Act 114 is the FBI fingerprint check. Teachers, paras, subs, and bus drivers all need them, and each must be renewed on the state's cycle. Then comes PDE certification. Teaching roles need a PDE certificate that fits the subject and grade band. Subs must hold a PA certificate or a PDE emergency permit that the district sponsors. Three papers per person before day one: that is where most hires in the state stall.
+        heading: "What does a Pennsylvania education staffing agency do?",
+        body: `A Pennsylvania education staffing agency finds, interviews and clears people for the school jobs a district, charter school or Intermediate Unit cannot fill on its own. You tell us the role, the building and the certificate it needs. We send candidates whose files are ready, you interview them, and you choose who works in your school.
 
-The pool of talent splits by region. On paper, the southeast looks deep. The Philadelphia region turns out a steady stream of new teachers. But districts, charters, and cyber charters all fish the same water. So certified people get many offers, and the pool acts shallow. Rural and small-town districts in central and south-central PA face the reverse. Local pools are thin, drives are long, and few people can step in when someone leaves mid-year.
+Start with the job you need to fill:
 
-Either way, the same roles run short. Special education certificates are hard to find. So are related-services clinicians, most of all speech-language pathologists. So are day-to-day subs. Those jobs sit open for a semester. A staffing partner has to fill them to be worth the contract.`,
+[Special education teachers in Pennsylvania](/special-education-staffing-pennsylvania): learning support, autistic support, emotional support and life skills.
+
+[Paraprofessionals in Pennsylvania](/paraprofessional-staffing-pennsylvania): instructional paras, 1:1 aides and personal care assistants.
+
+[Substitute teachers in Pennsylvania](/substitute-teacher-staffing-pennsylvania): day-to-day, building and long-term. Philadelphia schools have [their own page](/substitute-teacher-staffing-philadelphia).
+
+[Speech, occupational and physical therapists and school psychologists](/related-services-staffing): the related services written into students' IEPs.`,
+      },
+      {
+        heading: "What does the agency do, and what stays with your school?",
+        body: `We do the finding and the paperwork. Your school keeps the decisions that Pennsylvania gives to schools.
+
+FocusedEDU recruits and interviews candidates, collects the Act 34, 151 and 114 reports, completes the Act 168 employment history review, checks the certificate, and tracks the dates each report runs out.
+
+Your school reviews the official FBI report. The Pennsylvania Department of Education (PDE) says staffing agencies [cannot open those reports online](https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/background-checks). The agency passes along the candidate's ID number, and the school reads the report and decides whether the person is fit to work with children. If a substitute needs an emergency permit, [your school requests it](https://www.pa.gov/agencies/education/programs-and-services/educators/certification/certification-staffing/staffing-guidelines/cspg-13-emergency-permits), even when the substitute comes from an agency.
+
+Our guides walk through each step for [substitutes](/resources/how-pennsylvania-districts-hire-substitute-teachers-through-an-agency), [paraprofessionals](/resources/how-pennsylvania-districts-hire-paraprofessionals-through-an-agency) and [a special education teacher who leaves mid-year](/resources/how-pennsylvania-districts-fill-a-special-education-teacher-vacancy-mid-year).`,
       },
       {
         heading: "Substitute teacher staffing in Pennsylvania",
-        body: `PA schools call us for day-to-day subs, long-term subs, building subs, special education subs, and substitute paras. Each one has the same Act 34, 151, and 114 clearances as a full-time hire. Our subs are paid weekly, every Friday. They pick up shifts in a mobile app. That model is behind a 95% day-to-day fill rate at Odyssey Public Charter School, 40% better than the provider before us.
+        body: `PA schools call us for day-to-day subs, long-term subs, building subs, special education subs, and substitute paras. Each one needs the same Act 34, 151, and 114 reports as a full-time hire. Our subs are paid weekly, every Friday. They pick up shifts in a mobile app. That model is behind a 95% day-to-day fill rate at Odyssey Public Charter School, 40% better than the provider before us.
 
 Want the permit rules? Those are Type 06 day-to-day permits, the 20-day limit, and Type 04 long-term permits. For those, and for how a sub program runs here, see [substitute teacher staffing in Pennsylvania](/substitute-teacher-staffing-pennsylvania). Philadelphia schools can start with [substitute teacher staffing in Philadelphia](/substitute-teacher-staffing-philadelphia).`,
       },
@@ -1434,13 +1451,7 @@ Our founder, Robert Flom, built this method. He is a former K-12 teacher. The ba
         heading: "A Pennsylvania firm, not a national call center",
         body: `FSG is based in Wayne, PA. We have staffed schools from here for 12 years. We serve schools across the Philly region, the Main Line, the Lehigh Valley, and Montgomery, Delaware, Bucks, and Chester counties. A site visit is a drive down the Blue Route, not a flight and a rental car. Our founder, Robert Flom, taught in K-12 classrooms before he started the firm. That sets the bar for every candidate we send you.
 
-Our PA clients include Chester Community Charter, Chambersburg Area SD, and First PA. Our full client list is on the site, with Christina School District, Charlotte-Mecklenburg Schools, Leadership Public Schools, and others. References should be easy to check.`,
-      },
-      {
-        heading: "Acts 34, 151, and 114, handled before you meet anyone",
-        body: `Most PA school hires stall on one task. Someone has to chase three clearances for dozens of people. Our automated credentialing system completes and tracks all three for every candidate. It also checks PA certificates, TB tests, and vaccine records. And it flags any clearance close to its end date.
-
-That system is why our usual time to hire runs about half the norm. In past work, we have placed certified special ed teachers within two weeks. Candidates come to your interview with full, current files.`,
+Our PA clients include Chester Community Charter, Chambersburg Area SD, and First Philadelphia Public Charter School, where [every special education teacher we placed stayed](/case-studies/first-philadelphia-public-charter-school). You can read signed letters from school leaders on our [references page](/references).`,
       },
       {
         heading: "A real shortlist, and temp-to-perm",
@@ -1449,39 +1460,35 @@ That system is why our usual time to hire runs about half the norm. In past work
 Every placement is temp-to-perm. Try a teacher or clinician in your building, then hire them onto your own staff; converting a worker to your own staff is free after 800 hours worked. For daily coverage, our subs are paid weekly on Fridays and manage shifts in a mobile app. That model holds a 95% day-to-day fill rate at Odyssey Public Charter School, just across the Delaware line (case study at /case-studies). We also run school-supply and backpack drives for our partner schools each year. Districts outside PA can start with [special education staffing for school districts](/special-education-staffing) or our national [K-12 education staffing](/k12-education-staffing) page.`,
       },
     ],
-    richHtml: `<p>PA superintendents, special ed directors, and charter leaders face the same problem from different chairs. A certified special ed teacher or a related-service provider leaves mid-year. An IEP clock is already running. And the usual route to a hire takes longer than the seat can wait: post, wait, screen, clear, hope. FocusedEDU is a K-12 staffing partner for PA districts, Intermediate Units, and charter networks. We source special ed and general ed teachers, paras, and school nurses. We source SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we source subs. Charter networks are our top partner group. This page covers what drives the shortage here and what the state requires before anyone steps into a classroom. It also covers how Intermediate Units fit in, and which charter operators are growing in the state today.</p>
-<h2 id="the-special-education-staffing-landscape-in-pennsylvania">The special-education staffing landscape in Pennsylvania</h2>
-<p>Special education is the largest area of unfilled teaching need in the state. The Pennsylvania Department of Education (PDE) put out its <em>Educator Workforce Report</em> in December 2025. Its Bureau of Educator Effectiveness found that &quot;at the start of the 2024-25 school year, approximately half of local education agencies (LEA) reported more than 3,300 vacancies, with the highest numbers being in special education, school psychologist, elementary all levels, school nurses and math&quot; <span class="cite">(source: <a href="https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/educators/educator-workforce-strategy/2025%20pde%20educator%20workforce%20annual%20report-final.pdf">PDE, Educator Workforce Report, Dec. 2025</a>)</span>. By subject, Special Education Resource (PreK-12) alone had 264 open jobs. That was the most for any subject PDE tracked that year. Special Education Life Skills/Autistic/Multiple-Disability Support came close behind at 224. School Psychologist had 126 <span class="cite">(source: same report, Table 2)</span>. The PDE shortage list for 2024-2025 shows Special Education PK-12 at 1,990 unfilled FTE jobs. That is 1.63% of all teaching FTEs in the state. It is the largest single-subject shortage the state reports <span class="cite">(source: same report, Table 4)</span>.</p>
-<p>That strain sits on top of real scale. In 2023-24, 336,850 PA students had a disability on record. That is 20.1% of the state's students. The four largest groups were Specific Learning Disability, Other Health Impairment, Speech-or-Language Impairment, and Autism <span class="cite">(source: <a href="https://penndata.hbg.psu.edu/Portals/66/documents/SpecialEducationSummary/2023-2024_Special_Education_Data_Book.pdf">Special Education in Pennsylvania 2023-2024 Data Book, PennData/PA State Data Center, March 2025</a>)</span>. Each of those IEPs needs staff, on time, who are cleared to be in the building.</p>
+    richHtml: `<h2 id="the-special-education-staffing-landscape-in-pennsylvania">Which school jobs are hardest to fill in Pennsylvania?</h2>
+<p class="answer-lead">Special education teaching jobs are the hardest to fill, by the state's own count of open positions. School psychologists, elementary teachers, speech therapists, school nurses and middle school math teachers are also high on the list.</p>
+<p>The Pennsylvania Department of Education (PDE) put out its <em>Educator Workforce Report</em> in December 2025. Its Bureau of Educator Effectiveness found that &quot;at the start of the 2024-25 school year, approximately half of local education agencies (LEA) reported more than 3,300 vacancies, with the highest numbers being in special education, school psychologist, elementary all levels, school nurses and math&quot; <span class="cite">(source: <a href="https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/educators/educator-workforce-strategy/2025%20pde%20educator%20workforce%20annual%20report-final.pdf">PDE, Educator Workforce Report, Dec. 2025</a>)</span>. These are the open positions the report lists for the start of 2024-25:</p>
+<div class="table-scroll"><table><thead><tr><th>Position</th><th>Open jobs statewide</th></tr></thead><tbody><tr><td>Special education, resource (PreK-12)</td><td>264</td></tr><tr><td>Special education, life skills, autistic and multiple-disability support</td><td>224</td></tr><tr><td>Special education, elementary subjects (PreK-6)</td><td>195</td></tr><tr><td>School psychologist</td><td>126</td></tr><tr><td>Elementary, grades 4-6</td><td>111</td></tr><tr><td>Speech correction, elementary (PreK-6)</td><td>101</td></tr><tr><td>Elementary, grades 1-3</td><td>98</td></tr><tr><td>School nurse</td><td>74</td></tr><tr><td>Middle level math (7-9)</td><td>63</td></tr></tbody></table></div>
+<p><span class="cite">(source: same report, Table 2)</span></p>
+<p>The need is large. In 2023-24, 336,850 PA students had a disability on record. That is 20.1% of the state's students. The four largest groups were Specific Learning Disability, Other Health Impairment, Speech-or-Language Impairment, and Autism <span class="cite">(source: <a href="https://penndata.hbg.psu.edu/Portals/66/documents/SpecialEducationSummary/2023-2024_Special_Education_Data_Book.pdf">Special Education in Pennsylvania 2023-2024 Data Book, PennData/PA State Data Center, March 2025</a>)</span>. Each of those IEPs needs staff, on time, who are cleared to be in the building.</p>
 <h2 id="clearances-pennsylvania-requires-before-anyone-works-in-a-sc">Clearances Pennsylvania requires before anyone works in a school</h2>
 <p>PA law requires three background clearances for anyone who will have direct contact with children. That covers employees, contractors, and the staff of independent contractors. All three must be current and on file before a placement starts:</p>
 <ul>
-<li><strong>Act 34: Pennsylvania Criminal History Record.</strong> A statewide criminal check run through the Pennsylvania Access to Criminal History (PATCH) system. The report must be &quot;no more than five (5) years old at the time of employment&quot; <span class="cite">(source: <a href="https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/pennsylvania-access-to-criminal-history-patch">PDE, PATCH</a>)</span>.</li>
+<li><strong>Act 34: Pennsylvania Criminal History Record.</strong> A statewide criminal check run through the Pennsylvania Access to Criminal History (PATCH) system. The report must be no more than five years old when the person starts <span class="cite">(source: <a href="https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/pennsylvania-access-to-criminal-history-patch">PDE, PATCH</a>)</span>.</li>
 <li><strong>Act 151: Child Abuse History Clearance.</strong> The PA Department of Human Services issues it. It shows the person has no substantiated child abuse history on record <a class="cite" href="https://www.pa.gov/agencies/dhs/resources/keep-kids-safe/child-abuse-clearances/pa-child-abuse-history-clearance" rel="noopener nofollow" target="_blank">PA Department of Human Services</a>.</li>
 <li><strong>Act 114: Federal (FBI) Criminal History Record Information.</strong> A federal background check based on fingerprints. In PDE's words: &quot;As of April 1, 2007, Act 114 of 2006 has required that ALL prospective employees of public and private schools, including their independent contractors and their employees, but excluding employees who do not have direct contact with students, undergo background checks&quot; <span class="cite">(source: <a href="https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/background-checks">PDE, Federal CHRI</a>)</span>.</li>
 </ul>
-<p>We build every PA candidate's Act 34/151/114 file before we present that person to a district or charter. We also verify the certificate for the role. The full file is done before the shortlist, not after an offer. That is part of why our credentialing takes 2-4 weeks, when the industry norm is closer to 6-8.</p>
+<p>A fourth check comes from Act 168 of 2014. Before someone works in a job with direct contact with children, the school or its contractor must review their past employment, including questions about abuse and sexual misconduct. PDE says the review an agency does when it first takes on a substitute counts for every school entity that uses the agency <span class="cite">(source: <a href="https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/act-168-of-2014-procedures-and-forms/act-168-employment-history-review-faq">PDE, Act 168 FAQ</a>)</span>.</p>
+<p>We put each PA candidate's file together before we present that person to a district or charter, and we check the certificate for the role. That is part of why our credentialing takes 2-4 weeks, when the industry norm is closer to 6-8.</p>
 <h2 id="how-pennsylvania39s-intermediate-units-fit-into-staffing">How Pennsylvania's Intermediate Units fit into staffing</h2>
 <p>The state runs regional school services through 29 Intermediate Units (IUs). PDE says: &quot;Pennsylvania&#39;s 29 Intermediate Units (IUs) provide special education, professional development, and technical assistance services to school districts, charter schools, and private schools&quot; <span class="cite">(source: <a href="https://www.pa.gov/agencies/education/resources/types-of-schools">PDE, Types of Schools</a>)</span>. In all, PDE counts &quot;more than 1.7 million students in 500 school districts, 29 Intermediate Units, 174 charter schools, and multiple private schools&quot; <span class="cite">(source: <a href="https://www.pa.gov/agencies/education/programs-and-services/schools">PDE, Schools</a>)</span>. The IUs say their role covers &quot;special education, online learning programs and support... professional development for educators, administrative and purchasing consortia and much more&quot; <a class="cite" href="https://www.paiu.org/" rel="noopener nofollow" target="_blank">Pennsylvania Association of Intermediate Units</a>.</p>
 <p>In practice, an IU often runs or sets up related services and special instruction for small districts. Those districts can't justify a full-time SLP, OT, PT, or school psychologist on their own staff. That need spans many buildings, and our outbound recruiting is built to fill it. PDE's own vacancy data names several IUs among the largest open counts in the state. These include Lincoln IU 12, Carbon-Lehigh IU 21, and Bucks County IU 22 <span class="cite">(source: PDE, Educator Workforce Report, Table 3)</span>.</p>
 <h2 id="charter-networks-staffing-in-pennsylvania">Charter networks staffing in Pennsylvania</h2>
-<p>Philadelphia has one of the largest groups of charter operators in the country. Some run one site and some run many. Several run their own special ed programs:</p>
-<ul>
-<li><strong>Mastery Charter Schools</strong> runs 11 elementary and 7 secondary schools in the city. Its Specialized Services program covers Autistic Support, Life Skills Support, Multiple Disabilities Support, Emotional Support, Learning Support, Deaf/Hard of Hearing, Blind/Visually Impaired, Speech-Language Impairment, and related OT, PT, and speech services <a class="cite" href="https://masterycharter.org" rel="noopener nofollow" target="_blank">Mastery Charter Schools</a>.</li>
-<li><strong>KIPP Philadelphia</strong> runs several K-12 campuses in North and West Philadelphia <span class="cite">(source: <a href="https://kippphiladelphia.org">kippphiladelphia.org</a>)</span>.</li>
-<li><strong>MaST Community Charter School</strong> runs a K-12 network on three campuses in Northeast Philadelphia <span class="cite">(source: <a href="https://mastschools.org">mastschools.org</a>)</span>.</li>
-<li><strong>Esperanza Academy Charter School</strong> has served North Philadelphia for nearly 25 years <span class="cite">(source: <a href="https://www.esperanzaacademycs.org">esperanzaacademycs.org</a>)</span>.</li>
-<li><strong>Universal Companies</strong> runs five charter schools: Alcorn, Audenried, Creighton, Institute, and Vare. They serve about 4,300 students in the city <span class="cite">(source: <a href="https://www.universalcompanies.org/education/">universalcompanies.org</a>)</span>.</li>
-<li><strong>Global Leadership Academy Charter School</strong> runs K-8 across several learning communities in West Philadelphia <span class="cite">(source: <a href="http://www.glacharter.org">glacharter.org</a>)</span>.</li>
-</ul>
-<p>We have staffed Philadelphia public charter schools directly. See our case study: <a href="https://www.focusedu-staffing.com/case-studies/first-philadelphia-public-charter-school">Every special-education teacher we placed stayed</a>.</p>
-<h2 id="what-focusededu-does-in-pennsylvania">What FocusedEDU does in Pennsylvania</h2>
-<p>We work with PA districts, Intermediate Units, and charter networks. Charter networks come first. We staff special ed and general ed teachers, paras, and school nurses (RN/LPN). We staff SLPs, OTs, PTs, school psychologists, and BCBAs and RBTs for school programs. And we staff subs. We reach out to good people who are not job hunting, instead of waiting on job-board applicants. We focus on the hard-to-fill special ed and related-service roles. Those are the roles that carry a district's compliance risk. And our credentialing platform finishes each candidate's Act 34/151/114 clearances and certificate check before the shortlist. We work as a long-term staffing partner, not a one-off vendor filling one seat.</p>
+<p>PDE counts 174 charter schools in the state. A charter network often runs its own special education program across several buildings, so one resignation can leave a caseload uncovered at a school with no spare teacher. Charter networks are our top partner group. At First Philadelphia Public Charter School, <a href="/case-studies/first-philadelphia-public-charter-school">every special education teacher we placed stayed</a>. For schools in the city, see <a href="/philadelphia-education-staffing">Philadelphia education staffing</a>.</p>
 `,
     faqs: [
       {
+        q: "Which staffing agency is based in Pennsylvania and works with K-12 schools?",
+        a: "FocusedEDU is a K-12 education staffing agency based in Wayne, Pennsylvania. It places special education teachers, paraprofessionals, substitutes, speech, occupational and physical therapists and school psychologists with districts, charter schools and Intermediate Units. Pennsylvania clients include Chester Community Charter, Chambersburg Area School District and First Philadelphia Public Charter School.",
+      },
+      {
         q: "What clearances does Pennsylvania law require before someone can work in a school?",
-        a: "Anyone with direct contact with children needs three current clearances. That covers employees, contractors, and the staff of independent contractors. The first is Act 34 (PA criminal history, no more than 5 years old). The second is Act 151 (PA child abuse history). The third is Act 114 (FBI fingerprint-based federal criminal history) ([PA Department of Education](https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/background-checks)). We complete all three, plus a certificate check, for every PA candidate before we present them.",
+        a: "Anyone with direct contact with children needs three current clearances. That covers employees, contractors, and the staff of independent contractors. The first is Act 34 (PA criminal history, no more than 5 years old). The second is Act 151 (PA child abuse history). The third is Act 114 (FBI fingerprint-based federal criminal history) ([PA Department of Education](https://www.pa.gov/agencies/education/programs-and-services/educators/clearances/background-checks)). We collect all three reports and check the certificate for every PA candidate before we present them. Your school then reviews the official FBI report, because PDE does not let staffing agencies open it online.",
       },
       {
         q: "Do Pennsylvania's Intermediate Units use outside staffing partners for special education?",
@@ -1493,11 +1500,7 @@ Every placement is temp-to-perm. Try a teacher or clinician in your building, th
       },
       {
         q: "Does FocusedEDU work with charter schools in Philadelphia and across Pennsylvania?",
-        a: "Yes. Charter networks are our top partner group. We've staffed Philadelphia charter schools directly. See our case study, [Every special-education teacher we placed stayed](https://www.focusedu-staffing.com/case-studies/first-philadelphia-public-charter-school).",
-      },
-      {
-        q: "What's the difference between a staffing agency and a substitute-teacher service?",
-        a: "A substitute service covers a class for a day or a set absence. FocusedEDU is built for the harder problem under that. We find and clear skilled, certified people: special ed teachers, SLPs, OTs, PTs, and school psychologists. These are roles a district needs filled and kept filled. We recruit outbound instead of waiting for applicants, and we act as a long-term partner, not a rotating pool.",
+        a: "Yes. Charter networks are our top partner group. We've staffed Philadelphia charter schools directly. See our case study, [Every special-education teacher we placed stayed](/case-studies/first-philadelphia-public-charter-school).",
       },
     ],
     related: [
@@ -1692,7 +1695,7 @@ Every placement is temp-to-perm. Try the person in your building, then hire them
         slug: "substitute-teacher-staffing-new-jersey",
       },
       {
-        label: "Pennsylvania Education Staffing",
+        label: "Pennsylvania K-12 Education Staffing",
         slug: "pennsylvania-education-staffing",
       },
       {
@@ -1859,7 +1862,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
         slug: "special-education-staffing",
       },
       {
-        label: "Pennsylvania Education Staffing",
+        label: "Pennsylvania K-12 Education Staffing",
         slug: "pennsylvania-education-staffing",
       },
       {
@@ -2258,7 +2261,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
         slug: "delaware-education-staffing",
       },
       {
-        label: "Pennsylvania Education Staffing",
+        label: "Pennsylvania K-12 Education Staffing",
         slug: "pennsylvania-education-staffing",
       },
       {
@@ -2427,7 +2430,7 @@ Daily coverage runs on the model proven at Odyssey. Subs are paid weekly on Frid
         slug: "substitute-teacher-staffing-delaware",
       },
       {
-        label: "Pennsylvania Education Staffing",
+        label: "Pennsylvania K-12 Education Staffing",
         slug: "pennsylvania-education-staffing",
       },
       {
@@ -2545,7 +2548,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         slug: "substitute-teacher-staffing-new-york",
       },
       {
-        label: "Pennsylvania Education Staffing",
+        label: "Pennsylvania K-12 Education Staffing",
         slug: "pennsylvania-education-staffing",
       },
       {
@@ -2707,7 +2710,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
         slug: "substitute-teacher-staffing-philadelphia",
       },
       {
-        label: "Pennsylvania Education Staffing",
+        label: "Pennsylvania K-12 Education Staffing",
         slug: "pennsylvania-education-staffing",
       },
       {

@@ -211,18 +211,18 @@ ${cta("Arizona")}`,
     h1: "Substitute Teacher Staffing in Washington",
     metaTitle: "Substitute Teacher Staffing in Washington",
     metaDescription:
-      "Washington substitute certificates, regular and emergency, plus WSP/FBI prints. How FocusedEDU fills Washington sub openings, and a guide for subs.",
-    hero: "FocusedEDU is a substitute teacher staffing agency for Washington school districts, educational service districts, and charter schools. We recruit, screen, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, with Washington State Patrol and FBI fingerprint record checks completed, substitute and emergency substitute certificates verified, and the 180-day assignment limit tracked for every sub.",
+      "Washington subs need a state certificate: a lifetime one with teacher preparation, or an emergency one a short-staffed district requests. We find subs.",
+    hero: "FocusedEDU is a substitute teacher staffing agency for Washington State school districts, educational service districts and charter schools. We recruit, screen and clear day-to-day, long-term and special education subs and substitute paraprofessionals. You meet the candidates and make the call.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in a Washington classroom",
-    updated: NATIONAL_UPDATED,
+    updated: "2026-12-23",
     areaServed: [{ type: "State", name: "Washington" }],
     parent: HUB,
     roles: NATIONAL_ROLES,
     stats: ODYSSEY_STATS,
     steps: SUB_STEPS,
     verify: [
-      "Washington substitute certificate (for current or former certificate holders) or district-requested emergency substitute certificate verified in E-Certification",
+      "Washington substitute certificate (for certificate holders, preparation program graduates and qualified out-of-state teachers) or district-requested emergency substitute certificate verified in E-Certification",
       "Washington State Patrol and FBI fingerprint record check completed, as RCW 28A.400.303 requires of districts and their contractors",
       "Record-check date tracked, since a check within the previous two years may be accepted by a new employer",
       "Days per assignment tracked against the 180-day limit for substitute certificate holders",
@@ -238,8 +238,12 @@ ${cta("Arizona")}`,
     },
     sections: [
       {
+        heading: "What does a substitute teacher need in Washington?",
+        body: "A Washington substitute needs a certificate from the state's education office, OSPI. The substitute certificate is valid for life. It is open to people who hold or once held a regular Washington certificate, to people with a bachelor's degree and a completed teacher preparation program, and to qualified teachers from other states. It covers up to 180 days in one assignment in a school year. If you have run out of qualified subs, or expect to, your district can request an emergency substitute certificate for someone else. That one lasts two years or less and works only with the employer that asked for it.\n\nWant to substitute yourself? Follow our step-by-step guide on [how to become a substitute teacher in Washington](/how-to-become-a-substitute-teacher-washington).",
+      },
+      {
         heading: "What Washington schools need from a substitute partner",
-        body: "Washington's substitute certificate is limited to people who hold or have held a state educator certificate, which keeps the standard high and the pool thin. When a district has exhausted, or expects to exhaust, its list of qualified substitutes, it can request emergency substitute certificates for people who are not fully qualified — but those certificates are tied to the requesting employer, last two years or less, and have to be reissued on the district's request. The paperwork sits with the district, and so does the risk of running out of names in February.\n\nDistricts, ESDs, and charters in the Puget Sound corridor — Seattle, Lake Washington, Kent, Federal Way, Northshore, Edmonds, Everett, Bellevue, Tacoma, Puyallup, Bethel — draw on one regional pool, and Spokane and Vancouver each have their own. Schools ask us for day-to-day substitutes confirmed before first bell, long-term substitutes who can carry a leave within the 180-day limit, and special education substitutes and substitute paraprofessionals who keep IEP services running.",
+        body: "Washington's substitute certificate goes to people with teacher training: current or past Washington certificate holders, graduates of an approved preparation program with a bachelor's degree, and qualified out-of-state teachers. That keeps the standard high and the pool thin. When a district has exhausted, or expects to exhaust, its list of qualified substitutes, it can request emergency substitute certificates for people who are not fully qualified — but those certificates are tied to the requesting employer, last two years or less, and have to be reissued on the district's request. The paperwork sits with the district, and so does the risk of running out of names in February.\n\nDistricts, ESDs, and charters in the Puget Sound corridor — Seattle, Lake Washington, Kent, Federal Way, Northshore, Edmonds, Everett, Bellevue, Tacoma, Puyallup, Bethel — draw on one regional pool, and Spokane and Vancouver each have their own. Schools ask us for day-to-day substitutes confirmed before first bell, long-term substitutes who can carry a leave within the 180-day limit, and special education substitutes and substitute paraprofessionals who keep IEP services running.",
       },
       {
         heading: "How FocusedEDU staffs Washington substitute programs",
@@ -247,7 +251,7 @@ ${cta("Arizona")}`,
       },
     ],
     richHtml: `<h2 id="wa-substitute-requirements">Washington substitute teacher requirements and clearances</h2>
-<p class="answer-lead">In Washington, the substitute certificate is for people who hold or have held a regular state educator certificate; it is valid for life and limits service to 180 days in any one assignment per school year. Districts that have exhausted their qualified-substitute list can request emergency substitute certificates, valid for two years or less and only in the requesting employer. Every school employee and contractor employee with regularly scheduled unsupervised access to children must pass a Washington State Patrol and FBI fingerprint record check.</p>
+<p class="answer-lead">In Washington, the substitute certificate is for people who hold or have held a regular state educator certificate, who have a bachelor's degree and a completed educator preparation program, or who qualify as out-of-state applicants. It is valid for life and limits service to 180 days in any one assignment per school year. Districts that have exhausted their qualified-substitute list can request emergency substitute certificates, valid for two years or less and only in the requesting employer. Every school employee and contractor employee with regularly scheduled unsupervised access to children must pass a Washington State Patrol and FBI fingerprint record check.</p>
 <h3>The substitute certificate and the 180-day limit</h3>
 <p>The Professional Educator Standards Board rule states: "The substitute certificate entitles the holder to act as substitute during the absence of the regularly certificated staff member for a period not to exceed 180 days during the school year in any one assignment." It is issued to "Teachers, educational staff associates, or administrators who hold or have held a regular state of Washington educator certificate" or who have completed a preparation program and a bachelor's degree; "The individual educator applies for the substitute certificate," and "The substitute certificate is valid for life" ${cite("WAC 181-79A-232, Substitute certificate", "https://app.leg.wa.gov/WAC/default.aspx?cite=181-79A-232")}. OSPI summarizes the two paths: substitutes qualify "by having held, or currently holding, a regular state of Washington Teacher, Administrator, or Educational Staff Associate (ESA) certificate or by being requested for an emergency or intern substitute certificate issued by a school district" ${cite("OSPI, Substitute Certificates", "https://ospi.k12.wa.us/certification/substitute-limited-certificates/substitute-certificates")}.</p>
 <h3>Emergency and intern substitute certificates</h3>
@@ -260,12 +264,12 @@ ${whereWeStaff(
   "That includes Seattle and the Eastside — Lake Washington, Bellevue, and Northshore; South King County — Kent and Federal Way; Snohomish County — Everett and Edmonds; Pierce County — Tacoma, Puyallup, and Bethel; Spokane; and Vancouver, including the Evergreen district. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Washington", "If you hold or have held a Washington teaching, administrator, or ESA certificate, you qualify for the lifetime substitute certificate. If not, a partner district can request an emergency substitute certificate for you, valid for up to two years in that district. Every substitute completes a Washington State Patrol and FBI fingerprint record check, and we tell you which step comes first.")}
+${forSubs("Washington", "You qualify for the lifetime substitute certificate if you hold or have held a regular Washington certificate, if you have a bachelor's degree and completed a teacher preparation program, or if you qualify as an out-of-state applicant. If not, a partner district can request an emergency substitute certificate for you, valid for up to two years in that district. Every substitute completes a Washington State Patrol and FBI fingerprint record check, and we tell you which step comes first.")}
 ${cta("Washington")}`,
     faqs: [
       {
         q: "Who can get a Washington substitute certificate?",
-        a: "Teachers, educational staff associates, or administrators who hold or have held a regular Washington educator certificate, or who have completed a preparation program and a bachelor's degree. The certificate is valid for life and allows substitute service for no more than 180 days in any one assignment during a school year.",
+        a: "Teachers, educational staff associates, or administrators who hold or have held a regular Washington educator certificate, or who have completed a preparation program and a bachelor's degree, and people who qualify as out-of-state applicants. The certificate is valid for life and allows substitute service for no more than 180 days in any one assignment during a school year.",
       },
       {
         q: "What is an emergency substitute certificate in Washington?",

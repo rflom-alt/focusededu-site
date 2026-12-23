@@ -207,11 +207,11 @@ ${cta("Utah")}`,
     h1: "Substitute Teacher Staffing in Iowa",
     metaTitle: "Substitute Teacher Staffing in Iowa",
     metaDescription:
-      "Iowa's substitute authorization needs 60 college hours or an associate degree plus a 15-hour workshop. FocusedEDU staffs substitutes for Iowa districts.",
-    hero: "FocusedEDU is a substitute teacher staffing agency for Iowa school districts and accredited nonpublic schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding the Board of Educational Examiners substitute authorization or substitute license that fits the assignment, with the 10-day and 90-day limits tracked for every one.",
+      "Iowa subs need 60 college hours and a 15-hour course for an authorization, or a substitute license for longer leaves. We find subs for Iowa districts.",
+    hero: "FocusedEDU is a substitute teacher staffing agency for Iowa school districts and accredited nonpublic schools. We recruit, screen and clear day-to-day, long-term and special education subs and substitute paraprofessionals. You meet the candidates and make the call.",
     photo: "/photography/about-classroom.jpg",
     photoAlt: "A substitute teacher supporting students in an Iowa classroom",
-    updated: NATIONAL_WAVE2_UPDATED,
+    updated: "2026-12-23",
     areaServed: [{ type: "State", name: "Iowa" }],
     parent: HUB,
     roles: NATIONAL_ROLES,
@@ -230,20 +230,24 @@ ${cta("Utah")}`,
     quote: TESTIMONIALS.pappas,
     sections: [
       {
+        heading: "What does a substitute teacher need in Iowa?",
+        body: "An Iowa substitute needs one of two state credentials. The substitute authorization takes 60 semester hours of college or an associate degree, a substitute course of at least 15 hours, and mandatory reporter training. It covers up to 10 days in a row in one assignment within a 30-day period. The substitute license is for people who can hold an Iowa teaching license, and covers up to 90 days in one assignment. Both are for a contracted teacher who is out. The state says neither one can fill an open position.\n\nWant to substitute yourself? Follow our step-by-step guide on [how to become a substitute teacher in Iowa](/how-to-become-a-substitute-teacher-iowa).",
+      },
+      {
         heading: "What Iowa schools need from a substitute partner",
-        body: "Iowa has two substitute credentials, and they are built for different jobs. The substitute authorization, open to candidates with an associate degree or 60 semester hours plus a 15-hour workshop, allows no more than 10 consecutive days in a 30-day period in one assignment. The substitute license, for people eligible for a full Iowa teaching license, allows up to 90 days in one assignment in a school year. A long-term leave covered by the wrong credential becomes a compliance problem on day 11.\n\nThe daily need is the same as anywhere: coverage confirmed before first bell, long-term substitutes for leaves and vacancies, and special education substitutes and substitute paraprofessionals who keep IEP services running. In Des Moines, Cedar Rapids, the Quad Cities, and Iowa City, districts draw on the same licensed and authorized subs every morning.",
+        body: "Iowa has two substitute credentials, and they are built for different jobs. The substitute authorization, open to candidates with an associate degree or 60 semester hours plus a 15-hour workshop, allows no more than 10 consecutive days in a 30-day period in one assignment. The substitute license, for people eligible for a full Iowa teaching license, allows up to 90 days in one assignment in a school year. A long-term leave covered by the wrong credential becomes a compliance problem on day 11.\n\nThe daily need is the same as anywhere: coverage confirmed before first bell, long-term substitutes for leaves, and special education substitutes and substitute paraprofessionals who keep IEP services running. In Des Moines, Cedar Rapids, the Quad Cities, and Iowa City, districts draw on the same licensed and authorized subs every morning.",
       },
       {
         heading: "How FocusedEDU staffs Iowa substitute programs",
-        body: "We record each Iowa substitute's credential and match it to the assignment: authorization holders to short absences, substitute license holders to leaves and vacancies. Our credentialing system counts days per assignment, flags an authorization holder at day 8 so your administrator can file a board extension if the need is documented, and keeps the registry and court-record reviews Iowa requires for substitute and contract employees. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 education staffing](/k12-education-staffing) overview.",
+        body: "We record each Iowa substitute's credential and match it to the assignment: authorization holders to short absences, substitute license holders to longer leaves. Iowa does not let either credential fill an open position, so for a vacancy we look for a licensed teacher. Our credentialing system counts days per assignment, flags an authorization holder at day 8 so your administrator can file a board extension if the need is documented, and keeps the registry and court-record reviews Iowa requires for substitute and contract employees. Automated credentialing cuts typical time-to-hire roughly in half.\n\nOur substitutes are paid weekly, every Friday, by direct deposit or Cash App, and they pick up and swap shifts in a mobile app, so your absence reaches the whole vetted pool at once. We recruit, screen and set up interviews; you meet the candidates and make the call. Every placement can be temp-to-perm: converting a worker to your own staff is free after 800 hours worked. For the rest of the building, see [special education staffing](/special-education-staffing), [paraprofessional staffing](/paraprofessional-staffing), and [related services staffing](/related-services-staffing). Or start with our [K-12 education staffing](/k12-education-staffing) overview.",
       },
     ],
     richHtml: `<h2 id="ia-substitute-requirements">Iowa substitute teacher requirements and clearances</h2>
-<p class="answer-lead">Iowa's Board of Educational Examiners issues two substitute credentials. The substitute authorization requires an associate degree or at least 60 undergraduate semester hours plus an approved 15-clock-hour workshop, and limits holders to 10 consecutive days in a 30-day period in one assignment. The substitute license, for people eligible to hold an Iowa teaching license, allows up to 90 days in one assignment per school year. Initial applicants are fingerprinted for a national criminal history check and screened against Iowa's registries, and districts must review registries and court records before hiring substitute and contract employees.</p>
+<p class="answer-lead">Iowa's Board of Educational Examiners issues two substitute credentials. The substitute authorization requires an associate degree or at least 60 undergraduate semester hours plus an approved 15-clock-hour workshop and mandatory reporter training, and limits holders to 10 consecutive days in a 30-day period in one assignment. The substitute license, for people eligible to hold an Iowa teaching license, allows up to 90 days in one assignment per school year. Initial applicants are fingerprinted for a national criminal history check and screened against Iowa's registries, and districts must review registries and court records before hiring substitute and contract employees.</p>
 <h3>The substitute authorization and the 10-day limit</h3>
 <p>Iowa Code provides that "A substitute teacher authorization shall require not less than the successful completion of an associate degree or not less than sixty undergraduate semester hours, or the equivalent," and that "The board shall issue a substitute authorization that allows an individual to substitute in grades prekindergarten through twelve for no more than ten consecutive days in a thirty-day period in one job assignment for a regularly assigned teacher who is absent." There is a relief valve: "A school district administrator may file a written request with the board for an extension of the ten-day limit in one job assignment in a thirty-day period on the basis of documented need and benefit to the instructional program" ${cite("Iowa Code § 256.165", IA_256)}. The Board's rules add that applicants must "complete an approved substitute authorization workshop consisting of the following components and totaling a minimum of 15 clock hours," and "The substitute authorization is valid for five years" ${cite("Iowa Admin. Code r. 282—22.2", "https://www.legis.iowa.gov/docs/iac/chapter/282.22.pdf")}.</p>
 <h3>The substitute license and the 90-day limit</h3>
-<p>"A substitute license may be issued to an individual who is eligible to hold a teaching license in Iowa," and "A substitute license is valid for five years and for not more than 90 days of teaching in one assignment during any one school year." For exceptions, "The executive director may grant permission for a substitute to serve outside of a substitute's regular authority or past the day limitation under unique circumstances" ${cite("Iowa Admin. Code r. 282—13.7", IA_13)}. We place substitute license holders in leaves and long vacancies, and track the 90-day count for each.</p>
+<p>"A substitute license may be issued to an individual who is eligible to hold a teaching license in Iowa," and "A substitute license is valid for five years and for not more than 90 days of teaching in one assignment during any one school year." For exceptions, "The executive director may grant permission for a substitute to serve outside of a substitute's regular authority or past the day limitation under unique circumstances" ${cite("Iowa Admin. Code r. 282—13.7", IA_13)}. The state's credential pages add that neither credential can fill an open position ${cite("Iowa Department of Education, Substitute License", "https://educate.iowa.gov/educator-licensure/licenses-authorizations/substitute-license")}. We place substitute license holders in longer leaves, and track the 90-day count for each.</p>
 <h3>Fingerprints, registries, and pre-hire review</h3>
 <p>The Board's background rule states: "An initial applicant will be required to complete fingerprinting for a national criminal history background check," and "A check of the following registries and records will be conducted on initial applicants: the sex offender registry under Iowa Code section 692A.121, the central registry for child abuse information established under Iowa Code chapter 235A" ${cite("Iowa Admin. Code ch. 282—9", "https://www.legis.iowa.gov/docs/iac/chapter/282.9.pdf")}. Districts carry their own duty: "Prior to hiring an applicant for a school employee position, a school district or accredited nonpublic school shall have access to and shall review the information in the Iowa court information system available to the general public, the sex offender registry" and the abuse registries, where ""school employee" means an individual employed by a school district or an accredited nonpublic school, as applicable, including a part-time, substitute, or contract employee" ${cite("Iowa Code § 279.69", IA_279)}. FocusedEDU completes those reviews with every candidate file.</p>
 ${whereWeStaff(
@@ -252,12 +256,12 @@ ${whereWeStaff(
   "That includes Des Moines Public Schools, Ankeny, and West Des Moines; the Cedar Rapids Community School District; Davenport in the Quad Cities; the Iowa City Community School District; Sioux City; Waterloo; and Council Bluffs. In every one of them, each substitute is cleared before you meet them.",
 )}
 ${odysseyProof("The honest way to compare substitute partners is day-to-day fill rate. Our reference point is Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student K-8 school and FocusedEDU client since 2021: our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate there, a 40%+ improvement over the school's previous provider.")}
-${forSubs("Iowa", "With an associate degree or 60 college semester hours plus the 15-hour workshop you qualify for the BoEE substitute authorization; if you are eligible for an Iowa teaching license, the substitute license opens assignments of up to 90 days. We walk you through the fingerprinting and registry checks the Board requires.")}
+${forSubs("Iowa", "With an associate degree or 60 college semester hours plus the 15-hour workshop and mandatory reporter training, you qualify for the BoEE substitute authorization; if you are eligible for an Iowa teaching license, the substitute license opens assignments of up to 90 days. We walk you through the fingerprinting and registry checks the Board requires.")}
 ${cta("Iowa")}`,
     faqs: [
       {
         q: "What is the difference between an Iowa substitute authorization and a substitute license?",
-        a: "The substitute authorization requires an associate degree or 60 undergraduate semester hours plus a 15-clock-hour workshop and allows no more than 10 consecutive days in a 30-day period in one assignment. The substitute license is for people eligible to hold an Iowa teaching license and allows up to 90 days in one assignment per school year. Both are valid for five years.",
+        a: "The substitute authorization requires an associate degree or 60 undergraduate semester hours plus a 15-clock-hour workshop and allows no more than 10 consecutive days in a 30-day period in one assignment. The substitute license is for people eligible to hold an Iowa teaching license and allows up to 90 days in one assignment per school year. Both are valid for five years, and neither can be used to fill an open position.",
       },
       {
         q: "Can an Iowa substitute authorization holder stay past 10 days?",
@@ -283,11 +287,11 @@ ${cta("Iowa")}`,
     h1: "Substitute Teacher Staffing in Arkansas",
     metaTitle: "Substitute Teacher Staffing in Arkansas",
     metaDescription:
-      "Arkansas subs need a high school diploma or equivalency plus state/FBI fingerprints and a registry check. FocusedEDU staffs Arkansas districts and charters.",
-    hero: "FocusedEDU is a substitute teacher staffing agency for Arkansas school districts, open-enrollment charter schools, and education service cooperatives. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each cleared through state and FBI fingerprint checks and the Child Maltreatment Central Registry, as DESE's rules require of third-party staffing vendors.",
+      "Arkansas subs need a high school diploma, State Police and FBI fingerprints and a child maltreatment check. FocusedEDU finds subs for Arkansas schools.",
+    hero: "FocusedEDU is a substitute teacher staffing agency for Arkansas school districts, open-enrollment charter schools and education service cooperatives. We recruit, screen and clear day-to-day, long-term and special education subs and substitute paraprofessionals. You meet the candidates and make the call.",
     photo: "/photography/classroom-lesson.jpg",
     photoAlt: "A substitute teacher leading a lesson in an Arkansas classroom",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
     areaServed: [{ type: "State", name: "Arkansas" }],
     parent: HUB,
     roles: NATIONAL_ROLES,
@@ -305,6 +309,10 @@ ${cta("Iowa")}`,
     ],
     quote: TESTIMONIALS.porterLinen,
     sections: [
+      {
+        heading: "What does a substitute teacher need in Arkansas?",
+        body: "Arkansas has no state license for day-to-day substitutes. A sub needs a high school diploma or equivalency, a State Police and FBI fingerprint check, and a Child Maltreatment Central Registry check. One class can have a substitute for up to 60 instructional days in a row. Past that, the sub needs a bachelor's degree or an Arkansas teaching license, and the district requests a long-term substitute waiver each semester unless the sub is fully licensed for the subject.\n\nWant to substitute yourself? Follow our step-by-step guide on [how to become a substitute teacher in Arkansas](/how-to-become-a-substitute-teacher-arkansas).",
+      },
       {
         heading: "What Arkansas schools need from a substitute partner",
         body: "Arkansas sets a low entry bar and a firm ceiling. A temporary substitute needs a high school diploma or equivalency, but a class may not be taught by a substitute without a bachelor's degree or an Arkansas license for more than 60 consecutive instructional days, longer assignments need a long-term substitute waiver each semester, the waiver request must include proof that the long-term substitute holds a bachelor's degree, and no substitute may teach the same students past two semesters. A district that loses count either breaks the rule or loses a sub mid-unit.\n\nArkansas's background-check rules also name staffing agencies directly as third-party vendors and treat vendor-paid staff the same as district staff. The daily need is the one every district shares: coverage confirmed before first bell, long-term substitutes, and special education substitutes and substitute paraprofessionals who keep IEP services running, in Little Rock, Northwest Arkansas, Fort Smith, and Jonesboro.",
@@ -362,11 +370,11 @@ ${cta("Arkansas")}`,
     h1: "Substitute Teacher Staffing in Kansas",
     metaTitle: "Substitute Teacher Staffing in Kansas",
     metaDescription:
-      "Kansas subs need 60 college hours, or a diploma plus Greenbush training, and KBI/FBI prints. How FocusedEDU staffs Kansas USDs, plus a guide for subs.",
-    hero: "FocusedEDU is a substitute teacher staffing agency for Kansas unified school districts and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding a KSDE substitute or emergency substitute license backed by KBI and FBI fingerprint checks, with every assignment tracked against the day limit that matches the sub's license.",
+      "Kansas subs need a state license: at least 60 college hours, or a diploma plus Greenbush training and a district hire. We find licensed subs for schools.",
+    hero: "FocusedEDU is a substitute teacher staffing agency for Kansas school districts and charter schools. We recruit, screen and clear day-to-day, long-term and special education subs and substitute paraprofessionals. You meet the candidates and make the call.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher working with students in a Kansas school",
-    updated: NATIONAL_WAVE2_UPDATED,
+    updated: "2026-12-23",
     areaServed: [{ type: "State", name: "Kansas" }],
     parent: HUB,
     roles: NATIONAL_ROLES,
@@ -384,6 +392,10 @@ ${cta("Arkansas")}`,
     ],
     quote: TESTIMONIALS.herring,
     sections: [
+      {
+        heading: "What does a substitute teacher need in Kansas?",
+        body: "A Kansas substitute needs a license from the Kansas State Department of Education. The standard substitute license takes a bachelor's degree and a completed teacher education program, and allows up to 90 days in one assignment. The emergency license takes 60 college semester hours, or a high school diploma plus the Greenbush training modules and a district that has agreed to hire the person. On the emergency license the limit is 45 days in one assignment with a bachelor's degree. Without a degree it is 25 days in one assignment and 75 days in a semester.\n\nWant to substitute yourself? Follow our step-by-step guide on [how to become a substitute teacher in Kansas](/how-to-become-a-substitute-teacher-kansas).",
+      },
       {
         heading: "What Kansas schools need from a substitute partner",
         body: "Kansas ties every substitute's day limit to the license they hold. A standard substitute license allows 90 days in one assignment; an emergency substitute license holder with a bachelor's degree is limited to 45; and a sub without a degree is limited to 25 days in one assignment and 75 days in a semester. A district that does not track which sub holds which license runs into those lines in the middle of a long leave.\n\nThe daily need is the one every district shares: coverage confirmed before first bell, long-term substitutes for leaves and vacancies, and special education substitutes and substitute paraprofessionals who keep IEP services running. In Wichita, the Johnson County districts, Kansas City, Kansas, and Topeka, USDs compete for the same licensed subs every morning.",

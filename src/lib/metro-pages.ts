@@ -131,7 +131,7 @@ const STATES: Record<StateKey, StateBlock> = {
       { label: "Substitute Teacher Staffing in Pennsylvania", slug: "substitute-teacher-staffing-pennsylvania" },
       { label: "Paraprofessional Staffing in Pennsylvania", slug: "paraprofessional-staffing-pennsylvania" },
       { label: "Special Education Staffing in Pennsylvania", slug: "special-education-staffing-pennsylvania" },
-      { label: "Pennsylvania Substitute, Special Ed & K-12 Staffing", slug: "pennsylvania-education-staffing" },
+      { label: "Pennsylvania K-12 Education Staffing", slug: "pennsylvania-education-staffing" },
     ],
     subHeading: "What Pennsylvania requires of a substitute",
     paraHeading: "What Pennsylvania requires of a paraprofessional",

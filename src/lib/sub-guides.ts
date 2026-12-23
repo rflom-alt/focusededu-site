@@ -464,7 +464,7 @@ export const subGuides: SubGuide[] = [
       { label: "KSDE, License information and application", url: "https://www.ksde.gov/licensure/teacher-licensure/license-information-and-application" },
       { label: "KSDE, Fingerprint information", url: "https://www.ksde.gov/licensure/teacher-licensure/fingerprint-information" },
       { label: "KSDE, Teacher licensure", url: "https://www.ksde.gov/licensure/teacher-licensure" },
-      { label: "K.A.R. 91-31-34 (assignment limits)", url: "https://rules.ks.gov/api/policy-library-public/collections/0ae1e448-f5a1-4e09-9d6d-a488ac7c284a/policies/97c71221-7433-45a1-8b26-5db99ecf2921/document/ff59f96e-d8fd-466c-b84a-9af0f025a936" },
+      { label: "K.A.R. 91-31-34 (assignment limits)", url: "https://rules.ks.gov/api/policy-library-public/collections/0ae1e448-f5a1-4e09-9d6d-a488ac7c284a/policies/63313963-3ca1-418d-a90b-b928aeac85fa/document/48323c4a-6250-4d5d-9e0b-eb160cd463ee" },
     ],
   },
 
@@ -1101,9 +1101,9 @@ export const subGuides: SubGuide[] = [
       { label: "ISBE, Licensure Application Process", url: "https://www.isbe.net/Pages/Educator-Licensure-Application.aspx" },
       { label: "ISBE, License Registration", url: "https://www.isbe.net/Pages/License-Registration.aspx" },
       { label: "ISBE, Substitute and Paraprofessional License Application Checklist (PDF)", url: "https://www.isbe.net/Documents/Sub-Para-Checklist.pdf" },
-      { label: "105 ILCS 5/21B-20", url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K21B-20" },
-      { label: "105 ILCS 5/10-21.9", url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K10-21.9" },
-      { label: "105 ILCS 5/2-3.173", url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.173" },
+      { label: "105 ILCS 5/21B-20", url: "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K21B-20.htm" },
+      { label: "105 ILCS 5/10-21.9", url: "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K10-21.9.htm" },
+      { label: "105 ILCS 5/2-3.173", url: "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K2-3.173.htm" },
     ],
   },
 

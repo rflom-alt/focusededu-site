@@ -43,11 +43,11 @@ export const substituteStatePagesNationalE: ServicePage[] = [
     h1: "Substitute Teacher Staffing in Alabama",
     metaTitle: "Substitute Teacher Staffing in Alabama",
     metaDescription:
-      "Alabama subs need a Substitute License requested by the district: a high school diploma plus ASBI/FBI fingerprints. FocusedEDU staffs Alabama school systems.",
-    hero: "FocusedEDU is a substitute teacher staffing agency for Alabama city and county school systems, charter schools, and nonpublic schools. We recruit, fingerprint, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, and we deliver each candidate ready for the employer-requested ALSDE Substitute License: high school diploma verified and ASBI and FBI fingerprint clearance complete.",
+      "Alabama subs need a high school diploma, fingerprints and a Substitute License the school system requests for them. FocusedEDU finds subs for schools.",
+    hero: "FocusedEDU is a substitute teacher staffing agency for Alabama city and county school systems, charter schools and nonpublic schools. We recruit, screen and clear day-to-day, long-term and special education subs and substitute paraprofessionals. You meet the candidates and make the call.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher leading a lesson in an Alabama classroom",
-    updated: NATIONAL_WAVE2_UPDATED,
+    updated: "2026-12-23",
     areaServed: [{ type: "State", name: "Alabama" }],
     parent: HUB,
     roles: NATIONAL_ROLES,
@@ -64,6 +64,10 @@ export const substituteStatePagesNationalE: ServicePage[] = [
     ],
     quote: TESTIMONIALS.pappas,
     sections: [
+      {
+        heading: "What does a substitute teacher need in Alabama?",
+        body: "An Alabama substitute needs a Substitute License from the Alabama State Department of Education, and the person cannot apply for it alone. Your superintendent, or the administrator of an eligible nonpublic school, requests it. The candidate needs a high school diploma or an approved equivalent, proof of citizenship or lawful presence, and fingerprint clearance. The state lists a $38 application fee, read December 23, 2026. Once issued, the license covers any public or nonpublic school in Alabama, but it cannot be used to hire a full-time teacher.\n\nWant to substitute yourself? Follow our step-by-step guide on [how to become a substitute teacher in Alabama](/how-to-become-a-substitute-teacher-alabama).",
+      },
       {
         heading: "What Alabama schools need from a substitute partner",
         body: "Alabama's Substitute License works differently from most states' permits: the candidate cannot apply. The employing superintendent or nonpublic school administrator requests it, and the license is not issued until the candidate has cleared fingerprint checks by both the Alabama State Bureau of Investigation and the FBI. That puts the paperwork on your central office, and it means a staffing partner either delivers a candidate who is ready for that request or adds weeks to it.\n\nThe daily need is the one every school system shares: day-to-day coverage confirmed before first bell, long-term substitutes for leaves and vacancies, and special education substitutes and substitute paraprofessionals who keep IEP services running. In Birmingham, Huntsville, Mobile, and Montgomery, city and county systems draw on the same licensed, cleared subs every morning.",
@@ -349,11 +353,11 @@ ${cta("Oregon")}`,
     h1: "Substitute Teacher Staffing in Oklahoma",
     metaTitle: "Substitute Teacher Staffing in Oklahoma",
     metaDescription:
-      "Oklahoma subs need a fingerprint check and can work 135 days a year, or 145 with a bachelor's degree. FocusedEDU staffs substitutes for Oklahoma districts.",
-    hero: "FocusedEDU is a substitute teacher staffing agency for Oklahoma school districts and charter schools. We recruit, fingerprint, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, with OSBI and FBI fingerprint checks completed for the school year and every substitute's days tracked against Oklahoma's annual caps.",
+      "Oklahoma has no substitute license. Subs need a fingerprint check and can work 135 days a year, or 145 with a bachelor's. We find subs for districts.",
+    hero: "FocusedEDU is a substitute teacher staffing agency for Oklahoma school districts and charter schools. We recruit, screen and clear day-to-day, long-term and special education subs and substitute paraprofessionals. You meet the candidates and make the call.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher working with students in an Oklahoma school",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
     areaServed: [{ type: "State", name: "Oklahoma" }],
     parent: HUB,
     roles: NATIONAL_ROLES,
@@ -372,6 +376,10 @@ ${cta("Oregon")}`,
     quote: TESTIMONIALS.weathington,
     sections: [
       {
+        heading: "What does a substitute teacher need in Oklahoma?",
+        body: "Oklahoma has no state substitute teaching license. Districts set their own requirements, and the state requires a national fingerprint check for the school year. State law also limits the days a sub can work in a school year: 135 with no degree or certificate, 145 with a bachelor's degree or a lapsed or expired certificate, and no limit with a valid certificate. The same law says districts may contract with outside providers for substitute teachers.\n\nWant to substitute yourself? Follow our step-by-step guide on [how to become a substitute teacher in Oklahoma](/how-to-become-a-substitute-teacher-oklahoma).",
+      },
+      {
         heading: "What Oklahoma schools need from a substitute partner",
         body: "Oklahoma regulates substitutes by the calendar. An uncertified sub can work at most 135 school days a year, 145 with a bachelor's degree or a lapsed certificate, and without limit with a valid certificate; each district sets its own cap for one assignment. Special education adds another line: an uncertified sub who stays in the same special education assignment past 15 consecutive or 30 total days must complete State Board training. A district without a day count for every sub finds out in April that its best long-term substitute is out of days.\n\nOklahoma law also says districts may contract with outside providers for the training and employment of substitute teachers. The day-to-day need is the same as anywhere: coverage confirmed before first bell, long-term substitutes, and special education substitutes and substitute paraprofessionals who keep IEP services running, in Oklahoma City, Tulsa, and the suburban districts that ring them.",
       },
@@ -383,7 +391,7 @@ ${cta("Oregon")}`,
     richHtml: `<h2 id="ok-substitute-requirements">Oklahoma substitute teacher requirements and clearances</h2>
 <p class="answer-lead">Oklahoma caps how many days a substitute may work each school year by credential: 135 school days with none, 145 with a bachelor's degree or a lapsed or expired certificate, and no limit with a valid certificate, and each district sets its own limit for one assignment. A substitute applicant needs a national, fingerprint-based criminal history record check for the school year, though a district's board of education may choose whether to require one from a prospective substitute it employed in the last year. Districts may contract with outside providers for the training and employment of substitutes, and contractors may run a felony search on their assigned employees through the State Board of Education.</p>
 <h3>Annual day caps and district assignment limits</h3>
-<p>The substitute statute reads: "No substitute teacher shall be employed for a total period of time in excess of one hundred thirty-five (135) school days during a school year; or one hundred forty-five (145) school days during the school year if the substitute teacher holds a lapsed or expired certificate or has a bachelors level college degree; or no limit of school days during the school year if the substitute teacher holds a valid certificate." It adds: "Each school district shall adopt a policy which sets forth the maximum number of days a substitute teacher may be employed for the same assignment if the substitute teacher does not hold a valid certificate," and "A school district may request a waiver of the restrictions on total time a substitute teacher may be employed from the State Board of Education for a substitute teacher who does not hold a valid certificate." Longer engagements change the rules: "Any substitute or cadet teacher employed in any school system on a monthly or annual basis shall hold a certificate and have a written contract in the manner and under the same conditions as for regular teachers." The same section provides that "School districts in this state may contract with outside providers for the training and employment of substitute teachers" ${cite("70 O.S. § 6-105", OK_6_105)}.</p>
+<p>The substitute statute reads: "No substitute teacher shall be employed for a total period of time in excess of one hundred thirty-five (135) school days during a school year; or one hundred forty-five (145) school days during the school year if the substitute teacher holds a lapsed or expired certificate or has a bachelors level college degree; or no limit of school days during the school year if the substitute teacher holds a valid certificate." It adds: "Each school district shall adopt a policy which sets forth the maximum number of days a substitute teacher may be employed for the same assignment if the substitute teacher does not hold a valid certificate," and "A school district may request a waiver of the restrictions on total time a substitute teacher may be employed from the State Board of Education for a substitute teacher who does not hold a valid certificate." The yearly limit does not apply to an uncertified substitute teaching students with physical or intellectual disabilities when no certified teacher is available and the students would otherwise go without special education instruction. Longer engagements change the rules: "Any substitute or cadet teacher employed in any school system on a monthly or annual basis shall hold a certificate and have a written contract in the manner and under the same conditions as for regular teachers." The same section provides that "School districts in this state may contract with outside providers for the training and employment of substitute teachers" ${cite("70 O.S. § 6-105", OK_6_105)}.</p>
 <h3>Special education long-term substitutes</h3>
 <p>Under the same section, "any substitute teacher employed to teach special education for the same assignment for more than fifteen (15) consecutive or thirty (30) total school days during a school year who does not hold a valid certificate to teach special education shall be required to complete in-service training as prescribed by the State Board of Education," and "The training shall be provided at no cost to the substitute teacher" ${cite("70 O.S. § 6-105", OK_6_105)}. The State Department of Education adds that "The Long-Term Substitute cannot serve as the special education Teacher of Record (TOR)" ${cite("OSDE, Long-Term Substitutes in Special Education", "https://oklahoma.gov/education/services/special-education/staffing/long-term-substitutes-in-special-education.html")}, so a certified teacher of record has to remain on the caseload.</p>
 <h3>Fingerprint checks and contractor felony searches</h3>

@@ -4,6 +4,7 @@ import { edu } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
 import { StaffingRequest } from "@/components/sections/StaffingRequest";
+import { ProofStrip } from "@/components/sections/ProofStrip";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "Request School Staff",
@@ -33,8 +34,9 @@ export default function RequestStaffPage() {
         <Button href="/book-a-call">Book a staffing call</Button>
       </PageHero>
       <section className="bg-mist py-16">
-        <div className="container-x grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr]">
-          <div>
+        {/* Phones read the intro, the form, then the proof. From lg the proof sits under the intro, beside the form. */}
+        <div className="container-x grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:grid-rows-[auto_1fr]">
+          <div className="lg:col-start-1 lg:row-start-1">
             <h2 className="text-2xl font-semibold text-navy-950">
               A direct line to our team.
             </h2>
@@ -77,7 +79,10 @@ export default function RequestStaffPage() {
               .
             </p>
           </div>
-          <StaffingRequest />
+          <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+            <StaffingRequest />
+          </div>
+          <ProofStrip className="lg:col-start-1 lg:row-start-2" />
         </div>
       </section>
     </>

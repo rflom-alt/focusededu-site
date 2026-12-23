@@ -4,6 +4,7 @@ import { edu } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
 import { CrmBooking } from "@/components/sections/CrmBooking";
+import { ProofStrip } from "@/components/sections/ProofStrip";
 import { BookingLink } from "@/components/sections/BookingTargets";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
@@ -37,8 +38,9 @@ export default function BookACallPage() {
         </Button>
       </PageHero>
       <section className="bg-white py-14 lg:py-20">
-        <div className="container-x grid items-start gap-10 lg:grid-cols-[0.7fr_1.3fr]">
-          <div>
+        {/* Phones read the intro, the calendar, then the proof. From lg the proof sits under the intro, beside the calendar. */}
+        <div className="container-x grid items-start gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:grid-rows-[auto_1fr]">
+          <div className="lg:col-start-1 lg:row-start-1">
             <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">
               Free · 30 minutes · No cost, no obligation
             </p>
@@ -68,7 +70,7 @@ export default function BookACallPage() {
               .
             </p>
           </div>
-          <div id="book" className="min-w-0 scroll-mt-28">
+          <div id="book" className="min-w-0 scroll-mt-28 lg:col-start-2 lg:row-span-2 lg:row-start-1">
             <h2 className="mb-4 text-xl font-semibold text-navy-950">
               Choose your meeting time
             </h2>
@@ -97,6 +99,7 @@ export default function BookACallPage() {
               appointment.
             </p>
           </div>
+          <ProofStrip className="lg:col-start-1 lg:row-start-2" />
         </div>
       </section>
     </>

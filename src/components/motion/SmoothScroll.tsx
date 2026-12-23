@@ -46,7 +46,13 @@ export function SmoothScroll({ children }: { children: React.ReactNode }) {
       const el = document.querySelector(hash);
       if (el) {
         e.preventDefault();
-        lenis.scrollTo(el as HTMLElement, { offset: -88 });
+        // Lenis already leaves room for the page's scroll-padding AND the
+        // target's scroll-margin. Keep the larger one, not the sum.
+        const pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+        const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+        lenis.scrollTo(el as HTMLElement, {
+          offset: pad + margin - Math.max(pad, margin, 88),
+        });
       }
     };
     document.addEventListener("click", onClick);

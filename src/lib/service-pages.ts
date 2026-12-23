@@ -82,7 +82,7 @@ const corePages: ServicePage[] = [
     slug: "special-education-staffing",
     eyebrow: "Education staffing",
     h1: "Special Education Staffing Agency for School Districts",
-    metaTitle: "Special Education Staffing for School Districts",
+    metaTitle: "Special Education Staffing Agency for School Districts",
     metaDescription: "Special education staffing agency for school districts: certified special education teachers, paras and therapists, cleared before you meet them.",
     hero: "FocusedEDU is a special education staffing agency for school districts and charter schools. We place certified special education teachers, paraprofessionals, and related service providers, credentialed and reference-checked by a firm founded by a former K-12 teacher. In past engagements we have placed certified special education teachers within two weeks.",
     photo: "/photography/hero-classroom.jpg",
@@ -298,7 +298,7 @@ const corePages: ServicePage[] = [
     slug: "paraprofessional-staffing",
     eyebrow: "Education staffing",
     h1: "Paraprofessional Staffing Agency for K-12 Schools",
-    metaTitle: "Paraprofessional Staffing for K-12 Schools",
+    metaTitle: "Paraprofessional Staffing Agency for K-12 Schools",
     metaDescription:
       "Paraprofessional staffing agency for K-12 schools: paras, 1:1, classroom and special education aides, cleared before you meet them and paid weekly.",
     hero: "FocusedEDU is a paraprofessional staffing agency for K-12 schools. Paraprofessionals, 1:1 aides, and classroom support staff — recruited, cleared, and reference-checked before you meet them. The same model that holds a 95% day-to-day fill rate at Odyssey Public Charter School.",

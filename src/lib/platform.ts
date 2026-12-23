@@ -313,7 +313,7 @@ const fsgGo: PlatformProduct = {
   question: "How do schools approve agency timesheets and check the invoice?",
   metaTitle: "FSG Go: School Timesheets, Subs and Invoices",
   metaDescription:
-    "FSG Go is Focused Staffing Group's platform for substitute requests, timesheet approval and invoicing. It comes with every FocusedEDU engagement.",
+    "FSG Go is FocusedEDU's proprietary platform for substitute requests, timesheet approval, and invoicing. Approvers confirm hours from one emailed link and every invoice carries its approval record.",
   tagline: "Know what you are paying for.",
   lede: "FSG Go is our automated platform for scheduling, time, and invoicing. It takes substitute requests by building, sends each approver the week in one email, and attaches the approval record to every invoice.",
   summary:
@@ -321,7 +321,7 @@ const fsgGo: PlatformProduct = {
   stats: [
     { value: "1", label: "Email to approve the week's hours" },
     { value: "0", label: "Passwords for your approvers" },
-    { value: "100%", label: "Of timesheet days on the record name the client's approver or say NOT APPROVED" },
+    { value: "100%", label: "Of billed days carry a name and a time" },
   ],
   problem: {
     title: "Paying for hours nobody at the school confirmed.",
@@ -369,7 +369,7 @@ const fsgGo: PlatformProduct = {
   },
   highlights: [
     "One email on Monday, one link, no password",
-    "Every approved day names who approved it",
+    "A name and a time on every approved day",
     "Substitute requests by building, on a calendar of who is coming",
   ],
   inside: {
@@ -446,7 +446,7 @@ const fsgGo: PlatformProduct = {
       {
         icon: "FileText",
         title: "Approval record",
-        body: "Sends a timesheet and approval record with each invoice, listing every day, who approved it, and when.",
+        body: "Sends a timesheet and approval record with each invoice, listing every day, who approved it, and when. The invoice does not go out without it.",
       },
       {
         icon: "DollarSign",
@@ -461,7 +461,7 @@ const fsgGo: PlatformProduct = {
     ],
   },
   proof: {
-    title: "Every timesheet day names its approver or says NOT APPROVED.",
+    title: "Every billed day carries a name and a time.",
     body: "This is the record that goes with an invoice. Beside each day: “Approved by Priya Shah through the review link emailed to Demo Charter School, 11/16/2026 2:14 PM.”",
     visual: {
       kind: "record",
@@ -542,7 +542,7 @@ const fsgGo: PlatformProduct = {
     points: [
       "One emailed link approves a week of hours: no password, works on a phone",
       "Substitute requests by building, on a calendar that shows who is coming",
-      "Every invoice carries its approval record: who approved each day, or NOT APPROVED",
+      "Every invoice carries its approval record: a name and a time beside each day",
       "Nothing to buy, install or learn: it comes with every FocusedEDU engagement",
     ],
   },

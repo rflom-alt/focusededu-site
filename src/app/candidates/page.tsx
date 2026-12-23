@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/candidates" },
   title: "K-12 Education Jobs for Job Seekers",
   description:
-    "Substitute teacher and K-12 school jobs: pick your shifts on your phone in FSG Go, get paid weekly, every Friday, and join FocusedEDU's talent network.",
+    "Substitute teacher and K-12 school jobs: pick your shifts in a mobile app, get paid weekly, every Friday, and join FocusedEDU's talent network.",
 };
 
 const journey: Step[] = [
@@ -32,8 +32,8 @@ const journey: Step[] = [
   },
   {
     n: "03",
-    title: "Open FSG Go on your phone",
-    body: "Request the open shifts you want, mark the days you are not available and confirm your week. It runs in your phone's browser, with nothing to download.",
+    title: "Download the app",
+    body: "Select the shifts you want — where you want, when you want — and swap shifts, all from our mobile app.",
   },
   {
     n: "04",

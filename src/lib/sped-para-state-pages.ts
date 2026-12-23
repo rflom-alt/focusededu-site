@@ -23,8 +23,8 @@
 import type { ServicePage } from "./service-pages";
 
 const UPDATED = "2026-11-23";
-const SPED_HUB = { label: "Special Education Staffing", slug: "special-education-staffing" };
-const PARA_HUB = { label: "Paraprofessional Staffing", slug: "paraprofessional-staffing" };
+const SPED_HUB = { label: "Special Education Staffing Agency", slug: "special-education-staffing" };
+const PARA_HUB = { label: "Paraprofessional Staffing Agency", slug: "paraprofessional-staffing" };
 
 const cite = (label: string, href: string) =>
   `<span class="cite">(source: <a href="${href}" rel="noopener" target="_blank">${label}</a>)</span>`;

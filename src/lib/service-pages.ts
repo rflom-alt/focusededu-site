@@ -81,12 +81,12 @@ const corePages: ServicePage[] = [
   {
     slug: "special-education-staffing",
     eyebrow: "Education staffing",
-    h1: "Special Education Staffing for School Districts",
+    h1: "Special Education Staffing Agency for School Districts",
     metaTitle: "Special Education Staffing for School Districts",
-    metaDescription: "Certified special education teachers, paraprofessionals, and related service providers, vetted by a former K-12 teacher. SPED teachers placed in two weeks.",
-    hero: "Certified special education teachers, paraprofessionals, and related service providers — sourced, credentialed, and reference-checked by a firm founded by a former K-12 teacher. In past engagements we have placed certified special education teachers within two weeks.",
+    metaDescription: "Special education staffing agency for school districts: certified special education teachers, paras and therapists, cleared before you meet them.",
+    hero: "FocusedEDU is a special education staffing agency for school districts and charter schools. We place certified special education teachers, paraprofessionals, and related service providers, credentialed and reference-checked by a firm founded by a former K-12 teacher. In past engagements we have placed certified special education teachers within two weeks.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
     roles: [
       "Special education teachers",
       "Paraprofessionals",
@@ -156,6 +156,14 @@ const corePages: ServicePage[] = [
     },
     sections: [
       {
+        heading: "What does a special education staffing agency do?",
+        body: "A special education staffing agency recruits, screens and clears the people a district needs to deliver its IEPs, then places them in its schools: special education teachers, paraprofessionals and 1:1 aides, speech-language pathologists, occupational and physical therapists, school psychologists, and behavior staff. The district interviews the candidates, chooses, and directs the work in the building.\n\nWith FocusedEDU you can bring someone in three ways. A contract assignment covers a leave, a vacancy or a caseload that has outgrown your team, and you pay the agreed rate for hours worked. Temp-to-perm lets you see the person in your building first; converting a worker to your own staff is free after 800 hours worked. A direct-hire search finds someone to join your staff from the start, with the fee agreed before we begin.\n\nThe results are on the record. FocusedEDU filled every open certified special education teacher role at [IDEA Public Charter School in Washington, DC](/case-studies/idea-public-charter-school) and at [First Philadelphia Public Charter School](/case-studies/first-philadelphia-public-charter-school), each within two weeks of the request, and every teacher placed stayed.",
+      },
+      {
+        heading: "How to choose a special education staffing agency",
+        body: "Start with the vacancy, not the vendor. Write down the certification the role needs, the grades and disability categories served, the setting (self-contained, resource, inclusion or 1:1), the caseload, the IEP meetings and evaluations due in the next 60 days, and the start and end dates. Send the same page to every agency so the answers can be compared.\n\nThen ask each one: Who checks the state certificate, when, and will we see the proof? What did you fill in this exact role, at which school, and did the person stay? Who interviews candidates, and have they worked in a school? What happens if the person leaves mid-year? What does it cost to hire them onto our own staff, in writing?\n\nSettle student records before day one. FERPA lets a school treat a contractor as a school official only when the contractor does work the school would otherwise use its own employees for, is under the school's direct control in how it uses and keeps education records, and follows the limits on passing them on. The contractor should see only the records the job calls for ([34 CFR 99.31(a)(1)](https://www.ecfr.gov/current/title-34/part-99/section-99.31)). Decide who opens IEP system access, to which students, and who closes it when the assignment ends.\n\nFor a side-by-side list, see [the best K-12 staffing agencies for schools](/blog/best-k12-staffing-agencies-for-schools-2026). For the contract itself, use our [school staffing RFP requirements checklist](/blog/school-district-staffing-key-rfp-requirements-checklist).",
+      },
+      {
         heading: "What special education staff actually do in a building",
         body: "A special education teacher's day is organized around the IEP — the legal document that defines what each student is owed. That means delivering specially designed instruction, adapting general-education curriculum, writing and revising IEPs, collecting progress-monitoring data, sitting in IEP meetings with parents and administrators, and directing the paraprofessionals assigned to their students. The teaching is the visible part; the caseload management behind it is what the job actually turns on.\n\nSchools deploy special education staff across very different settings. Self-contained classrooms serve students who need a specialized setting for most or all of the day, with low ratios and multiple adults. Resource rooms serve students pulled from general education for part of the day for targeted instruction. Co-taught inclusion classrooms pair a special education teacher with a general educator in the same room. Around the teachers sit paraprofessionals on 1:1 and classroom assignments, and related service providers — SLPs, OTs, PTs, school psychologists — carrying therapy and evaluation caseloads across buildings.\n\nThe difference between a strong special educator and a body in the seat is not subtle. The strong one produces IEPs on time that would survive a due-process hearing, collects data consistently instead of reconstructing it before meetings, implements behavior plans as written, and keeps paras and parents pulling in the same direction. The weak one is compliant on paper and absent everywhere it counts.",
       },
@@ -169,11 +177,11 @@ const corePages: ServicePage[] = [
       },
       {
         heading: "How districts use contracted special education staff",
-        body: "A vacancy does not pause a district's IEP obligations. As soon as possible after an IEP is developed, special education and related services must be \"made available to the child in accordance with the child's IEP\" ([34 CFR 300.323(c)(2)](https://www.ecfr.gov/current/title-34/part-300/section-300.323)). Districts bring in contracted special education staff in four situations.\n\nLong-term vacancies. A certified position has been posted since summer without a qualified applicant, or it opened mid-year with no recruiting season left. A contracted special education teacher takes the caseload now, and because every placement is temp-to-perm, that teacher can become your permanent hire: converting a worker to your own staff is free after 800 hours worked.\n\nLeaves. A parental or medical leave runs a semester or longer, and the classroom needs a certified special education teacher who writes IEPs, runs meetings, and directs the paras for the whole leave, not a rotation of day-to-day substitutes.\n\nCaseload overflow. Enrollment growth, new evaluations, or a student moving in mid-year push a teacher's or therapist's caseload past what one person can serve. A contracted teacher or clinician carries the overflow until your budget supports another position.\n\nCompensatory services. When IEP minutes were missed and a state resolving a complaint finds a failure to provide appropriate services, it must address it with corrective action \"such as compensatory services or monetary reimbursement\" ([34 CFR 300.151(b)(1)](https://www.ecfr.gov/current/title-34/part-300/section-300.151)). Those make-up sessions sit on top of the regular caseload, and a contracted provider delivers them without pulling your own staff off their students.\n\nWe put numbers on an open seat in [what an unfilled classroom costs a school district](/resources/cost-of-an-unfilled-classroom), and the funding side is in [funding contract staff with IDEA, Title I and Medicaid](/resources/funding-contract-staff-idea-title-i-medicaid).",
+        body: "A vacancy does not pause a district's IEP obligations. As soon as possible after an IEP is developed, special education and related services must be \"made available to the child in accordance with the child's IEP\" ([34 CFR 300.323(c)(2)](https://www.ecfr.gov/current/title-34/part-300/section-300.323)). Districts bring in contracted special education staff in four situations.\n\nLong-term vacancies. A certified position has been posted since summer without a qualified applicant, or it opened mid-year with no recruiting season left. A contracted special education teacher takes the caseload now, and because every contract placement is temp-to-perm, that teacher can become your permanent hire: converting a worker to your own staff is free after 800 hours worked.\n\nLeaves. A parental or medical leave runs a semester or longer, and the classroom needs a certified special education teacher who writes IEPs, runs meetings, and directs the paras for the whole leave, not a rotation of day-to-day substitutes.\n\nCaseload overflow. Enrollment growth, new evaluations, or a student moving in mid-year push a teacher's or therapist's caseload past what one person can serve. A contracted teacher or clinician carries the overflow until your budget supports another position.\n\nCompensatory services. When IEP minutes were missed and a state resolving a complaint finds a failure to provide appropriate services, it must address it with corrective action \"such as compensatory services or monetary reimbursement\" ([34 CFR 300.151(b)(1)](https://www.ecfr.gov/current/title-34/part-300/section-300.151)). Those make-up sessions sit on top of the regular caseload, and a contracted provider delivers them without pulling your own staff off their students.\n\nWe put numbers on an open seat in [what an unfilled classroom costs a school district](/resources/cost-of-an-unfilled-classroom), and the funding side is in [funding contract staff with IDEA, Title I and Medicaid](/resources/funding-contract-staff-idea-title-i-medicaid).",
       },
       {
         heading: "Which K-12 staffing agencies handle long-term special education placements?",
-        body: "FocusedEDU is a K-12 staffing agency that handles long-term special education placements: certified special education teachers who take the whole caseload for a leave or a vacancy that runs for months. At IDEA Public Charter School and First Philadelphia Public Charter School it filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention.\n\nAsk any agency three things before a long-term placement: whether the teacher holds full state special education certification rather than an emergency or provisional one ([34 CFR 300.156(c)](https://www.ecfr.gov/current/title-34/part-300/section-300.156)), what named results it has in certified roles, and what it costs to keep the teacher. Every FocusedEDU placement is temp-to-perm, so a teacher who carries a caseload well through spring can join your faculty in the fall; converting a worker to your own staff is free after 800 hours worked. Our ranking of [the best K-12 staffing agencies for schools](/blog/best-k12-staffing-agencies-for-schools-2026) covers other providers. Where a leave is covered by substitutes rather than a certified teacher, track your state's day limits; see [long-term substitute teacher placement](/blog/mastering-long-term-substitute-teacher-placement-a-strategic-guide-for-k-12-districts).",
+        body: "FocusedEDU is a K-12 staffing agency that handles long-term special education placements: certified special education teachers who take the whole caseload for a leave or a vacancy that runs for months. At IDEA Public Charter School and First Philadelphia Public Charter School it filled 100% of open certified special education teacher roles, each within two weeks, with 100% retention.\n\nAsk any agency three things before a long-term placement: whether the teacher holds full state special education certification rather than an emergency or provisional one ([34 CFR 300.156(c)](https://www.ecfr.gov/current/title-34/part-300/section-300.156)), what named results it has in certified roles, and what it costs to keep the teacher. Every FocusedEDU contract placement is temp-to-perm, so a teacher who carries a caseload well through spring can join your faculty in the fall; converting a worker to your own staff is free after 800 hours worked. Our ranking of [the best K-12 staffing agencies for schools](/blog/best-k12-staffing-agencies-for-schools-2026) covers other providers. Where a leave is covered by substitutes rather than a certified teacher, track your state's day limits; see [long-term substitute teacher placement](/blog/mastering-long-term-substitute-teacher-placement-a-strategic-guide-for-k-12-districts).",
       },
       {
         heading: "What we screen for in special education candidates",
@@ -189,7 +197,7 @@ const corePages: ServicePage[] = [
       },
       {
         heading: "Credentialing that halves the wait",
-        body: "The slowest part of most special education hires is not finding the person — it is the paperwork. Our automated credentialing system tracks each candidate's clearances, certifications, TB test, and vaccination documentation, flags anything approaching expiration, and keeps files audit-ready. In practice it cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks.\n\nSpeed shows up in outcomes. At Odyssey Public Charter School in Wilmington, Delaware, we filled 120+ roles across the school after the incumbent agencies under contract could not — the full case study is at /case-studies. We have also run engagements where 100% of open roles were filled with 100% candidate retention.\n\nEvery placement is temp-to-perm. Evaluate a special education teacher in your building on the job; if you hire them onto your own staff, converting a worker to your own staff is free after 800 hours worked.\n\nWe staff special education programs nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets; the state pages below cover each one in detail. Schools that also need day-to-day or long-term substitute coverage can start with [substitute teacher staffing for K-12 schools](/substitute-teacher-staffing), which links to every state we cover.",
+        body: "The slowest part of most special education hires is not finding the person — it is the paperwork. Our automated credentialing system tracks each candidate's clearances, certifications, TB test, and vaccination documentation, flags anything approaching expiration, and keeps files audit-ready. In practice it cuts typical time-to-hire roughly in half, and in past engagements we have placed certified special education teachers within two weeks.\n\nSpeed shows up in outcomes. At Odyssey Public Charter School in Wilmington, Delaware, we filled 120+ roles across the school after the incumbent agencies under contract could not — the full case study is at /case-studies. We have also run engagements where 100% of open roles were filled with 100% candidate retention.\n\nEvery contract placement is temp-to-perm. Evaluate a special education teacher in your building on the job; if you hire them onto your own staff, converting a worker to your own staff is free after 800 hours worked.\n\nWe staff special education programs nationwide, with Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York as our home markets; the state pages below cover each one in detail. Schools that also need day-to-day or long-term substitute coverage can start with [substitute teacher staffing for K-12 schools](/substitute-teacher-staffing), which links to every state we cover.",
       },
       {
         heading: "Hours and invoices a grant file can hold",
@@ -210,6 +218,14 @@ const corePages: ServicePage[] = [
       ],
     },
     faqs: [
+      {
+        q: "What does a special education staffing agency do?",
+        a: "It recruits, screens and clears special education teachers, paraprofessionals, therapists and school psychologists, then places them in a district's schools for a leave, a vacancy or caseload overflow. The district interviews and chooses. FocusedEDU offers contract assignments, temp-to-perm (converting a worker to your own staff is free after 800 hours worked) and direct-hire searches.",
+      },
+      {
+        q: "What if a special education teacher we chose leaves or is not a fit?",
+        a: "Tell us. On a contract placement we go back to recruiting for the role, and you interview the next person too. Replacement terms belong in the written agreement, so read them before the start date. IEP services do not pause while a seat is open, so agree who covers the caseload in between.",
+      },
       {
         q: "What are the top special education staffing companies?",
         a: "Judge them on documented results, not size: named fill rates and time to fill, how certifications and clearances are verified, how long the people placed stay, and the written terms for hiring a placement onto your own staff. FocusedEDU filled 100% of open certified special education teacher roles at IDEA Public Charter School and at First Philadelphia Public Charter School within two weeks, with 100% retention at IDEA, and converting a worker to your own staff is free after 800 hours worked. Our [2026 comparison of K-12 staffing agencies](/blog/best-k12-staffing-agencies-for-schools-2026) and [agency comparisons](/compare) put the others side by side.",
@@ -281,13 +297,13 @@ const corePages: ServicePage[] = [
   {
     slug: "paraprofessional-staffing",
     eyebrow: "Education staffing",
-    h1: "Paraprofessional Staffing for K-12 Schools",
+    h1: "Paraprofessional Staffing Agency for K-12 Schools",
     metaTitle: "Paraprofessional Staffing for K-12 Schools",
     metaDescription:
       "Paraprofessional staffing agency for K-12 schools: paras, 1:1, classroom and special education aides, cleared before you meet them and paid weekly.",
     hero: "FocusedEDU is a paraprofessional staffing agency for K-12 schools. Paraprofessionals, 1:1 aides, and classroom support staff — recruited, cleared, and reference-checked before you meet them. The same model that holds a 95% day-to-day fill rate at Odyssey Public Charter School.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
     roles: [
       "Paraprofessionals",
       "Instructional aides",
@@ -357,6 +373,10 @@ const corePages: ServicePage[] = [
         body: "A paraprofessional works under a teacher's direction, and the work is anything but generic. On a 1:1 assignment written into a student's IEP, the para is that student's constant: keeping them regulated and on task, prompting through lessons, supporting transitions, and often handling personal-care duties — feeding, toileting, mobility. In a self-contained classroom, the para is the second or third adult who makes the ratio work, running small-group instruction the teacher plans and collecting data on IEP goals. Many paras also carry duty coverage — cafeteria, recess, arrival and dismissal, bus lines — the unglamorous supervision that keeps a building safe.\n\nSchools deploy paras across all of it: self-contained rooms, 1:1 IEP support, resource rooms, general-education inclusion classrooms, and building coverage. The assignment shapes the skill set — a behavioral-support para and a personal-care para are different jobs sharing a title.\n\nWhat separates a strong para from a body in a seat: they take direction without needing it twice, prompt without hovering so the student builds independence, record data honestly, stay calm when a student escalates, and show up every day — because for the student on a 1:1, the para's absence is the crisis. A weak para marks time; a strong one is frequently the reason a student's placement holds. Paras work under the special education teachers we also place, covered on our [special education staffing for school districts](/special-education-staffing) page.",
       },
       {
+        heading: "How to choose a paraprofessional staffing agency",
+        body: "Describe the assignment before you ask for a person. Is it 1:1 or a whole classroom? What does the IEP say the adult does: prompting, behavior support, toileting, feeding, lifting? Which grade, which hours, who directs the para, and who covers when the para is out?\n\nThen ask each agency four things. How do you match a para to personal care or behavior support, rather than sending whoever is free? How do you check attendance history? Which clearances are complete before we meet the person? What does it cost to hire the para onto our own staff?\n\nFocusedEDU's answers are on this page: a skills screen matched to the assignment, attendance checked with prior schools, every clearance done before you meet anyone, and conversion free after 800 hours worked. State rules on who may work as a para differ, so if you are in one of the six states below, read its page; we also have guides to [hiring paraprofessionals through an agency in New York](/resources/how-new-york-districts-hire-paraprofessionals-through-an-agency) and [in Michigan](/resources/how-michigan-districts-hire-paraprofessionals-through-an-agency).",
+      },
+      {
         heading: "What we screen for in a paraprofessional",
         body: "Our para screening probes the things that predict whether an assignment holds: real de-escalation experience — what the candidate actually did the last time a student went off, not what they would do hypothetically; honest comfort with personal-care duties, asked directly, because discovering a mismatch in week two costs the student; familiarity with IEP data collection; and a reliability history we verify with prior schools, since attendance is the whole game on a 1:1.\n\nThe screen was built by our founder, Robert Flom, a former K-12 teacher who worked alongside paras daily and knows exactly which corners a bad one cuts.",
       },
@@ -402,6 +422,14 @@ const corePages: ServicePage[] = [
       {
         q: "Can FSG handle urgent paraprofessional and aide openings?",
         a: "Yes. Because our automated credentialing keeps candidate files complete and current, typical time-to-hire drops by roughly half. For day-to-day coverage, our app-based sub model held a 95% fill rate at Odyssey Public Charter School, 40% better than the previous provider.",
+      },
+      {
+        q: "What if a paraprofessional is not a good fit for the student or classroom?",
+        a: "Tell us what is not working and we start recruiting for the role again. You interview the next person too, because the match with the student and the teacher is what makes an assignment last.",
+      },
+      {
+        q: "Is a paraprofessional the same as a teacher's aide?",
+        a: "Often, yes. Schools use paraprofessional, paraeducator, instructional aide, teacher's aide and teaching assistant for overlapping jobs, but some states define a title by law: in New York a teaching assistant is certified and a teacher aide is not. Send us the duties and the title your state uses, and we recruit to both.",
       },
       {
         q: "Do you place 1:1 aides?",
@@ -596,12 +624,18 @@ const corePages: ServicePage[] = [
   {
     slug: "k12-education-staffing",
     eyebrow: "Education staffing",
-    h1: "K-12 Education Staffing for Schools and Districts",
+    h1: "K-12 Education Staffing Agency for Schools and Districts",
     metaTitle: "K-12 Education Staffing Agency for Schools & Districts",
-    metaDescription: "K-12 education staffing for districts and charters nationwide: subs, special ed, paras, therapists. 13+ role types at one school. Founded by a former teacher.",
-    hero: "K-12 education staffing for school districts and charter schools nationwide, from one partner for the whole building: at a single school we have staffed 13+ distinct role types, from bus drivers to certified teachers, and filled 120+ roles along the way.",
+    metaDescription: "Education staffing agency for K-12 schools nationwide: substitutes, special ed teachers, paras and therapists. How it works, what it costs, how to choose.",
+    hero: "FocusedEDU is a K-12 education staffing agency for school districts and charter schools nationwide. One partner covers the whole building: at a single school we have staffed 13+ distinct role types, from bus drivers to certified teachers, and filled 120+ roles along the way.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
+    areaServed: [
+      {
+        type: "Country",
+        name: "United States",
+      },
+    ],
     roles: [
       "Teachers",
       "Special education teachers",
@@ -669,6 +703,18 @@ const corePages: ServicePage[] = [
         body: "K-12 education staffing is a school or district using an outside agency to recruit, screen, clear and place the people a building needs but cannot hire fast enough on its own: day-to-day and long-term substitute teachers, special education teachers, paraprofessionals and 1:1 aides, related-service providers such as SLPs, OTs and school psychologists, and support staff. The agency does the sourcing, background checks and credential verification; the school interviews and chooses. People FocusedEDU places work as independent contractors, and converting a worker to your own staff is free after 800 hours worked.\n\nFocusedEDU provides K-12 education staffing nationwide. Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York are our home markets, and our [substitute teacher staffing by state](/substitute-teacher-staffing) pages cover the rules in every other state. Every role and region we staff is listed on [education staffing services](/services).",
       },
       {
+        heading: "How does a school staffing agency work?",
+        body: "You send the opening: the role, the school, the hours and the license it needs. The agency recruits for it, interviews and clears candidates, and sends you a short list. You interview, choose, and direct the person's work in the building; the agency pays them and bills the school for the hours your approver signed off.\n\nThere are three common arrangements. A contract assignment fills a gap for a set time. Temp-to-perm starts as a contract and lets you hire the person once you have seen them work; at FocusedEDU, converting a worker to your own staff is free after 800 hours worked. A direct-hire search fills a permanent job, for a fee agreed before the search starts. FocusedEDU offers all three.\n\nThe bill rate covers the person's pay plus the recruiting, screening, clearances and insurance behind the placement. [What a teacher staffing agency costs](/education-staffing-agency-cost) explains each part, and [what an unfilled classroom costs](/resources/cost-of-an-unfilled-classroom) puts the empty seat beside it.",
+      },
+      {
+        heading: "Which roles can an education staffing agency fill?",
+        body: "Read about each group of roles in detail:\n\n[Special education staffing](/special-education-staffing): certified special education teachers, for vacancies, leaves and caseload overflow.\n\n[Substitute teacher staffing](/substitute-teacher-staffing): daily and long-term substitutes, building subs and substitute paras.\n\n[Paraprofessional staffing](/paraprofessional-staffing): classroom aides, 1:1 aides and behavior support aides.\n\n[Related services staffing](/related-services-staffing): speech-language pathologists, occupational and physical therapists, and school psychologists.\n\n[School-based behavioral health staffing](/school-based-behavioral-health-staffing): BCBAs, RBTs and behavior technicians.\n\nWe also staff general education teachers, support staff and bus drivers.",
+      },
+      {
+        heading: "How to choose an education staffing agency",
+        body: "Ask every agency the same six questions and compare the written answers. What did you fill in this role, at a named school, and how long did it take? How do you count fill rate: absences covered out of all absences, or only the ones you accepted? Who screens candidates, and have they worked in a school? Which clearances and certificates are checked before we meet someone, and how do you catch one that is about to expire? What happens when a placement ends early? What does it cost to hire the person onto our own staff?\n\nOur answers: 120+ roles across 13+ role types at [Odyssey Public Charter School](/case-studies/odyssey-charter-school), with 95% of day-to-day substitute absences filled; a screening standard set by a founder who taught in K-12; every person cleared before you meet them, with expiring documents flagged; replacement recruiting on contract placements, with the terms in your agreement; and conversion free after 800 hours worked.\n\n[Seven questions to vet a K-12 staffing partner](/blog/7-questions-that-reveal-a-great-k12-staffing-partner) has a scorecard you can print, and [signed letters from school leaders](/references) say what it is like to work with us.",
+      },
+      {
         heading: "What the roles in a K-12 building actually cover",
         body: "Walk a school building and the org chart gets concrete fast. Teachers carry the instruction — general education by grade or subject, special education organized around IEP caseloads in self-contained rooms, resource rooms, and co-taught classrooms. Paraprofessionals make the ratios work: 1:1 assignments written into IEPs, classroom support, personal-care duties, and the cafeteria, recess, and dismissal coverage that keeps the building safe. Substitutes split into day-to-day coverage, where the job is executing another teacher's plans for a room of strangers, and long-term assignments, where the sub effectively becomes the teacher of record for weeks. The special education team, from IEP case managers to 1:1 aides, is covered in depth on our [special education staffing for school districts](/special-education-staffing) page, and daily coverage on [substitute teacher staffing](/substitute-teacher-staffing).\n\nAround the classrooms sit the licensed specialists — SLPs, OTs, PTs, school psychologists, behavioral staff — carrying evaluation and therapy caseloads across buildings, plus the operational roles no one budgets enough attention for: front office, food service, custodial, bus drivers. A single mid-size school runs on a dozen distinct job descriptions, and a vacancy in any one of them lands on the same principal's desk.\n\nWhat separates a strong hire from a body in a seat differs by role — data fidelity for a para, classroom management under ambiguity for a sub, caseload discipline for a clinician — but the common thread is reliability. In a school, the person who shows up every day and does the job as designed is worth two who interview brilliantly.",
       },
@@ -697,7 +743,34 @@ const corePages: ServicePage[] = [
         body: "Every role we place, from substitutes to related-service providers, runs through FSG Go: each approver gets one emailed link a week to confirm the hours, and each invoice arrives with the record of who approved every day it bills. There is nothing for your school to buy, install or learn.\n\nSee [FSG Go](/platform/fsg-go) and [how schools should approve a staffing agency's timesheets](/resources/approving-staffing-agency-timesheets).",
       },
     ],
+    stateLinks: {
+      heading: "Education staffing by state",
+      intro: "Each page covers the roles we fill and the certification and clearance rules in that state.",
+      linkPrefix: "Education staffing in",
+      links: [
+        { label: "Pennsylvania", slug: "pennsylvania-education-staffing" },
+        { label: "New Jersey", slug: "new-jersey-education-staffing" },
+        { label: "Delaware", slug: "delaware-education-staffing" },
+        { label: "Maryland", slug: "maryland-special-education-staffing" },
+        { label: "Washington, DC", slug: "washington-dc-education-staffing" },
+        { label: "New York", slug: "new-york-education-staffing" },
+        { label: "North Carolina", slug: "north-carolina-education-staffing" },
+        { label: "Colorado", slug: "colorado-education-staffing" },
+      ],
+    },
     faqs: [
+      {
+        q: "What does an education staffing agency do?",
+        a: "An education staffing agency recruits, screens, clears and places people in schools: substitute teachers, special education teachers, paraprofessionals, therapists and support staff. The school interviews and chooses; the agency handles the recruiting, credential checks, pay and invoicing. FocusedEDU does this for K-12 districts and charter schools nationwide.",
+      },
+      {
+        q: "What is the difference between a staffing agency and a recruitment agency for schools?",
+        a: "A staffing agency places people on contract, for a day, a semester or a year, and bills for hours worked. Recruitment usually means a search for someone to join the school's own staff, often for a one-time fee. The names overlap, so ask each agency which arrangements it offers. FocusedEDU offers contract, temp-to-perm and direct hire.",
+      },
+      {
+        q: "How much does a K-12 staffing agency cost?",
+        a: "Contract staff are billed at an hourly rate that covers the person's pay plus recruiting, screening, clearances, insurance and the agency's margin. The rate depends on the role, the license, the region and the length of the assignment. FocusedEDU quotes your actual roles on a free 30-minute call; see [what a teacher staffing agency costs](/education-staffing-agency-cost).",
+      },
       {
         q: "Does FSG only staff special education roles?",
         a: "No. Special education is a core strength, but at a single school we have staffed 13+ distinct role types — certified teachers, paraprofessionals, related service providers, support staff, and bus drivers among them.",
@@ -1279,6 +1352,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
   },
   {
     slug: "pennsylvania-education-staffing",
+    parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · Pennsylvania",
     h1: "Pennsylvania Substitute, Special Education & K-12 Staffing",
     metaTitle: "Pennsylvania Substitute, Special Ed & K-12 Staffing Agency",
@@ -1463,6 +1537,7 @@ Every placement is temp-to-perm. Try a teacher or clinician in your building, th
   },
   {
     slug: "new-jersey-education-staffing",
+    parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · New Jersey",
     h1: "New Jersey Substitute, Special Education & K-12 Staffing",
     metaTitle: "New Jersey Substitute, Special Ed & K-12 Staffing Agency",
@@ -1632,6 +1707,7 @@ Every placement is temp-to-perm. Try the person in your building, then hire them
   },
   {
     slug: "maryland-special-education-staffing",
+    parent: { label: "Special Education Staffing Agency", slug: "special-education-staffing" },
     eyebrow: "Education staffing · Maryland",
     h1: "Maryland Substitute, Special Education & K-12 Staffing",
     metaTitle: "Maryland Substitute, Special Ed & K-12 Staffing Agency",
@@ -1798,9 +1874,9 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
     h1: "Substitute Teacher Staffing Agency for K-12 Schools",
     metaTitle: "Substitute Teacher Staffing Agency for K-12 Schools",
     metaDescription: "Substitute teacher staffing agency for K-12 schools: daily and long-term subs, weekly pay, and a shift app behind a 95% daily fill rate at Odyssey Charter.",
-    hero: "Day-to-day and long-term substitutes who actually show up: weekly Friday pay, a mobile app instead of a 5 a.m. phone chain, and a 95% daily fill rate at Odyssey Public Charter School — 40% better than the provider before us.",
+    hero: "FocusedEDU is a substitute teacher staffing agency for K-12 schools: day-to-day and long-term substitutes who show up, with weekly Friday pay, a mobile app instead of a 5 a.m. phone chain, and a 95% daily fill rate at Odyssey Public Charter School — 40% better than the provider before us.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-12-22",
+    updated: "2026-12-23",
     areaServed: [
       {
         type: "Country",
@@ -1871,6 +1947,10 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
       role: "Director of HR, Renaissance Academy Charter School",
     },
     sections: [
+      {
+        heading: "What does a substitute teacher staffing agency do?",
+        body: "A substitute teacher staffing agency recruits, screens and clears substitutes, offers your open days to them, pays them, and invoices the school. Your office posts the absence; the agency's job is to match it with a cleared substitute before first bell. FocusedEDU covers daily absences, long-term leaves, building substitutes and substitute paraprofessionals.\n\nIt makes sense when your own list has run thin: the same few people take every job, Fridays go unfilled, or teachers lose planning periods to cover for each other. You can keep your own list and give the agency the days it cannot fill.\n\nBefore you call anyone, pull one month of absences, work out the share that was covered by a substitute, and note which days and buildings were not. Our [substitute coverage grader](/tools/substitute-coverage-grader) grades the fill rate, and that is the number any substitute staffing agency should be measured against.",
+      },
       {
         heading: "What substitute coverage actually involves",
         body: "A day-to-day substitute walks into an unfamiliar building before first bell, finds the classroom, decodes a lesson plan of highly variable quality, and holds a room of students who registered within ninety seconds that a stranger is in charge. The job is executed in real time with no prep period and no relationships to lean on: take accurate attendance, keep the lesson moving, follow the behavior plans and health notes that matter legally, and leave a note the returning teacher can actually use. A long-term substitute is a different job wearing the same title — covering a parental or medical leave for weeks or months, they teach the curriculum rather than supervise it, grade student work, communicate with parents, sit in team meetings, and for special education assignments, keep IEP services and data collection running. One is coverage; the other is a teacher of record in everything but the payroll code.\n\nMost schools do not have a substitute problem so much as a morning problem. The teacher calls out at 5:45. A coordinator starts down a call list, and most of those calls go to voicemail because the reliable subs committed to other schools the night before. By 7:15 the absence is unfilled, and the cost cascades through the building: teachers lose their prep periods to cover, classes get split across other rooms, and paraprofessionals get pulled off the IEP-mandated assignments they are legally supposed to be on. The absence was one person; the disruption is the whole floor.\n\nThat is why fill rate is the only substitute metric that matters, and why it has to be measured honestly — as a percentage of absences actually covered, every day, including the Fridays and the days after holidays when the system is under real load.",
@@ -2116,6 +2196,14 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
     },
     faqs: [
       {
+        q: "What does a substitute staffing agency do?",
+        a: "It recruits, screens and clears substitute teachers, matches them to your absences, pays them, and invoices the school. FocusedEDU covers day-to-day absences, long-term leaves, building substitutes and substitute paraprofessionals, and its model holds a 95% day-to-day fill rate at Odyssey Public Charter School.",
+      },
+      {
+        q: "Can we keep our own substitute list and use an agency too?",
+        a: "Yes. Fill from your own list first and send the agency the days that are still open, along with long-term leaves. Agree on the hour an unfilled day goes to the agency, so nobody is still calling at first bell.",
+      },
+      {
         q: "What is sub coverage?",
         a: "Sub coverage is how a school fills a teacher's absence: a day-to-day substitute for a short absence, a long-term substitute for a leave or a vacancy, or, when no sub is found, other staff giving up planning time to cover the room. A substitute staffing agency supplies the subs. At Odyssey Public Charter School, FocusedEDU's model holds a 95% day-to-day fill rate, 40% better than the provider before us. To score your own, try the [substitute coverage grader](/tools/substitute-coverage-grader).",
       },
@@ -2129,7 +2217,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
       },
       {
         q: "I need substitute teachers now. How do we start?",
-        a: "Book a free 30-minute discovery call at /book-a-call or send your openings through /request-staff. We map your absence volume, buildings, and substitute requirements, then build a pool that serves your buildings alone. Our automated credentialing cuts typical time-to-hire roughly in half, so cleared subs reach your shifts faster.",
+        a: "Book a free 30-minute discovery call at /book-a-call or send your openings through /request-staff. We map your absence volume, buildings, and substitute requirements, then recruit substitutes for those buildings. Our automated credentialing cuts typical time-to-hire roughly in half, so cleared subs reach your shifts faster.",
       },
       {
         q: "What fill rate can we actually expect?",
@@ -2185,6 +2273,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
   },
   {
     slug: "delaware-education-staffing",
+    parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · Delaware",
     h1: "Delaware Substitute, Special Education & K-12 Staffing",
     metaTitle: "Delaware Substitute, Special Ed & K-12 Staffing Agency",
@@ -2357,6 +2446,7 @@ Daily coverage runs on the model proven at Odyssey. Subs are paid weekly on Frid
   },
   {
     slug: "new-york-education-staffing",
+    parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · New York",
     h1: "New York Substitute, Special Education & K-12 Staffing",
     metaTitle: "New York Substitute, Special Ed & K-12 Staffing Agency",
@@ -2474,6 +2564,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
   },
   {
     slug: "philadelphia-education-staffing",
+    parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · Philadelphia",
     h1: "Philadelphia Education Staffing",
     metaTitle: "Philadelphia Education Staffing Agency",
@@ -2785,6 +2876,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
   },
   {
     slug: "washington-dc-education-staffing",
+    parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · Washington, DC",
     h1: "Washington, DC Substitute, Special Education & K-12 Staffing",
     metaTitle: "Washington DC Substitute, Special Ed & K-12 Staffing Agency",
@@ -2949,6 +3041,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
   },
   {
     slug: "colorado-education-staffing",
+    parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · Colorado",
     h1: "Colorado Substitute, Special Education & K-12 Staffing",
     metaTitle: "Colorado Substitute, Special Ed & K-12 Staffing Agency",
@@ -3097,6 +3190,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
   },
   {
     slug: "north-carolina-education-staffing",
+    parent: { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" },
     eyebrow: "Education staffing · North Carolina",
     h1: "North Carolina Substitute, Special Education & K-12 Staffing",
     metaTitle: "North Carolina Substitute, Special Ed & K-12 Staffing Agency",

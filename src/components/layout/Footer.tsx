@@ -4,6 +4,15 @@ import { Phone, Mail, MapPin } from "lucide-react";
 import { Facebook, Instagram, Linkedin } from "@/components/ui/SocialIcons";
 import type { SiteContent } from "@/lib/content";
 
+const STAFFING = [
+  { label: "K-12 education staffing", href: "/k12-education-staffing" },
+  { label: "Special education staffing", href: "/special-education-staffing" },
+  { label: "Substitute teacher staffing", href: "/substitute-teacher-staffing" },
+  { label: "Paraprofessional staffing", href: "/paraprofessional-staffing" },
+  { label: "Related services staffing", href: "/related-services-staffing" },
+  { label: "School behavioral health staffing", href: "/school-based-behavioral-health-staffing" },
+];
+
 export function Footer({
   brand,
   contact,
@@ -28,7 +37,7 @@ export function Footer({
 
   return (
     <footer className="bg-navy-950 text-white/70">
-      <div className="container-x grid gap-12 py-16 lg:grid-cols-[1.4fr_1fr_1fr] lg:py-20">
+      <div className="container-x grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:py-20">
         {/* Brand + tagline */}
         <div className="max-w-sm">
           <Image
@@ -72,8 +81,24 @@ export function Footer({
           </div>
         </div>
 
+        {/* Staffing: the national hubs */}
+        <nav className="text-sm" aria-label="Staffing">
+          <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-teal-400">
+            Staffing
+          </h3>
+          <ul className="mt-5 space-y-3">
+            {STAFFING.map((s) => (
+              <li key={s.href}>
+                <Link href={s.href} className="transition-colors hover:text-white">
+                  {s.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
         {/* Explore */}
-        <nav className="text-sm">
+        <nav className="text-sm" aria-label="Explore">
           <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-teal-400">
             Explore
           </h3>

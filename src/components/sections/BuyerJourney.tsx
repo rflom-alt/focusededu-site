@@ -157,15 +157,14 @@ export function LocationLinks() {
             href="/k12-education-staffing"
             className="font-semibold text-teal-700 underline underline-offset-4"
           >
-            K-12 education staffing
+            K-12 education staffing agency
           </Link>{" "}
-          agency
-          for schools nationwide, including{" "}
+          for schools nationwide and a{" "}
           <Link
             href="/special-education-staffing"
             className="font-semibold text-teal-700 underline underline-offset-4"
           >
-            special education staffing for school districts
+            special education staffing agency for school districts
           </Link>
           . Pennsylvania, New Jersey, Delaware,
           Maryland, Washington, DC, and New York are our home markets; review the

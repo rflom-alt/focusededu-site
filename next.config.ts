@@ -84,6 +84,28 @@ const nextConfig: NextConfig = {
           "/blog/mastering-long-term-substitute-teacher-placement-a-strategic-guide-for-k-12-districts",
         permanent: true,
       },
+      // Consolidated 2026-12-23: four long articles aimed at the same searches as the service pages. The service
+      // page is the one that should answer "special education / paraprofessional / K-12 staffing agency".
+      {
+        source: "/blog/paraprofessional-staffing-for-k-12-securing-specialized-support-for-student-success",
+        destination: "/paraprofessional-staffing",
+        permanent: true,
+      },
+      {
+        source: "/blog/sped-staffing-solutions-solving-the-crisis-with-educator-led-pipelines",
+        destination: "/special-education-staffing",
+        permanent: true,
+      },
+      {
+        source: "/blog/the-definitive-guide-to-k-12-teacher-staffing-building-resilient-schools-in-2026",
+        destination: "/k12-education-staffing",
+        permanent: true,
+      },
+      {
+        source: "/blog/partnering-for-success-school-district-staffing-partners",
+        destination: "/k12-education-staffing",
+        permanent: true,
+      },
       // WordPress dated permalinks (/2024/01/22/<slug>/). The migration kept
       // every slug and only dropped the date prefix, so the old URL maps to
       // the new one by construction. Search Console reported two of these as

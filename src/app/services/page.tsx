@@ -85,7 +85,7 @@ export default function ServicesIndexPage() {
             fast enough on its own: substitutes, special education teachers, paraprofessionals, therapists and support
             staff. FocusedEDU does it for districts and charter schools nationwide; see how it works on our{" "}
             <Link href="/k12-education-staffing" className="font-semibold text-teal-700 underline underline-offset-4">
-              K-12 education staffing
+              K-12 education staffing agency
             </Link>{" "}
             page.
           </p>

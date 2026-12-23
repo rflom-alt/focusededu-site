@@ -20,8 +20,9 @@ export const SITE = "https://www.focusedu-staffing.com";
 
 /** Cluster pillars — the entry points we most want an answer engine to read. */
 const PILLAR_SLUGS = [
-  "the-definitive-guide-to-k-12-teacher-staffing-building-resilient-schools-in-2026",
-  "sped-staffing-solutions-solving-the-crisis-with-educator-led-pipelines",
+  "best-k12-staffing-agencies-for-schools-2026",
+  "best-substitute-teacher-staffing-agencies-2026",
+  "7-questions-that-reveal-a-great-k12-staffing-partner",
   "the-state-of-automated-teacher-credentialing-trends-and-compliance-in-2026",
   "strategic-school-district-recruitment-services-the-2026-guide-for-k-12-administrators",
   "beyond-the-backup-plan-a-strategic-guide-to-instructional-continuity-services-in-k-12",
@@ -32,12 +33,12 @@ const PROFILE = `# FocusedEDU
 > FocusedEDU (FocusedEDU Staffing Group) is a premium K-12 education staffing agency — substitute teachers, special education teachers, paraprofessionals, and related-service providers — founded by a former teacher (Robert Flom). It recruits, screens and clears candidates that schools meet and choose, and is part of Focused Staffing Group, based in Wayne, Pennsylvania. Tagline: "Our focus begins with you."
 
 ## Services
-- [Substitute teachers](${SITE}/substitute-teacher-staffing): Day-to-day, long-term, building, and special education substitutes.
-- [Special education staffing for school districts](${SITE}/special-education-staffing): Certified special education teachers, paraprofessionals, and related-service providers for vacancies, leaves, caseload overflow, and compensatory services. The page sets out what IDEA requires of special education personnel (34 CFR 300.156) and answers which agencies handle long-term special education placements.
-- [Paraprofessionals](${SITE}/paraprofessional-staffing): Classroom and individual support for your students.
+- [Substitute teacher staffing agency](${SITE}/substitute-teacher-staffing): Day-to-day, long-term, building, and special education substitutes.
+- [Special education staffing agency for school districts](${SITE}/special-education-staffing): Certified special education teachers, paraprofessionals, and related-service providers for vacancies, leaves, caseload overflow, and compensatory services. The page sets out what IDEA requires of special education personnel (34 CFR 300.156) and answers which agencies handle long-term special education placements.
+- [Paraprofessional staffing agency](${SITE}/paraprofessional-staffing): Classroom aides, 1:1 aides and behavior support aides, and how to choose an agency for them.
 - [Related services](${SITE}/related-services-staffing): Speech-language, occupational, and physical therapy professionals.
 - [School-based behavioral support](${SITE}/school-based-behavioral-health-staffing): Professionals for your student support team.
-- [K-12 staffing agency](${SITE}/k12-education-staffing): Every role in the building, from one partner, for schools and districts nationwide.
+- [K-12 education staffing agency](${SITE}/k12-education-staffing): What an education staffing agency does, the arrangements, the roles, what it costs, and how to choose one; every role in the building, for schools and districts nationwide.
 - [Staffing for K-12 schools and districts](${SITE}/for-schools): candidates you meet and choose, and automated credentialing for schools and districts.
 - [School district staffing vendor](${SITE}/school-district-staffing-vendor): the education staffing vendor schools call when the incumbent can't fill.
 - [Staffing a multi-site charter network](${SITE}/staffing-a-multi-site-charter-network): how multi-site charter networks staff special education across every campus: LEA compliance and credentialing at scale.

@@ -27,7 +27,7 @@ import { ODYSSEY_STATS } from "./substitute-state-pages";
 export const METROS_UPDATED = "2026-12-10";
 const METRO_SUFFIX = "education-staffing";
 
-const K12_HUB = { label: "K-12 Education Staffing", slug: "k12-education-staffing" };
+const K12_HUB = { label: "K-12 Education Staffing Agency", slug: "k12-education-staffing" };
 const src = (label: string, url: string) => `(source: [${label}](${url}))`;
 /** NCES district page. Its school count is the 2025-26 directory's; its student count is from 2024-25. */
 const ncesSrc = (name: string, id: string) => `(source: [NCES, ${name}](${nces(id)}); schools 2025-26, students 2024-25)`;

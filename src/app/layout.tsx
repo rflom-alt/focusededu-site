@@ -8,6 +8,7 @@ import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { AnalyticsEvents } from "@/components/seo/AnalyticsEvents";
 import { WatchBehaviour } from "@/components/seo/WatchBehaviour";
+import { PageCount } from "@/components/seo/PageCount";
 import { edu } from "@/lib/content";
 
 const ORG_SCHEMA = {
@@ -248,6 +249,7 @@ export default function RootLayout({
         <JsonLd data={WEBSITE_SCHEMA} />
         <AnalyticsEvents />
         <WatchBehaviour />
+        <PageCount />
         <SmoothScroll>
           <Header
             logo={edu.brand.logoWhite}

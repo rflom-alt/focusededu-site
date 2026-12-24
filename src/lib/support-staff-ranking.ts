@@ -138,7 +138,8 @@ export const SOURCES = [
   },
   {
     name: "Occupational Employment and Wage Statistics, May 2025 state estimates: annual median wage for SOC 25-3031, 25-9045 and all occupations (series OEUS{state FIPS}00000000000{SOC}13)",
-    publisher: "U.S. Bureau of Labor Statistics, via the BLS Public Data API, retrieved December 10, 2026",
-    url: "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+    publisher: "U.S. Bureau of Labor Statistics. The figures were pulled through the BLS Public Data API on December 10, 2026",
+    // The API address shows an error to a person, so the link goes to the program's own page.
+    url: "https://www.bls.gov/oes/",
   },
 ];

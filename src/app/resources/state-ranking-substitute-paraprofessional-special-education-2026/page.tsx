@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   alternates: { canonical: RANKING_PATH },
   title: { absolute: "Where Schools Struggle Most to Fill Subs, Paras and Special Ed (2026 State Ranking)" },
   description:
-    "Indiana, DC, Delaware, Oklahoma and Texas top our 2026 ranking of all 50 states and DC on pressure to fill substitute, paraprofessional and special education roles. Six federal indicators, full method, CSV.",
+    "Indiana, DC, Delaware, Oklahoma and Texas top our 2026 ranking of 50 states and DC on pressure to fill substitute, para and special education roles.",
   openGraph: {
     title: RANKING_TITLE,
     description:
@@ -393,7 +393,9 @@ export default function StateRankingPage() {
               </a>
               <CopyChip text={CITATION} label="Copy citation" />
             </div>
-            <p className="mt-4 rounded-xl border border-cloud bg-mist p-4 text-sm">{CITATION}</p>
+            <p className="mt-4 rounded-xl border border-cloud bg-mist p-4 text-sm">
+              <strong className="font-semibold text-navy-950">Cite this as:</strong> {CITATION}
+            </p>
           </div>
 
           <div>

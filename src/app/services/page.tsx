@@ -74,7 +74,7 @@ export default function ServicesIndexPage() {
         subtitle="Dedicated staffing, built around compliance, for the hard-to-fill K-12 roles that keep classes running. We work nationwide. Our home markets are Pennsylvania, New Jersey, Delaware, Maryland, Washington, DC, and New York, and sourced state pages cover districts across the country."
       >
         <Button href={edu.cta.primary.href} variant="primary" size="lg">
-          Book a discovery call
+          Book a staffing call
         </Button>
       </PageHero>
 

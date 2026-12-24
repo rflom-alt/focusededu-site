@@ -17,7 +17,7 @@ const paths = [
       "Credentialing in half the time",
       "Temp-to-perm, free after 800 hours worked",
     ],
-    cta: { label: "Book a discovery call", href: "/book-a-call" },
+    cta: { label: "Book a staffing call", href: "/book-a-call" },
   },
   {
     label: "For Educators",

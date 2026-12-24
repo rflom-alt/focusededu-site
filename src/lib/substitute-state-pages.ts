@@ -78,7 +78,7 @@ export const forSubs = (state: string, extra: string) => `<h2 id="for-substitute
 
 export const cta = (state: string) => `<h2 id="next-step">Need substitute teachers in ${state}?</h2>
 <p class="answer-lead">Start with a free 30-minute discovery call or send your openings by email. Either way we map your absence volume, buildings, and requirements first, then build a substitute pool around your buildings, with every sub cleared before day one. Temp-to-perm: hiring a sub onto your own staff is free after 800 hours worked.</p>
-<p><a href="/book-a-call">Book a discovery call</a> or <a href="/request-staff">send a staffing request</a>. Prefer to compare first? Read our breakdown of <a href="/blog/best-substitute-teacher-staffing-agencies-2026">the best substitute teacher staffing agencies for 2026</a>, or go back to <a href="/substitute-teacher-staffing">substitute teacher staffing for K-12 schools</a>.</p>`;
+<p><a href="/book-a-call">Book a staffing call</a> or <a href="/request-staff">send a staffing request</a>. Prefer to compare first? Read our breakdown of <a href="/blog/best-substitute-teacher-staffing-agencies-2026">the best substitute teacher staffing agencies for 2026</a>, or go back to <a href="/substitute-teacher-staffing">substitute teacher staffing for K-12 schools</a>.</p>`;
 
 export const substituteStatePages: ServicePage[] = [
   // ───────────────────────────── Pennsylvania ─────────────────────────────

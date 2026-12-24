@@ -27,7 +27,7 @@ export default function CaseStudiesPage() {
         subtitle="Proof, not promises — how FocusedEDU filled the roles other agencies couldn't, kept the educators who matter most, and changed how partner schools hire."
       >
         <Button href={edu.cta.primary.href} variant="primary" size="lg">
-          Book a discovery call
+          Book a staffing call
         </Button>
       </PageHero>
 

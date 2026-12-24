@@ -156,7 +156,7 @@ export default async function ServicePageRoute({ params }: Params) {
         photoAlt={page.photoAlt ?? page.h1}
       >
         <Button href={edu.cta.primary.href} variant="primary" size="lg">
-          Book a discovery call
+          Book a staffing call
         </Button>
         <Button
           href="/request-staff"

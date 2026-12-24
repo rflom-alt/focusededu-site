@@ -2760,7 +2760,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "Substitute teacher staffing in Philadelphia",
-        body: "Philadelphia district, charter, and independent schools use us for day-to-day and long-term substitutes, special education subs, and substitute paraprofessionals, every one carrying current Act 34, 151, and 114 clearances. Our substitutes are paid weekly and pick up shifts in a mobile app, the model behind a 95% day-to-day fill rate at Odyssey Public Charter School. For Pennsylvania's substitute permit rules and how we staff a Philadelphia substitute program, see [substitute teacher staffing in Philadelphia](/substitute-teacher-staffing-philadelphia).",
+        body: "Philadelphia district, charter, and independent schools use us for day-to-day and long-term substitutes, special education subs, and substitute paraprofessionals, every one carrying current Act 34, 151, and 114 clearances. Our substitutes are paid weekly, every Friday, and pick up shifts in a mobile app, the model behind a 95% day-to-day fill rate at Odyssey Public Charter School. For Pennsylvania's substitute permit rules and how we staff a Philadelphia substitute program, see [substitute teacher staffing in Philadelphia](/substitute-teacher-staffing-philadelphia).",
       },
       {
         heading: "What we screen for in Philadelphia candidates",
@@ -3236,7 +3236,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "Substitute teacher staffing in Colorado",
-        body: "We staff day-to-day and long-term substitutes for Colorado schools alongside licensed teachers, paraprofessionals, and clinicians. Our substitutes are paid weekly and pick up shifts in a mobile app — the model behind a 95% day-to-day substitute fill rate at Odyssey Public Charter School — and a long-term sub who proves out can join your own staff, free after 800 hours worked. See how the model works on our [substitute teacher staffing](/substitute-teacher-staffing) page.",
+        body: "We staff day-to-day and long-term substitutes for Colorado schools alongside licensed teachers, paraprofessionals, and clinicians. Our substitutes are paid weekly, every Friday, and pick up shifts in a mobile app — the model behind a 95% day-to-day substitute fill rate at Odyssey Public Charter School — and a long-term sub who proves out can join your own staff, free after 800 hours worked. See how the model works on our [substitute teacher staffing](/substitute-teacher-staffing) page.",
       },
       {
         heading: "Keeping the person you want",
@@ -3380,7 +3380,7 @@ For the 40-day and 90-day sub rules, and how we run a NY sub program, see [subst
       },
       {
         heading: "Substitute teacher staffing in North Carolina",
-        body: "We staff day-to-day and long-term substitutes for North Carolina schools alongside licensed teachers, paraprofessionals, and clinicians, screened by a firm founded by a former K-12 teacher. Our substitutes are paid weekly and pick up shifts in a mobile app — the model behind a 95% day-to-day substitute fill rate at Odyssey Public Charter School. See how the model works on our [substitute teacher staffing](/substitute-teacher-staffing) page.",
+        body: "We staff day-to-day and long-term substitutes for North Carolina schools alongside licensed teachers, paraprofessionals, and clinicians, screened by a firm founded by a former K-12 teacher. Our substitutes are paid weekly, every Friday, and pick up shifts in a mobile app — the model behind a 95% day-to-day substitute fill rate at Odyssey Public Charter School. See how the model works on our [substitute teacher staffing](/substitute-teacher-staffing) page.",
       },
       {
         heading: "What we screen for in North Carolina candidates",

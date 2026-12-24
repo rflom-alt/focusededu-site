@@ -170,15 +170,15 @@ export const servicesIndexCards: Record<string, string> = {
 
   // Paraprofessionals by state
   "paraprofessional-staffing-pennsylvania":
-    "Instructional paras, personal care assistants, 1:1 aides, and classroom aides. For districts, charters, and Intermediate Units. Every para is screened against the 22 Pa. Code § 14.105 standard and cleared under Acts 34, 151, and 114. Paid weekly, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
+    "Instructional paras, personal care assistants, 1:1 aides, and classroom aides. For districts, charters, and Intermediate Units. Every para is screened against the 22 Pa. Code § 14.105 standard and cleared under Acts 34, 151, and 114. Paid weekly, every Friday, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "paraprofessional-staffing-new-jersey":
-    "Classroom aides, teacher aides, personal aides, and paras. For districts, charter schools, and renaissance schools. Every aide is cleared through the NJ criminal history review and screened for the IEP role. Paid weekly, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
+    "Classroom aides, teacher aides, personal aides, and paras. For districts, charter schools, and renaissance schools. Every aide is cleared through the NJ criminal history review and screened for the IEP role. Paid weekly, every Friday, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "paraprofessional-staffing-delaware":
-    "Instructional and service paraeducators, 1:1 aides, and RBTs. For districts and charter schools, with our deepest record at Odyssey Public Charter School in Wilmington. Each is matched to the right Paraeducator Permit, cleared through the SBI, the FBI, and the Child Protection Registry, and paid weekly.",
+    "Instructional and service paraeducators, 1:1 aides, and RBTs. For districts and charter schools, with our deepest record at Odyssey Public Charter School in Wilmington. Each is matched to the right Paraeducator Permit, cleared through the SBI, the FBI, and the Child Protection Registry, and paid weekly, every Friday.",
   "paraprofessional-staffing-maryland":
-    "Paras, paraeducators, 1:1 aides, and special ed classroom aides. For MD school systems and charter schools. Each is screened against the federal Title I standard and run through the job history review the state requires of contracting agencies. Paid weekly, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
+    "Paras, paraeducators, 1:1 aides, and special ed classroom aides. For MD school systems and charter schools. Each is screened against the federal Title I standard and run through the job history review the state requires of contracting agencies. Paid weekly, every Friday, and temp-to-perm: converting a worker to your own staff is free after 800 hours worked.",
   "paraprofessional-staffing-washington-dc":
     "Paras, dedicated aides, and one-on-one aides. For DCPS schools and DC public charter LEAs. We present four qualified candidates per opening at Cesar Chavez Public Charter School, dedicated aides among them. At IDEA Public Charter School, our partnership covers one-on-one aides, subs, and certified special ed teachers.",
   "paraprofessional-staffing-new-york":
-    "Certified teaching assistants, teacher aides, 1:1 aides, and special class paras. For districts, BOCES, and charter schools. Each is matched to the right NYSED role and fingerprint-cleared. Paid weekly, and temp-to-perm, free after 800 hours worked, so your 12:1+1 and 8:1+1 rooms stay staffed.",
+    "Certified teaching assistants, teacher aides, 1:1 aides, and special class paras. For districts, BOCES, and charter schools. Each is matched to the right NYSED role and fingerprint-cleared. Paid weekly, every Friday, and temp-to-perm, free after 800 hours worked, so your 12:1+1 and 8:1+1 rooms stay staffed.",
 };

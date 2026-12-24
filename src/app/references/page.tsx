@@ -164,7 +164,7 @@ export default function ReferencesPage() {
         subtitle="Eight letters of recommendation from superintendents, principals, and HR directors at partner schools across New Jersey, Pennsylvania, Delaware, and Colorado. Every letter is from a named school leader, and every one is downloadable in full."
       >
         <Button href={edu.cta.primary.href} variant="primary" size="lg">
-          Book a discovery call
+          Book a staffing call
         </Button>
       </PageHero>
 

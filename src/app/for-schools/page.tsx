@@ -47,7 +47,7 @@ export default function BuyerPage() {
         photo={edu.hero.photo}
         photoAlt={edu.hero.photoAlt}
       >
-        <Button href="/book-a-call">Discuss your open roles</Button>
+        <Button href="/book-a-call">Book a staffing call</Button>
         <Button
           href="/request-staff"
           variant="ghost"

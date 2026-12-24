@@ -160,7 +160,7 @@ const odysseyParaProof = (lead: string, close: string) => `<h2 id="proof-odyssey
 
 const cta = (question: string, lead: string, extra: string) => `<h2 id="next-step">${question}</h2>
 <p>${lead}</p>
-<p><a href="/book-a-call">Book a discovery call</a> or <a href="/request-staff">send a staffing request</a> — our team responds within 48 hours. ${extra}</p>`;
+<p><a href="/book-a-call">Book a staffing call</a> or <a href="/request-staff">send a staffing request</a> — our team responds within 48 hours. ${extra}</p>`;
 
 const SPED_SCREEN =
   "Special education candidates are interviewed on the parts of the job a résumé hides: IEP authorship, not attendance; progress-monitoring habits that hold up in a due-process review; behavior-plan implementation, including what the candidate does when the plan stops working; and how they direct the paraprofessionals in their room.";

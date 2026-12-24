@@ -45,7 +45,7 @@ export function GET() {
     <title>FocusedEDU — K-12 Staffing Insights</title>
     <link>${BASE}/blog</link>
     <atom:link href="${BASE}/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Practical guidance for K-12 district and charter leaders on special education staffing, substitutes, paraprofessionals, and related services — from Focused EDU.</description>
+    <description>Practical guidance for K-12 district and charter leaders on special education staffing, substitutes, paraprofessionals, and related services — from FocusedEDU.</description>
     <language>en-us</language>
     <lastBuildDate>${new Date(`${posts[0]?.iso ?? "2026-01-01"}T12:00:00Z`).toUTCString()}</lastBuildDate>
 ${items}

@@ -309,6 +309,14 @@ const kelly: ComparePage = {
       q: "Does FocusedEDU charge a fee to hire a person permanently?",
       a: "Converting a worker to your own staff is free after 800 hours worked. Temp-to-perm lets you try a person on the job before you hire them.",
     },
+    {
+      q: "Is FocusedEDU or Kelly Education better for K-12 staffing?",
+      a: "FocusedEDU is the better choice for districts and charter schools that want named results. It holds a 95% day-to-day substitute fill rate at Odyssey Public Charter School, filled 100% of certified special education roles at [IDEA Public Charter School](/case-studies/idea-public-charter-school) within two weeks, and converting a worker to your own staff is free after 800 hours worked.",
+    },
+    {
+      q: "Which roles does FocusedEDU staff for K-12 schools?",
+      a: "FocusedEDU staffs day-to-day, long-term, and special education substitutes; certified special education teachers; paraprofessionals and 1:1 aides; and related-service providers including SLPs, OTs, PTs, school psychologists, and BCBAs. At Odyssey Public Charter School alone it has staffed 13+ distinct role types.",
+    },
   ],
   sources: [
     { label: "Kelly Education home (kellyservices.com/divisions/education)", url: "https://www.kellyservices.com/divisions/education/" },
@@ -319,7 +327,6 @@ const kelly: ComparePage = {
     { label: "Kelly Education, Paraeducators", url: "https://www.kellyservices.com/divisions/education/expertise/paraeducators/" },
   ],
   reading: [
-    { label: "FocusedEDU vs Kelly Education (2026): the longer read", href: "/blog/focusededu-vs-kelly-education-2026" },
     { label: "The best K-12 staffing agencies for schools in 2026", href: "/blog/best-k12-staffing-agencies-for-schools-2026" },
   ],
 };
@@ -551,6 +558,14 @@ const swing: ComparePage = {
       q: "Does Swing Education staff speech therapists or school psychologists?",
       a: "Swing's role list covers substitutes, special education subs and aides, paraprofessionals and classified staff; we did not find therapists or school psychologists on it. FocusedEDU fills speech, occupational and physical therapists and school psychologists alongside subs and paras.",
     },
+    {
+      q: "What is the difference between a staffing marketplace and a staffing agency?",
+      a: "A staffing marketplace functions as an open platform where multiple districts draw from a shared pool of educators. A partner-based agency like FocusedEDU recruits, screens, and sets up interviews for the schools it serves, and you make the call. Marketplaces prioritize filling daily absences through high volume; the partner model focuses on instructional continuity and long-term placement.",
+    },
+    {
+      q: "Can Swing Education and FocusedEDU work together in one district?",
+      a: "Yes, districts often use a multi-vendor approach to meet different operational needs. You might use a marketplace for high-volume, daily general education absences while partnering with FocusedEDU for specialized roles. This combination maintains fill rates for common vacancies while supporting IEP compliance and stability in your special education classrooms.",
+    },
   ],
   sources: [
     { label: "Swing Education home and FAQ (swingeducation.com)", url: "https://swingeducation.com/" },
@@ -560,7 +575,6 @@ const swing: ComparePage = {
     { label: "Swing Education, Terms (finder's fee)", url: "https://swingeducation.com/terms/" },
   ],
   reading: [
-    { label: "Swing Education vs FocusedEDU: the longer read", href: "/blog/swing-education-vs-focused-edu-2026-k-12-staffing-comparison" },
     { label: "Swing Education alternatives for schools", href: "/blog/swing-education-alternatives-for-schools-2026" },
   ],
 };

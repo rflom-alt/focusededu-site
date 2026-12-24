@@ -106,6 +106,19 @@ const nextConfig: NextConfig = {
         destination: "/k12-education-staffing",
         permanent: true,
       },
+      // Consolidated 2026-12-24: two older head-to-head articles aimed at the same searches as the compare
+      // pages. Neither had a click in the last three months of search data. Their own questions and answers
+      // moved onto the compare pages.
+      {
+        source: "/blog/focusededu-vs-kelly-education-2026",
+        destination: "/compare/focusededu-vs-kelly-education",
+        permanent: true,
+      },
+      {
+        source: "/blog/swing-education-vs-focused-edu-2026-k-12-staffing-comparison",
+        destination: "/compare/focusededu-vs-swing-education",
+        permanent: true,
+      },
       // WordPress dated permalinks (/2024/01/22/<slug>/). The migration kept
       // every slug and only dropped the date prefix, so the old URL maps to
       // the new one by construction. Search Console reported two of these as

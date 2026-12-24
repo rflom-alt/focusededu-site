@@ -78,6 +78,12 @@ export type GraderResult = {
   changes: Change[];
 };
 
+/** Whole numbers with commas, so 99999999 reads 99,999,999. */
+const num = (n: number) => n.toLocaleString("en-US");
+const subs = (n: number) => `${num(n)} ${n === 1 ? "sub" : "subs"}`;
+/** Said when a typed number is more than it can be, so the reader knows the grade used the smaller one. */
+const capped = (typed: number, limit: number, what: string, of: string) =>
+  typed > limit ? ` You typed ${num(typed)} ${what}. That is more than ${of}, so the grade counts ${num(limit)}.` : "";
 const has = (n: number | null): n is number => typeof n === "number" && Number.isFinite(n) && n >= 0;
 const pct = (a: number, b: number) => (b > 0 ? Math.round((a / b) * 1000) / 10 : 0);
 const gpaLetter = (g: number): Letter => (g >= 3.5 ? "A" : g >= 2.5 ? "B" : g >= 1.5 ? "C" : g >= 0.5 ? "D" : "F");
@@ -119,21 +125,21 @@ export function grade(v: GraderInput): GraderResult | null {
       label: "Fill rate",
       value: `${fillPct}%`,
       letter: letters.fill!,
-      means: `${filled} of ${absences} absences had a substitute. The national average was ${NATIONAL_FILL}%.`,
+      means: `${num(filled)} of ${num(absences)} absences had a substitute. The national average was ${NATIONAL_FILL}%.${capped(v.filled, absences, "filled", "your absences")}`,
     },
     {
       key: "late",
       label: "Requests sent a day or less ahead",
       value: `${latePct}%`,
       letter: letters.late!,
-      means: `${late} of ${absences} requests went out the day before or the same day. Requests like these fill ${LATE_FILL}% of the time or less. Requests sent more than three days ahead fill over ${EARLY_FILL}% of the time.`,
+      means: `${num(late)} of ${num(absences)} requests went out the day before or the same day.${capped(v.late, absences, "late requests", "your absences")} Requests like these fill ${LATE_FILL}% of the time or less. Requests sent more than three days ahead fill over ${EARLY_FILL}% of the time.`,
     },
     {
       key: "bench",
       label: "List depth",
       value: `${benchRatio.toFixed(2)}`,
       letter: letters.bench!,
-      means: `${v.list} subs on your list give about ${Math.round(capacity)} days of work a month on the national pattern (${DAYS_PER_LISTED_SUB_MONTH} days each). You needed ${absences}.`,
+      means: `${subs(v.list)} on your list ${v.list === 1 ? "gives" : "give"} about ${num(Math.round(capacity))} days of work a month on the national pattern (${DAYS_PER_LISTED_SUB_MONTH} days each). You needed ${num(absences)}.`,
     },
   ];
   if (activePct !== null)
@@ -142,7 +148,7 @@ export function grade(v: GraderInput): GraderResult | null {
       label: "Subs who worked this month",
       value: `${activePct}%`,
       letter: letters.active!,
-      means: `${Math.min(v.worked!, v.list)} of ${v.list} subs on your list worked at least one day. Nationally it is under ${ACTIVE_NOW}% a month now, and was about ${ACTIVE_BEFORE}% before the pandemic.`,
+      means: `${num(Math.min(v.worked!, v.list))} of ${subs(v.list)} on your list worked at least one day.${capped(v.worked!, v.list, "who worked", "your list")} Nationally it is under ${ACTIVE_NOW}% a month now, and was about ${ACTIVE_BEFORE}% before the pandemic.`,
     });
 
   // The levers a school controls: when requests go out, how deep the list is, how many listed subs work.
@@ -154,7 +160,7 @@ export function grade(v: GraderInput): GraderResult | null {
     changes.push({
       key: "late",
       gain: lift("late"),
-      text: `Send ${move} more requests at least two days ahead. Planned absences (training, meetings, leave) are the easiest to move.`,
+      text: `Send ${num(move)} more ${move === 1 ? "request" : "requests"} at least two days ahead. Planned absences (training, meetings, leave) are the easiest to move.`,
     });
   }
   if (letters.bench !== "A") {
@@ -162,7 +168,7 @@ export function grade(v: GraderInput): GraderResult | null {
     changes.push({
       key: "bench",
       gain: lift("bench"),
-      text: `Grow your list from ${v.list} to ${need} subs (${need - v.list} more).`,
+      text: `Grow your list from ${num(v.list)} to ${subs(need)} (${num(need - v.list)} more).`,
     });
   }
   if (activePct !== null && letters.active !== "A") {
@@ -170,7 +176,7 @@ export function grade(v: GraderInput): GraderResult | null {
     changes.push({
       key: "active",
       gain: lift("active"),
-      text: `Bring ${need - Math.min(v.worked!, v.list)} more of your listed subs back to work each month (call the ones who have not worked).`,
+      text: `Bring ${num(need - Math.min(v.worked!, v.list))} more of your listed subs back to work each month (call the ones who have not worked).`,
     });
   }
   changes.sort((a, b) => b.gain - a.gain);

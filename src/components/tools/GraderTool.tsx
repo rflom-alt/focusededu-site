@@ -3,7 +3,7 @@
 import Link from "@/components/AppLink";
 import { useEffect, useState } from "react";
 import { ArrowRight, Printer } from "lucide-react";
-import { NumberField, fmt, toNum } from "@/components/tools/Fields";
+import { NumberField, fmt, notANumber, toNum } from "@/components/tools/Fields";
 import { ToolAsk } from "@/components/tools/ToolAsk";
 import { track, trackOnce } from "@/lib/watch";
 import { countResult } from "@/components/seo/PageCount";
@@ -33,7 +33,14 @@ export function GraderTool() {
     list: toNum(n.list),
     worked: toNum(n.worked),
   };
-  const g = grade(input);
+  const badBox = (Object.keys(n) as (keyof Nums)[]).some((k) => notANumber(n[k]));
+  const g = badBox ? null : grade(input);
+  // Why there is no grade yet, in the reader's terms.
+  const waiting = badBox
+    ? "One box holds something that is not a number. Fix the box marked in red to see your grade."
+    : input.absences === 0
+      ? "With no absences there is nothing to grade. Type the days a substitute was needed this month."
+      : "Type the first four numbers. Your grade appears here.";
 
   const touch = () => trackOnce("tool_start", { tool: ID });
   const set = (k: keyof Nums) => (v: string) => {
@@ -106,7 +113,7 @@ export function GraderTool() {
             <div className="px-6 py-7 sm:px-9 sm:py-8" aria-live="polite">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-teal-300">Your coverage grade</p>
               {!g ? (
-                <p className="mt-4 text-lg leading-relaxed text-white/80">Type the first four numbers. Your grade appears here.</p>
+                <p className="mt-4 text-lg leading-relaxed text-white/80">{waiting}</p>
               ) : (
                 <>
                   <div className="mt-3 flex items-center gap-4">

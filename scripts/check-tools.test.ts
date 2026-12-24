@@ -121,3 +121,14 @@ test("caseload: group limits", () => {
   assert.equal(run({ state: "NJ", service: "ot", groupSize: 6 }).overGroup, false);
   assert.equal(run({ state: "NY", group: 0, groupSize: 9 }).overGroup, false);
 });
+test("grader: says so when a typed number is capped, and one sub is singular", () => {
+  const r = grade({ absences: 100, filled: 150, late: 10, list: 1, worked: null })!;
+  const fill = r.measures.find((m) => m.key === "fill")!;
+  assert.equal(r.fillPct, 100);
+  assert.match(fill.means, /You typed 150 filled\. That is more than your absences, so the grade counts 100\./);
+  assert.match(r.measures.find((m) => m.key === "bench")!.means, /^1 sub on your list gives /);
+  const big = grade({ absences: 100, filled: 80, late: 10, list: 99999999, worked: 1 })!;
+  assert.match(big.measures.find((m) => m.key === "active")!.means, /^1 of 99,999,999 subs /);
+  // Nothing is added when no number was capped.
+  assert.doesNotMatch(grade(G)!.measures.map((m) => m.means).join(" "), /You typed/);
+});

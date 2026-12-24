@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { createPortal, flushSync } from "react-dom";
 import { Copy, Printer } from "lucide-react";
-import { NumberField, SelectField, fmt, toNum } from "@/components/tools/Fields";
+import { NumberField, SelectField, fmt, notANumber, toNum } from "@/components/tools/Fields";
 import { trackOnce } from "@/lib/watch";
 import { EXAMPLE, SERVICES, STATES, caseload, citesOf, serviceOf, type CaseloadInput, type Service, type StateKey } from "@/lib/tools/caseload";
 
@@ -31,7 +31,10 @@ export function CaseloadTool() {
     state,
     ...(Object.fromEntries(KEYS.map((k) => [k, toNum(n[k])])) as Record<keyof Nums, number | null>),
   };
-  const out = caseload(input);
+  // A box holding "1.2.3" is not empty and not a number: say which, and give no answer from the other boxes.
+  const out: ReturnType<typeof caseload> = KEYS.some((k) => notANumber(n[k]))
+    ? { ok: false, message: "One box holds something that is not a number. Fix the box marked in red to see the answer." }
+    : caseload(input);
   const r = out.ok ? out.result : null;
   const isExample = KEYS.every((k) => n[k] === EXAMPLE_NUMS[k]);
 

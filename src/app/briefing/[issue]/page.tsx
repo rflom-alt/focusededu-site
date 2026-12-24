@@ -96,7 +96,7 @@ export default async function IssuePage({ params }: Props) {
         </div>
       </section>
 
-      <ToolLinks heading="Put this week's items to work" tone="white" />
+      <ToolLinks heading="Put this issue's items to work" tone="white" />
 
       <section aria-labelledby="sign-h" className="bg-navy-950 py-14 text-white lg:py-20">
         <div className="container-x">

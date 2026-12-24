@@ -92,3 +92,27 @@ export const ISSUES: BriefIssue[] = [
 
 export const issueBySlug = (slug: string) => ISSUES.find((i) => i.slug === slug);
 export const latestIssue = () => ISSUES[0];
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+/**
+ * How to name the newest issue in a link. Within seven days of its Tuesday it is "this week's issue".
+ * After that it is the "latest issue" with its date, so a page never calls an older issue "this week".
+ * Worked out when the page is built.
+ */
+export function latestIssueWording(now: Date = new Date()) {
+  const issue = latestIssue();
+  const [y, m, d] = issue.slug.split("-").map(Number);
+  const ageDays = (now.getTime() - Date.UTC(y, m - 1, d)) / 86_400_000;
+  const fresh = ageDays <= 7;
+  const day = `${MONTHS[m - 1]} ${d}`;
+  return {
+    fresh,
+    /** Goes before the issue title: "This week" or "Latest issue, December 1". */
+    lead: fresh ? "This week" : `Latest issue, ${day}`,
+    /** A link on its own: "Read this week's issue" or "Read the latest issue, December 1". */
+    read: fresh ? "Read this week\u2019s issue" : `Read the latest issue, ${day}`,
+    /** Inside a sentence: "this week's issue" or "the latest issue, December 1,". */
+    inline: fresh ? "this week\u2019s issue" : `the latest issue, ${day},`,
+  };
+}

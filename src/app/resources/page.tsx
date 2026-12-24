@@ -1,3 +1,4 @@
+import { latestIssueWording } from "@/lib/briefing";
 import type { Metadata } from "next";
 import Link from "@/components/AppLink";
 import { PageHero } from "@/components/ui/PageHero";
@@ -106,7 +107,7 @@ export default function ResourcesPage() {
             <span className="block text-sm font-bold uppercase tracking-[0.16em] text-teal-300">Every Tuesday</span>
             <h2 className="mt-2 text-3xl font-semibold">The Tuesday Brief</h2>
             <p className="mt-3 max-w-2xl text-lg text-white/85">Three things for school HR and principals each week: a rule that changed, a date to plan around and a number from a published source. Each with its source and one thing to do.</p>
-            <span className="mt-5 block font-semibold text-teal-300">Read this week&rsquo;s issue →</span>
+            <span className="mt-5 block font-semibold text-teal-300">{latestIssueWording().read} →</span>
           </Link>
         </div>
       </section>

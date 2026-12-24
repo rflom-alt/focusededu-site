@@ -1,6 +1,6 @@
 import Link from "@/components/AppLink";
 import { BRIEF, CASELOAD, GRADER, LADDER_NEXT, STATE_SUB_LIMIT, TOOLS_HUB, VACANCY } from "@/lib/tools/registry";
-import { latestIssue } from "@/lib/briefing";
+import { latestIssue, latestIssueWording } from "@/lib/briefing";
 
 // Links to the school leader's tools, in plain words, for the body of service pages, state pages, blog posts and
 // guides (2026-11-28). On a state page it names the state's substitute limit when the vacancy tool knows it.
@@ -58,7 +58,7 @@ export function ToolLinks({ state, tone = "mist", heading, caseload }: { state?:
               Covering absences with substitutes? <Link href={grader.path}>Grade a month of your substitute coverage</Link>. You get a grade from A to F and the two changes that lift it most.
             </p>
             <p>
-              For the rules and dates that change your hiring, <Link href={brief.path}>{brief.linkText}</Link>, three short items every Tuesday. This week: <Link href={`${brief.path}/${latestIssue().slug}`}>{latestIssue().title}</Link>. Every tool is on one page: <Link href={TOOLS_HUB.path}>{TOOLS_HUB.name.toLowerCase()}</Link>.
+              For the rules and dates that change your hiring, <Link href={brief.path}>{brief.linkText}</Link>, three short items every Tuesday. {latestIssueWording().lead}: <Link href={`${brief.path}/${latestIssue().slug}`}>{latestIssue().title}</Link>. Every tool is on one page: <Link href={TOOLS_HUB.path}>{TOOLS_HUB.name.toLowerCase()}</Link>.
             </p>
             <p>
               <Link href={LADDER_NEXT.path}>{LADDER_NEXT.label}</Link>: tell us the roles, and we send a plan to fill them.
@@ -86,7 +86,7 @@ export function ToolLinksInline() {
           <Link href={grader.path}>The substitute coverage grader</Link>: a grade from A to F for one month of your substitute numbers.
         </li>
         <li>
-          <Link href={brief.path}>The Tuesday Brief</Link>: three things for school HR every Tuesday, each with its source. <Link href={`${brief.path}/${latestIssue().slug}`}>Read this week&rsquo;s issue</Link>.
+          <Link href={brief.path}>The Tuesday Brief</Link>: three things for school HR every Tuesday, each with its source. <Link href={`${brief.path}/${latestIssue().slug}`}>{latestIssueWording().read}</Link>.
         </li>
       </ul>
     </aside>

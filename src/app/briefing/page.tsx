@@ -4,7 +4,7 @@ import Link from "@/components/AppLink";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { BriefingSignup } from "@/components/briefing/BriefingSignup";
 import { IssueBody } from "@/components/briefing/IssueBody";
-import { BRIEFING_NAME, BRIEFING_PATH, ISSUES, latestIssue } from "@/lib/briefing";
+import { BRIEFING_NAME, BRIEFING_PATH, ISSUES, latestIssue, latestIssueWording } from "@/lib/briefing";
 
 const BASE = "https://www.focusedu-staffing.com";
 const DESCRIPTION =
@@ -75,7 +75,7 @@ export default function BriefingPage() {
               <li>A number from a published source</li>
             </ul>
             <p className="mt-6 text-white/75">
-              Read this week&rsquo;s issue below, or <Link href={`${BRIEFING_PATH}/${issue.slug}`} className="font-semibold text-teal-300 underline underline-offset-2">open it on its own page</Link>.
+              Read {latestIssueWording().inline} below, or <Link href={`${BRIEFING_PATH}/${issue.slug}`} className="font-semibold text-teal-300 underline underline-offset-2">open it on its own page</Link>.
             </p>
           </div>
           <div id="sign-up" className="scroll-mt-28">

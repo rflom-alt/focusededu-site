@@ -273,7 +273,7 @@ export const subGuides: SubGuide[] = [
     staffingSlug: s("Arkansas"),
     metaTitle: "How to Become a Substitute Teacher in Arkansas (2026)",
     metaDescription:
-      "Arkansas needs no state sub license: a high school diploma, State Police/FBI prints and a child maltreatment check. Long-term subs need a bachelor's. Steps here.",
+      "Arkansas needs no state sub license: a high school diploma, State Police/FBI prints and a child maltreatment check. Long-term subs need a bachelor's.",
     credential: "No state license for day-to-day subs; district-requested LTS waiver for long-term",
     minEducation: "High school diploma or equivalency; bachelor's for long-term",
     answer:
@@ -318,7 +318,7 @@ export const subGuides: SubGuide[] = [
     staffingSlug: s("Florida"),
     metaTitle: "Florida Substitute Teacher Requirements: How to Become a Sub (2026)",
     metaDescription:
-      "Florida has no state sub certificate: districts set the rules on a state floor of a diploma, fingerprints, Level 2 screening and orientation. Steps, from statute.",
+      "Florida has no state sub certificate: districts set the rules on a state floor of a diploma, fingerprints, Level 2 screening and orientation. The steps.",
     credential: "No state substitute certificate; each district school board sets qualifications",
     minEducation: "High school diploma or equivalent",
     answer:
@@ -541,7 +541,7 @@ export const subGuides: SubGuide[] = [
     staffingSlug: s("Massachusetts"),
     metaTitle: "Massachusetts Substitute Teacher Requirements: How to Become a Sub",
     metaDescription:
-      "No license needed to sub in Massachusetts for under 90 consecutive days in one role. CORI, fingerprints (fee capped at $35) and what districts add, step by step.",
+      "No license needed to sub in Massachusetts under 90 consecutive days in one role. CORI, fingerprints (fee capped at $35) and what districts add, step by step.",
     credential: "No license for substitutes under 90 consecutive school days in one role",
     minEducation: "Set by each district",
     answer:
@@ -732,7 +732,7 @@ export const subGuides: SubGuide[] = [
     staffingSlug: s("Minnesota"),
     metaTitle: "How to Become a Substitute Teacher in Minnesota (2026)",
     metaDescription:
-      "Minnesota's four PELSB substitute licenses: short-call (bachelor's, 3 years), CTE, lifetime and emergency short-call, plus the FD-258 card and 30-day processing.",
+      "Minnesota's four PELSB sub licenses: short-call (bachelor's, 3 years), CTE, lifetime and emergency short-call, plus the FD-258 card and 30-day processing.",
     credential: "PELSB Short-Call, CTE Short-Call, Lifetime or Emergency Short-Call Substitute License",
     minEducation: "Bachelor's degree, or student teaching completed in a teacher preparation program (Short-Call); associate's plus district substitute training, or a diploma/GED plus a year as an ESP or para in the hiring district (Emergency)",
     answer:

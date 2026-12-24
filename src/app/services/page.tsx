@@ -15,7 +15,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: "Education Staffing Services",
   description:
-    "FocusedEDU staffing for K-12 schools nationwide — substitutes, special education, paraprofessionals, related services, and behavioral health. PA, NJ, DE, MD, DC, and NY first; state pages for the other 45.",
+    "FocusedEDU K-12 staffing nationwide: substitutes, special education, paraprofessionals, related services, behavioral health. PA, NJ, DE, MD, DC and NY first.",
   alternates: { canonical: "/services" },
 };
 

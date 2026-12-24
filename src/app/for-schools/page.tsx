@@ -20,7 +20,7 @@ import { platform } from "@/lib/platform";
 
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 const DESCRIPTION =
-  "Hire the right K-12 education staff with speed and precision. Candidates you meet and choose, automated credentialing, and temp-to-perm free after 800 hours worked.";
+  "Hire the right K-12 staff with speed and precision. Candidates you meet and choose, automated credentialing, and temp-to-perm free after 800 hours worked.";
 
 export const metadata: Metadata = {
   title: "Staffing for K–12 Schools & Districts",

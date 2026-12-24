@@ -26,7 +26,7 @@ const fsgMatch: PlatformProduct = {
   question: "How do I know a staffing agency is actually working my opening?",
   metaTitle: "FSG Match: AI-Enabled Recruiting for Schools",
   metaDescription:
-    "FSG Match is FocusedEDU's proprietary, AI-enabled recruiting platform. Every school opening gets one named recruiter, a daily risk review, and AI-prepared next steps.",
+    "FSG Match is FocusedEDU's proprietary, AI-enabled recruiting platform. Every opening gets one named recruiter, a daily risk review and AI-prepared next steps.",
   tagline: "Know who owns every opening.",
   lede: "FSG Match is our AI-enabled recruiting platform. It turns each request into a tracked opening, reviews every active search for risk, and prepares the next step for the named recruiter who owns it.",
   summary:
@@ -164,7 +164,7 @@ const verifai: PlatformProduct = {
   question: "Is there a staffing agency with credential tracking for schools?",
   metaTitle: "VerifAI: AI Credential Tracking for Schools",
   metaDescription:
-    "VerifAI is FocusedEDU's proprietary, AI-powered credentialing platform. It reads every clearance and certificate on upload, flags exceptions, and tracks each expiration date before a candidate is presented to your school.",
+    "VerifAI is FocusedEDU's proprietary, AI-powered credentialing platform. It reads every clearance and certificate on upload and tracks each expiration date.",
   tagline: "Know they are cleared before they start.",
   lede: "VerifAI is our AI-powered credentialing platform. It reads every clearance and certificate on upload, checks it, and tracks it to its expiration date, so each candidate reaches you with a complete, current file.",
   summary:
@@ -313,7 +313,7 @@ const fsgGo: PlatformProduct = {
   question: "How do schools approve agency timesheets and check the invoice?",
   metaTitle: "FSG Go: School Timesheets, Subs and Invoices",
   metaDescription:
-    "FSG Go is FocusedEDU's proprietary platform for substitute requests, timesheet approval, and invoicing. Approvers confirm hours from one emailed link and every invoice carries its approval record.",
+    "FSG Go is FocusedEDU's proprietary platform for substitute requests, timesheet approval and invoicing. Approvers confirm hours from one emailed link.",
   tagline: "Know what you are paying for.",
   lede: "FSG Go is our automated platform for scheduling, time, and invoicing. It takes substitute requests by building, sends each approver the week in one email, and attaches the approval record to every invoice.",
   summary:
@@ -608,7 +608,7 @@ export const platform: PlatformSuite = {
   audience: "K-12 schools and districts",
   metaTitle: "AI-Native Staffing Platform for K-12 Schools",
   metaDescription:
-    "The FSG Platform is FocusedEDU's proprietary, AI-native staffing technology: AI-enabled recruiting, AI-powered credentialing, and automated timesheets and invoicing. Included with every engagement.",
+    "The FSG Platform is FocusedEDU's proprietary, AI-native staffing technology: recruiting, credentialing, timesheets, invoicing. Included with every engagement.",
   eyebrow: `${SUITE_NAME} · Proprietary technology`,
   h1: "AI-native staffing. Built in-house.",
   lede: `Most school staffing still runs on inboxes, spreadsheets, and rented software. We built our own. ${SUITE_NAME} finds your people, clears them, and runs the working week, and it comes with every engagement.`,

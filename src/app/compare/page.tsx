@@ -124,7 +124,14 @@ export default function CompareHubPage() {
                 {compareHub.fit.map((f) => (
                   <tr key={f.agency} className="border-t border-cloud align-top">
                     <th scope="row" className={`p-3 text-left font-medium text-navy-900 ${f.agency === "FocusedEDU" ? "bg-teal-500/[0.04]" : ""}`}>{f.agency}</th>
-                    <td className={`border-l border-cloud p-3 leading-relaxed ${f.agency === "FocusedEDU" ? "bg-teal-500/[0.04] text-navy-950" : "text-slate-ink"}`}>{f.fits}<span className="mt-2 block text-xs text-slate-ink sm:hidden">Read on {f.read}</span></td>
+                    {/* The read date is in the page once, in the last column. Phones hide that column and show the same
+                        words under the text through CSS, so a screen reader and an assistant get one copy. */}
+                    <td
+                      data-read={`Read on ${f.read}`}
+                      className={`border-l border-cloud p-3 leading-relaxed after:mt-2 after:block after:text-xs after:text-slate-ink after:content-[attr(data-read)] sm:after:hidden ${f.agency === "FocusedEDU" ? "bg-teal-500/[0.04] text-navy-950" : "text-slate-ink"}`}
+                    >
+                      {f.fits}
+                    </td>
                     <td className="hidden border-l border-cloud p-3 leading-relaxed text-slate-ink sm:table-cell">{f.read}</td>
                   </tr>
                 ))}

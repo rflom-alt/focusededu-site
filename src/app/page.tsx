@@ -19,7 +19,7 @@ import {
 // and "substitute teachers" — and keeps the full brand name for entity matching.
 const TITLE = "K-12 Staffing & Substitute Teachers | FocusedEDU Staffing Group";
 const DESCRIPTION =
-  "K-12 staffing agency for substitute teachers, special education teachers, and paraprofessionals — PA, NJ, DE, MD, DC, NY, and school districts nationwide. Temp-to-perm, free after 800 hours worked.";
+  "K-12 staffing agency: substitute teachers, special ed teachers, paraprofessionals. PA, NJ, DE, MD, DC, NY, nationwide. Temp-to-perm free after 800 hours worked.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

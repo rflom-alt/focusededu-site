@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const path = `${BRIEFING_PATH}/${issue.slug}`;
   return {
     title: `${BRIEFING_NAME}, issue ${issue.number}: ${issue.title}`,
-    description: issue.summary,
+    description: issue.metaDescription ?? issue.summary,
     alternates: { canonical: path },
     openGraph: { title: `${BRIEFING_NAME}: ${issue.title}`, description: issue.summary, url: path, type: "article", publishedTime: issue.published, modifiedTime: BRIEFING_UPDATED },
   };

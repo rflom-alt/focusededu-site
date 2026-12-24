@@ -95,7 +95,7 @@ const ess: ComparePage = {
   short: "ESS",
   metaTitle: "FocusedEDU vs ESS: Substitute Staffing Compared (2026)",
   metaDescription:
-    "FocusedEDU vs ESS for school districts: where the people come from, who chooses the person, the roles covered and the terms to hire. Facts from each side's own site.",
+    "FocusedEDU vs ESS for school districts: where the people come from, who chooses the person, the roles and the terms to hire. Facts from each side's own site.",
   h1: "FocusedEDU vs ESS",
   answer:
     "ESS runs substitute programs for more than 1,200 districts and education organizations, and its substitutes can work in any of its partner districts under one application. FocusedEDU recruits for the roles you send and clears every person before you meet them. You meet candidates and choose, special education teachers and therapists come from the same team as your subs, and converting a worker to your own staff is free after 800 hours worked.",
@@ -211,7 +211,7 @@ const kelly: ComparePage = {
   short: "Kelly Education",
   metaTitle: "FocusedEDU vs Kelly Education: K-12 Staffing Compared (2026)",
   metaDescription:
-    "FocusedEDU vs Kelly Education for school districts: people recruited for your open roles or a national program, who chooses the person, how you start. Facts from each side's own site.",
+    "FocusedEDU vs Kelly Education: people recruited for your open roles or a national program, who chooses, how you start. Facts from each side's own site.",
   h1: "FocusedEDU vs Kelly Education",
   answer:
     "Kelly Education is the education division of Kelly Services. It says it works with more than 1,000 school districts and, when it manages a district's substitutes, takes on recruiting, hiring, scheduling, payroll and compliance. FocusedEDU recruits for the roles you send and clears every person before you meet them. You meet candidates and choose, you can start with the roles that are open today, and converting a worker to your own staff is free after 800 hours worked.",
@@ -460,7 +460,7 @@ const swing: ComparePage = {
   short: "Swing",
   metaTitle: "FocusedEDU vs Swing Education: Substitute Staffing Compared",
   metaDescription:
-    "FocusedEDU vs Swing Education for school districts: a marketplace or people you choose, the roles covered, the states served and the terms to hire a sub. Facts from each side's own site.",
+    "FocusedEDU vs Swing Education: a marketplace or people you choose, the roles, the states and the terms to hire. Facts from each side's own site.",
   h1: "FocusedEDU vs Swing Education",
   answer:
     "Swing Education is a substitute marketplace: subs accept requests from their phones and browse schools, and its standard terms set a $2,500 finder's fee when a school hires a Swing sub directly, unless otherwise specified. With FocusedEDU you meet candidates and choose, and converting a worker to your own staff is free after 800 hours worked. FocusedEDU also fills certified special education teachers and therapists, and works in Pennsylvania, Delaware, Maryland and Indiana, states Swing does not list.",

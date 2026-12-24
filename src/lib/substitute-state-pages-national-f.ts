@@ -130,7 +130,7 @@ ${cta("Nevada")}`,
     h1: "Substitute Teacher Staffing in Utah",
     metaTitle: "Utah Substitute Teacher & Paraprofessional Staffing Agency",
     metaDescription:
-      "Substitute teachers and paraprofessionals for Utah districts and charters, each cleared through the FBI and BCI fingerprint check. What Utah allows since May 2026.",
+      "Substitute teachers and paras for Utah districts and charters, each cleared through the FBI and BCI fingerprint check. What Utah allows since May 2026.",
     hero: "FocusedEDU is a substitute teacher staffing agency for Utah school districts and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each cleared through the fingerprint-based FBI and Bureau of Criminal Identification check Utah requires of staffing-service contract employees before a first assignment.",
     photo: "/photography/schools-teaching.jpg",
     photoAlt: "A substitute teacher working with students in a Utah classroom",

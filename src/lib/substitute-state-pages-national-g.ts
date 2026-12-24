@@ -145,7 +145,7 @@ ${cta("Nebraska")}`,
     h1: "Substitute Teacher Staffing in New Mexico",
     metaTitle: "Substitute Teacher Staffing in New Mexico",
     metaDescription:
-      "New Mexico subs need an NMPED Substitute License (Pre K-12): a diploma, age 18 (21 for grades 9-12) and a licensure fingerprint check. FocusedEDU staffs NM schools.",
+      "New Mexico subs need an NMPED Substitute License (Pre K-12): a diploma, age 18 (21 for grades 9-12) and a fingerprint check. FocusedEDU staffs NM schools.",
     hero: "FocusedEDU is a substitute teacher staffing agency for New Mexico school districts and charter schools. We recruit, clear, and place day-to-day, long-term, and special education substitutes, substitute paraprofessionals, and related-service providers, each holding an NMPED Substitute License (Pre K-12) or a New Mexico teaching license in the subject they cover and cleared through the fingerprint-based criminal history check state law requires of school contractors.",
     photo: "/photography/educators-support.jpg",
     photoAlt: "A substitute teacher working with students in a New Mexico school",

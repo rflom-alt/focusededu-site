@@ -19,6 +19,8 @@ export type BriefIssue = {
   date: string; // display date
   title: string;
   summary: string;
+  /** The search description when the summary runs past 160 characters. */
+  metaDescription?: string;
   checked: string; // the day every link was opened
   published: string; // YYYY-MM-DD, the day the issue went on the site (structured data and the sitemap)
   items: BriefItem[];
@@ -37,6 +39,8 @@ export const ISSUES: BriefIssue[] = [
     title: "A new classroom monitor rule, the February 1 tax-form date, and New Jersey's open seats",
     summary:
       "Pennsylvania's classroom monitor permit is back with a 20-day limit and a June report. W-2 and 1099 forms are due February 1. New Jersey filled half its open teaching jobs last fall.",
+    metaDescription:
+      "Pennsylvania's classroom monitor permit is back with a 20-day limit. W-2 and 1099 forms are due February 1. New Jersey filled half its open teaching jobs.",
     checked: "November 28, 2026",
     published: "2026-11-28",
     items: [

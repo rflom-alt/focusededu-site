@@ -756,6 +756,21 @@ const linkList = (links: ServiceLink[]) => {
  * "NYC"); every other metro uses the short form. The H1 and the description carry the full role list.
  */
 const TITLE_MAX = 62;
+/**
+ * The search description, with the place first. A long place name ("Harrisburg and Central Pennsylvania")
+ * pushed the old sentence past 160 characters and cut off its end, so the wording tightens until it fits.
+ */
+function metroDescription(place: string): string {
+  const tail = "Temp-to-perm, free after 800 hours worked.";
+  const tries = [
+    `Substitutes, paraprofessionals and special education staff for ${place} schools. Every person cleared before day one. ${tail}`,
+    `Substitutes, paraprofessionals and special education staff for ${place} schools. Cleared before day one. ${tail}`,
+    `Substitutes, paras and special education staff for ${place} schools. Cleared before day one. ${tail}`,
+    `Substitutes, paras and special ed staff for ${place} schools. Cleared before day one. ${tail}`,
+  ];
+  return tries.find((t) => t.length <= 160) ?? tries[tries.length - 1];
+}
+
 function metroTitle(name: string): string {
   const full = `${name} Substitute & Paraprofessional Staffing Agency | FocusedEDU`;
   if (full.length <= TITLE_MAX) return full;
@@ -778,7 +793,7 @@ function buildMetro(m: Metro): ServicePage {
     h1: `${m.place} Staffing Agency for Substitutes, Paraprofessionals and Special Education`,
     metaTitle: metroTitle(m.title),
     titleAbsolute: true,
-    metaDescription: `Substitutes, paraprofessionals and special education staff for ${m.place} schools. Every person cleared before day one. Temp-to-perm, free after 800 hours worked.`,
+    metaDescription: metroDescription(m.place),
     hero: `FocusedEDU is a K-12 staffing agency that supplies substitute teachers, paraprofessionals and special education staff to district, charter and private special education schools in ${m.place}. Every person is cleared before day one, and converting a worker to your own staff is free after 800 hours worked. To start, book a free 30-minute discovery call or send a staffing request, and our team responds within 48 hours.`,
     photo: m.photo,
     photoAlt: "An educator working with students in a classroom",

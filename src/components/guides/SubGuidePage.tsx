@@ -2,6 +2,7 @@ import Link from "@/components/AppLink";
 import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { Button } from "@/components/ui/Button";
+import { GuideSignup } from "@/components/guides/GuideSignup";
 import { FAQ } from "@/components/sections/FAQ";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { linkifyPaths } from "@/components/seo/LinkifyPaths";
@@ -102,9 +103,16 @@ function WorkWithUs({ state, campaign, jobs = [] }: { state?: string; campaign: 
           )}
         </div>
       )}
+      {state && jobs.length > 0 && <GuideSignup state={state} guide={campaign} />}
       <div className="mt-6 flex flex-wrap gap-3">
-        <Button href={joinHref(campaign)} variant="primary" size="lg">
-          Join our talent network
+        {/* Beside the two-field sign-up this is the longer way in, so it steps back to an outline. */}
+        <Button
+          href={joinHref(campaign)}
+          variant={state && jobs.length > 0 ? "outline" : "primary"}
+          size="lg"
+          className={state && jobs.length > 0 ? "bg-white" : undefined}
+        >
+          {state && jobs.length > 0 ? "Apply with a résumé" : "Join our talent network"}
         </Button>
         {/* outline, not ghost: ghost is white text, made for dark bands, and vanished on this light card. */}
         <Button href="/jobs" variant="outline" size="lg" className="bg-white">

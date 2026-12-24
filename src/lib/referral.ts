@@ -34,6 +34,7 @@ export type ReferralPayload = {
   referrer_name: string;
   website: string; // honeypot: always empty for a person
   "cf-turnstile-response": string;
+  guide?: string; // the state guide's page name, when the sign-up was made inside one
 };
 
 export const ROLES = [

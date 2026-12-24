@@ -18,7 +18,8 @@ import { usePathname } from "next/navigation";
  *
  * One test is judged per result, not per page opened: the coverage grader, by grades reached. So that
  * page also says "a grade was reached" once per page load (countResult below), under the same rules and
- * to the same door. Only the fact is sent: not the grade, and nothing typed into the tool.
+ * to the same door. Only the fact is sent: not the grade, and nothing typed into the tool. A sign-up inside
+ * a state substitute guide is counted the same way (guide_signup).
  */
 const DOOR =
   process.env.NEXT_PUBLIC_PAGE_VIEW_DOOR || "https://crm.focused-staffing.com/_api/inbound/page-view";
@@ -43,13 +44,16 @@ function send(body: Record<string, string | boolean>) {
 }
 
 // The results that are counted, and the page each belongs to. The CRM holds the same list.
-const RESULTS = { grade_reached: "/tools/substitute-coverage-grader" } as const;
+const RESULTS = {
+  grade_reached: /^\/tools\/substitute-coverage-grader$/,
+  guide_signup: /^\/how-to-become-a-substitute-teacher-[a-z-]+$/,
+} as const;
 const counted = new Set<string>();
 /** A result was shown on its page: counted once per page load, however often the result changes after. */
 export function countResult(name: keyof typeof RESULTS) {
   try {
     if (counted.has(name)) return;
-    if (window.location.pathname.replace(/\/+$/, "") !== RESULTS[name]) return;
+    if (!RESULTS[name].test(window.location.pathname.replace(/\/+$/, ""))) return;
     counted.add(name);
     send({ event: name });
   } catch {

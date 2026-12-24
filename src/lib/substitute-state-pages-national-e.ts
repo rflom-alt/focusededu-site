@@ -324,6 +324,8 @@ ${whereWeStaff(
 ${odysseyProof("The question to put to any substitute partner is what share of absences it fills. Ours is measured at an existing client, Odyssey Public Charter School in Wilmington, Delaware, where our weekly-pay, app-based substitute model has filled 95% of day-to-day absences since 2021, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Oregon", "With a bachelor's degree and a full teaching license (or a completed Oregon preparation program) you qualify for TSPC's standard Substitute Teaching License; other candidates can qualify for a district-sponsored Restricted or District Substitute license, with a 10-consecutive-day limit per assignment. We arrange the fingerprinting Oregon requires before your first assignment.")}
 ${cta("Oregon")}`,
+    jobSeeker:
+      "You need a license from the Teacher Standards and Practices Commission (TSPC). With a bachelor's degree plus an active, non-provisional teaching license from another state or a completed Oregon teacher preparation program, you apply for the Substitute Teaching License on your own. Without those, a school district has to sponsor you: the Restricted Substitute license takes a bachelor's degree, and the District Substitute license sets no degree minimum. You must be at least 18, meet TSPC's civil rights and ethics requirement and pass a background check (source: [OAR 584-210-0140, -0150 and -0151](https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2662), read December 24, 2026).",
     faqs: [
       {
         q: "What license does a substitute teacher need in Oregon?",

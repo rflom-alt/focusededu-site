@@ -105,6 +105,8 @@ ${odysseyProof("A substitute partner should be judged on day-to-day fill rate. O
 ${forSubs("California", "You will need a CTC substitute permit (a conferred bachelor's degree qualifies you for the Emergency 30-Day Substitute Teaching Permit), CTC and DOJ fingerprint clearance, and a tuberculosis risk assessment within 60 days of starting. We tell you exactly which documents to gather and in what order, and we prepare the Statement of Need your school keeps on file.")}
 ${openings("California", "Los Angeles")}
 ${cta("California")}`,
+    jobSeeker:
+      "The permit, the fingerprint clearance and the documents to gather are set out further down this page: [how to become a substitute teacher in California](/substitute-teacher-staffing-california#for-substitutes). To work with FocusedEDU, start on our [page for job seekers](/candidates).",
     faqs: [
       {
         q: "Who can be a substitute teacher in California?",
@@ -299,6 +301,8 @@ ${whereWeStaff(
 ${odysseyProof("Fill rate is the number that shows whether a substitute program works. Our reference point is an existing client: Odyssey Public Charter School in Wilmington, Delaware, a 1,000+ student school where our weekly-pay, app-based substitute model sustains a 95% day-to-day fill rate, a 40%+ improvement over the school's previous provider.")}
 ${forSubs("Florida", "Florida substitutes need Level 2 fingerprint screening, at least a high school diploma or equivalent, and the hiring district's orientation, with classroom-management training if you have not taught before. District requirements vary, so we match you to the districts where you already qualify.")}
 ${cta("Florida")}`,
+    jobSeeker:
+      "Florida has no state substitute certificate. Each district school board sets its own rules, and state law sets the floor: a complete set of fingerprints, a high school diploma or equivalent, and an orientation. If you have never taught, you also complete training in classroom management and instructional strategies (source: [s. 1012.35, Florida Statutes](https://www.flsenate.gov/Laws/Statutes/2026/1012.35), read December 24, 2026).",
     faqs: [
       {
         q: "Does Florida require a substitute teaching certificate?",

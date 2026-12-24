@@ -20,9 +20,10 @@ export const CHECKED_LABEL = "December 22, 2026";
 /** Guides added on a later day carry their own check date in `checked`; the rest were read on CHECKED. */
 export type CheckedOn = { iso: string; label: string };
 const DEC_23: CheckedOn = { iso: "2026-12-23", label: "December 23, 2026" };
+const DEC_24: CheckedOn = { iso: "2026-12-24", label: "December 24, 2026" };
 export const checkedOn = (guide: SubGuide): CheckedOn => guide.checked ?? { iso: CHECKED, label: CHECKED_LABEL };
 /** The hub changes whenever a guide is added, so it carries the newest date. */
-export const HUB_CHECKED: CheckedOn = DEC_23;
+export const HUB_CHECKED: CheckedOn = DEC_24;
 export const HUB_SLUG = "how-to-become-a-substitute-teacher";
 /** The day the first guides went on the site. A guide added later carries its own `published` date. */
 export const FIRST_PUBLISHED = "2026-12-22";
@@ -1294,6 +1295,7 @@ export const subGuides: SubGuide[] = [
     slug: g("New York"),
     state: "New York",
     staffingSlug: s("New York"),
+    checked: DEC_24,
     metaTitle: "How to Become a Substitute Teacher in New York (2026)",
     metaDescription:
       "New York issues no sub certificate: SAVE fingerprints ($107.50), the 40-day limit for uncertified subs, and NYC's own license. Each step, from NYSED.",
@@ -1319,11 +1321,13 @@ export const subGuides: SubGuide[] = [
     ],
     sections: [
       { heading: "New York's 40-day and 90-day rules", body: "If you hold no certificate and are not working toward one, the limit is 40 days in a school or BOCES in a school year. You can work up to 90 days if the superintendent certifies that a good faith recruitment search found no appropriately certified teacher, and beyond 90 days if the superintendent also certifies that you are needed to work with a specific class or group of students until the end of the school year. Certified subs, and subs working toward certification, who work more than 40 days for one district or BOCES in a year must be in the area they are certified in or seeking certification in." },
+      { heading: "How to become a substitute teacher in NYC", body: "NYC Public Schools takes applications only from people a city school principal has nominated. You need a bachelor's degree, proficiency in English and authorization to work in the United States. If no principal has nominated you, the city's General Substitute Teacher Interest Survey lets you say you are interested; filling it in does not guarantee a nomination. Once nominated, you complete the city's employment forms, are fingerprinted and photographed, attend an orientation and take its online substitute training. Without New York State teacher certification you also complete four state-approved workshops (child abuse identification, school violence prevention, the Dignity for All Students Act and autism) and set up a TEACH profile. The city lists its daily rate as $232.70 from September 14, 2026, and the status is renewed every year. All of it is on the city's [Substitute Teaching page](https://www.schools.nyc.gov/careers/substitute-teaching). Charter and private schools in the city hire their own substitutes or use an agency." },
       { heading: "Substituting in New York City", body: "NYSED: \"The New York City Department of Education (NYCDOE) requires that substitute teachers employed by NYCDOE hold a NYCDOE substitute teacher license.\" NYC DOE also fingerprints through its own process, not the state IdentoGO links. If NYC DOE fingerprinted you after July 1, 1990, it can forward your results to NYSED with the OSPRA 104 form instead of a second set of prints." },
     ],
     faqs: [
       { q: "What are the substitute teacher requirements in New York?", a: "NYSED issues no substitute certificate. You need SAVE Law fingerprint clearance and whatever your district requires, which can include a college degree or a teaching certificate. Your certification status sets your day limit: 40 days per school or BOCES per year if you are neither certified nor taking at least six semester hours a year toward certification." },
       { q: "Do I need a degree to be a substitute teacher in New York?", a: "Not under state rules, which set no minimum education. NYSED says districts may require a college degree or a valid teaching certificate, so check each district's requirements." },
+      { q: "How do I become a substitute teacher in New York City?", a: "For the city's own public schools, a principal has to nominate you, and you need a bachelor's degree. You then complete employment forms, fingerprinting, an orientation and online training, plus four state-approved workshops if you are not certified in New York State." },
       { q: "Do I need a substitute teaching license in New York?", a: "Not from New York State. NYSED does not issue substitute teaching certificates. New York City is the exception: NYC Department of Education substitutes need a NYCDOE substitute teacher license." },
       { q: "How much does it cost?", a: "The SAVE fingerprint fee is $107.50: $75 to DCJS, $15 to the FBI and $17.50 to IDEMIA. NYSED notes that schools and contract service providers may pay it for you." },
       { q: "How long does it take?", a: "NYSED says that with no criminal history, fingerprint clearance is generally automatic within 24 hours of the state receiving your fingerprint response. A criminal history or rejected prints takes longer." },
@@ -1335,6 +1339,7 @@ export const subGuides: SubGuide[] = [
       { label: "NYSED, Fingerprint Process", url: "https://www.nysed.gov/educator-integrity/fingerprint-process" },
       { label: "NYSED, Who Must Be Fingerprinted Charts", url: "https://www.nysed.gov/educator-integrity/who-must-be-fingerprinted-charts" },
       { label: "NYSED, Fingerprint FAQs", url: "https://www.nysed.gov/educator-integrity/fingerprint-frequently-asked-questions-faqs" },
+      { label: "NYC Public Schools, Substitute Teaching", url: "https://www.schools.nyc.gov/careers/substitute-teaching" },
       { label: "NYSED, New York City Fingerprinting for School Employment", url: "https://www.nysed.gov/educator-integrity/new-york-city-fingerprinting-school-employment" },
     ],
   },

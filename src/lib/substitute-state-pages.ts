@@ -663,10 +663,10 @@ ${cta("Maryland")}`,
     metaTitle: "Substitute Teacher Staffing Agency in New York",
     metaDescription:
       "New York subs need SAVE fingerprint clearance; uncertified subs not seeking certification cap at 40 days. FocusedEDU tracks the 40- and 90-day limits.",
-    hero: "FocusedEDU is a substitute teacher staffing agency for New York school districts, BOCES, and charter networks. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, with SAVE Law fingerprint clearance completed and New York's 40-day and 90-day substitute limits tracked for every uncertified sub.",
+    hero: "In New York City, FocusedEDU supplies substitute teachers to charter and private special education schools. FocusedEDU is a substitute teacher staffing agency for New York school districts, BOCES, and charter networks. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, with SAVE Law fingerprint clearance completed and New York's 40-day and 90-day substitute limits tracked for every uncertified sub.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher leading a lesson in a New York classroom",
-    updated: "2026-12-22",
+    updated: "2026-12-24",
     areaServed: [{ type: "State", name: "New York" }],
     parent: HUB,
     roles: SUB_ROLES,
@@ -687,7 +687,13 @@ ${cta("Maryland")}`,
       name: "Tracy H. Foedisch",
       role: "Hiring & Support Manager, Hope Community Charter School (Camden, NJ)",
     },
+    jobSeeker:
+      "New York State issues no substitute certificate: you apply to a school, district, BOCES or agency and clear a fingerprint check. New York City's own public schools work differently. A principal has to nominate you, you need a bachelor's degree, and you must hold the city's substitute teacher license (sources: [NYSED, Substitute Teaching](https://www.nysed.gov/teaching-initiatives/substitute-teaching) and [NYC Public Schools, Substitute Teaching](https://www.schools.nyc.gov/careers/substitute-teaching), read December 24, 2026).",
     sections: [
+      {
+        heading: "Substitute teachers in New York City",
+        body: "Need a substitute teacher agency in NYC? FocusedEDU supplies day-to-day, long-term and special education substitutes and substitute paraprofessionals to charter schools and private special education schools in New York City. We finish each person's SAVE Law fingerprint clearance and record their certification status before you meet them, and we track the 40-day limit for uncertified subs school by school.\n\nThe city's own district schools hire substitutes differently. NYC Public Schools takes substitute applications only from people a principal has nominated, and it asks for a bachelor's degree (source: [NYC Public Schools, Substitute Teaching](https://www.schools.nyc.gov/careers/substitute-teaching)). Roles, rules and settings across the five boroughs are on our [New York City substitute and school staffing](/new-york-city-education-staffing) page, and aides are on [paraprofessional staffing in New York City](/paraprofessional-staffing-new-york-city).",
+      },
       {
         heading: "What New York schools need from a substitute partner",
         body: "New York's substitute rules sort every sub into a category, and the category decides how long they can stay. A certified teacher can substitute in any capacity for any number of days. An uncertified substitute who is not working toward certification runs into a hard cap measured in days per school year. For a district covering a long leave, that cap is the difference between a smooth semester and a scramble in November.\n\nNew York districts, BOCES, and charter networks ask us for the same mix every state needs — day-to-day substitutes confirmed before first bell, long-term substitutes who can carry a curriculum, and special education substitutes and substitute paraprofessionals who keep IEP services running — with one added demand: someone has to track who is certified, who is working toward it, and how many days each uncertified sub has left.",

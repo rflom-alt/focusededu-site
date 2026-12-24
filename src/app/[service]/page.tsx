@@ -18,7 +18,7 @@ import { CompareLinks } from "@/components/compare/CompareLinks";
 import { stateCompareFor } from "@/lib/compare-state-pages";
 import { COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
 import { RANKING, RANKING_PATH, rankingRowFor } from "@/lib/support-staff-ranking";
-import { getSubGuide, subGuideForState, subGuides, subGuideHub, HUB_SLUG } from "@/lib/sub-guides";
+import { answerLead, getSubGuide, subGuideForState, subGuides, subGuideHub, HUB_SLUG } from "@/lib/sub-guides";
 import { SubGuideView, SubGuideHubView } from "@/components/guides/SubGuidePage";
 
 type Params = { params: Promise<{ service: string }> };
@@ -77,6 +77,7 @@ export default async function ServicePageRoute({ params }: Params) {
   const candidateGuide = page.slug.startsWith("substitute-teacher-staffing-")
     ? subGuideForState(stateOf(page.areaServed))
     : undefined;
+  const jobSeeker = page.jobSeeker ?? (candidateGuide ? answerLead(candidateGuide) : undefined);
 
   // Metro pages show the board's live postings for their area. The feed is cached for six hours, so only
   // these pages are re-rendered on that clock; every other service page stays static.
@@ -155,17 +156,29 @@ export default async function ServicePageRoute({ params }: Params) {
         photo={page.photo}
         photoAlt={page.photoAlt ?? page.h1}
       >
-        <Button href={edu.cta.primary.href} variant="primary" size="lg">
-          Book a staffing call
-        </Button>
-        <Button
-          href="/request-staff"
-          variant="ghost"
-          size="lg"
-          className="border border-white/25 hover:bg-white/5"
-        >
-          Request staff
-        </Button>
+        <div className="flex w-full flex-col gap-3">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+            <Button href={edu.cta.primary.href} variant="primary" size="lg">
+              Book a staffing call
+            </Button>
+            <Button
+              href="/request-staff"
+              variant="ghost"
+              size="lg"
+              className="border border-white/25 hover:bg-white/5"
+            >
+              Request staff
+            </Button>
+          </div>
+          {jobSeeker && (
+            <Link
+              href={candidateGuide ? `/${candidateGuide.slug}` : "#want-to-substitute"}
+              className="self-start py-2 text-sm font-medium text-white/85 underline underline-offset-4 hover:text-white"
+            >
+              {`Want to substitute? How to become a substitute teacher in ${stateOf(page.areaServed)}`}
+            </Link>
+          )}
+        </div>
       </PageHero>
 
       {/* Proof band — real, attested numbers */}
@@ -192,6 +205,28 @@ export default async function ServicePageRoute({ params }: Params) {
 
       <section className="bg-white py-20 lg:py-28">
         <div className="container-x mx-auto max-w-3xl">
+          {/* Job seekers land on these pages too: their answer and their guide come first, in a few lines. */}
+          {jobSeeker && (
+            <aside
+              aria-labelledby="want-to-substitute"
+              className="mb-14 rounded-2xl border border-teal-500/30 bg-teal-500/[0.05] p-6 lg:p-7"
+            >
+              <h2 id="want-to-substitute" className="text-lg font-semibold text-navy-950 sm:text-xl">
+                {`Looking to substitute in ${stateOf(page.areaServed)} yourself?`}
+              </h2>
+              <p className="mt-2 leading-relaxed text-slate-ink">{linkifyPaths(jobSeeker)}</p>
+              {candidateGuide && (
+                <p className="mt-3">
+                  <Link
+                    href={`/${candidateGuide.slug}`}
+                    className="font-semibold text-teal-700 underline underline-offset-2 transition-colors hover:text-navy-950"
+                  >
+                    {`How to become a substitute teacher in ${candidateGuide.state}, step by step`}
+                  </Link>
+                </p>
+              )}
+            </aside>
+          )}
           {page.roles && page.roles.length > 0 && (
             <Reveal>
               <div className="mb-14">

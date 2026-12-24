@@ -73,6 +73,9 @@ export type ServicePage = {
   jobPlaces?: { label: string; places: { city: string; region: string }[] };
   /** Optional long-form, sourced body (HTML) rendered after `sections` — used by the rebuilt state pages. */
   richHtml?: string;
+  /** State substitute pages: the short answer for someone who wants to substitute, in the box at the top. Carries
+   *  [label](url) links. Without it the box uses the first sentence of the state's candidate guide. */
+  jobSeeker?: string;
   faqs: ServiceFaq[];
   related: ServiceLink[];
 };

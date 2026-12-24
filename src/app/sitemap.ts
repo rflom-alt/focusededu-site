@@ -137,9 +137,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const st = stateOf(p.areaServed);
     return COMPARE_LINK_HUBS.includes(p.slug) || (st !== null && COMPARE_LINK_STATES.includes(st));
   };
+  // 2026-12-24: every state and metro substitute page opens with the short answer for people who want to substitute.
+  const JOB_SEEKER_DAY = "2026-12-24";
   const services = servicePages.map((p) => ({
     url: `${BASE}/${p.slug}`,
-    lastModified: [p.updated, TOOL_LINKS_DAY, comparedOn(p) ? COMPARE_HUB_UPDATED : "", CASELOAD_LINK_SLUGS.includes(p.slug) ? CASELOAD_DAY : ""].sort().at(-1)!,
+    lastModified: [p.updated, TOOL_LINKS_DAY, p.slug.startsWith("substitute-teacher-staffing-") ? JOB_SEEKER_DAY : "", comparedOn(p) ? COMPARE_HUB_UPDATED : "", CASELOAD_LINK_SLUGS.includes(p.slug) ? CASELOAD_DAY : ""].sort().at(-1)!,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));

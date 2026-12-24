@@ -24,6 +24,26 @@ export const checkedOn = (guide: SubGuide): CheckedOn => guide.checked ?? { iso:
 /** The hub changes whenever a guide is added, so it carries the newest date. */
 export const HUB_CHECKED: CheckedOn = DEC_23;
 export const HUB_SLUG = "how-to-become-a-substitute-teacher";
+/** The day the first guides went on the site. A guide added later carries its own `published` date. */
+export const FIRST_PUBLISHED = "2026-12-22";
+export const publishedOn = (guide: SubGuide): string => guide.published ?? FIRST_PUBLISHED;
+
+/**
+ * The first sentence of a guide's answer, as plain text, for the line under the page heading: the reader
+ * gets the answer on the first phone screen. A full stop inside brackets, as in "(14 Del. C. § 1204)",
+ * does not end the sentence.
+ */
+export function answerLead(guide: SubGuide): string {
+  const text = guide.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+  let depth = 0;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === "(") depth++;
+    else if (c === ")") depth = Math.max(0, depth - 1);
+    else if (depth === 0 && /[.!?]/.test(c) && /^\s+[A-Z]/.test(text.slice(i + 1, i + 4))) return text.slice(0, i + 1).trim();
+  }
+  return text.trim();
+}
 
 export type SubGuide = {
   slug: string;
@@ -32,6 +52,8 @@ export type SubGuide = {
   staffingSlug: string;
   /** When this guide's sources were read, if later than CHECKED. */
   checked?: CheckedOn;
+  /** The day the guide went on the site (YYYY-MM-DD), if later than FIRST_PUBLISHED. */
+  published?: string;
   metaTitle: string;
   metaDescription: string;
   /** One-line summary for the hub table. */
@@ -1575,6 +1597,7 @@ export const subGuides: SubGuide[] = [
     state: "New Jersey",
     staffingSlug: s("New Jersey"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in New Jersey (2026)",
     metaDescription:
       "New Jersey substitutes need 30 college credits, a sponsor, a criminal history check and a $125 credential valid five years. Steps, fees and day limits.",
@@ -1621,6 +1644,7 @@ export const subGuides: SubGuide[] = [
     state: "Ohio",
     staffingSlug: s("Ohio"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Ohio (2026)",
     metaDescription:
       "Ohio substitute license rules: bachelor's or non-degree route, why a school must take you on before you apply, BCI and FBI checks, $25 or $125 fee, limits.",
@@ -1668,6 +1692,7 @@ export const subGuides: SubGuide[] = [
     state: "Georgia",
     staffingSlug: s("Georgia"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Georgia (2026)",
     metaDescription:
       "Georgia has no substitute license. You need a diploma or GED, four hours of district training and an FBI fingerprint check. Limits: 10 and 46 days.",
@@ -1711,6 +1736,7 @@ export const subGuides: SubGuide[] = [
     state: "North Carolina",
     staffingSlug: s("North Carolina"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in North Carolina (2026)",
     metaDescription:
       "North Carolina needs no state license to substitute teach. Each district sets its own requirements. How background checks and the state pay floor work.",
@@ -1753,6 +1779,7 @@ export const subGuides: SubGuide[] = [
     state: "Tennessee",
     staffingSlug: s("Tennessee"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Tennessee (2026)",
     metaDescription:
       "Tennessee has no substitute license for short assignments. How the 30-day rule works, when you need a teaching license, and the TBI and FBI check.",
@@ -1799,6 +1826,7 @@ export const subGuides: SubGuide[] = [
     state: "Missouri",
     staffingSlug: s("Missouri"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Missouri (2026)",
     metaDescription:
       "Missouri substitutes need 36 college hours, or a diploma plus 20 hours of online training, fingerprints and a $50 certificate valid four years. Steps here.",
@@ -1845,6 +1873,7 @@ export const subGuides: SubGuide[] = [
     state: "Nevada",
     staffingSlug: s("Nevada"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Nevada (2026)",
     metaDescription:
       "Nevada substitutes need 60 college credits or an associate's degree, a $210 state license and fingerprints. Plus the rural emergency route and day limits.",
@@ -1892,6 +1921,7 @@ export const subGuides: SubGuide[] = [
     state: "Nebraska",
     staffingSlug: s("Nebraska"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Nebraska (2026)",
     metaDescription:
       "Nebraska's Local Substitute Permit needs 48 college credits and lasts five years, up to 90 days per school system a year. Steps, fingerprints and timing.",
@@ -1941,6 +1971,7 @@ export const subGuides: SubGuide[] = [
     state: "Hawaii",
     staffingSlug: s("Hawaii"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Hawaii (2026)",
     metaDescription:
       "Hawaii public school substitutes need a diploma, a substitute training certificate, fingerprints and a TB test. July-March window and 2026 daily rates.",
@@ -1985,6 +2016,7 @@ export const subGuides: SubGuide[] = [
     state: "North Dakota",
     staffingSlug: s("North Dakota"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in North Dakota (2026)",
     metaDescription:
       "North Dakota's substitute license needs 48 college credits, or a diploma plus 20 hours of online training. Fees, fingerprints, steps and the 30-day limit.",
@@ -2030,6 +2062,7 @@ export const subGuides: SubGuide[] = [
     state: "Wyoming",
     staffingSlug: s("Wyoming"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Wyoming (2026)",
     metaDescription:
       "Wyoming's substitute permit needs 60 college credits, or a diploma plus district training and observation. Exams, fingerprints, fees and renewal.",
@@ -2076,6 +2109,7 @@ export const subGuides: SubGuide[] = [
     state: "West Virginia",
     staffingSlug: s("West Virginia"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in West Virginia (2026)",
     metaDescription:
       "West Virginia's three substitute permits: education, 18 hours of training, $35 fee and the 10 and 30-day limits. Why you start with the county office.",
@@ -2124,6 +2158,7 @@ export const subGuides: SubGuide[] = [
     state: "Rhode Island",
     staffingSlug: s("Rhode Island"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Rhode Island (2026)",
     metaDescription:
       "Rhode Island day-to-day substitutes need a degree or two years of college and a fingerprint check, but no state permit. The 45-day rule and how to apply.",
@@ -2166,6 +2201,7 @@ export const subGuides: SubGuide[] = [
     state: "Maine",
     staffingSlug: s("Maine"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Maine (2026)",
     metaDescription:
       "Maine substitutes need a high school diploma and a state fingerprint clearance (CHRC). How to get cleared, the six-week rule and who sets the rest.",
@@ -2211,6 +2247,7 @@ export const subGuides: SubGuide[] = [
     state: "Vermont",
     staffingSlug: s("Vermont"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Vermont (2026)",
     metaDescription:
       "Vermont substitutes need at least a high school diploma and a fingerprint check, and local boards set the rest. The 30-day rule for unlicensed subs.",
@@ -2252,6 +2289,7 @@ export const subGuides: SubGuide[] = [
     state: "New Hampshire",
     staffingSlug: s("New Hampshire"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in New Hampshire (2026)",
     metaDescription:
       "New Hampshire lets you substitute without a state credential for up to 20 consecutive days in one position. Background checks and what comes after day 20.",
@@ -2294,6 +2332,7 @@ export const subGuides: SubGuide[] = [
     state: "South Dakota",
     staffingSlug: s("South Dakota"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in South Dakota (2026)",
     metaDescription:
       "South Dakota has no substitute certificate, so you apply to the district. The state and FBI fingerprint check, and the 45-day rule for long-term subs.",
@@ -2338,6 +2377,7 @@ export const subGuides: SubGuide[] = [
     state: "Mississippi",
     staffingSlug: s("Mississippi"),
     checked: DEC_23,
+    published: "2026-12-23",
     metaTitle: "How to Become a Substitute Teacher in Mississippi (2026)",
     metaDescription:
       "Mississippi districts can use substitutes without a teaching license. What the state requires: fingerprints, a registry check and a capped check fee.",

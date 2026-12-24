@@ -10,7 +10,9 @@ import type { Job } from "@/app/jobs/jobs-feed";
 import {
   HUB_CHECKED,
   HUB_SLUG,
+  answerLead,
   checkedOn,
+  publishedOn,
   subGuideHub,
   subGuides,
   type SubGuide,
@@ -164,6 +166,8 @@ export function SubGuideView({ guide, stateJobs = [] }: { guide: SubGuide; state
     headline: title,
     description: guide.metaDescription,
     url,
+    image: `${SITE}${PHOTO}`,
+    datePublished: publishedOn(guide),
     dateModified: checked.iso,
     author: { "@type": "Organization", name: "FocusedEDU Staffing Group", url: SITE },
     publisher: { "@id": `${SITE}/#organization` },
@@ -187,7 +191,7 @@ export function SubGuideView({ guide, stateJobs = [] }: { guide: SubGuide; state
       <PageHero
         eyebrow={`For substitutes · ${guide.state}`}
         title={title}
-        subtitle={`Requirements, background checks and the application steps, from ${guide.state}'s own education agency and rules. Last checked ${checked.label}.`}
+        subtitle={`${answerLead(guide)} Last checked ${checked.label}.`}
         photo={PHOTO}
         photoAlt={`A substitute teacher leading a class in ${guide.state}`}
       >

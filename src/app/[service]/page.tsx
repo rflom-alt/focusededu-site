@@ -12,6 +12,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { linkifyPaths } from "@/components/seo/LinkifyPaths";
 import { ToolLinks, stateOf } from "@/components/tools/ToolLinks";
+import { CASELOAD_LINK_SLUGS } from "@/lib/tools/registry";
 import { getOpenSchoolJobs, stateCode } from "@/app/jobs/jobs-feed";
 import { CompareLinks } from "@/components/compare/CompareLinks";
 import { stateCompareFor } from "@/lib/compare-state-pages";
@@ -488,7 +489,7 @@ export default async function ServicePageRoute({ params }: Params) {
         );
       })()}
 
-      <ToolLinks state={stateOf(page.areaServed)} tone="white" />
+      <ToolLinks state={stateOf(page.areaServed)} tone="white" caseload={CASELOAD_LINK_SLUGS.includes(page.slug)} />
 
       <FAQ eyebrow="FAQ" title="Common questions." items={page.faqs} />
 

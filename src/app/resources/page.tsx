@@ -118,6 +118,7 @@ export default function ResourcesPage() {
             {[
               ["What a vacancy costs a school each week", "Class periods, staff hours and IEP minutes an open seat takes each week, with the federal and state rules.", "/tools/vacancy-cost-per-week"],
               ["Substitute coverage grader", "A grade from A to F for one month of your substitute numbers, and the two changes that lift it most.", "/tools/substitute-coverage-grader"],
+              ["How many therapists does your caseload need?", "Weekly IEP minutes turned into full-time speech, OT, PT, counseling or psychology providers, with state caseload limits.", "/tools/therapist-caseload-calculator"],
             ].map(([title, body, href]) => (
               <Link key={href} href={href} className="rounded-2xl border border-cloud bg-white p-7 transition hover:border-teal-600">
                 <h3 className="text-xl font-semibold text-navy-950">{title}</h3>

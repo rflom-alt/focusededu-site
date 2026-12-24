@@ -4,6 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { vacancy, EXAMPLE as V } from "../src/lib/tools/vacancy.ts";
 import { grade, EXAMPLE as G } from "../src/lib/tools/grader.ts";
+import { caseload, EXAMPLE as C, SERVICES, type CaseloadInput } from "../src/lib/tools/caseload.ts";
 
 test("vacancy worked example", () => {
   const r = vacancy(V);
@@ -46,4 +47,74 @@ test("grader: perfect month is an A with no changes", () => {
 });
 test("grader: incomplete input gives no grade", () => {
   assert.equal(grade({ absences: 100, filled: null, late: 3, list: 4, worked: null }), null);
+});
+
+const run = (over: Partial<CaseloadInput> = {}) => {
+  const o = caseload({ ...C, ...over });
+  assert.ok(o.ok, o.ok ? "" : o.message);
+  return o.result;
+};
+const refuses = (over: Partial<CaseloadInput>, says: RegExp) => {
+  const o = caseload({ ...C, ...over });
+  assert.ok(!o.ok);
+  assert.match(o.message, says);
+};
+test("caseload worked example", () => {
+  const r = run();
+  assert.equal(r.serviceHours, 50);
+  assert.equal(r.directHours, 22.5);
+  assert.equal(r.needed.toFixed(2), "2.22");
+  assert.equal(r.gap!.toFixed(2), "0.72");
+  assert.equal(r.uncovered, 16.25);
+  assert.equal(r.spare, 0);
+  assert.equal(r.limit, 65);
+  assert.equal(r.minByLimit, 2);
+});
+test("caseload: a group session counts once for the provider, not once per student", () => {
+  assert.equal(run({ individual: 0, group: 600, groupSize: 5 }).serviceHours, 2);
+  assert.equal(run({ individual: null, group: 600, groupSize: 5 }).serviceHours, 2);
+  assert.equal(run({ individual: 600, group: null, groupSize: null }).serviceHours, 10);
+  assert.equal(run({ individual: 600, group: 0, groupSize: 0 }).serviceHours, 10);
+});
+test("caseload: enough, exactly enough, none and unknown providers", () => {
+  const spare = run({ have: 3 });
+  assert.equal(spare.uncovered, 0);
+  assert.equal(spare.spare, 17.5);
+  assert.ok(spare.gap! < 0);
+  const even = run({ individual: 1350, group: 0, have: 1 });
+  assert.deepEqual([even.needed, even.gap, even.uncovered, even.spare], [1, 0, 0, 0]);
+  assert.equal(run({ have: 0 }).uncovered, 50);
+  const unknown = run({ have: null });
+  assert.deepEqual([unknown.gap, unknown.uncovered, unknown.spare], [null, null, null]);
+});
+test("caseload: blanks, zeros and impossible entries get a message, never a number", () => {
+  refuses({ individual: null, group: null }, /weekly service minutes/);
+  refuses({ individual: 0, group: 0 }, /no service minutes/);
+  refuses({ groupSize: null }, /usual group/);
+  refuses({ groupSize: 1 }, /at least 2/);
+  refuses({ hours: 0 }, /hours in one provider/);
+  refuses({ hours: 200 }, /up to 80/);
+  refuses({ otherShare: null }, /share of the week/);
+  refuses({ otherShare: 100 }, /below 100/);
+  refuses({ individual: -5 }, /zero or more/);
+  refuses({ individual: Infinity }, /zero or more/);
+  assert.equal(run({ otherShare: 0 }).directHours, 37.5);
+});
+test("caseload: state limits apply only to the service the rule names", () => {
+  assert.equal(run({ students: 65 }).minByLimit, 1);
+  assert.equal(run({ students: 66 }).minByLimit, 2);
+  assert.equal(run({ students: null }).minByLimit, null);
+  assert.equal(run({ service: "ot" }).limit, null);
+  assert.equal(run({ service: "ot", state: "OH" }).limit, 50);
+  assert.equal(run({ service: "psych", state: "OH" }).limit, 125);
+  assert.equal(run({ service: "counseling", state: "OH" }).limit, null);
+  for (const state of ["NJ", "DE", "MD"] as const) for (const s of SERVICES) assert.equal(run({ state, service: s.key }).limit, null);
+  assert.equal(run({ state: "other" }).rule, null);
+});
+test("caseload: group limits", () => {
+  assert.equal(run({ state: "NY", groupSize: 6 }).overGroup, true);
+  assert.equal(run({ state: "NY", groupSize: 5 }).overGroup, false);
+  assert.equal(run({ state: "NJ", groupSize: 6 }).overGroup, true);
+  assert.equal(run({ state: "NJ", service: "ot", groupSize: 6 }).overGroup, false);
+  assert.equal(run({ state: "NY", group: 0, groupSize: 9 }).overGroup, false);
 });

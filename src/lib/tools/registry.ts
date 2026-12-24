@@ -29,6 +29,13 @@ export const TOOLS: ToolEntry[] = [
     kind: "tool",
   },
   {
+    path: "/tools/therapist-caseload-calculator",
+    name: "How many therapists does your caseload need?",
+    linkText: "work out how many therapists your caseload needs",
+    line: "Type the weekly IEP minutes for speech, OT, PT, counseling or school psychology. See the full-time providers they take, how many you are short and the hours not covered.",
+    kind: "tool",
+  },
+  {
     path: "/briefing",
     name: "The Tuesday Brief",
     linkText: "read The Tuesday Brief",
@@ -36,6 +43,16 @@ export const TOOLS: ToolEntry[] = [
     kind: "briefing",
   },
 ];
+
+const tool = (path: string) => TOOLS.find((t) => t.path === path)!;
+export const VACANCY = tool("/tools/vacancy-cost-per-week");
+export const GRADER = tool("/tools/substitute-coverage-grader");
+export const CASELOAD = tool("/tools/therapist-caseload-calculator");
+export const BRIEF = tool("/briefing");
+
+/** Service pages whose reader staffs therapists: their tool block also carries the caseload calculator. */
+export const CASELOAD_LINK_SLUGS = ["related-services-staffing", "special-education-staffing", "school-based-behavioral-health-staffing"];
+export const CASELOAD_DAY = "2026-12-24";
 
 export const TOOLS_HUB = { path: "/tools", name: "Tools for school leaders" };
 export const LADDER_NEXT = { path: "/request-staff", label: "Request staff", line: "Next step: tell us the roles, and we send a plan to fill them." };

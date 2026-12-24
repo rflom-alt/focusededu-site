@@ -1,5 +1,5 @@
 import Link from "@/components/AppLink";
-import { LADDER_NEXT, STATE_SUB_LIMIT, TOOLS, TOOLS_HUB } from "@/lib/tools/registry";
+import { BRIEF, CASELOAD, GRADER, LADDER_NEXT, STATE_SUB_LIMIT, TOOLS_HUB, VACANCY } from "@/lib/tools/registry";
 import { latestIssue } from "@/lib/briefing";
 
 // Links to the school leader's tools, in plain words, for the body of service pages, state pages, blog posts and
@@ -26,9 +26,9 @@ export function stateOf(area?: { type: string; name: string }[]): string | null 
   return (code && CITY_STATE[code]) || null;
 }
 
-export function ToolLinks({ state, tone = "mist", heading }: { state?: string | null; tone?: "mist" | "white"; heading?: string }) {
+export function ToolLinks({ state, tone = "mist", heading, caseload }: { state?: string | null; tone?: "mist" | "white"; heading?: string; caseload?: boolean }) {
   const limit = state ? STATE_SUB_LIMIT[state] : undefined;
-  const [vacancy, grader, brief] = TOOLS;
+  const [vacancy, grader, brief] = [VACANCY, GRADER, BRIEF];
   return (
     <section aria-labelledby="tool-links-h" className={`${tone === "mist" ? "bg-mist" : "bg-white"} py-14 lg:py-16`}>
       <div className="container-x">
@@ -37,6 +37,11 @@ export function ToolLinks({ state, tone = "mist", heading }: { state?: string | 
             {heading ?? (state ? `Work out your numbers in ${state}` : "Work out your numbers")}
           </h2>
           <div className="mt-5 space-y-4 text-lg leading-relaxed text-slate-ink [&_a]:font-semibold [&_a]:text-teal-700 [&_a]:underline [&_a]:underline-offset-2">
+            {caseload && (
+              <p>
+                Planning speech, OT, PT, counseling or school psychology? <Link href={CASELOAD.path}>Work out how many therapists your caseload needs</Link>. Type the weekly IEP minutes and see how many full-time providers they take, with your state&rsquo;s caseload limit where it sets one.
+              </p>
+            )}
             <p>
               Before you call anyone, <Link href={vacancy.path}>{vacancy.linkText}</Link>. Type the role, the weeks it has been open and how you cover it. You see the class periods, staff hours and IEP minutes it takes each week.
             </p>
@@ -67,7 +72,7 @@ export function ToolLinks({ state, tone = "mist", heading }: { state?: string | 
 
 /** The same links as a short box inside an article body (blog posts and guides). */
 export function ToolLinksInline() {
-  const [vacancy, grader, brief] = TOOLS;
+  const [vacancy, grader, brief] = [VACANCY, GRADER, BRIEF];
   return (
     <aside aria-labelledby="tool-inline-h" className="my-10 rounded-2xl border border-cloud bg-mist p-6">
       <h2 id="tool-inline-h" className="font-display text-xl font-semibold text-navy-950">

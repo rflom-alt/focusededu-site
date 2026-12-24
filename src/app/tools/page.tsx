@@ -3,13 +3,13 @@ import Link from "@/components/AppLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { NextStep } from "@/components/tools/ToolPage";
-import { TOOLS, TOOLS_HUB } from "@/lib/tools/registry";
+import { BRIEF, CASELOAD, GRADER, TOOLS, TOOLS_HUB, VACANCY } from "@/lib/tools/registry";
 
 // The hub for the school leader's tools and The Tuesday Brief (2026-11-28). Every tool links here in its breadcrumb.
 
 const BASE = "https://www.focusedu-staffing.com";
 const DESCRIPTION =
-  "Free tools for school leaders: what an open seat costs each week, a substitute fill rate grade, and The Tuesday Brief, with every source shown.";
+  "Free tools for school leaders: what an open seat costs, a substitute fill rate grade, how many therapists a caseload needs, and The Tuesday Brief.";
 
 export const metadata: Metadata = {
   title: "Free Staffing Tools for School Leaders and District HR",
@@ -65,7 +65,7 @@ export default function ToolsHub() {
           <h2 id="tools-h" className="sr-only">
             The tools
           </h2>
-          <ul className="grid gap-5 md:grid-cols-3">
+          <ul className="grid gap-5 md:grid-cols-2">
             {TOOLS.map((t) => (
               <li key={t.path}>
                 <Link href={t.path} className="block h-full rounded-2xl border border-cloud bg-mist p-7 transition hover:border-teal-600">
@@ -79,13 +79,16 @@ export default function ToolsHub() {
           <div className="mx-auto mt-12 max-w-3xl space-y-4 text-lg leading-relaxed text-slate-ink [&_a]:font-semibold [&_a]:text-teal-700 [&_a]:underline [&_a]:underline-offset-2">
             <h2 className="font-display text-2xl font-semibold text-navy-950">Which one to use</h2>
             <p>
-              One seat has been open for weeks? Use <Link href={TOOLS[0].path}>what a vacancy costs a school each week</Link>. It counts the class periods, staff hours and IEP minutes the gap takes, and checks your state&rsquo;s substitute limit.
+              One seat has been open for weeks? Use <Link href={VACANCY.path}>what a vacancy costs a school each week</Link>. It counts the class periods, staff hours and IEP minutes the gap takes, and checks your state&rsquo;s substitute limit.
             </p>
             <p>
-              Absences going unfilled? Use the <Link href={TOOLS[1].path}>substitute coverage grader</Link> on last month&rsquo;s numbers. It grades your fill rate, how early requests go out and how deep your list is.
+              Absences going unfilled? Use the <Link href={GRADER.path}>substitute coverage grader</Link> on last month&rsquo;s numbers. It grades your fill rate, how early requests go out and how deep your list is.
             </p>
             <p>
-              Want the rule changes and dates without the searching? Read <Link href={TOOLS[2].path}>The Tuesday Brief</Link>. More guides are on the <Link href="/resources">resources page</Link>.
+              Not sure you have enough speech, OT, PT, counseling or psychology staff for the IEPs you hold? Use <Link href={CASELOAD.path}>how many therapists does your caseload need</Link>. It turns weekly service minutes into full-time providers and shows your state&rsquo;s caseload limit.
+            </p>
+            <p>
+              Want the rule changes and dates without the searching? Read <Link href={BRIEF.path}>The Tuesday Brief</Link>. More guides are on the <Link href="/resources">resources page</Link>.
             </p>
           </div>
         </div>

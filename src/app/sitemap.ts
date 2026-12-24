@@ -7,6 +7,7 @@ import { subGuides, HUB_SLUG, HUB_CHECKED, checkedOn } from "@/lib/sub-guides";
 import { comparePages, COMPARE_BASE, COMPARE_UPDATED, COMPARE_HUB_UPDATED, COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
 import { stateComparePages, STATE_COMPARE_UPDATED } from "@/lib/compare-state-pages";
 import { stateOf } from "@/components/tools/ToolLinks";
+import { CASELOAD, CASELOAD_DAY, CASELOAD_LINK_SLUGS } from "@/lib/tools/registry";
 import { RANKING_PATH, RANKING_PUBLISHED } from "@/lib/support-staff-ranking";
 import { BRIEFING_PATH, BRIEFING_UPDATED, ISSUES } from "@/lib/briefing";
 import { getOpenSchoolJobsFresh } from "@/app/jobs/jobs-feed";
@@ -63,10 +64,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/about", updated: "2026-10-29" },
     { path: "/about/robert-flom", updated: "2026-09-07" },
     { path: "/our-impact", updated: "2026-10-18" },
-    { path: "/resources", updated: "2026-12-07" },
-    { path: "/tools", updated: "2026-11-28" },
+    { path: "/resources", updated: CASELOAD_DAY },
+    { path: "/tools", updated: CASELOAD_DAY },
     { path: "/tools/vacancy-cost-per-week", updated: "2026-11-28" },
     { path: "/tools/substitute-coverage-grader", updated: "2026-11-28" },
+    { path: CASELOAD.path, updated: CASELOAD_DAY },
     // The Tuesday Brief (src/lib/briefing.ts): its page and every issue.
     { path: BRIEFING_PATH, updated: BRIEFING_UPDATED },
     ...ISSUES.map((i) => ({ path: `${BRIEFING_PATH}/${i.slug}`, updated: i.published })),
@@ -137,7 +139,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   };
   const services = servicePages.map((p) => ({
     url: `${BASE}/${p.slug}`,
-    lastModified: [p.updated, TOOL_LINKS_DAY, comparedOn(p) ? COMPARE_HUB_UPDATED : ""].sort().at(-1)!,
+    lastModified: [p.updated, TOOL_LINKS_DAY, comparedOn(p) ? COMPARE_HUB_UPDATED : "", CASELOAD_LINK_SLUGS.includes(p.slug) ? CASELOAD_DAY : ""].sort().at(-1)!,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));

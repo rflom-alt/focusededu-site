@@ -180,18 +180,21 @@ export function Faq({ items }: { items: Qa[] }) {
   );
 }
 
-export function NextStep({ line }: { line: string }) {
+/** The closing band. A tool whose reader needs one of our staffing pages passes `to`, and gets that one link. */
+export function NextStep({ line, to }: { line: string; to?: { href: string; label: string } }) {
   return (
     <section className="bg-navy-950 py-14 text-white">
       <div className="container-x flex flex-col items-start gap-5 lg:flex-row lg:items-center lg:justify-between">
         <p className="max-w-2xl font-display text-2xl font-semibold leading-snug">{line}</p>
         <div className="flex flex-wrap gap-3">
-          <Link href={LADDER_NEXT.path} className="inline-flex h-12 items-center rounded-full bg-teal-500 px-6 font-semibold text-navy-950 hover:bg-teal-400">
-            {LADDER_NEXT.label}
+          <Link href={to?.href ?? LADDER_NEXT.path} className="inline-flex h-12 items-center rounded-full bg-teal-500 px-6 font-semibold text-navy-950 hover:bg-teal-400">
+            {to?.label ?? LADDER_NEXT.label}
           </Link>
-          <Link href="/book-a-call" className="inline-flex h-12 items-center rounded-full border border-white/30 px-6 font-semibold text-white hover:border-teal-300">
-            Book a staffing call
-          </Link>
+          {!to && (
+            <Link href="/book-a-call" className="inline-flex h-12 items-center rounded-full border border-white/30 px-6 font-semibold text-white hover:border-teal-300">
+              Book a staffing call
+            </Link>
+          )}
         </div>
       </div>
     </section>

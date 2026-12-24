@@ -129,6 +129,11 @@ export function Footer({
               </Link>
             </li>
             <li>
+              <Link href="/tools/therapist-caseload-calculator" className="transition-colors hover:text-white">
+                Therapist caseload calculator
+              </Link>
+            </li>
+            <li>
               <Link href="/briefing" className="transition-colors hover:text-white">
                 The Tuesday Brief
               </Link>

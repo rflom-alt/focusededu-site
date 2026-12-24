@@ -65,6 +65,7 @@ export default function CompareHubPage() {
     name: compareHub.h1,
     description: compareHub.metaDescription,
     url,
+    image: `${url}/opengraph-image`,
     dateModified: COMPARE_HUB_UPDATED,
     publisher: { "@id": `${SITE}/#organization` },
     mainEntity: {

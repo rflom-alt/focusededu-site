@@ -68,6 +68,7 @@ export default async function ComparePageRoute({ params }: Params) {
     description: page.metaDescription,
     url,
     mainEntityOfPage: url,
+    image: `${url}/opengraph-image`,
     dateModified: COMPARE_UPDATED,
     datePublished: COMPARE_UPDATED,
     author: { "@id": `${SITE}/#organization` },

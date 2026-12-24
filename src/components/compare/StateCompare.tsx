@@ -60,6 +60,7 @@ export function StateCompare({ page }: { page: StateComparePage }) {
     description: page.metaDescription,
     url,
     mainEntityOfPage: url,
+    image: `${url}/opengraph-image`,
     datePublished: STATE_COMPARE_UPDATED,
     dateModified: STATE_COMPARE_UPDATED,
     author: { "@id": `${SITE}/#organization` },

@@ -101,6 +101,7 @@ const ARTICLE_SCHEMA = {
   description: metadata.description,
   url: RANKING_URL,
   mainEntityOfPage: RANKING_URL,
+  image: RANKING_URL + "/opengraph-image",
   datePublished: RANKING_PUBLISHED,
   dateModified: RANKING_PUBLISHED,
   inLanguage: "en-US",

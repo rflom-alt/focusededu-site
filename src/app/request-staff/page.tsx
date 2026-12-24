@@ -31,12 +31,12 @@ export default function RequestStaffPage() {
         title="Tell us where you need support."
         subtitle="Start with the role, location, and schedule. We can discuss the remaining requirements together."
       >
-        <Button href="/book-a-call">Book a staffing call</Button>
+        <Button href="#request-form">Start your request</Button>
       </PageHero>
-      <section className="bg-mist py-16">
-        {/* Phones read the intro, the form, then the proof. From lg the proof sits under the intro, beside the form. */}
+      <section className="bg-mist py-10 lg:py-16">
+        {/* Phones get the form straight after the hero, then the intro, then the proof. From lg the proof sits under the intro, beside the form. */}
         <div className="container-x grid items-start gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:grid-rows-[auto_1fr]">
-          <div className="lg:col-start-1 lg:row-start-1">
+          <div className="order-2 lg:order-none lg:col-start-1 lg:row-start-1">
             <h2 className="text-2xl font-semibold text-navy-950">
               A direct line to our team.
             </h2>
@@ -79,10 +79,10 @@ export default function RequestStaffPage() {
               .
             </p>
           </div>
-          <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+          <div id="request-form" className="order-1 min-w-0 lg:order-none lg:col-start-2 lg:row-span-2 lg:row-start-1">
             <StaffingRequest />
           </div>
-          <ProofStrip className="lg:col-start-1 lg:row-start-2" />
+          <ProofStrip className="order-3 lg:order-none lg:col-start-1 lg:row-start-2" />
         </div>
       </section>
     </>

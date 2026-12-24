@@ -106,7 +106,7 @@ ${forSubs("California", "You will need a CTC substitute permit (a conferred bach
 ${openings("California", "Los Angeles")}
 ${cta("California")}`,
     jobSeeker:
-      "The permit, the fingerprint clearance and the documents to gather are set out further down this page: [how to become a substitute teacher in California](/substitute-teacher-staffing-california#for-substitutes). To work with FocusedEDU, start on our [page for job seekers](/candidates).",
+      "You need a substitute permit from the Commission on Teacher Credentialing (a bachelor's degree qualifies you for the Emergency 30-Day permit), fingerprint clearance and a tuberculosis risk assessment. The permit, the fingerprint clearance and the documents to gather are set out further down this page: [how to become a substitute teacher in California](/substitute-teacher-staffing-california#for-substitutes). To work with FocusedEDU, start on our [page for job seekers](/candidates).",
     faqs: [
       {
         q: "Who can be a substitute teacher in California?",

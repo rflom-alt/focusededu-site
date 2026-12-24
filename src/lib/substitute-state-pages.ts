@@ -663,7 +663,7 @@ ${cta("Maryland")}`,
     metaTitle: "Substitute Teacher Staffing Agency in New York",
     metaDescription:
       "New York subs need SAVE fingerprint clearance; uncertified subs not seeking certification cap at 40 days. FocusedEDU tracks the 40- and 90-day limits.",
-    hero: "In New York City, FocusedEDU supplies substitute teachers to charter and private special education schools. FocusedEDU is a substitute teacher staffing agency for New York school districts, BOCES, and charter networks. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, with SAVE Law fingerprint clearance completed and New York's 40-day and 90-day substitute limits tracked for every uncertified sub.",
+    hero: "FocusedEDU is a substitute teacher staffing agency for New York school districts, BOCES, and charter networks, and for charter and private special education schools in New York City. We place day-to-day, long-term, and special education substitutes and substitute paraprofessionals, with SAVE Law fingerprint clearance completed and New York's 40-day and 90-day substitute limits tracked for every uncertified sub.",
     photo: "/photography/hero-classroom.jpg",
     photoAlt: "A substitute teacher leading a lesson in a New York classroom",
     updated: "2026-12-24",

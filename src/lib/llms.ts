@@ -5,7 +5,7 @@
  * article index regenerates from posts-data.json on every build — publishing a
  * post updates them with no extra step.
  */
-import { STATE_RULES } from "@/lib/tools/caseload";
+import { STATE_RULES, citesOf } from "@/lib/tools/caseload";
 import { subGuides, subGuideHub, HUB_SLUG } from "@/lib/sub-guides";
 import { posts } from "./posts";
 import { getOpenSchoolJobsFresh, type Job } from "@/app/jobs/jobs-feed";
@@ -94,7 +94,7 @@ Share your role, location, schedule, and required qualifications. Our team recru
 - Tools for school leaders (hub of the free tools and The Tuesday Brief): ${SITE}/tools
 - Free tool, what a vacancy costs a school each week: ${SITE}/tools/vacancy-cost-per-week . Short answer: an open teaching seat first costs time; a teacher with 5 periods a day leaves 25 class periods a week for others to cover, about 18.75 staff hours if teachers give up 45-minute planning periods. A special education seat also puts each IEP's weekly service minutes at risk (34 CFR 300.323, 300.320, 300.156), and states cap how long one substitute may stay in one seat (Pennsylvania 20 days on a day-to-day permit, PDE CSPG 13; New Jersey 20 days in one classroom or 40 with an extension, NJDOE October 2023 memo; New York 40 days a year in one school for an uncertified substitute, up to 90 with the superintendent's sign-off, NYSED). Dollars only from the school's own figures or NCTQ's published substitute pay of $98 to $148 a day (124 large districts, 2019). Last checked 28 November 2026.
 - Free tool, substitute coverage grader: ${SITE}/tools/substitute-coverage-grader . Short answer: Frontline Education reported a national average substitute fill rate of 82% in 2017-18; the grader gives a C from 82%, a B from 90% and an A from 95%. Requests entered a day or less ahead fill at 74% or lower; more than three days ahead, over 90% (Frontline). About 64% of listed subs worked at least one day in 2022-23, averaging 41 days (Frontline). Grade = weighted letters: fill rate 40, late requests 25, list depth 25, subs who worked 10. Last checked 28 November 2026.
-- Free tool, how many therapists does your caseload need: ${SITE}/tools/therapist-caseload-calculator . Short answer: (weekly individual IEP minutes + group minutes / students in a group) / 60, divided by the hours one provider has left for services after evaluations, paperwork, meetings and travel, gives the full-time providers needed. State limits on one speech caseload: 65 in Pennsylvania (itinerant support, 22 Pa. Code 14.105), New York (8 NYCRR 200.6(e)) and Kentucky (KRS 334A.190); 60 in Illinois, Michigan and South Carolina; 68 in Virginia (itinerant); 55 in Georgia (resource setting); 50 in Nevada; 80 school-age students in Ohio, which also sets 50 for OT, 50 for PT and 125 for school psychologists. The special education regulations of New Jersey, Delaware and Maryland set no caseload number. Last checked 24 December 2026.
+- Free tool, how many therapists does your caseload need: ${SITE}/tools/therapist-caseload-calculator . Short answer: (weekly individual IEP minutes + group minutes / students in a group) / 60, divided by the hours one provider has left for services after evaluations, paperwork, meetings and travel, gives the full-time providers needed. Run it once for each service. State limits on one speech caseload: 65 in Pennsylvania (itinerant support, 22 Pa. Code 14.105), New York (8 NYCRR 200.6(e)) and Kentucky (five-day week, KRS 334A.190 and 201 KAR 17:038; lower for part-time); 60 in Illinois, Michigan and South Carolina; 68 in Virginia (itinerant); 50 in Nevada (10% more allowed without approval); 80 school-age students with disabilities in Ohio, which also sets 50 for OT, 50 for PT and 125 for school psychologists. The special education regulations of New Jersey and Maryland set no caseload number. Last checked 24 December 2026.
 - The Tuesday Brief, a weekly email for school HR leaders and principals (three items every Tuesday: a rule that changed, a date to plan around, a number from a published source, each with its source and one thing to do): ${SITE}/briefing
 ${ISSUES.map((i) => `- The Tuesday Brief, issue ${i.number} (${i.date}): ${i.title}. ${i.summary} Sources: ${i.items.flatMap((it) => it.sources.map((x) => x.name)).join("; ")}. ${SITE}/briefing/${i.slug}`).join("\n")}
 - About: ${SITE}/about
@@ -376,10 +376,10 @@ Last checked: 28 November 2026.
 ## How many therapists does your caseload need? (${SITE}/tools/therapist-caseload-calculator)
 Question: how many speech, OT, PT, counseling or school psychology providers do a school's IEPs need?
 Answer: divide the weekly service hours by the hours one provider has left for services.
-Method (every number is the visitor's own): service hours = (individual minutes + group minutes / students in a group) / 60; open hours for one provider = hours in the week less the share for evaluations, paperwork, meetings and travel; providers needed = service hours / open hours; hours not covered = service hours less the open hours of today's providers.
+Method (one service at a time; every number is the visitor's own): service hours = (individual minutes + group minutes / students in a group) / 60; open hours for one provider = hours in the week less the share for evaluations, paperwork, meetings and travel; providers needed = service hours / open hours; hours not covered = service hours less the open hours of today's providers.
 Worked example: 1,800 individual minutes and 3,600 group minutes a week in groups of three = 50 service hours; a 37.5-hour week with 40% for other work = 22.5 open hours; 2.22 full-time providers needed; with 1.5 today, 16.25 hours a week are not covered.
 State rules:
-${STATE_RULES.map((s) => `- ${s.name}: ${s.rule} ${s.source}: ${s.url}`).join("\n")}
+${STATE_RULES.map((s) => `- ${s.name}: ${s.rule} ${citesOf(s).map((c) => `${c.source}: ${c.url}`).join(" ; ")}`).join("\n")}
 Last checked: 24 December 2026.
 
 ## The Tuesday Brief (${SITE}/briefing)

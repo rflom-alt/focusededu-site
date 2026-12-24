@@ -13,7 +13,7 @@ export const SERVICES: { key: Service; label: string; one: string; many: string 
 ];
 export const serviceOf = (key: Service) => SERVICES.find((s) => s.key === key)!;
 
-export type StateKey = "PA" | "NJ" | "DE" | "MD" | "NY" | "GA" | "IL" | "KY" | "MI" | "NV" | "OH" | "SC" | "VA" | "other";
+export type StateKey = "PA" | "NJ" | "MD" | "NY" | "IL" | "KY" | "MI" | "NV" | "OH" | "SC" | "VA" | "other";
 
 export type StateRule = {
   key: Exclude<StateKey, "other">;
@@ -28,7 +28,12 @@ export type StateRule = {
   none: string;
   source: string;
   url: string;
+  /** A second rule the text relies on. */
+  also?: { source: string; url: string };
 };
+
+/** Every rule behind a state's text, in the order to show them. */
+export const citesOf = (s: StateRule) => [{ source: s.source, url: s.url }, ...(s.also ? [s.also] : [])];
 
 export const STATE_RULES: StateRule[] = [
   {
@@ -45,19 +50,10 @@ export const STATE_RULES: StateRule[] = [
     name: "New Jersey",
     max: {},
     group: { speech: 5 },
-    rule: "New Jersey's special education code sets no caseload limit for speech, occupational therapy, physical therapy, counseling or school psychology. It does limit a speech-language group to five students.",
+    rule: "New Jersey's special education code sets no caseload limit for speech, occupational therapy, physical therapy, counseling or school psychology. It does limit a speech-language group to five students, unless the county office of education approves an exception.",
     none: "New Jersey's special education code sets no caseload limit for this service.",
-    source: "N.J.A.C. 6A:14, with the group limit at 6A:14-4.4",
+    source: "N.J.A.C. 6A:14, with the group limit at 6A:14-4.4 and exceptions at 6A:14-4.9",
     url: "https://www.nj.gov/education/code/current/title6a/chap14.pdf",
-  },
-  {
-    key: "DE",
-    name: "Delaware",
-    max: {},
-    rule: "Delaware's special education regulations set no caseload limit for speech, occupational therapy, physical therapy, counseling or school psychology.",
-    none: "Delaware's special education regulations set no caseload limit for speech, occupational therapy, physical therapy, counseling or school psychology.",
-    source: "14 DE Admin. Code 922 to 929, state archive edition with changes through April 2025",
-    url: "https://archive.regulations.delaware.gov/AdminCode/title14/900/index.shtml",
   },
   {
     key: "MD",
@@ -79,15 +75,6 @@ export const STATE_RULES: StateRule[] = [
     url: "https://www.nysed.gov/special-education/section-2006-continuum-services",
   },
   {
-    key: "GA",
-    name: "Georgia",
-    max: { speech: 55 },
-    rule: "A caseload of 55 for speech-language services in a resource setting, and 15 in a self-contained class.",
-    none: "Georgia's caseload table gives no number for this service.",
-    source: "Ga. Comp. R. & Regs. 160-4-7-.14, Appendix A",
-    url: "https://rules.sos.ga.gov/gac/160-4-7-.14",
-  },
-  {
     key: "IL",
     name: "Illinois",
     max: { speech: 60 },
@@ -100,10 +87,11 @@ export const STATE_RULES: StateRule[] = [
     key: "KY",
     name: "Kentucky",
     max: { speech: 65 },
-    rule: "At most 65 students for a speech-language pathologist in the public schools. The limit rises for one who supervises assistants.",
-    none: "Kentucky's caseload statute covers speech-language pathologists only. It gives no number for this service.",
+    rule: "At most 65 students for a speech-language pathologist who works five days a week. The limit is 52 for four days, 39 for three, 32 for two and a half, 26 for two and 13 for one. It rises for one who supervises assistants.",
+    none: "Kentucky's caseload statute and regulation cover speech-language pathologists only. They give no number for this service.",
     source: "KRS 334A.190",
     url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=31916",
+    also: { source: "201 KAR 17:038", url: "https://apps.legislature.ky.gov/law/kar/titles/201/017/038/" },
   },
   {
     key: "MI",
@@ -118,7 +106,7 @@ export const STATE_RULES: StateRule[] = [
     key: "NV",
     name: "Nevada",
     max: { speech: 50 },
-    rule: "At most 50 cases for speech and language therapy services. The state can approve an exception in writing.",
+    rule: "At most 50 cases for speech and language therapy. A district may go 10% over without state approval. Beyond that it needs written approval.",
     none: "Nevada's caseload rule gives no number for this service. Public agencies must report their physical and occupational therapy caseloads to the state every two years.",
     source: "NAC 388.150 and 388.297",
     url: "https://www.leg.state.nv.us/nac/nac-388.html",
@@ -127,9 +115,9 @@ export const STATE_RULES: StateRule[] = [
     key: "OH",
     name: "Ohio",
     max: { speech: 80, ot: 50, pt: 50, psych: 125 },
-    rule: "At most 80 school-age students for speech, 50 for occupational therapy, 50 for physical therapy and 125 for a school psychologist. Preschool limits are lower: 50, 40, 40 and 75. Speech is also 50 for students with multiple disabilities, autism, or hearing, orthopedic or other health impairments. The district must work out each provider's workload first.",
+    rule: "At most 80 school-age students with disabilities for speech, 50 for occupational therapy, 50 for physical therapy and 125 for a school psychologist. Preschool limits are lower: 50, 40, 40 and 75. Speech is also 50 for students with multiple disabilities, autism, or hearing, orthopedic or other health impairments. For speech and school psychology, a mix of preschool and school-age students is prorated. The district must work out each provider's workload first, and it can ask the state for a waiver.",
     none: "Ohio's rule gives no number for counseling. The district must still work out each provider's workload.",
-    source: "Ohio Adm. Code 3301-51-09(I)",
+    source: "Ohio Adm. Code 3301-51-09(I) and (K)",
     url: "https://codes.ohio.gov/ohio-administrative-code/rule-3301-51-09",
   },
   {
@@ -145,10 +133,11 @@ export const STATE_RULES: StateRule[] = [
     key: "VA",
     name: "Virginia",
     max: { speech: 68 },
-    rule: "At most 68 students on an itinerant speech-language caseload.",
+    rule: "At most 68 students on an itinerant speech-language caseload. The number drops in proportion to school time spent on administrative duties or on students without disabilities.",
     none: "Virginia's caseload table is set by disability. It gives no number for this service.",
     source: "8VAC20-81-340",
     url: "https://law.lis.virginia.gov/admincode/title8/agency20/chapter81/section340/",
+    also: { source: "8VAC20-81-40", url: "https://law.lis.virginia.gov/admincode/title8/agency20/chapter81/section40/" },
   },
 ];
 

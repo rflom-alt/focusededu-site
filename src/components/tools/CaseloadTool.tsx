@@ -5,7 +5,7 @@ import { createPortal, flushSync } from "react-dom";
 import { Copy, Printer } from "lucide-react";
 import { NumberField, SelectField, fmt, toNum } from "@/components/tools/Fields";
 import { trackOnce } from "@/lib/watch";
-import { EXAMPLE, SERVICES, STATES, caseload, serviceOf, type CaseloadInput, type Service, type StateKey } from "@/lib/tools/caseload";
+import { EXAMPLE, SERVICES, STATES, caseload, citesOf, serviceOf, type CaseloadInput, type Service, type StateKey } from "@/lib/tools/caseload";
 
 // Everything runs in the browser. The usage events below carry the tool's name only, never a typed value or a choice.
 const ID = "therapist-caseload";
@@ -14,8 +14,10 @@ const KEYS = ["individual", "group", "groupSize", "hours", "otherShare", "have",
 const EXAMPLE_NUMS = Object.fromEntries(KEYS.map((k) => [k, String(EXAMPLE[k] ?? "")])) as Nums;
 const EMPTY = Object.fromEntries(KEYS.map((k) => [k, ""])) as Nums;
 
-const hrs = (n: number) => `${fmt(n, 2)} ${fmt(n, 2) === "1" ? "hour" : "hours"}`;
-const people = (n: number) => `${fmt(n, 2)} full-time ${fmt(n, 2) === "1" ? "provider" : "providers"}`;
+// A real but tiny amount never reads as zero.
+const num = (n: number) => (n > 0 && n < 0.005 ? "less than 0.01" : fmt(n, 2));
+const hrs = (n: number) => `${num(n)} ${fmt(n, 2) === "1" ? "hour" : "hours"}`;
+const people = (n: number) => `${num(n)} full-time ${fmt(n, 2) === "1" ? "provider" : "providers"}`;
 
 export function CaseloadTool() {
   const [service, setService] = useState<Service>(EXAMPLE.service);
@@ -64,7 +66,7 @@ export function CaseloadTool() {
   const limitLine = !r?.rule ? "" : r.limit !== null ? r.rule.rule : r.groupLimit !== null && service === "speech" ? r.rule.rule : r.rule.none;
   const minLine =
     r?.minByLimit && r.limit !== null
-      ? `At ${r.limit} students each, your ${fmt(input.students ?? 0)} students need at least ${r.minByLimit} ${r.minByLimit === 1 ? who.one : who.many}.`
+      ? `At ${r.limit} students each, your ${fmt(input.students ?? 0)} students need at least ${r.minByLimit} ${r.minByLimit === 1 ? who.one : who.many}. This assumes each one works full time. A part-time provider may have a lower limit.`
       : "";
   const groupLine = r?.overGroup ? `Your groups of ${fmt(input.groupSize ?? 0, 1)} are over the limit of ${r.groupLimit}.` : "";
 
@@ -72,7 +74,7 @@ export function CaseloadTool() {
     ? [
         `Service time: ${hrs(r.serviceHours)} a week. Individual ${fmt(input.individual ?? 0, 2)} minutes, plus group ${fmt(input.group ?? 0, 2)} minutes${input.group ? ` ÷ ${fmt(input.groupSize ?? 0, 2)} students` : ""}, ÷ 60.`,
         `Time one provider has for services: ${hrs(r.directHours)} a week. ${fmt(input.hours ?? 0, 2)} hours, less ${fmt(input.otherShare ?? 0, 2)}% for other work.`,
-        `Providers needed: ${fmt(r.serviceHours, 2)} ÷ ${fmt(r.directHours, 2)} = ${fmt(r.needed, 2)}.`,
+        `Providers needed: ${num(r.serviceHours)} ÷ ${num(r.directHours)} = ${num(r.needed)}.`,
       ]
     : [];
 
@@ -82,9 +84,9 @@ export function CaseloadTool() {
         `Service: ${who.label}`,
         `Needed: ${people(r.needed)}`,
         gapLine,
-        r.uncovered !== null ? `Hours not covered each week: ${fmt(r.uncovered, 2)}` : "",
+        r.uncovered !== null ? `Hours not covered each week: ${num(r.uncovered)}` : "",
         ...steps,
-        r.rule ? `${limitLine.startsWith(r.rule.name) ? "" : `${r.rule.name}: `}${limitLine} (${r.rule.source}, ${r.rule.url})` : "",
+        r.rule ? `${limitLine.startsWith(r.rule.name) ? "" : `${r.rule.name}: `}${limitLine} (${citesOf(r.rule).map((c) => `${c.source}, ${c.url}`).join("; ")})` : "",
         minLine,
         groupLine,
       ].filter(Boolean)
@@ -127,11 +129,12 @@ export function CaseloadTool() {
                     </button>
                   )}
                 </div>
+                <p className="mt-3 text-[0.95rem] leading-snug text-slate-ink">One service at a time. Run the tool again for each other service.</p>
               </div>
               <SelectField label="Service" value={service} options={SERVICES} onChange={(v) => { touch(); setService(v); }} />
               <SelectField label="Your state" value={state} options={STATES} onChange={(v) => { touch(); setState(v); }} />
-              <NumberField label="Individual minutes a week, all students" suffix="minutes" value={n.individual} onChange={set("individual")} help="Add up the one-to-one minutes in every IEP." />
-              <NumberField label="Group minutes a week, all students" suffix="minutes" value={n.group} onChange={set("group")} help="Add up each student's group minutes. Three students at 30 minutes is 90." />
+              <NumberField label="Individual minutes a week, all students" suffix="minutes" value={n.individual} onChange={set("individual")} help="For the service you chose only. Add up its one-to-one minutes across the IEPs." />
+              <NumberField label="Group minutes a week, all students" suffix="minutes" value={n.group} onChange={set("group")} help="Same service. Add up each student's group minutes. Three students at 30 minutes is 90." />
               <NumberField label="Students in a usual group" suffix="students" value={n.groupSize} onChange={set("groupSize")} />
               <NumberField label="Students on this caseload (optional)" suffix="students" value={n.students} onChange={set("students")} help="Used only to check a state limit." />
               <NumberField label="Hours in one provider's week" suffix="hours" value={n.hours} onChange={set("hours")} />
@@ -152,7 +155,7 @@ export function CaseloadTool() {
                   <p className="mt-4 text-lg leading-relaxed text-white/80">{out.message}</p>
                 ) : (
                   <>
-                    <p className="mt-4 font-display text-3xl font-semibold leading-tight sm:text-4xl">{people(out.result.needed)}</p>
+                    <p className="mt-4 font-display text-3xl font-semibold leading-tight first-letter:uppercase sm:text-4xl">{people(out.result.needed)}</p>
                     <p className="mt-2 text-lg text-white/80">{gapLine}</p>
                     {!!out.result.uncovered && out.result.uncovered >= 0.005 && (
                       <p className="mt-4 rounded-xl bg-gold-400 px-4 py-3 font-semibold text-navy-950">{hrs(out.result.uncovered)} of services not covered each week</p>
@@ -175,9 +178,14 @@ export function CaseloadTool() {
                   <p>
                     {!limitLine.startsWith(r.rule.name) && <strong>{r.rule.name}. </strong>}
                     {limitLine}{" "}
-                    <a href={r.rule.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
-                      {r.rule.source}
-                    </a>
+                    {citesOf(r.rule).map((c, i) => (
+                      <span key={c.url}>
+                        {i > 0 && " and "}
+                        <a href={c.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+                          {c.source}
+                        </a>
+                      </span>
+                    ))}
                   </p>
                   {minLine && <p className="mt-2 font-semibold">{minLine}</p>}
                   {groupLine && <p className="mt-2 font-semibold text-gold-300">{groupLine}</p>}

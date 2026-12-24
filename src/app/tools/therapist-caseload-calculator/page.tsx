@@ -3,7 +3,7 @@ import Link from "@/components/AppLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { CaseloadTool } from "@/components/tools/CaseloadTool";
 import { Crumbs, DirectAnswer, Faq, LastChecked, NextStep, NoScriptNote, Section, Siblings, Sources, ToolSchema, type Qa, type Source } from "@/components/tools/ToolPage";
-import { STATE_RULES } from "@/lib/tools/caseload";
+import { STATE_RULES, citesOf } from "@/lib/tools/caseload";
 
 const PATH = "/tools/therapist-caseload-calculator";
 const NAME = "How many therapists does your caseload need?";
@@ -28,11 +28,11 @@ const FAQS: Qa[] = [
   },
   {
     q: "What is the caseload limit for a school speech-language pathologist?",
-    a: "It depends on the state. The limit is 65 in Pennsylvania (itinerant support), New York and Kentucky, 60 in Illinois, Michigan and South Carolina, 68 in Virginia (itinerant), 55 in Georgia (resource setting), 50 in Nevada and 80 school-age students in Ohio. The special education regulations of New Jersey, Delaware and Maryland set no number.",
+    a: "It depends on the state. The limit is 65 in Pennsylvania (itinerant support), New York and Kentucky (five-day week), 60 in Illinois, Michigan and South Carolina, 68 in Virginia (itinerant), 50 in Nevada, which allows 10% more without approval, and 80 school-age students with disabilities in Ohio. The special education regulations of New Jersey and Maryland set no number.",
   },
   {
     q: "Is there a limit for occupational or physical therapists?",
-    a: "Ohio sets one: 50 school-age students or 40 preschool students for each. The rules we read in the other states on this page give no caseload number for occupational or physical therapy.",
+    a: "Ohio sets one: 50 school-age or 40 preschool students with disabilities for each. The rules we read in the other states on this page give no caseload number for occupational or physical therapy.",
   },
   {
     q: "Does a national group recommend a caseload number?",
@@ -53,7 +53,7 @@ const FAQS: Qa[] = [
 ];
 
 const SOURCES: Source[] = [
-  ...STATE_RULES.map((s) => ({ name: `${s.name}: ${s.source}`, url: s.url, what: "Read 24 December 2026." })),
+  ...STATE_RULES.flatMap((s) => citesOf(s).map((c) => ({ name: `${s.name}: ${c.source}`, url: c.url, what: "Read 24 December 2026." }))),
   {
     name: "34 CFR 300.323, when IEPs must be in effect",
     url: "https://www.ecfr.gov/current/title-34/section-300.323",
@@ -101,7 +101,7 @@ export default function CaseloadPage() {
       </section>
 
       <Section id="how-h" title="How the tool works it out">
-        <p>The result uses only the numbers you type. The numbers it opens with are an example, not a standard.</p>
+        <p>Work out one service at a time. Speech minutes and occupational therapy minutes need different providers, so run the tool once for each. The result uses only the numbers you type. The numbers it opens with are an example, not a standard.</p>
         <ul className="list-disc space-y-2 pl-6">
           <li>
             <strong>Service hours a week</strong>{" "}= (individual minutes + group minutes ÷ students in a group) ÷ 60.
@@ -131,7 +131,7 @@ export default function CaseloadPage() {
           <li>37.5 hours less 40% = <strong>22.5 open hours</strong>{" "}for each provider.</li>
           <li>50 ÷ 22.5 = <strong>2.22 full-time providers needed</strong>. The district is 0.72 short.</li>
           <li>1.5 providers cover 33.75 hours, so <strong>16.25 hours a week are not covered</strong>.</li>
-          <li>At 65 students each, 90 students need <strong>at least 2 speech-language pathologists</strong>.</li>
+          <li>At 65 students each, 90 students need <strong>at least 2 speech-language pathologists</strong>, if each works full time.</li>
         </ul>
       </Section>
 
@@ -143,9 +143,14 @@ export default function CaseloadPage() {
               <h3 className="font-semibold text-navy-950">{s.name}</h3>
               <p className="mt-1">
                 {s.rule}{" "}
-                <a href={s.url} target="_blank" rel="noopener noreferrer">
-                  {s.source}
-                </a>
+                {citesOf(s).map((c, i) => (
+                  <span key={c.url}>
+                    {i > 0 && " and "}
+                    <a href={c.url} target="_blank" rel="noopener noreferrer">
+                      {c.source}
+                    </a>
+                  </span>
+                ))}
               </p>
             </li>
           ))}

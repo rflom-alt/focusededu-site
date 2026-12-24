@@ -4,7 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { vacancy, EXAMPLE as V } from "../src/lib/tools/vacancy.ts";
 import { grade, EXAMPLE as G } from "../src/lib/tools/grader.ts";
-import { caseload, EXAMPLE as C, SERVICES, type CaseloadInput } from "../src/lib/tools/caseload.ts";
+import { caseload, EXAMPLE as C, SERVICES, STATES, type CaseloadInput } from "../src/lib/tools/caseload.ts";
 
 test("vacancy worked example", () => {
   const r = vacancy(V);
@@ -108,8 +108,11 @@ test("caseload: state limits apply only to the service the rule names", () => {
   assert.equal(run({ service: "ot", state: "OH" }).limit, 50);
   assert.equal(run({ service: "psych", state: "OH" }).limit, 125);
   assert.equal(run({ service: "counseling", state: "OH" }).limit, null);
-  for (const state of ["NJ", "DE", "MD"] as const) for (const s of SERVICES) assert.equal(run({ state, service: s.key }).limit, null);
+  for (const state of ["NJ", "MD"] as const) for (const s of SERVICES) assert.equal(run({ state, service: s.key }).limit, null);
   assert.equal(run({ state: "other" }).rule, null);
+  for (const name of ["Delaware", "Georgia"]) assert.ok(!STATES.some((s) => s.label === name));
+  assert.equal(run({ state: "KY" }).limit, 65);
+  assert.equal(run({ state: "NV" }).limit, 50);
 });
 test("caseload: group limits", () => {
   assert.equal(run({ state: "NY", groupSize: 6 }).overGroup, true);

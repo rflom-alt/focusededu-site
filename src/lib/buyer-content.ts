@@ -28,6 +28,11 @@ export const buyerContent = {
       "/substitute-teacher-staffing",
     ],
     [
+      "School nurses",
+      "RNs and LPNs, and the paraprofessionals who work beside them.",
+      "/school-nurse-staffing",
+    ],
+    [
       "School-based behavioral support",
       "People for your student support team.",
       "/school-based-behavioral-health-staffing",

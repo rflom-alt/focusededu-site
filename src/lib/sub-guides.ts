@@ -21,9 +21,10 @@ export const CHECKED_LABEL = "December 22, 2026";
 export type CheckedOn = { iso: string; label: string };
 const DEC_23: CheckedOn = { iso: "2026-12-23", label: "December 23, 2026" };
 const DEC_24: CheckedOn = { iso: "2026-12-24", label: "December 24, 2026" };
+const DEC_28: CheckedOn = { iso: "2026-12-28", label: "December 28, 2026" };
 export const checkedOn = (guide: SubGuide): CheckedOn => guide.checked ?? { iso: CHECKED, label: CHECKED_LABEL };
 /** The hub changes whenever a guide is added, so it carries the newest date. */
-export const HUB_CHECKED: CheckedOn = DEC_24;
+export const HUB_CHECKED: CheckedOn = DEC_28;
 export const HUB_SLUG = "how-to-become-a-substitute-teacher";
 /** The day the first guides went on the site. A guide added later carries its own `published` date. */
 export const FIRST_PUBLISHED = "2026-12-22";
@@ -2417,6 +2418,75 @@ export const subGuides: SubGuide[] = [
       { label: "Mississippi Department of Education: Quick reference guide to school-related statutes (sections 37-9-14 and 37-9-17)", url: "https://www.mdek12.org/sites/default/files/quick-reference-guide-to-school-related-statutes-june_2024.pdf" },
     ],
   },
+  // ───────────────────────────── California ─────────────────────────────
+  {
+    slug: g("California"),
+    state: "California",
+    staffingSlug: s("California"),
+    checked: DEC_28,
+    published: "2026-12-28",
+    metaTitle: "How to Become a Substitute Teacher in California (2026)",
+    metaDescription:
+      "California's 30-Day substitute permit: bachelor's degree, no separate CBEST, Live Scan, $102.65 online, then a TB check. Day limits and the student route.",
+    credential: "CTC Emergency 30-Day Substitute Teaching Permit, or the Prospective Teachers or Career Substitute permit",
+    minEducation: "Bachelor's degree, or 90 semester units while enrolled at a four-year California college; a high school diploma plus work experience for career technical classes only",
+    answer:
+      "To become a substitute teacher in California you need a permit from the Commission on Teacher Credentialing (CTC), and most substitutes use the Emergency 30-Day Substitute Teaching Permit, which takes a bachelor's degree and fingerprint clearance. The degree also meets the state's basic skills requirement, so you do not need to take the CBEST as well. You apply online and pay $102.65, plus whatever the Live Scan operator charges for your fingerprints. If you are still in college with at least 90 semester units, there is a separate permit for you. Before you start, the school also needs a tuberculosis (TB) risk assessment. If you already hold a full California teaching credential, you can generally substitute on that.",
+    glance: [
+      { label: "Who issues it", value: "Commission on Teacher Credentialing (CTC)" },
+      { label: "Permits", value: "Emergency 30-Day Substitute Teaching Permit; Emergency Substitute Teaching Permit for Prospective Teachers (college students); Emergency Career Substitute Teaching Permit (three years of subbing); a separate 30-day permit for career technical education classes" },
+      { label: "Education", value: "30-Day and Career: bachelor's degree from a regionally accredited college. Prospective Teachers: 90 semester units and current enrollment at a four-year California college. Career technical classes only: high school diploma or equivalent and three years of related work experience" },
+      { label: "Basic skills", value: "Met by the bachelor's degree. Prospective Teachers applicants meet it another way, such as coursework, SAT or ACT scores, or the CBEST" },
+      { label: "Background check", value: "California Department of Justice and FBI fingerprint clearance, taken for CTC through Live Scan" },
+      { label: "Fees", value: "$100 application fee plus a $2.65 online service fee. Live Scan is extra and varies by operator; fingerprint cards from outside California are $49" },
+      { label: "Day limit", value: "30-Day permit: 30 days for any one teacher in a school year, 20 in a special education classroom" },
+      { label: "Valid for", value: "One year. A first permit's year starts when CTC or your employer receives the application; the 30-Day permit is renewed online" },
+      { label: "Apply at", value: "[CTC Online](https://www.ctc.ca.gov/aspiring-educators/apply/online-application/direct-submission/), or through a school district or county office of education" },
+    ],
+    steps: [
+      { title: "Pick the permit that fits you", body: "With a bachelor's degree, choose the Emergency 30-Day Substitute Teaching Permit. Still in college? Look at the Emergency Substitute Teaching Permit for Prospective Teachers. The name \"30-Day\" is about one classroom, not your whole year: CTC says you can substitute for the entire school year on it." },
+      { title: "Get your transcripts", body: "You need official transcripts that show your degree was conferred by a regionally accredited college or university. If you earned your degree outside the United States, you need an evaluation from an agency CTC approves instead." },
+      { title: "Get fingerprinted for CTC", body: "California residents fill in [Form 41-LS](https://docs.ctc.ca.gov/Document/Download/29865), take it to a Live Scan location and pay the operator. Prints taken for another agency, employer or state do not count. If you live outside California and cannot travel here for Live Scan, apply online first, then mail your fingerprint cards with the $49 fee. Order the cards from CTC first, because the Department of Justice accepts only the cardstock CTC provides." },
+      { title: "Apply and pay in CTC Online", body: "Create an account, choose the permit, upload your transcripts, answer the professional fitness questions and pay. Use your legal name everywhere, because your account, fingerprints and application have to match. CTC does not refund fees. You can also apply through an employer, and some county offices help: [Ventura County](https://www.vcoe.org/Credentialing/Substitute-Permits) will recommend you to CTC online." },
+      { title: "Apply to schools and complete their checks", body: "Give the school or county office your permit so it can register it. Expect to be fingerprinted a second time: CTC's prints are for your permit, and a district takes its own for employment. You also need a TB risk assessment from a health care provider, done within 60 days of hire and repeated every four years. You only need a TB test if the assessment finds a risk factor." },
+      { title: "Start subbing and count your days", body: "Keep a note of how many days you have covered for each teacher. The limits are cumulative, so days add up across the school year even when they are not in a row. The school has to keep a Statement of Need form on file to use you on a 30-Day permit." },
+    ],
+    sections: [
+      { heading: "How long you can sub in one California classroom", body: "On a 30-Day permit the limit is 30 days for any one teacher in a school year, or 20 in a special education classroom. There is no yearly cap, so you can move to another classroom and keep working. The Prospective Teachers permit has the same classroom limits plus a cap of 90 days in the school year. The Career Substitute permit allows 60 days for one teacher in general education and 20 in special education." },
+      { heading: "Substituting while you are still in college", body: "The Emergency Substitute Teaching Permit for Prospective Teachers needs at least 90 semester units, proof that you are enrolled now at a regionally accredited four-year California college or university, the basic skills requirement and fingerprint clearance. It lasts one year and can be renewed once, after you complete 15 more semester units. Ask the districts you want to work for whether they take it before you apply." },
+      { heading: "Longer assignments after three years of subbing", body: "The Emergency Career Substitute Teaching Permit is for people with a bachelor's degree and three consecutive years of at least 90 days a year of day-to-day subbing, right before you apply, in California districts that belong to the same consortium or county as the one requesting the permit. You apply through the district or county office, and its superintendent has to endorse you. From January 1, 2027, CTC can add an authorization to this permit. There is one for general education and one for special education, and each raises the limit to 70 days in one classroom only in its own setting. It takes at least five hours of professional development for that setting, an orientation and an assigned mentor, and the first renewal takes 30 more hours of professional development." },
+    ],
+    faqs: [
+      { q: "What are the requirements to be a substitute teacher in California?", a: "A CTC permit or credential, fingerprint clearance and a TB risk assessment. The usual permit is the Emergency 30-Day Substitute Teaching Permit, which takes a bachelor's degree from a regionally accredited college." },
+      { q: "Can I substitute teach in California without a bachelor's degree?", a: "Yes, in two cases. If you are in college, the Prospective Teachers permit takes 90 semester units and current enrollment at a four-year California college or university, and it limits you to 90 days in a school year. For career technical education classes only, a separate 30-day permit takes a high school diploma or equivalent and three years of related work experience." },
+      { q: "Do I need to pass the CBEST to be a substitute in California?", a: "Not if you have a bachelor's degree. Since June 29, 2024, a bachelor's or higher degree from a regionally accredited college meets the basic skills requirement. College students on the Prospective Teachers permit still have to meet it, and the CBEST is one of several ways." },
+      { q: "How much does a California substitute permit cost?", a: "$102.65 online: a $100 application fee and a $2.65 service fee. Live Scan is separate and the price depends on the operator. Fees are not refunded." },
+      { q: "How long does it take to get a California substitute permit?", a: "Live Scan results usually take 3 to 7 days once the Department of Justice has your prints, and sometimes much longer. CTC says online applications are typically processed within 50 business days if no extra background or fitness review is needed. The Los Angeles County Office of Education says first substitute permits may come much sooner. Fingerprint cards from outside California take about 10 to 12 weeks." },
+      { q: "How do I renew my 30-Day substitute permit?", a: "Renew it every year in CTC Online: answer the fitness questions and pay the fee. CTC says online renewals are typically processed within 10 business days. Renew before it expires and the new year starts when the old one ends. You do not need new fingerprints while the ones CTC holds are still valid." },
+      agencyFaq("California", "You still need your own CTC permit and TB risk assessment, and the same day limits apply in each classroom."),
+    ],
+    sources: [
+      { label: "CTC, Substitute Permits", url: "https://www.ctc.ca.gov/aspiring-educators/req-credentials/substitute/" },
+      { label: "CTC, Substitute Teaching Certification Options", url: "https://www.ctc.ca.gov/aspiring-educators/roadmap-to-teaching/substitute-teaching-cert-options/" },
+      { label: "CTC, Emergency 30-Day Substitute Teaching Permit (CL-505p)", url: "https://www.ctc.ca.gov/credentials/leaflets/cl-505p/" },
+      { label: "CTC, Emergency 30-Day Substitute Teaching Permit Checklist", url: "https://www.ctc.ca.gov/credentials/checklist-emergency-30-day-sub/" },
+      { label: "CTC, Emergency Substitute Teaching Permit for Prospective Teachers (CL-505d)", url: "https://www.ctc.ca.gov/credentials/leaflets/cl-505d/" },
+      { label: "CTC, Emergency Career Substitute Teaching Permit (CL-505b)", url: "https://www.ctc.ca.gov/credentials/leaflets/cl-505b/" },
+      { label: "CTC, Career Technical Education 30-Day Substitute Teaching Permit (CL-786)", url: "https://www.ctc.ca.gov/credentials/leaflets/cl-786/" },
+      { label: "CTC, Check Application Status (processing times)", url: "https://www.ctc.ca.gov/ctc-online-services-help/your-educator-account/check-application-status/" },
+      { label: "CTC, Substitute Teaching Assignments", url: "https://www.ctc.ca.gov/employers/assignment-resources/settings/substitute-teaching/" },
+      { label: "CTC, Basic Skills Requirement (CL-667)", url: "https://www.ctc.ca.gov/credentials/leaflets/cl-667/" },
+      { label: "CTC, Fee Schedule Information (CL-659)", url: "https://www.ctc.ca.gov/credentials/leaflets/cl-659/" },
+      { label: "CTC, Fees and Fingerprinting", url: "https://www.ctc.ca.gov/credentials/fees-and-fingerprinting/" },
+      { label: "CTC, Fingerprint FAQ", url: "https://www.ctc.ca.gov/credentials/fees-and-fingerprinting/faq/" },
+      { label: "CTC, Renew Your Document", url: "https://www.ctc.ca.gov/credentials/renew/" },
+      { label: "CTC, General Information Regarding Employment Issues (registering your permit)", url: "https://www.ctc.ca.gov/employers/tools-and-resources/general-employment-issues-info/" },
+      { label: "California Department of Public Health, School TB Risk Assessment Questionnaire (PDF)", url: "https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/School-Staff-Volunteer-TB-Risk-Assessment.pdf" },
+      { label: "Los Angeles County Public Health, California TB Screening Mandates (PDF)", url: "https://admin.publichealth.lacounty.gov/cms/docs/TBScreeningMandatesSchools.pdf" },
+      { label: "Los Angeles County Office of Education, How to submit your 30-Day permit online (PDF)", url: "https://lacoe.edu/content/dam/lacoeedu/documents/businessservices/sfs/dpis/certification/HOW%20TO%20SUBMIT%20YOUR%20INITIAL%2030%20DAY%20SUB%20PERMIT.pdf" },
+      { label: "Ventura County Office of Education, Substitute Permits", url: "https://www.vcoe.org/Credentialing/Substitute-Permits" },
+    ],
+  },
 ];
 
 export function getSubGuide(slug: string) {
@@ -2433,12 +2503,12 @@ export const subGuideHub = {
   slug: HUB_SLUG,
   metaTitle: "How to Become a Substitute Teacher: Requirements by State (2026)",
   metaDescription:
-    "How to become a substitute teacher in 48 states and DC: license or not, minimum education, background checks and where to apply, from official pages.",
+    "How to become a substitute teacher in 49 states and DC: license or not, minimum education, background checks and where to apply, from official pages.",
   h1: "How to Become a Substitute Teacher: Requirements by State",
   answer:
     "To become a substitute teacher you meet your state's minimum (in most states a high school diploma, some college credit or a bachelor's degree), usually pass a fingerprint background check, and either get a state substitute license or permit or, in states without one, meet the hiring district's own requirements. States fall into three groups: some license substitutes and let you apply yourself, some issue a permit only when a school employer requests it, and some leave substitute qualifications to each district.",
   groups: [
-    { heading: "States that license substitutes and let you apply", body: "Oregon, Washington, Kansas, Iowa, Kentucky, Arizona, Minnesota, Illinois, Wisconsin, Colorado, New Mexico, New Jersey, Missouri, Nevada, Nebraska, North Dakota and Wyoming issue substitute licenses, permits or certificates you apply for yourself (in New Mexico a superintendent also signs a verification form, and in New Jersey you name a sponsor). New Jersey, Missouri, Nevada, Nebraska, North Dakota and Wyoming do not require a bachelor's degree; Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota have an emergency or district-sponsored route for people without one." },
+    { heading: "States that license substitutes and let you apply", body: "California, Oregon, Washington, Kansas, Iowa, Kentucky, Arizona, Minnesota, Illinois, Wisconsin, Colorado, New Mexico, New Jersey, Missouri, Nevada, Nebraska, North Dakota and Wyoming issue substitute licenses, permits or certificates you apply for yourself (in New Mexico a superintendent also signs a verification form, and in New Jersey you name a sponsor). New Jersey, Missouri, Nevada, Nebraska, North Dakota and Wyoming do not require a bachelor's degree; Oregon, Washington, Kansas, Kentucky, Arizona and Minnesota have an emergency or district-sponsored route for people without one, and California has a permit for college students with 90 semester units." },
     { heading: "States where the employer requests the permit", body: "In Indiana, Alabama, Michigan, Pennsylvania, Connecticut, Ohio and West Virginia the school that hires you starts, requests, recommends or approves the substitute permit, license or waiver; you cannot get one on spec." },
     { heading: "States where districts set the rules", body: "Oklahoma, Arkansas, Florida, South Carolina, Maryland, Massachusetts (for under 90 consecutive days in one role), Texas, Louisiana, New York, Virginia, Utah, Montana, Idaho, Delaware (for under 12 consecutive weeks in one school), Georgia, North Carolina, Tennessee (up to 30 consecutive days for a teacher on leave), Mississippi, South Dakota, New Hampshire, Vermont, Rhode Island and Washington, DC have no state substitute credential for day-to-day work; the district or school decides within any state minimum, and state law covers background checks. Maine adds a state fingerprint clearance, and Hawaii's state department of education hires substitutes itself and asks for a training certificate." },
   ],

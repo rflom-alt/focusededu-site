@@ -152,6 +152,32 @@ const nextConfig: NextConfig = {
         destination: "/book-a-call",
         permanent: false,
       },
+      // Addresses with a stray number stuck on the end (/new-jersey-education-staffing-270, /request-staff-83).
+      // Search Console listed about 45 of them as 404s on 2026-12-28; none was ever a page here. Each goes to the
+      // page it names. Two or more letters must come before the number, so slugs ending "-k-12" are left alone.
+      {
+        source: "/:page([a-z0-9-]*[a-z]{2,})-:n(\\d{1,3})",
+        destination: "/:page",
+        permanent: true,
+      },
+      {
+        source: "/case-studies/:page([a-z0-9-]*[a-z]{2,})-:n(\\d{1,3})",
+        destination: "/case-studies/:page",
+        permanent: true,
+      },
+      {
+        source: "/blog/:page([a-z0-9-]*-2026)-:n(\\d{1,3})",
+        destination: "/blog/:page",
+        permanent: true,
+      },
+      // The old site's contact page.
+      { source: "/connect", destination: "/book-a-call", permanent: true },
+      // Renamed file: "outline" became "template".
+      {
+        source: "/downloads/school-board-proposal-outline-for-contracted-staffing.pdf",
+        destination: "/downloads/school-board-proposal-template-for-contracted-staffing.pdf",
+        permanent: true,
+      },
       // Common paths people type or old sites link to. None of these exist as
       // pages here, so without a redirect they 404; 308 passes any link equity
       // to the page that actually answers the visit.

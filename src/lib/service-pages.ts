@@ -2324,7 +2324,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
       },
       {
         q: "Do substitute agencies train substitutes for each district?",
-        a: "Ask each one. Some training is set by the state: Kansas's emergency substitute route can run through the Greenbush training modules, and Montana requires at least three hours of board-approved training for nonlicensed subs (see our [state-by-state substitute guide](/how-to-become-a-substitute-teacher)). Beyond that, ask what the agency screens for and how a sub learns your building's routines. FocusedEDU's screen probes classroom management under ambiguity and morning-of reliability, verified by calling prior schools, and only subs who pass the full screen can see your shifts.",
+        a: "Ask each one. Some training is set by the state: Kansas's emergency substitute route can run through the Greenbush training modules, and Montana requires at least three hours of board-approved training for nonlicensed subs (see our [state-by-state substitute guide](/how-to-become-a-substitute-teacher)). Some is set by the district: in Alaska, Kodiak Island asks for online training and an orientation (see [how to become a substitute teacher in Alaska](/how-to-become-a-substitute-teacher-alaska)). Beyond that, ask what the agency screens for and how a sub learns your building's routines. FocusedEDU's screen probes classroom management under ambiguity and morning-of reliability, verified by calling prior schools, and only subs who pass the full screen can see your shifts.",
       },
       {
         q: "I need substitute teachers now. How do we start?",

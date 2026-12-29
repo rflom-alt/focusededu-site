@@ -632,7 +632,7 @@ const corePages: ServicePage[] = [
     metaDescription: "Education staffing agency for K-12 schools nationwide: substitutes, special ed teachers, paras and therapists. How it works, what it costs, how to choose.",
     hero: "FocusedEDU is a K-12 education staffing agency for school districts and charter schools nationwide. One partner covers the whole building: at a single school we have staffed 13+ distinct role types, from bus drivers to certified teachers, and filled 120+ roles along the way.",
     photo: "/photography/educator-portrait.jpg",
-    updated: "2026-12-23",
+    updated: "2026-12-29",
     areaServed: [
       {
         type: "Country",
@@ -711,7 +711,7 @@ const corePages: ServicePage[] = [
       },
       {
         heading: "Which roles can an education staffing agency fill?",
-        body: "Read about each group of roles in detail:\n\n[Special education staffing](/special-education-staffing): certified special education teachers, for vacancies, leaves and caseload overflow.\n\n[Substitute teacher staffing](/substitute-teacher-staffing): daily and long-term substitutes, building subs and substitute paras.\n\n[Paraprofessional staffing](/paraprofessional-staffing): classroom aides, 1:1 aides and behavior support aides.\n\n[Related services staffing](/related-services-staffing): speech-language pathologists, occupational and physical therapists, and school psychologists.\n\n[School-based behavioral health staffing](/school-based-behavioral-health-staffing): BCBAs, RBTs and behavior technicians.\n\n[School nurse staffing](/school-nurse-staffing): school nurses, RNs and LPNs, for districts and charter schools.\n\nWe also staff general education teachers, support staff and bus drivers.",
+        body: "Read about each group of roles in detail:\n\n[Special education staffing](/special-education-staffing): certified special education teachers, for vacancies, leaves and caseload overflow.\n\n[Substitute teacher staffing](/substitute-teacher-staffing): daily and long-term substitutes, building subs and substitute paras.\n\n[Paraprofessional staffing](/paraprofessional-staffing): classroom aides, 1:1 aides and behavior support aides.\n\n[Related services staffing](/related-services-staffing): speech-language pathologists, occupational and physical therapists, and school psychologists.\n\n[School mental health staffing](/school-mental-health-staffing): school counselors, school psychologists and school social workers.\n\n[School-based behavioral health staffing](/school-based-behavioral-health-staffing): BCBAs, RBTs and behavior technicians.\n\n[School nurse staffing](/school-nurse-staffing): school nurses, RNs and LPNs, for districts and charter schools.\n\nWe also staff general education teachers, support staff and bus drivers.",
       },
       {
         heading: "How to choose an education staffing agency",
@@ -917,7 +917,7 @@ const corePages: ServicePage[] = [
       "Related services staffing for K-12 schools: school psychologists, SLPs, OTs, PTs and BCBAs, license-checked and cleared before you meet them.",
     hero: "SLPs, OTs, PTs, school psychologists, and BCBAs. Each one is license-checked and fully cleared before you meet them, and you make the final call on every hire.",
     photo: "/photography/hero-classroom.jpg",
-    updated: "2026-12-22",
+    updated: "2026-12-29",
     roles: [
       "SLPs",
       "OTs",
@@ -959,7 +959,7 @@ const corePages: ServicePage[] = [
 
 Districts often spread these clinicians across caseloads in many buildings. They deliver services push-in, in the classroom alongside teaching. Or they deliver them pull-out, in a therapy room. One rule shapes it all. Every IEP sets service minutes, and those minutes are a legal duty. Missed sessions turn into compensatory services. And evaluations run on legal timelines that do not bend for staffing gaps.
 
-A strong clinician runs the caseload as carefully as the therapy. Notes stay current. Minutes are delivered and logged. Evaluation reports hold up in an eligibility meeting. And the clinician works well with the teachers whose students they share. Someone who only fills the seat delivers sessions and leaves the district exposed on all the rest. Clinicians are one part of the team. For the teachers and paras who share their caseloads, see [special education staffing for school districts](/special-education-staffing).`,
+A strong clinician runs the caseload as carefully as the therapy. Notes stay current. Minutes are delivered and logged. Evaluation reports hold up in an eligibility meeting. And the clinician works well with the teachers whose students they share. Someone who only fills the seat delivers sessions and leaves the district exposed on all the rest. Clinicians are one part of the team. For the teachers and paras who share their caseloads, see [special education staffing for school districts](/special-education-staffing). For school psychologists alongside counselors and social workers, see [school mental health staffing](/school-mental-health-staffing).`,
       },
       {
         heading: "What are the best ways to recruit school therapists?",
@@ -1087,7 +1087,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     metaDescription: "BCBAs, RBTs, and behavior technicians for schools — certification-verified, fully cleared, and vetted by a firm founded by a former K-12 teacher.",
     hero: "BCBAs, RBTs, and behavior technicians for schools — certification-verified and fully cleared before you meet them, with your team making the final call on every hire.",
     photo: "/photography/about-classroom.jpg",
-    updated: "2026-12-23",
+    updated: "2026-12-29",
     roles: [
       "BCBAs",
       "RBTs",
@@ -1147,7 +1147,7 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
     sections: [
       {
         heading: "What is school-based behavioral health staffing?",
-        body: "School-based behavioral health staffing is how a school brings in the people who carry out behavior support: BCBAs who assess and write the plan, RBTs and behavior technicians who run it with the student, and the paraprofessionals who hold it together in class. FocusedEDU places all of them in districts and charter schools, checked and cleared before you meet them.\n\nFill the seats in order. A plan needs a BCBA before it needs a technician, because RBTs practice [under the direction and close supervision](https://www.bacb.com/rbt/) of a supervisor. If your open seat is a school psychologist, counselor or social worker, see [staffing school mental health roles](/blog/staffing-the-student-mental-health-crisis-counselors-psychologists-and-social-workers). For a side-by-side of what to ask each company, see [BCBA staffing for schools](/blog/bcba-staffing-for-schools-a-strategic-guide-for-2026).",
+        body: "School-based behavioral health staffing is how a school brings in the people who carry out behavior support: BCBAs who assess and write the plan, RBTs and behavior technicians who run it with the student, and the paraprofessionals who hold it together in class. FocusedEDU places all of them in districts and charter schools, checked and cleared before you meet them.\n\nFill the seats in order. A plan needs a BCBA before it needs a technician, because RBTs practice [under the direction and close supervision](https://www.bacb.com/rbt/) of a supervisor. If your open seat is a school psychologist, counselor or social worker, see [school mental health staffing](/school-mental-health-staffing). For a side-by-side of what to ask each company, see [BCBA staffing for schools](/blog/bcba-staffing-for-schools-a-strategic-guide-for-2026).",
       },
       {
         heading: "What BCBAs and RBTs actually do in a school",
@@ -1305,6 +1305,153 @@ FSG has staffed schools for 12 years from Wayne, Pennsylvania. Our founder, Robe
         label: "Best School Nurse Staffing Agencies",
         slug: "school-nurse-agencies",
         href: "https://www.focused-staffing.com/blog/best-school-nurse-staffing-agencies",
+      },
+    ],
+  },
+  {
+    slug: "school-mental-health-staffing",
+    eyebrow: "Education staffing",
+    h1: "School Mental Health Staffing for K-12 Districts",
+    metaTitle: "School Mental Health Staffing for K-12 Districts",
+    metaDescription:
+      "Staffing for school counselors, school psychologists and school social workers: who may do what, recommended caseloads, and which seat to fill first.",
+    hero: "FocusedEDU staffs school counselors, school psychologists and school social workers for K-12 schools. Each person is license-checked and cleared before you meet them, and your team makes the final call. This page helps you decide which of the three you need, and what to check before anyone starts.",
+    photo: "/photography/discovery-support.jpg",
+    photoAlt: "An adult and a student working through a notebook together at a desk",
+    updated: "2026-12-29",
+    roles: ["School counselors", "School psychologists", "School social workers"],
+    stats: [
+      { value: "½", label: "Automated credentialing cuts the usual time to hire about in half." },
+      { value: "120+", label: "Roles filled at one partner school, Odyssey Public Charter School in Wilmington, DE." },
+      { value: "800 hrs", label: "After 800 hours worked, converting a worker to your own staff is free." },
+      { value: "12 yrs", label: "Staffing K-12 schools, founded by a former classroom teacher." },
+    ],
+    steps: [
+      { n: "01", title: "Free 30-minute discovery call", body: "Tell us which seats are open, the buildings, the hours, and the evaluation dates or IEP minutes at risk. We note the license and state certificate each seat needs. No obligation." },
+      { n: "02", title: "We source, screen, and credential", body: "We recruit for your openings and interview each person. We verify the license and certificate for the role, and complete clearances and references." },
+      { n: "03", title: "You choose from a vetted shortlist", body: "Your team meets the candidates and makes the final call." },
+      { n: "04", title: "We stay through the placement", body: "We stay with you through onboarding and the whole placement. Anyone you want to keep can join your own staff, free after 800 hours worked." },
+    ],
+    verify: [
+      "State license and certificate checked for the exact role: counselor, psychologist or social worker.",
+      "Full criminal background check.",
+      "State-required clearances. In PA, that is Acts 34, 151, and 114, or the DE, NJ, or MD match.",
+      "TB test and vaccine records.",
+      "Reference checks with past schools and supervisors.",
+    ],
+    sections: [
+      {
+        heading: "What is the best staffing for school mental health?",
+        body: "The best staffing for school mental health is a team matched to the work that is waiting: a school psychologist for evaluations, a school social worker for home, attendance and family needs, and a school counselor for the support every student can use. If you can fill only one seat now, fill the one with a legal deadline behind it.\n\nThe three jobs overlap, but one person cannot always stand in for another. Your state's certificate rules decide who may do what, so check them before you post the job or call an agency.",
+      },
+    ],
+    richHtml: `<h2 id="who-does-what">Who does what: counselor, psychologist, social worker</h2>
+<div class="table-scroll"><table><thead><tr><th>The work</th><th>School counselor</th><th>School psychologist</th><th>School social worker</th></tr></thead><tbody>
+<tr><td>Everyday role</td><td>Runs the school counseling program: academic, career and social/emotional support for all students <span class="cite">(<a href="https://www.schoolcounselor.org/Standards-Positions/Position-Statements/ASCA-Position-Statements/The-School-Counselor-and-Student-Mental-Health" target="_blank" rel="noopener">ASCA</a>)</span></td><td>Tests students, explains the results, and helps staff plan for a student's needs <span class="cite">(<a href="https://www.law.cornell.edu/cfr/text/34/300.34" target="_blank" rel="noopener">34 CFR 300.34(c)(10)</a>)</span></td><td>Works with families on problems at home, at school and in the community, and brings in outside help <span class="cite">(34 CFR 300.34(c)(14))</span></td></tr>
+<tr><td>Special education evaluations</td><td>ASCA says school counselors do not diagnose. They can share what they know of the student</td><td>Gives and interprets the psychological and educational tests</td><td>Prepares the social or developmental history</td></tr>
+<tr><td>Counseling written into an IEP</td><td>Depends on your state. The federal rule lists guidance counselors, but ASCA says individual, IEP-mandated counseling is not appropriate for a school counselor</td><td>Named in the federal rule <span class="cite">(34 CFR 300.34(c)(2))</span></td><td>Named in the federal rule, for the child and the family</td></tr>
+<tr><td>Crisis work</td><td>Short-term counseling and crisis intervention <span class="cite">(ASCA)</span></td><td>Member of the school safety and crisis response team <span class="cite">(<a href="https://www.congress.gov/119/meeting/house/118317/documents/HHRG-119-ED00-20250604-SD003.pdf" target="_blank" rel="noopener">NASP white paper</a>)</span></td><td>Leader or member of the schoolwide safety team, which plans prevention <span class="cite">(<a href="https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Standards-for-School-Social-Work-Services" target="_blank" rel="noopener">NASW standards</a>)</span></td></tr>
+</tbody></table></div>
+<p>ASCA is the American School Counselor Association, NASP the National Association of School Psychologists, and NASW the National Association of Social Workers. Their statements are professional guidance. The federal rule and your state's rules are law.</p>
+<h3 id="school-based-therapist">Where does a school-based therapist fit?</h3>
+<p>"School-based therapist" is not one of the services the federal rule defines. It usually means a licensed clinician, often from a community clinic, who treats students at school. That is different work from the three school jobs. ASCA says school counselors give short-term counseling and help families find outside care when a student needs long-term therapy.</p>
+<p>A clinical license alone may not cover school duties. California, for example, lets districts use state-licensed people and agencies from the community, but someone who holds a pupil personnel services authorization must supervise their work in the school <span class="cite">(5 CCR 80049.1(c), quoted in <a href="https://www.cde.ca.gov/LS/mh/documents/telehealthguidance.docx" target="_blank" rel="noopener">California Department of Education guidance</a>)</span>.</p>
+<h2 id="state-rules">Who can legally do evaluations and IEP counseling?</h2>
+<p>Federal law sets the floor. Evaluation tests must be given by "trained and knowledgeable personnel" <span class="cite">(<a href="https://www.law.cornell.edu/cfr/text/34/300.304" target="_blank" rel="noopener">34 CFR 300.304(c)(1)(iv)</a>)</span>. That rule names no job title. States add the titles, and they do not agree. Four examples:</p>
+<div class="table-scroll"><table><thead><tr><th>State</th><th>What the state rule says</th></tr></thead><tbody>
+<tr><td>Pennsylvania</td><td>The group that reviews the evaluation must include a certified school psychologist when the child is evaluated for autism, emotional disturbance, intellectual disability, multiple disabilities, other health impairments, specific learning disability or traumatic brain injury <span class="cite">(<a href="https://www.law.cornell.edu/regulations/pennsylvania/22-Pa-Code-SS-14-123" target="_blank" rel="noopener">22 Pa. Code 14.123(a)</a>)</span></td></tr>
+<tr><td>New Jersey</td><td>The child study team includes a school psychologist, a learning disabilities teacher-consultant and a school social worker, and its members are district employees. A district may contract for additional teams. To cover a member's absence for a set period, it may contract with a clinic or agency approved by the Department of Education, an individual, or another district. IEP counseling by district staff must come from certified school psychologists, social workers or guidance counselors <span class="cite">(<a href="https://www.nj.gov/education/code/current/title6a/chap14.pdf" target="_blank" rel="noopener">N.J.A.C. 6A:14-3.1(b), 3.9(a)1 and 5.1(a)</a>)</span></td></tr>
+<tr><td>New York</td><td>A first evaluation includes an individual psychological evaluation, unless a school psychologist assesses a school-age student and decides it is not needed <span class="cite">(<a href="https://www.law.cornell.edu/regulations/new-york/8-NYCRR-200.4" target="_blank" rel="noopener">8 NYCRR 200.4(b)</a>)</span></td></tr>
+<tr><td>California</td><td>Among other duties, the school psychology credential covers psycho-educational assessments, psychological counseling and coordinating the response to crises. The school social work credential includes assessing home, school and community factors, counseling, case management and crisis intervention. The school counseling credential includes the counseling program, prevention and counseling services <span class="cite">(5 CCR 80049.1(a), quoted in the California guidance above)</span></td></tr>
+</tbody></table></div>
+<p>In another state, ask the department of education two things: which certificate this seat needs, and whether a contractor may hold it.</p>
+<h2 id="recommended-ratios">How many students should each one serve?</h2>
+<div class="table-scroll"><table><thead><tr><th>Role</th><th>Recommended</th><th>National average</th><th>For a district of 2,000 students</th></tr></thead><tbody>
+<tr><td>School counselor</td><td>250 students to 1</td><td>365 to 1 in 2025-26 <span class="cite">(<a href="https://www.schoolcounselor.org/About-School-Counseling/School-Counselor-Roles-Ratios" target="_blank" rel="noopener">ASCA</a>)</span></td><td>8 counselors</td></tr>
+<tr><td>School psychologist</td><td>500 students to 1</td><td>1,065 to 1 in 2023-24 <span class="cite">(<a href="https://www.congress.gov/119/meeting/house/118317/documents/HHRG-119-ED00-20250604-SD003.pdf" target="_blank" rel="noopener">NASP white paper</a>)</span></td><td>4 psychologists</td></tr>
+<tr><td>School social worker</td><td>250 students to 1, or 50 to 1 for students with more intensive needs <span class="cite">(School Social Work Association of America model, as given by the <a href="https://dpi.wi.gov/sspw/pupil-services/school-social-work" target="_blank" rel="noopener">Wisconsin Department of Public Instruction</a>)</span></td><td>We found no national count to cite</td><td>8 social workers</td></tr>
+</tbody></table></div>
+<p>These are recommendations from professional groups, not legal limits. The last column is our arithmetic: 2,000 divided by the recommended number. Use it to show your board the size of the gap, then plan seats from the work in front of you. To turn IEP counseling minutes into staff, use our <a href="/tools/therapist-caseload-calculator">therapist caseload calculator</a>.</p>
+<h2 id="which-seat-first">Which seat should you fill first?</h2>
+<div class="table-scroll"><table><thead><tr><th>What you see</th><th>Fill first</th><th>Why</th></tr></thead><tbody>
+<tr><td>Evaluations are close to their due dates</td><td>School psychologist</td><td>A first evaluation is due within 60 days of the parent's consent, or within your state's own time limit <span class="cite">(<a href="https://www.law.cornell.edu/cfr/text/34/300.301" target="_blank" rel="noopener">34 CFR 300.301(c)(1)</a>)</span></td></tr>
+<tr><td>IEP counseling sessions are being missed</td><td>The role your state allows and the IEP describes, often a social worker or psychologist</td><td>The service is owed to that student now</td></tr>
+<tr><td>Absences, housing or family trouble are behind what you see in class</td><td>School social worker</td><td>Family and community work is the center of the job</td></tr>
+<tr><td>Students have no one to go to, and referrals pile up</td><td>School counselor</td><td>The counselor serves every student and refers those who need more</td></tr>
+<tr><td>Behavior plans are missing or not followed</td><td>BCBA, then RBTs</td><td>This is a different team. See <a href="/school-based-behavioral-health-staffing">school-based behavioral health staffing</a></td></tr>
+</tbody></table></div>
+<p>If two rows fit, start with the one that has a date or an IEP attached. Then ask whether a part-time person or one shared between buildings can cover the second.</p>
+<h2 id="onsite-or-virtual">Onsite or virtual?</h2>
+<p>Choose onsite when the job depends on being in the building: crisis response, drop-in support, family meetings, classroom observation. Virtual can work for planned counseling sessions and meetings, if your state allows it and the school does its part. New Jersey allows virtual IEP services only when a student is confined out of school for a health condition or treatment, when the school or district is closed and running its remote program, or when a student must isolate or quarantine for at least five days <span class="cite">(<a href="https://www.nj.gov/education/code/current/title6a/chap14.pdf" target="_blank" rel="noopener">N.J.A.C. 6A:14-3.9(c)</a>)</span>. Settle these four points first:</p>
+<ul>
+<li><strong>A crisis plan.</strong> ASCA warns that helping a student who is considering suicide is harder online. The counselor has to know where the student is, keep them on the call, contact their parents or guardians and get help to them <span class="cite">(<a href="https://www.schoolcounselor.org/Standards-Positions/Position-Statements/ASCA-Position-Statements/The-School-Counselor-and-Virtual-School-Counseling" target="_blank" rel="noopener">ASCA on virtual counseling</a>)</span>. Name the adult in the building who responds.</li>
+<li><strong>A private room.</strong> California's guidance asks for a space that is inviting, private and sound resistant.</li>
+<li><strong>The right license.</strong> California requires its own license or registration for clinical social work, clinical counseling, educational psychology, and marriage and family therapy by telehealth with anyone located in the state <span class="cite">(16 CCR 1815.5(a), quoted in the same guidance)</span>. Someone who provides IEP services from another state must also be employed by a nonpublic, nonsectarian school or agency certified by the California Department of Education <span class="cite">(5 CCR 3051(a)(5), same guidance)</span>. Ask what your state requires.</li>
+<li><strong>Tests that allow it.</strong> Evaluation tests must be given the way the publisher instructs <span class="cite">(34 CFR 300.304(c)(1)(v))</span>. Ask which tests will be used and what the publisher says about remote testing.</li>
+</ul>
+<h2 id="questions-to-ask">Questions to ask any agency</h2>
+<ol>
+<li>Which state certificate does this person hold, for which role, and who checked it with the state?</li>
+<li>Has this person done this job in a school? For a psychologist, how many evaluations have they finished in one?</li>
+<li>Can a contractor hold this seat in our state, and does your agency need state approval to supply one?</li>
+<li>Who supervises the clinical work, and who does the person answer to in our building?</li>
+<li>What happens to open evaluations, notes and students if the person leaves mid-year?</li>
+<li>Will we meet the person before we decide?</li>
+<li>What are the terms if we want to hire them onto our own staff?</li>
+</ol>
+<p>Ask us the same questions.</p>
+<h2 id="before-the-start-date">What paperwork should you check before the start date?</h2>
+<ul>
+<li><strong>The state certificate for the exact role.</strong> Federal rules do not allow related services staff to work with certification or licensure requirements waived on an emergency, temporary or provisional basis <span class="cite">(<a href="https://www.law.cornell.edu/cfr/text/34/300.156" target="_blank" rel="noopener">34 CFR 300.156(b)(2)(ii)</a>)</span>.</li>
+<li><strong>Any clinical license the work needs,</strong> with its end date and state.</li>
+<li><strong>Background checks and child safety clearances</strong> your state requires for school staff.</li>
+<li><strong>A written handover:</strong> open evaluations with due dates, IEP minutes by student, and the building's crisis plan.</li>
+</ul>
+<p>Rules and ratios read on December 29, 2026. This is general information, not legal advice.</p>
+<h2 id="how-focusededu-works">How FocusedEDU works</h2>
+<p>We recruit, screen and set up interviews. You meet the candidates and make the call. Candidates are interviewed by people who know classrooms, and our founder is a former K-12 teacher. Our automated credentialing system tracks every license and clearance and flags anything close to its end date.</p>
+<p>Every placement is temp-to-perm. You see how a counselor, psychologist or social worker fits your students before you commit, and converting a worker to your own staff is free after 800 hours worked. At <a href="/case-studies/odyssey-charter-school">Odyssey Public Charter School</a> we filled 120+ roles, school psychologists among them.</p>
+<p>For one role in depth, read our guides to <a href="/blog/school-counselor-staffing-2026-guide-for-k-12-districts">school counselor staffing</a> and <a href="/blog/the-definitive-guide-to-partnering-with-a-school-social-worker-staffing-agency">choosing a school social worker agency</a>. For why these seats stay open, read <a href="/blog/staffing-the-student-mental-health-crisis-counselors-psychologists-and-social-workers">staffing the student mental health crisis</a>.</p>
+`,
+    faqs: [
+      {
+        q: "What is the best staffing for school-based mental health?",
+        a: "A team matched to the work: a school psychologist for evaluations, a school social worker for home and family needs, and a school counselor for support that reaches every student. Fill the seat with a legal deadline first. FocusedEDU staffs all three for K-12 schools, and your team meets each person and makes the final call.",
+      },
+      {
+        q: "Should we hire a school counselor, a school psychologist or a school social worker first?",
+        a: "Start with what is overdue. Evaluations near their due dates point to a school psychologist. Attendance, housing or family needs point to a school social worker. If students have no one to go to, start with a school counselor. For missed IEP counseling, check which roles your state allows.",
+      },
+      {
+        q: "Can a school counselor provide the counseling written into an IEP?",
+        a: "It depends on the state, and the profession advises against it. The federal rule lists guidance counselors among the people who may provide counseling services (34 CFR 300.34(c)(2)), and New Jersey allows it for certified guidance counselors on district staff. The American School Counselor Association says individual, IEP-mandated counseling is not appropriate for a school counselor to provide. Many districts will want a school social worker or psychologist for that work.",
+      },
+      {
+        q: "Who can do special education evaluations?",
+        a: "Federal rules ask for trained and knowledgeable personnel, and states add the job titles. In Pennsylvania, a certified school psychologist must be in the group that reviews the evaluation for seven disability categories, including autism and specific learning disability. A school social worker often prepares the social history. Check your own state's rule.",
+      },
+      {
+        q: "What are the recommended caseloads?",
+        a: "The recommended numbers are 250 students for each school counselor, 500 for each school psychologist, and 250 for each school social worker, or 50 when students have more intensive needs. They come from professional associations and are not legal limits.",
+      },
+      {
+        q: "Is a school-based therapist the same as a school counselor?",
+        a: "No. A school-based therapist is usually a licensed clinician who treats students at school, often through a community clinic. A school counselor runs the counseling program for all students, gives short-term counseling, and refers students who need long-term therapy.",
+      },
+      {
+        q: "Can we hire a contract counselor, psychologist or social worker onto our own staff?",
+        a: "Yes. With FocusedEDU every placement is temp-to-perm, and converting a worker to your own staff is free after 800 hours worked.",
+      },
+    ],
+    related: [
+      { label: "Related Services Staffing", slug: "related-services-staffing" },
+      { label: "School-Based Behavioral Health Staffing", slug: "school-based-behavioral-health-staffing" },
+      { label: "School Nurse Staffing", slug: "school-nurse-staffing" },
+      { label: "Special Education Staffing", slug: "special-education-staffing" },
+      {
+        label: "School Psychologist Staffing: In-Depth Guide",
+        slug: "school-psych-guide",
+        href: "https://www.focused-staffing.com/school-psychologist-staffing",
       },
     ],
   },

@@ -51,7 +51,7 @@ export const CASELOAD = tool("/tools/therapist-caseload-calculator");
 export const BRIEF = tool("/briefing");
 
 /** Service pages whose reader staffs therapists: their tool block also carries the caseload calculator. */
-export const CASELOAD_LINK_SLUGS = ["related-services-staffing", "special-education-staffing", "school-based-behavioral-health-staffing"];
+export const CASELOAD_LINK_SLUGS = ["related-services-staffing", "special-education-staffing", "school-based-behavioral-health-staffing", "school-mental-health-staffing"];
 export const CASELOAD_DAY = "2026-12-24";
 
 export const TOOLS_HUB = { path: "/tools", name: "Tools for school leaders" };

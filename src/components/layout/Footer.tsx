@@ -11,6 +11,7 @@ const STAFFING = [
   { label: "Paraprofessional staffing", href: "/paraprofessional-staffing" },
   { label: "Related services staffing", href: "/related-services-staffing" },
   { label: "School nurse staffing", href: "/school-nurse-staffing" },
+  { label: "School mental health staffing", href: "/school-mental-health-staffing" },
   { label: "School behavioral health staffing", href: "/school-based-behavioral-health-staffing" },
 ];
 

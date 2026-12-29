@@ -33,6 +33,11 @@ export const buyerContent = {
       "/school-nurse-staffing",
     ],
     [
+      "School mental health",
+      "School counselors, psychologists and social workers.",
+      "/school-mental-health-staffing",
+    ],
+    [
       "School-based behavioral support",
       "People for your student support team.",
       "/school-based-behavioral-health-staffing",

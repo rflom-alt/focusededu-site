@@ -24,7 +24,7 @@ const keyFindings = [
   { id: "certified-teacher-hiring", stat: "74%", label: "of public schools struggled to hire fully certified teachers for 2024-25", src: "NCES" },
   { id: "unfilled-positions", stat: "1 in 8", label: "teaching positions nationwide are unfilled or held by an uncertified teacher", src: "Learning Policy Institute" },
   { id: "esser-expiration", stat: "~$190B", label: "in federal ESSER relief — about half of it funding staff — has now expired", src: "CBPP" },
-  { id: "counselor-ratio", stat: "372:1", label: "students per school counselor, far above the recommended 250:1", src: "ASCA" },
+  { id: "counselor-ratio", stat: "372:1", label: "students per school counselor in 2024-25, far above the recommended 250:1", src: "ASCA" },
 ];
 
 const REPORT_SCHEMA = {

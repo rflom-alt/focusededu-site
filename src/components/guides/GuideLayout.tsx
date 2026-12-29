@@ -59,6 +59,7 @@ export function GuideLayout({ guide, more }: { guide: Guide; more: HubLink[] }) 
         temporalCoverage: guide.dataset.temporalCoverage,
         spatialCoverage: "United States",
         isAccessibleForFree: true,
+        license: `${guideSite.url}/terms`,
         creator: guideSite.publisher,
         isBasedOn: guide.dataset.isBasedOn,
         dateModified: guide.updated,

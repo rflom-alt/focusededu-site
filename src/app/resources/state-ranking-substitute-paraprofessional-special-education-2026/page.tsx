@@ -79,6 +79,8 @@ const DATASET_SCHEMA = {
   datePublished: RANKING_PUBLISHED,
   dateModified: RANKING_PUBLISHED,
   isAccessibleForFree: true,
+  // The reuse terms are stated in the "Download and cite" section.
+  license: RANKING_URL + "#cite",
   inLanguage: "en-US",
   creator: { "@type": "Organization", name: "FocusedEDU", legalName: "Focused Staffing Group", url: "https://www.focusedu-staffing.com" },
   spatialCoverage: { "@type": "Place", name: "United States (50 states and the District of Columbia)" },

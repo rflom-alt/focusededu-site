@@ -379,7 +379,7 @@ Last checked: 28 November 2026.
 Question: what should a substitute teacher request form include?
 Answer: the date, start and end times, school, room, grade and subject, who to report to, where the lesson plans are, any duties, and a phone number for the answer. Leave out the reason for the absence, student names and health details.
 Files, with no sign-up: request form in Word (${SITE}/downloads/substitute-teacher-request-form.docx), teacher absence form in Word (${SITE}/downloads/teacher-absence-form.docx), tracker in Excel, also for Google Sheets (${SITE}/downloads/substitute-teacher-tracker.xlsx).
-Tracker method: fill rate = days filled by a substitute / days that needed one. A day covered by the school's own staff counts as needed but not filled; cancelled and open days are left out.
+Tracker method: fill rate = days filled by a substitute / days that needed one. A half day counts as 0.5. A day covered by the school's own staff counts as needed but not filled; cancelled and open days are left out.
 
 ## How many therapists does your caseload need? (${SITE}/tools/therapist-caseload-calculator)
 Question: how many speech, OT, PT, counseling or school psychology providers do a school's IEPs need?

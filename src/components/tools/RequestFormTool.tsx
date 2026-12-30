@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createPortal, flushSync } from "react-dom";
-import { Copy, Printer } from "lucide-react";
+import { ArrowDown, Copy, Printer } from "lucide-react";
 import { track, trackOnce } from "@/lib/watch";
 import {
-  ABSENCE_TYPES, EMPTY_FORM, EXAMPLE_FORM, LENGTHS, POSITIONS, clock, dateLine, emailText, isBlank, missing, problems, smsText,
+  ABSENCE_TYPES, EMPTY_FORM, EXAMPLE_FORM, LENGTHS, POSITIONS, clock, dateLine, emailText, isBlank, missing, positionOf, problems, schoolDays, schoolDaysLine, smsText,
   type Field, type FormKind, type FormValues,
 } from "@/lib/tools/request-form";
 
@@ -14,10 +14,10 @@ import {
 const ID = "substitute-request-form";
 const KINDS: { key: FormKind; label: string; who: string }[] = [
   { key: "request", label: "Substitute request", who: "From the office to your substitutes or your agency. It never shows the type of absence." },
-  { key: "absence", label: "Teacher absence", who: "From the teacher to the office. Switch to Substitute request and the details carry over." },
+  { key: "absence", label: "Teacher absence", who: "From the teacher to the office. Switch to Substitute request and the details carry over, except your note under “Anything else they need to know”." },
 ];
 
-const CONTROL = "mt-1.5 h-11 w-full min-w-0 rounded-xl border border-cloud bg-white px-3 text-base text-navy-950 outline-none transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/30";
+const CONTROL = "mt-1.5 max-lg:scroll-mb-24 h-11 w-full min-w-0 rounded-xl border border-cloud bg-white px-3 text-base text-navy-950 outline-none transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/30";
 
 export function RequestFormTool() {
   const [kind, setKind] = useState<FormKind>("request");
@@ -25,6 +25,16 @@ export function RequestFormTool() {
   const [as, setAs] = useState<"email" | "text">("email");
   const [copied, setCopied] = useState<"" | "done" | "failed">("");
   const [printing, setPrinting] = useState(false);
+  // The note belongs to one form. The other form's note waits here, so a teacher's note never lands in a request.
+  const [otherNote, setOtherNote] = useState("");
+  const panel = useRef<HTMLDivElement>(null);
+  const messageBox = useRef<HTMLParagraphElement>(null);
+  const [messageInView, setMessageInView] = useState(false);
+  useEffect(() => {
+    const watch = new IntersectionObserver(([e]) => setMessageInView(e.isIntersecting), { rootMargin: "-72px 0px 0px" });
+    if (messageBox.current) watch.observe(messageBox.current);
+    return () => watch.disconnect();
+  }, []);
 
   const blank = isBlank(v);
   const shown = blank ? EXAMPLE_FORM : v;
@@ -32,11 +42,27 @@ export function RequestFormTool() {
   const message = as === "email" ? `Subject: ${mail.subject}\n\n${mail.body}` : smsText(kind, shown);
   const wrong = problems(v);
   const left = blank ? [] : missing(kind, v);
+  const days = blank ? 0 : schoolDays(v);
 
   const set = (k: Field) => (value: string) => {
     trackOnce("tool_start", { tool: ID });
     setCopied("");
-    setV((all) => ({ ...all, [k]: value }));
+    setV((all) => ({ ...all, [k]: value, ...(k === "position" ? { otherPosition: "" } : {}) }));
+  };
+  const change = (to: FormKind) => {
+    setKind(to);
+    setCopied("");
+    setOtherNote(v.notes);
+    setV({ ...v, notes: otherNote });
+  };
+  const clear = () => {
+    setV(EMPTY_FORM);
+    setOtherNote("");
+    setCopied("");
+  };
+  const showMessage = () => {
+    panel.current?.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    panel.current?.focus({ preventScroll: true });
   };
   const copy = async () => {
     try {
@@ -83,18 +109,22 @@ export function RequestFormTool() {
   const half = "col-span-3";
   const third = "col-span-3 sm:col-span-2";
   const request = kind === "request";
+  const other = v.position === "Other";
+  const notices = wrong.map((w) => (
+    <p key={w} className="rounded-xl bg-gold-300 px-4 py-2.5 text-sm font-semibold text-navy-950">Check this: {w}</p>
+  ));
   const quiet = "inline-flex h-11 items-center gap-2 rounded-full border border-white/30 px-5 text-sm font-semibold text-white transition hover:border-teal-300";
 
   return (
     <div id="tool" className="scroll-mt-28 overflow-clip rounded-3xl border border-cloud bg-white shadow-[0_40px_80px_-50px_rgba(6,10,31,0.35)]">
       <div className="grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.9fr)]">
-        <div data-tool-inputs className="px-5 py-6 sm:px-8 sm:py-7">
+        <div data-tool-inputs className="px-5 pt-6 sm:px-8 sm:pt-7 lg:pb-7">
           <fieldset>
             <legend className="sr-only">Which form?</legend>
             <div className="inline-flex max-w-full rounded-full bg-mist p-1">
               {KINDS.map((k) => (
                 <label key={k.key} className={`cursor-pointer whitespace-nowrap rounded-full px-2.5 py-2 text-[0.8rem] font-semibold transition sm:text-sm has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-teal-600 sm:px-5 ${kind === k.key ? "bg-navy-950 text-white" : "text-navy-950 hover:bg-cloud"}`}>
-                  <input type="radio" name="form-kind" className="sr-only" checked={kind === k.key} onChange={() => { setKind(k.key); setCopied(""); }} />
+                  <input type="radio" name="form-kind" className="sr-only" checked={kind === k.key} onChange={() => change(k.key)} />
                   {k.label}
                 </label>
               ))}
@@ -109,13 +139,16 @@ export function RequestFormTool() {
             {!request && pick("type", "Type of absence", half, ABSENCE_TYPES, "Choose one")}
             {text("first", request ? "First day needed" : "First day out", third, day)}
             {text("last", "Last day", third, day)}
-            {pick("length", "Length of day", "col-span-6 sm:col-span-2", LENGTHS)}
+            {pick("length", "Length of day", "col-span-6 sm:col-span-2", LENGTHS, "Choose one")}
             {text("school", "School or building", "col-span-6 sm:col-span-2")}
             {text("start", "Start time", third, { type: "time" })}
             {text("end", "End time", third, { type: "time" })}
             {pick("position", request ? "Position needed" : "Your position", "col-span-6 sm:col-span-2", POSITIONS)}
-            {text("grade", "Grade and subject", "col-span-4 sm:col-span-3")}
-            {text("room", "Room", "col-span-2 sm:col-span-1")}
+            {other && text("otherPosition", "Which position?", "col-span-6 sm:col-span-4", { placeholder: "School nurse" })}
+            {/* On a phone the message panel is far below, so the notices also show here. */}
+            {wrong.length > 0 && <div className="col-span-6 -mt-1 space-y-2 lg:hidden">{notices}</div>}
+            {text("grade", "Grade and subject", `col-span-4 ${other ? "" : "sm:col-span-3"}`)}
+            {text("room", "Room", `col-span-2 ${other ? "" : "sm:col-span-1"}`)}
             {request && text("out", "Who is out", "col-span-6 sm:col-span-3")}
             {request && text("report", "Report to (person and place)", "col-span-6 sm:col-span-3")}
             {!request && pick("needSub", "Is a substitute needed?", "col-span-6 sm:col-span-3", ["Yes", "No"])}
@@ -128,14 +161,22 @@ export function RequestFormTool() {
             {request && text("email", "Email", half, { type: "email" })}
           </div>
           {!blank && (
-            <button type="button" onClick={() => { setV(EMPTY_FORM); setCopied(""); }} className="mt-5 text-sm font-semibold text-teal-700 underline underline-offset-2">
+            <button type="button" onClick={clear} className="mt-5 text-sm font-semibold text-teal-700 underline underline-offset-2">
               Clear the form
             </button>
           )}
+          {/* Phones and tablets: the message is below the form. This bar keeps its own space at the end of the form, so
+              it never sits over the message, the page below or the last field. */}
+          <div data-see-message className={`sticky bottom-0 z-10 -mx-5 mt-4 border-t border-cloud bg-white px-5 py-3 sm:-mx-8 sm:px-8 lg:hidden ${blank || messageInView ? "invisible" : ""}`}>
+            <button type="button" onClick={showMessage} className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-teal-500 px-5 text-sm font-semibold text-navy-950">
+              See your message <ArrowDown className="size-4" strokeWidth={2} aria-hidden />
+            </button>
+          </div>
         </div>
 
-        <div className="bg-navy-950 text-white">
-          <div className="px-5 py-6 sm:px-8 sm:py-7 lg:sticky lg:top-24">
+        {/* On a wide screen the message is a card that stays beside the fields as the form scrolls. */}
+        <div className="text-white lg:py-4 lg:pr-4">
+          <div ref={panel} tabIndex={-1} className="bg-navy-950 px-5 py-6 outline-none sm:px-8 sm:py-7 lg:sticky lg:top-24 lg:rounded-2xl lg:px-6 lg:py-6">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-teal-300">{blank ? "Example message" : "Your message"}</h2>
               <fieldset className="inline-flex rounded-full bg-white/10 p-1">
@@ -148,11 +189,14 @@ export function RequestFormTool() {
                 ))}
               </fieldset>
             </div>
-            <p data-message className="mt-4 whitespace-pre-line break-words rounded-2xl bg-white/[0.07] p-4 text-[0.95rem] leading-relaxed text-white/90">{message}</p>
+            <p ref={messageBox} data-message className="mt-4 whitespace-pre-line break-words rounded-2xl bg-white/[0.07] p-4 text-[0.95rem] leading-relaxed text-white/90">{message}</p>
             <div aria-live="polite">
-              {wrong.map((w) => (
-                <p key={w} className="mt-3 rounded-xl bg-gold-300 px-4 py-2.5 text-sm font-semibold text-navy-950">Check this: {w}</p>
-              ))}
+              {wrong.length > 0 && <div className="mt-3 space-y-2">{notices}</div>}
+              {days > 0 && (
+                <p className="mt-3 text-sm leading-relaxed text-white/80">
+                  Counted Monday to Friday: {days} {days === 1 ? "day" : "days"}. If one is a holiday, say so under &ldquo;Anything else they need to know&rdquo;.
+                </p>
+              )}
               {left.length > 0 && (
                 <p className="mt-3 text-sm leading-relaxed text-white/80">
                   <span className="font-semibold text-white">{request ? "A sub will ask for: " : "Still to add: "}</span>
@@ -213,6 +257,7 @@ function Sheet({ kind, v, blank }: { kind: FormKind; v: FormValues; blank: boole
     </section>
   );
   const date = (iso: string) => dateLine({ ...EMPTY_FORM, first: iso });
+  const other = positionOf(v) && v.position === "Other" ? `Other: ${positionOf(v)}` : "Other";
   // A choice nobody made prints unticked.
   const chose = (x: string) => (blank ? "" : x);
   return (
@@ -220,19 +265,19 @@ function Sheet({ kind, v, blank }: { kind: FormKind; v: FormValues; blank: boole
       <style>{`@media print{@page{size:letter;margin:0.5in}body>*:not([data-print-sheet]){display:none!important}html,body{background:#fff!important}body>[data-print-sheet]{display:block!important;color:#000;font-family:Arial,Helvetica,sans-serif}}`}</style>
       <h1 style={{ fontSize: 23, fontWeight: 700, margin: 0 }}>{request ? "Substitute teacher request form" : "Teacher absence form"}</h1>
       {!request && part("About you", <>
-        {box("Name", v.out, 5)}{box("Position", chose(v.position), 4)}{box("Room", v.room, 3)}
+        {box("Name", v.out, 5)}{box("Position", chose(positionOf(v)), 4)}{box("Room", v.room, 3)}
         {box("School or building", v.school, 7)}{box("Grade and subject", v.grade, 5)}
       </>)}
       {part("When", <>
         {request && box("School or building", v.school, 8)}
         {request && box("Date of this request", "", 4)}
-        {box(request ? "First day needed" : "First day out", date(v.first), 3)}{box("Last day", date(v.last || v.first), 3)}
+        {box(request ? "First day needed" : "First day out", date(v.first), 3)}{box("Last day", [date(v.last || v.first), schoolDaysLine(v)].filter(Boolean).join("\n"), 3)}
         {box("Start time", clock(v.start), 3)}{box("End time", clock(v.end), 3)}
         {ticks("Length of day", LENGTHS, chose(v.length))}
         {!request && ticks("Type of absence", ABSENCE_TYPES, v.type)}
       </>)}
       {request ? part("The assignment", <>
-        {ticks("Position needed", POSITIONS, chose(v.position))}
+        {ticks("Position needed", [...POSITIONS.slice(0, -1), other], v.position === "Other" ? other : chose(v.position))}
         {box("Who is out", v.out, 6)}{box("Grade and subject", v.grade, 4)}{box("Room", v.room, 2)}
         {box("Duties that day", v.duties, 12, true)}
       </>) : part("Covering your classes", <>

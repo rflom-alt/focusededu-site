@@ -42,7 +42,7 @@ const FAQS: Qa[] = [
   },
   {
     q: "How does the tracker work out the fill rate?",
-    a: "It divides the days filled by a substitute by the days that needed one. A day your own staff covered counts as needed but not filled. Cancelled days and days still open are left out.",
+    a: "It divides the days filled by a substitute by the days that needed one. A half day counts as 0.5, so a morning and an afternoon that are both filled make one day needed and one day filled. A day your own staff covered counts as needed but not filled. Cancelled days and days still open are left out.",
   },
   {
     q: "Does the tracker work in Google Sheets?",
@@ -105,7 +105,7 @@ export default function RequestFormPage() {
           <div className="max-w-3xl">
             <h2 id="tracker-h" className="font-display text-3xl font-semibold leading-tight text-navy-950">Substitute teacher tracker for Excel and Google Sheets</h2>
             <p className="mt-4 text-lg leading-relaxed text-slate-ink">
-              Log one row for each person out, each day. The formulas do the counting. An instructions tab shows example rows.
+              Log one row for each person out, each day. If two people split the day, log each half on its own row. The formulas do the counting, and a half day counts as 0.5. An instructions tab shows example rows.
             </p>
             <a href={FILES.tracker.href} download className="mt-6 inline-flex h-12 items-center gap-2 rounded-full bg-teal-500 px-6 font-semibold text-navy-950 transition hover:bg-teal-400">
               <Download className="size-5" strokeWidth={2} aria-hidden /> Download the tracker
@@ -114,7 +114,7 @@ export default function RequestFormPage() {
           <TrackerShot
             src="/tools/substitute-tracker-request-log.webp"
             width={1700}
-            height={403}
+            height={396}
             sizes="(min-width: 1280px) 75rem, 60rem"
             alt="The Request log tab: one row for each absence with date, building, who is out, position, room, length of day, date requested, status and substitute."
             caption="The request log. Building, position, length of day, status and substitute are dropdowns."
@@ -125,7 +125,7 @@ export default function RequestFormPage() {
             <TrackerShot
               src="/tools/substitute-tracker-fill-rate.webp"
               width={1770}
-              height={1170}
+              height={1150}
               sizes="(min-width: 1024px) 45rem, 40rem"
               alt="The Fill rate tab: days that needed a sub, filled, covered by staff and not covered for each month, with the fill rate and a chart."
               caption="The fill rate tab. Both pictures use made-up rows. Yours starts empty."
@@ -146,14 +146,14 @@ export default function RequestFormPage() {
 
       <Section id="nobody-h" title="When nobody accepts the day">
         <ol className="list-decimal space-y-3 pl-6 marker:font-semibold marker:text-teal-700">
-          <li><strong>Split it.</strong> Offer the morning and the afternoon as two requests. Some substitutes can only take half a day.</li>
+          <li><strong>Split it.</strong> Offer the morning and the afternoon as two requests, and log them as two rows. Some substitutes can only take half a day.</li>
           <li><strong>Ask wider.</strong> Send the same message to your building substitutes and your agency at once, with a time to answer by.</li>
           <li><strong>Cover it by period.</strong> Share the periods among several people so no one loses a whole day of planning. Cover special education rooms first.</li>
           <li><strong>Log it as covered by staff.</strong> If you mark it filled, your fill rate hides the days your own teachers gave up.</li>
         </ol>
         <p>
           Asking early helps most. In{" "}
-          <a href={FRONTLINE} target="_blank" rel="noopener noreferrer">Frontline Education&rsquo;s data</a>, absences entered more than three days ahead were filled over 90% of the time. With a day or less, it was 74% or lower.
+          <a href={FRONTLINE} target="_blank" rel="noopener noreferrer">Frontline Education&rsquo;s 2016 data</a>, absences entered more than three days ahead were filled over 90% of the time. With a day or less, it was 74% or lower.
         </p>
         <p>
           Have a month of numbers? <Link href={GRADER.path}>Grade your substitute coverage</Link> from A to F.

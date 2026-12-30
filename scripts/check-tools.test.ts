@@ -4,7 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { vacancy, EXAMPLE as V } from "../src/lib/tools/vacancy.ts";
 import { grade, EXAMPLE as G } from "../src/lib/tools/grader.ts";
-import { EMPTY_FORM, EXAMPLE_FORM, clock, dateLine, emailText, isBlank, missing, problems, smsText } from "../src/lib/tools/request-form.ts";
+import { EMPTY_FORM, EXAMPLE_FORM, clock, dateLine, emailText, isBlank, missing, problems, schoolDays, smsText, todayIso } from "../src/lib/tools/request-form.ts";
 import { caseload, EXAMPLE as C, SERVICES, STATES, type CaseloadInput } from "../src/lib/tools/caseload.ts";
 
 test("vacancy worked example", () => {
@@ -134,6 +134,7 @@ test("grader: says so when a typed number is capped, and one sub is singular", (
   assert.doesNotMatch(grade(G)!.measures.map((m) => m.means).join(" "), /You typed/);
 });
 
+const NOW = "2026-12-30";
 test("request form: dates and times read as a person writes them", () => {
   const on = (first: string, last = "") => ({ ...EMPTY_FORM, first, last });
   assert.equal(dateLine(on("2027-01-12")), "Tue, Jan 12, 2027");
@@ -165,8 +166,53 @@ test("request form: says what is missing and what contradicts", () => {
   assert.deepEqual(missing("absence", EXAMPLE_FORM), []);
   assert.equal(missing("request", { ...EXAMPLE_FORM, phone: "", email: "a@b.test" }).length, 0);
   assert.deepEqual(missing("absence", { ...EXAMPLE_FORM, plans: "", needSub: "No" }), []);
-  assert.deepEqual(problems(EXAMPLE_FORM), []);
-  assert.equal(problems({ ...EXAMPLE_FORM, last: "2027-01-11" }).length, 1);
-  assert.match(problems({ ...EMPTY_FORM, first: "2027-01-16" })[0], /Saturday/);
-  assert.equal(problems({ ...EXAMPLE_FORM, end: "07:00" }).length, 1);
+  assert.deepEqual(problems(EXAMPLE_FORM, NOW), []);
+  assert.equal(problems({ ...EXAMPLE_FORM, last: "2027-01-11" }, NOW).length, 1);
+  assert.match(problems({ ...EMPTY_FORM, first: "2027-01-16" }, NOW)[0], /Saturday/);
+  assert.equal(problems({ ...EXAMPLE_FORM, end: "07:00" }, NOW).length, 1);
+});
+test("request form: length of day starts unchosen, and a short full day gets a notice", () => {
+  assert.equal(EMPTY_FORM.length, "");
+  assert.ok(missing("request", { ...EXAMPLE_FORM, length: "" }).includes("full or half day"));
+  const v = { ...EMPTY_FORM, first: "2027-01-12", start: "08:00", end: "11:30" };
+  assert.match(emailText("request", v).body, /When: Tue, Jan 12, 2027, 8:00 AM to 11:30 AM\n/);
+  assert.deepEqual(problems(v, NOW), []);
+  assert.deepEqual(problems({ ...v, length: "Full day" }, NOW), ["Full day is chosen, but the times cover only 3 hours 30 minutes."]);
+  assert.deepEqual(problems({ ...v, length: "Half day, morning" }, NOW), []);
+  assert.deepEqual(problems({ ...v, length: "Full day", end: "13:00" }, NOW), []);
+  assert.match(problems({ ...v, length: "Full day", end: "12:59" }, NOW)[0], /4 hours 59 minutes/);
+  assert.match(problems({ ...v, length: "Full day", end: "09:01" }, NOW)[0], /only 1 hour 1 minute\./);
+  // Nothing chosen for "when" leaves no gap in the text.
+  assert.match(smsText("request", { ...EMPTY_FORM, school: "Oak" }), /^Sub needed\. Oak\./);
+  assert.match(smsText("absence", { ...EMPTY_FORM, school: "Oak" }), /^I will be out\. Oak\./);
+});
+test("request form: a typed position is used in every message", () => {
+  const v = { ...EXAMPLE_FORM, position: "Other", otherPosition: " School nurse " };
+  for (const kind of ["request", "absence"] as const) assert.match(emailText(kind, v).body, /Position: School nurse, Grade 3\n/);
+  assert.match(smsText("request", v), /School nurse, Grade 3, for Ms\. Rivera\./);
+  assert.deepEqual(missing("request", v), []);
+  assert.deepEqual(missing("request", { ...v, otherPosition: "" }), ["the position"]);
+  assert.match(emailText("request", { ...v, otherPosition: "" }).body, /Position: Grade 3\n/);
+});
+test("request form: Room is added to numbers and short codes only", () => {
+  const where = (room: string) => /Where: (.*)/.exec(emailText("request", { ...EMPTY_FORM, room }).body)![1];
+  for (const [typed, said] of [["14", "Room 14"], ["208A", "Room 208A"], ["B12", "Room B12"], ["b-12", "Room b-12"], ["C", "Room C"], ["Library", "Library"], ["Gym", "Gym"], ["Portable 4", "Portable 4"], ["Room 9", "Room 9"], ["Rm 9", "Rm 9"]]) assert.equal(where(typed), said);
+});
+test("request form: a range over a weekend counts the school days", () => {
+  const on = (first: string, last: string) => ({ ...EXAMPLE_FORM, first, last });
+  assert.equal(schoolDays(on("2027-01-14", "2027-01-19")), 4);
+  assert.equal(schoolDays(on("2027-01-11", "2027-01-15")), 0); // Monday to Friday: nothing to add
+  assert.equal(schoolDays(on("2027-01-11", "2027-01-24")), 10);
+  assert.equal(schoolDays(on("2027-01-16", "2027-01-18")), 1);
+  assert.equal(schoolDays(on("2027-03-12", "2027-03-15")), 2); // clocks change on the 14th
+  assert.match(emailText("request", on("2027-01-14", "2027-01-19")).body, /When: Thu, Jan 14 to Tue, Jan 19, 2027, 4 days, school days only, full day, /);
+  assert.match(smsText("absence", on("2027-01-16", "2027-01-18")), /Mon, Jan 18, 1 day, school days only, /);
+  assert.doesNotMatch(emailText("request", EXAMPLE_FORM).body, /school days only/);
+  assert.deepEqual(problems(on("2027-01-16", "2027-01-17"), NOW), ["Both days are on a weekend."]);
+});
+test("request form: a past date gets a notice, today does not", () => {
+  assert.equal(todayIso(new Date(2027, 0, 5, 23, 59)), "2027-01-05");
+  assert.deepEqual(problems({ ...EMPTY_FORM, first: "2026-12-29" }, NOW), ["Tue, Dec 29, 2026 is in the past."]);
+  assert.deepEqual(problems({ ...EMPTY_FORM, first: NOW }, NOW), []);
+  assert.deepEqual(problems({ ...EMPTY_FORM, first: "0002-01-12" }, NOW), []); // a year half typed
 });

@@ -164,6 +164,7 @@ ABSENCE = [
 # ---------------------------------------------------------------- Excel tracker
 
 FIRST, LAST = 6, 2005  # 2,000 rows of log
+LOG_PRINT, SUBS_PRINT = 55, 36  # the last row of the one page each long tab prints. Past that, people print a selection.
 STATUSES = ["Open", "Filled", "Covered by staff", "Not covered", "Cancelled"]
 POSITIONS = ["Teacher", "Special education teacher", "Paraprofessional", "Nurse", "Office", "Other"]
 BUILDINGS = ["Elementary school", "Middle school", "High school"]
@@ -174,6 +175,7 @@ SAMPLE = [  # date needed, building, who, position, class, length, date requeste
     ((2026, 11, 10), "Elementary school", "A. Rivera", "Teacher", "Grade 3, Room 14", "Full day", (2026, 11, 2), "Filled", "J. Brooks"),
     ((2026, 11, 12), "Middle school", "T. Osei", "Teacher", "Science, Room 208", "Full day", (2026, 11, 12), "Covered by staff", ""),
     ((2026, 11, 13), "High school", "M. Lane", "Paraprofessional", "Room 112", "Half day, morning", (2026, 11, 10), "Filled", "D. Quinn"),
+    ((2026, 11, 13), "High school", "M. Lane", "Paraprofessional", "Room 112", "Half day, afternoon", (2026, 11, 10), "Filled", "S. Hall"),
     ((2026, 11, 16), "Middle school", "K. Patel", "Teacher", "Math, Room 215", "Full day", (2026, 11, 15), "Not covered", ""),
     ((2026, 11, 18), "High school", "R. Stone", "Teacher", "History, Room 301", "Full day", (2026, 11, 9), "Cancelled", ""),
 ]
@@ -219,9 +221,10 @@ def tracker(path, rows=()):
     h2 = f(bold=True, font_size=13, font_color="#" + TEAL)
     cell, date = f(**box, **pad), f(num_format="mmm d, yyyy", align="left", **box, **pad)
     fixed = f(bg_color="#" + MIST, font_color="#" + SLATE, **box, **pad)
-    num, pct = f(num_format="0", align="center", **box), f(num_format="0%", align="center", bold=True, **box)
+    # No number format on day counts, so 25 reads "25" and 24.5 reads "24.5".
+    num, pct = f(align="center", **box), f(num_format="0%", align="center", bold=True, **box)
     label, tot = f(bold=True, **box, **pad), {"bold": True, "bg_color": "#" + MIST, "align": "center", **box}
-    tnum, tpct, tlab = f(num_format="0", **tot), f(num_format="0%", **tot), f(**{**tot, "align": "left", **pad})
+    tnum, tpct, tlab = f(**tot), f(num_format="0%", **tot), f(**{**tot, "align": "left", **pad})
     typed = f(bg_color="#FFF8E1", **box, **pad)
     typed_date = f(bg_color="#FFF8E1", num_format="mmmm d, yyyy", align="left", **box, **pad)
     start, log, rate, subs, lists = (wb.add_worksheet(n) for n in ("Start here", "Request log", "Fill rate", "Substitutes", "Lists"))
@@ -263,8 +266,8 @@ def tracker(path, rows=()):
 
     # Request log
     log.write("A1", "Substitute request log", title)
-    log.write("A2", "One row for each person out, each day. A three-day absence is three rows. The two gray columns fill themselves in.", sub)
-    log.write("A3", "Status: leave it Open until the day is settled, then choose how it ended.", sub)
+    log.write("A2", "One row for each person out, each day. A three-day absence is three rows. A day split between two people is two half-day rows. The two gray columns fill themselves in.", sub)
+    log.write("A3", "Status: leave it Open until the day is settled, then choose how it ended. To print: select your filled rows first, then print the selection.", sub)
     for c, (name, w) in enumerate(COLS):
         log.set_column(c, c, w)
         log.write(FIRST - 2, c, name, head)
@@ -272,6 +275,7 @@ def tracker(path, rows=()):
     log.freeze_panes(FIRST - 1, 1)
     log.autofilter(FIRST - 2, 0, LAST - 1, len(COLS) - 1)
     log.repeat_rows(FIRST - 2)
+    log.print_area(0, 0, LOG_PRINT - 1, len(COLS) - 1)
     ahead = f(num_format="0", align="center", bg_color="#" + MIST, font_color="#" + SLATE, **box)
     for i in range(LAST - FIRST + 1):
         r = FIRST + i
@@ -288,7 +292,7 @@ def tracker(path, rows=()):
         log.write_formula(r - 1, 10, f'=IF(OR(A{r}="",G{r}=""),"",A{r}-G{r})', ahead, "")
         log.write_formula(r - 1, 11, (
             f'=IF(COUNTA(A{r}:J{r})=0,"",IF(A{r}="","Add the date needed",IF(B{r}="","Choose a building",IF(COUNTIF(Lists!$A$5:$A$24,B{r})=0,"Building not on Lists",'
-            f'IF(H{r}="","Choose a status",IF(AND(H{r}="Open",A{r}<TODAY()),"Past, still open",IF(AND(H{r}="Filled",I{r}=""),"Add the substitute",IF(K{r}="","",IF(K{r}<0,"Check the two dates","")))))))))'), fixed, "")
+            f'IF(H{r}="","Choose a status",IF(F{r}="","Choose the length of day",IF(AND(H{r}="Open",A{r}<TODAY()),"Past, still open",IF(AND(H{r}="Filled",I{r}=""),"Add the substitute",IF(K{r}="","",IF(K{r}<0,"Check the two dates",""))))))))))'), fixed, "")
     rng = lambda c: f"{c}{FIRST}:{c}{LAST}"
     warn = {"error_type": "warning", "error_title": "Not on the list"}
     log.data_validation(rng("B"), {"validate": "list", "source": "=Lists!$A$5:$A$24", "error_message": "Add the building on the Lists tab first, so its fill rate is counted.", **warn})
@@ -305,7 +309,7 @@ def tracker(path, rows=()):
     # Fill rate
     L = lambda c: f"'Request log'!${c}${FIRST}:${c}${LAST}"
     rate.write("A1", "Fill rate", title)
-    rate.write("A2", "Fill rate = days filled by a substitute ÷ days that needed one. Cancelled and open days are left out. Nothing to type here except the yellow box.", sub)
+    rate.write("A2", "Fill rate = days filled by a substitute ÷ days that needed one. A half day counts as 0.5. Cancelled and open days are left out. Type only in the yellow box.", sub)
     names = ["Needed a sub", "Filled by a sub", "Covered by staff", "Not covered", "Fill rate", "Asked the day before or same day", "Still open", "Cancelled"]
     rate.set_column(0, 0, 25)
     rate.set_column(1, 8, 15)
@@ -313,14 +317,16 @@ def tracker(path, rows=()):
     def line(r, lab, labfmt, frm, to, where, n, p):
         rate.write_formula(f"A{r}", lab[0], labfmt, lab[1])
         w = f',{L("A")},">="&{frm},{L("A")},"<"&{to}{where}'
-        count = lambda st: f'COUNTIFS({L("H")},"{st}"{w})'
+        # Days, not rows: each half-day row takes back half of its 1.
+        half = f',{L("F")},"Half day*"'
+        count = lambda st, more="": f'COUNTIFS({L("H")},"{st}"{more}{w})-0.5*COUNTIFS({L("H")},"{st}"{more}{w}{half})'
         guard = (lambda x: f'=IF($A{r}="","",{x})') if where else (lambda x: "=" + x)
         zero = "" if where and not lab[1] else 0
         rate.write_formula(f"B{r}", guard(f"C{r}+D{r}+E{r}"), n, zero)
         for c, st in zip("CDE", STATUSES[1:4]):
             rate.write_formula(f"{c}{r}", guard(count(st)), n, zero)
         rate.write_formula(f"F{r}", f'=IF(N(B{r})=0,"",C{r}/B{r})', p, "")
-        rate.write_formula(f"G{r}", guard("+".join(f'COUNTIFS({L("H")},"{st}",{L("K")},"<=1"{w})' for st in STATUSES[1:4])), n, zero)
+        rate.write_formula(f"G{r}", guard("+".join(count(st, f',{L("K")},"<=1"') for st in STATUSES[1:4])), n, zero)
         rate.write_formula(f"H{r}", guard(count("Open")), n, zero)
         rate.write_formula(f"I{r}", guard(count("Cancelled")), n, zero)
 
@@ -368,6 +374,8 @@ def tracker(path, rows=()):
         subs.write(5, c, t, head)
     subs.set_row(5, 30)
     subs.freeze_panes(6, 1)
+    subs.repeat_rows(5)
+    subs.print_area(0, 0, SUBS_PRINT - 1, 6)
     gray = f(num_format="0.0", align="center", bg_color="#" + MIST, font_color="#" + SLATE, **box)
     known = sorted({r[-1] for r in rows if r[-1]})
     for i in range(200):
@@ -388,22 +396,23 @@ def tracker(path, rows=()):
     start.write("A2", "Works in Excel and Google Sheets. Keep one copy for each school year.", sub)
     steps = [("Step 1", "Lists tab: type your buildings over the three we put in. Set the month your school year starts."),
              ("Step 2", "Substitutes tab: add the people you call. A permit or clearance that ends within 30 days turns red."),
-             ("Step 3", "Request log tab: add one row for each person out, each day. Choose the building, position and length of day from the dropdowns."),
+             ("Step 3", "Request log tab: add one row for each person out, each day. If two people split a day, add one row for each half. Choose from the dropdowns."),
              ("Step 4", "When the day is settled, change the status from Open to Filled, Covered by staff, Not covered or Cancelled."),
-             ("Step 5", "Fill rate tab: read your fill rate by month and by building. It works itself out from the log."),
+             ("Step 5", "Fill rate tab: read your fill rate by month and by building. It works itself out from the log. A half day counts as 0.5."),
+             ("Print", "To print the log or the Substitutes tab, select your filled rows first, then choose File, Print, Print Selection (Selected cells in Google Sheets). Otherwise Excel prints only the first page."),
              ("Google", "In Google Sheets, choose File, Import, Upload, pick this file, then Replace spreadsheet.")]
     for i, (a, b) in enumerate(steps):
         start.set_row(3 + i, 22)
         start.write(3 + i, 0, a, bold)
         start.write(3 + i, 1, b, f(font_size=11, valign="top"))
-    start.write("A11", "What filled-in rows look like", h2)
-    start.write("A12", "These rows are examples. They stay on this tab and are not counted anywhere else.", sub)
+    start.write("A12", "What filled-in rows look like", h2)
+    start.write("A13", "These rows are examples. They stay on this tab and are not counted anywhere else. M. Lane's day was split between two subs, so it has two rows.", sub)
     for c, t in enumerate(["", "Date needed", "Building", "Who is out", "Position", "Grade, subject or room", "Length of day", "Date requested", "Status", "Substitute"]):
-        start.write(12, c, t, head)
-    start.set_row(12, 20)
+        start.write(13, c, t, head)
+    start.set_row(13, 20)
     ex = f(bold=True, font_size=8, bg_color="#FFF8E1", align="center", **box)
     for i, (d, *mid, q, st, who) in enumerate(SAMPLE):
-        r = 13 + i
+        r = 14 + i
         start.write(r, 0, "EXAMPLE", ex)
         start.write_datetime(r, 1, dt.datetime(*d), date)
         for c, v in enumerate(mid, 2):
@@ -411,12 +420,12 @@ def tracker(path, rows=()):
         start.write_datetime(r, 7, dt.datetime(*q), date)
         start.write(r, 8, st, cell)
         start.write(r, 9, who, cell)
-    start.write("A21", "What those six rows add up to", h2)
-    done = "+".join(f'COUNTIF(I14:I19,"{s}")' for s in STATUSES[1:4])
-    for r, t, fx, v, fm in [(22, "Needed a sub (the cancelled day is left out)", "=" + done, 5, num), (23, "Filled by a sub", '=COUNTIF(I14:I19,"Filled")', 3, num), (24, "Fill rate", "=E23/E22", 0.6, pct)]:
+    start.write("A23", "What those seven rows add up to", h2)
+    days = lambda s: f'COUNTIF(I15:I21,"{s}")-0.5*COUNTIFS(I15:I21,"{s}",G15:G21,"Half day*")'
+    for r, t, fx, v, fm in [(24, "Days that needed a sub (not the cancelled day)", "=" + "+".join(days(s) for s in STATUSES[1:4]), 5, num), (25, "Days filled by a sub (the two halves make one)", "=" + days("Filled"), 3, num), (26, "Fill rate", "=E25/E24", 0.6, pct)]:
         start.merge_range(r - 1, 0, r - 1, 3, t, label)
         start.write_formula(f"E{r}", fx, fm, v)
-    start.write("A26", f"From FocusedEDU. The matching request form is at {PAGE}", sub)
+    start.write("A28", f"From FocusedEDU. The matching request form is at {PAGE}", sub)
     start.activate()
     wb.close()
 

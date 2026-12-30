@@ -3,6 +3,7 @@ import Link from "@/components/AppLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { GraderTool } from "@/components/tools/GraderTool";
 import { Crumbs, DirectAnswer, Faq, LastChecked, NextStep, NoScriptNote, Section, Siblings, Sources, ToolSchema, type Qa, type Source } from "@/components/tools/ToolPage";
+import { REQUEST_FORM } from "@/lib/tools/registry";
 import { SOURCES as S } from "@/lib/tools/grader";
 
 const PATH = "/tools/substitute-coverage-grader";
@@ -156,6 +157,9 @@ export default function CoverageGraderPage() {
         <p>
           One seat open for weeks? See{" "}
           <Link href="/tools/vacancy-cost-per-week">what a vacancy costs a school each week</Link>.
+        </p>
+        <p>
+          Don&rsquo;t have a month of numbers yet? The <Link href={REQUEST_FORM.path}>substitute teacher tracker</Link> counts them for you as you log each day.
         </p>
       </Section>
 

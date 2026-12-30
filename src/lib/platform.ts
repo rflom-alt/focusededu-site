@@ -589,6 +589,12 @@ const fsgGo: PlatformProduct = {
         href: "/resources/what-a-staffing-agency-invoice-should-show",
       },
     ],
+    tool: {
+      before: "Still asking for substitutes on paper? Use our free ",
+      label: "substitute teacher request form and tracker",
+      href: "/tools/substitute-teacher-request-form",
+      after: ", in Word and Excel.",
+    },
     rolesTitle: "The staff FSG Go keeps time and requests for",
     roles: [
       { label: "Substitute teachers", href: "/substitute-teacher-staffing" },

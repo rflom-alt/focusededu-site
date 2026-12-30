@@ -1,5 +1,5 @@
 import Link from "@/components/AppLink";
-import { BRIEF, CASELOAD, GRADER, LADDER_NEXT, STATE_SUB_LIMIT, TOOLS_HUB, VACANCY } from "@/lib/tools/registry";
+import { BRIEF, CASELOAD, GRADER, LADDER_NEXT, REQUEST_FORM, STATE_SUB_LIMIT, TOOLS_HUB, VACANCY } from "@/lib/tools/registry";
 import { latestIssue, latestIssueWording } from "@/lib/briefing";
 
 // Links to the school leader's tools, in plain words, for the body of service pages, state pages, blog posts and
@@ -55,7 +55,7 @@ export function ToolLinks({ state, tone = "mist", heading, caseload }: { state?:
               </p>
             )}
             <p>
-              Covering absences with substitutes? <Link href={grader.path}>Grade a month of your substitute coverage</Link>. You get a grade from A to F and the two changes that lift it most.
+              Covering absences with substitutes? <Link href={grader.path}>Grade a month of your substitute coverage</Link>. You get a grade from A to F and the two changes that lift it most. To ask for a sub, use the <Link href={REQUEST_FORM.path}>substitute teacher request form</Link>, which comes with an Excel tracker.
             </p>
             <p>
               For the rules and dates that change your hiring, <Link href={brief.path}>{brief.linkText}</Link>, three short items every Tuesday. {latestIssueWording().lead}: <Link href={`${brief.path}/${latestIssue().slug}`}>{latestIssue().title}</Link>. Every tool is on one page: <Link href={TOOLS_HUB.path}>{TOOLS_HUB.name.toLowerCase()}</Link>.
@@ -84,6 +84,9 @@ export function ToolLinksInline() {
         </li>
         <li>
           <Link href={grader.path}>The substitute coverage grader</Link>: a grade from A to F for one month of your substitute numbers.
+        </li>
+        <li>
+          <Link href={REQUEST_FORM.path}>Substitute teacher request form and tracker</Link>: print it, or copy it as an email or text, and log each day in Excel.
         </li>
         <li>
           <Link href={brief.path}>The Tuesday Brief</Link>: three things for school HR every Tuesday, each with its source. <Link href={`${brief.path}/${latestIssue().slug}`}>{latestIssueWording().read}</Link>.

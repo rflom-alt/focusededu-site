@@ -574,6 +574,15 @@ export function ReadingSection({
             </Link>
           ))}
         </div>
+        {reading.tool && (
+          <p className="mt-8 text-lg leading-relaxed text-slate-ink">
+            {reading.tool.before}
+            <Link href={reading.tool.href} className="font-semibold text-teal-700 underline underline-offset-2">
+              {reading.tool.label}
+            </Link>
+            {reading.tool.after}
+          </p>
+        )}
         <div className="mt-12 border-t border-cloud pt-10">
           <p className="font-display text-lg font-semibold text-navy-950">{reading.rolesTitle}</p>
           <ul className="mt-5 flex flex-wrap gap-x-7 gap-y-3">

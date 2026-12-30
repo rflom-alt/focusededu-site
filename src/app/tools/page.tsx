@@ -3,13 +3,13 @@ import Link from "@/components/AppLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { NextStep } from "@/components/tools/ToolPage";
-import { BRIEF, CASELOAD, GRADER, TOOLS, TOOLS_HUB, VACANCY } from "@/lib/tools/registry";
+import { BRIEF, CASELOAD, GRADER, REQUEST_FORM, TOOLS, TOOLS_HUB, VACANCY } from "@/lib/tools/registry";
 
 // The hub for the school leader's tools and The Tuesday Brief (2026-11-28). Every tool links here in its breadcrumb.
 
 const BASE = "https://www.focusedu-staffing.com";
 const DESCRIPTION =
-  "Free tools for school leaders: what an open seat costs, a substitute fill rate grade, how many therapists a caseload needs, and The Tuesday Brief.";
+  "Free tools for school leaders: what an open seat costs, a substitute request form and tracker, a fill rate grade, how many therapists a caseload needs, and The Tuesday Brief.";
 
 export const metadata: Metadata = {
   title: "Free Staffing Tools for School Leaders and District HR",
@@ -49,7 +49,7 @@ export default function ToolsHub() {
       <PageHero
         eyebrow="Free for school leaders"
         title="Tools for school leaders"
-        subtitle="Type your own numbers and get an answer on the page, with the arithmetic and the sources shown. Nothing you type is sent anywhere."
+        subtitle="Type your own details and get an answer, or a form ready to send, on the page. Nothing you type is sent anywhere."
       />
       <nav aria-label="Breadcrumb" className="bg-white">
         <ol className="container-x flex flex-wrap items-center gap-2 py-4 text-sm text-slate-ink [&_a]:font-medium [&_a]:text-teal-700 [&_a]:underline [&_a]:underline-offset-2">
@@ -83,6 +83,9 @@ export default function ToolsHub() {
             </p>
             <p>
               Absences going unfilled? Use the <Link href={GRADER.path}>substitute coverage grader</Link> on last month&rsquo;s numbers. It grades your fill rate, how early requests go out and how deep your list is.
+            </p>
+            <p>
+              Need cover for a day? Use the <Link href={REQUEST_FORM.path}>substitute teacher request form</Link>. Print it, or copy it as an email or text. A teacher absence form and an Excel tracker come with it.
             </p>
             <p>
               Not sure you have enough speech, OT, PT, counseling or psychology staff for the IEPs you hold? Use <Link href={CASELOAD.path}>how many therapists does your caseload need</Link>. It turns weekly service minutes into full-time providers and shows your state&rsquo;s caseload limit.

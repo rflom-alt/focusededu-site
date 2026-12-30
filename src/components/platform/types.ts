@@ -133,6 +133,8 @@ export type PlatformProduct = {
     title: string;
     intro: string;
     guides: { title: string; body: string; href: string }[];
+    /** A free tool that goes with the guides, linked in one sentence under them. */
+    tool?: { before: string; label: string; href: string; after: string };
     rolesTitle: string;
     roles: { label: string; href: string }[];
   };

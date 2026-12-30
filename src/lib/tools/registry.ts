@@ -29,6 +29,13 @@ export const TOOLS: ToolEntry[] = [
     kind: "tool",
   },
   {
+    path: "/tools/substitute-teacher-request-form",
+    name: "Substitute teacher request form and tracker",
+    linkText: "use the substitute teacher request form",
+    line: "Fill in a request or a teacher absence form, then print it or copy it as an email or text. With Word forms and an Excel tracker that works out your fill rate.",
+    kind: "tool",
+  },
+  {
     path: "/tools/therapist-caseload-calculator",
     name: "How many therapists does your caseload need?",
     linkText: "work out how many therapists your caseload needs",
@@ -47,6 +54,8 @@ export const TOOLS: ToolEntry[] = [
 const tool = (path: string) => TOOLS.find((t) => t.path === path)!;
 export const VACANCY = tool("/tools/vacancy-cost-per-week");
 export const GRADER = tool("/tools/substitute-coverage-grader");
+export const REQUEST_FORM = tool("/tools/substitute-teacher-request-form");
+export const REQUEST_FORM_DAY = "2026-12-30";
 export const CASELOAD = tool("/tools/therapist-caseload-calculator");
 export const BRIEF = tool("/briefing");
 

@@ -7,7 +7,7 @@ import { subGuides, HUB_SLUG, HUB_CHECKED, checkedOn } from "@/lib/sub-guides";
 import { comparePages, COMPARE_BASE, COMPARE_UPDATED, COMPARE_HUB_UPDATED, COMPARE_LINK_HUBS, COMPARE_LINK_STATES } from "@/lib/compare-pages";
 import { stateComparePages, STATE_COMPARE_UPDATED } from "@/lib/compare-state-pages";
 import { stateOf } from "@/components/tools/ToolLinks";
-import { CASELOAD, CASELOAD_DAY, CASELOAD_LINK_SLUGS } from "@/lib/tools/registry";
+import { CASELOAD, CASELOAD_DAY, CASELOAD_LINK_SLUGS, REQUEST_FORM, REQUEST_FORM_DAY } from "@/lib/tools/registry";
 import { RANKING_PATH, RANKING_PUBLISHED } from "@/lib/support-staff-ranking";
 import { BRIEFING_PATH, BRIEFING_UPDATED, ISSUES } from "@/lib/briefing";
 import { getOpenSchoolJobsFresh } from "@/app/jobs/jobs-feed";
@@ -64,10 +64,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/about", updated: "2026-10-29" },
     { path: "/about/robert-flom", updated: "2026-09-07" },
     { path: "/our-impact", updated: "2026-10-18" },
-    { path: "/resources", updated: CASELOAD_DAY },
-    { path: "/tools", updated: CASELOAD_DAY },
+    { path: "/resources", updated: REQUEST_FORM_DAY },
+    { path: "/tools", updated: REQUEST_FORM_DAY },
     { path: "/tools/vacancy-cost-per-week", updated: "2026-11-28" },
-    { path: "/tools/substitute-coverage-grader", updated: "2026-11-28" },
+    { path: "/tools/substitute-coverage-grader", updated: "2026-12-30" },
+    { path: REQUEST_FORM.path, updated: REQUEST_FORM_DAY },
     { path: CASELOAD.path, updated: CASELOAD_DAY },
     // The Tuesday Brief (src/lib/briefing.ts): its page and every issue.
     { path: BRIEFING_PATH, updated: BRIEFING_UPDATED },
@@ -78,7 +79,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/platform", updated: "2026-12-10" },
     { path: "/platform/fsg-match", updated: "2026-11-13" },
     { path: "/platform/verifai", updated: "2026-12-10" },
-    { path: "/platform/fsg-go", updated: "2026-12-23" },
+    { path: "/platform/fsg-go", updated: "2026-12-30" },
     { path: "/book-a-call", updated: "2026-12-22" },
     { path: "/request-staff", updated: "2026-12-22" },
     { path: "/pilot", updated: "2026-12-22" },

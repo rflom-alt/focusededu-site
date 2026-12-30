@@ -2134,7 +2134,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
     metaDescription: "Substitute teacher staffing agency for K-12 schools: daily and long-term subs, weekly pay, and a shift app behind a 95% daily fill rate at Odyssey Charter.",
     hero: "FocusedEDU is a substitute teacher staffing agency for K-12 schools: day-to-day and long-term substitutes who show up, with weekly Friday pay, a mobile app instead of a 5 a.m. phone chain, and a 95% daily fill rate at Odyssey Public Charter School — 40% better than the provider before us.",
     photo: "/photography/schools-teaching.jpg",
-    updated: "2026-12-23",
+    updated: "2026-12-30",
     areaServed: [
       {
         type: "Country",
@@ -2235,7 +2235,7 @@ Every placement is temp-to-perm. Try a teacher on a real caseload, then hire the
       },
       {
         heading: "Requesting substitutes and approving their days",
-        body: "Your office files substitute requests in FSG Go, the platform that comes with every FocusedEDU engagement: building, position, full or half day, room and the teacher being covered, on a calendar that shows who is coming each day. Each Monday your approver gets one emailed link to approve the week's substitute days, and every invoice carries the record of who approved each one.\n\nWhat to check on each day is in [how schools should approve a staffing agency's timesheets](/resources/approving-staffing-agency-timesheets). The system behind it is [FSG Go](/platform/fsg-go).",
+        body: "Your office files substitute requests in FSG Go, the platform that comes with every FocusedEDU engagement: building, position, full or half day, room and the teacher being covered, on a calendar that shows who is coming each day. Each Monday your approver gets one emailed link to approve the week's substitute days, and every invoice carries the record of who approved each one. Not working with us yet? Use our [substitute teacher request form and tracker](/tools/substitute-teacher-request-form).\n\nWhat to check on each day is in [how schools should approve a staffing agency's timesheets](/resources/approving-staffing-agency-timesheets). The system behind it is [FSG Go](/platform/fsg-go).",
       },
     ],
     stateLinks: {

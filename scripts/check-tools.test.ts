@@ -4,6 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { vacancy, EXAMPLE as V } from "../src/lib/tools/vacancy.ts";
 import { grade, EXAMPLE as G } from "../src/lib/tools/grader.ts";
+import { EMPTY_FORM, EXAMPLE_FORM, clock, dateLine, emailText, isBlank, missing, problems, smsText } from "../src/lib/tools/request-form.ts";
 import { caseload, EXAMPLE as C, SERVICES, STATES, type CaseloadInput } from "../src/lib/tools/caseload.ts";
 
 test("vacancy worked example", () => {
@@ -131,4 +132,41 @@ test("grader: says so when a typed number is capped, and one sub is singular", (
   assert.match(big.measures.find((m) => m.key === "active")!.means, /^1 of 99,999,999 subs /);
   // Nothing is added when no number was capped.
   assert.doesNotMatch(grade(G)!.measures.map((m) => m.means).join(" "), /You typed/);
+});
+
+test("request form: dates and times read as a person writes them", () => {
+  const on = (first: string, last = "") => ({ ...EMPTY_FORM, first, last });
+  assert.equal(dateLine(on("2027-01-12")), "Tue, Jan 12, 2027");
+  assert.equal(dateLine(on("2027-01-12", "2027-01-12")), "Tue, Jan 12, 2027");
+  assert.equal(dateLine(on("2027-01-12", "2027-01-13")), "Tue, Jan 12 to Wed, Jan 13, 2027");
+  assert.equal(dateLine(on("2026-12-31", "2027-01-04")), "Thu, Dec 31, 2026 to Mon, Jan 4, 2027");
+  assert.equal(dateLine(on("2027-02-30")), "");
+  assert.deepEqual(["00:05", "12:00", "15:15", ""].map(clock), ["12:05 AM", "12:00 PM", "3:15 PM", ""]);
+});
+test("request form: the message carries what was typed and never the type of absence", () => {
+  const mail = emailText("request", EXAMPLE_FORM);
+  assert.equal(mail.subject, "Substitute needed: Tue, Jan 12 to Wed, Jan 13, Lincoln Elementary, Grade 3");
+  assert.match(mail.body, /When: Tue, Jan 12 to Wed, Jan 13, 2027, full day, 7:45 AM to 3:15 PM\nWhere: Lincoln Elementary, Room 14\n/);
+  for (const text of [mail.body, mail.subject, smsText("request", EXAMPLE_FORM)]) assert.doesNotMatch(text, /Personal/);
+  assert.match(emailText("absence", EXAMPLE_FORM).body, /Type of absence: Personal/);
+});
+test("request form: empty boxes leave no empty lines, and room is not said twice", () => {
+  const v = { ...EMPTY_FORM, first: "2027-01-12", room: "Room 9", notes: "Park in lot B\nBring ID" };
+  const { subject, body } = emailText("request", v);
+  assert.equal(subject, "Substitute needed: Tue, Jan 12");
+  assert.doesNotMatch(body.replace("The details:", ""), /: *$/m);
+  assert.match(body, /Where: Room 9\n/);
+  assert.match(body, /Good to know: Park in lot B; Bring ID/);
+  assert.match(body, /Please reply yes or no\.$/);
+});
+test("request form: says what is missing and what contradicts", () => {
+  assert.equal(isBlank(EMPTY_FORM), true);
+  assert.deepEqual(missing("request", EXAMPLE_FORM), []);
+  assert.deepEqual(missing("absence", EXAMPLE_FORM), []);
+  assert.equal(missing("request", { ...EXAMPLE_FORM, phone: "", email: "a@b.test" }).length, 0);
+  assert.deepEqual(missing("absence", { ...EXAMPLE_FORM, plans: "", needSub: "No" }), []);
+  assert.deepEqual(problems(EXAMPLE_FORM), []);
+  assert.equal(problems({ ...EXAMPLE_FORM, last: "2027-01-11" }).length, 1);
+  assert.match(problems({ ...EMPTY_FORM, first: "2027-01-16" })[0], /Saturday/);
+  assert.equal(problems({ ...EXAMPLE_FORM, end: "07:00" }).length, 1);
 });

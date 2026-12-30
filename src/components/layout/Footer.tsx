@@ -131,6 +131,11 @@ export function Footer({
               </Link>
             </li>
             <li>
+              <Link href="/tools/substitute-teacher-request-form" className="transition-colors hover:text-white">
+                Substitute request form
+              </Link>
+            </li>
+            <li>
               <Link href="/tools/therapist-caseload-calculator" className="transition-colors hover:text-white">
                 Therapist caseload calculator
               </Link>

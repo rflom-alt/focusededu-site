@@ -26,7 +26,9 @@ export const POLL_CHOICES = [
 
 // Key pages: the home page, the request and booking pages, and each free tool.
 const POLL_PATHS = ["/", "/request-staff", "/book-a-call"];
-const isKeyPage = (p: string) => POLL_PATHS.includes(p) || p.startsWith("/tools/");
+// The request form has its own fixed button on phones, which the poll would cover.
+const isKeyPage = (p: string) =>
+  POLL_PATHS.includes(p) || (p.startsWith("/tools/") && p !== "/tools/substitute-teacher-request-form");
 
 const SEEN_KEY = "fsg-poll-v1";
 const MIN_MS = 10_000;
